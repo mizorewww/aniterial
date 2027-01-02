@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ratatui" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ratatui_window, .si_ratatui_window > g { transform-origin: 12px 12px }
+      .si_ratatui_prompt, .si_ratatui_prompt > g { transform-origin: 7px 7.8px }
+      .si_ratatui_cell, .si_ratatui_cell > g { transform-origin: 12.2px 10.9px }
+      .si_ratatui_bar, .si_ratatui_bar > g { transform-origin: 4.25px 13.5px }
+
+      .si_ratatui_window, svg.si_ratatui:hover .si_ratatui_window > g { animation: si_ratatui_press .74s ease-in-out }
+      .si_ratatui_prompt, svg.si_ratatui:hover .si_ratatui_prompt > g { animation: si_ratatui_enter .72s ease-in-out }
+      .si_ratatui_bar, svg.si_ratatui:hover .si_ratatui_bar > g { animation: si_ratatui_select .76s ease-in-out }
+      .si_ratatui_cell, svg.si_ratatui:hover .si_ratatui_cell > g { animation: si_ratatui_blink .8s ease-in-out }
+      svg.si_ratatui:hover .si_ratatui_auto { transform: none !important }
+
+      @keyframes si_ratatui_press {
+        0%, 46%, 100% { transform: translateY(0) scale(1) }
+        12% { transform: translateY(.68px) scale(1.047,.91) }
+        27% { transform: translateY(-.72px) scale(.968,1.055) }
+        38% { transform: translateY(.16px) scale(1.013,.98) }
+        56% { transform: translateY(.43px) scale(1.027,.94) }
+        73% { transform: translateY(-.4px) scale(.98,1.04) }
+        86% { transform: translateY(.12px) scale(1.01,.988) }
+      }
+      @keyframes si_ratatui_enter {
+        0%, 41%, 100% { transform: translateX(0) scale(1) }
+        11%, 53% { transform: translateX(-.48px) scale(.86,1.03) }
+        24%, 67% { transform: translateX(1.32px) scale(1.14,.92) }
+        32%, 81% { transform: translateX(-.16px) scale(.96,1.03) }
+      }
+      @keyframes si_ratatui_select {
+        0%, 14%, 96%, 100% { transform: translateY(0) scale(1) }
+        22% { transform: translateY(1.8px) scale(.87,.75) }
+        30% { transform: translateY(3.67px) scale(.75,1.12) }
+        39%, 54% { transform: translateY(3.5px) scale(.8,1) }
+        62% { transform: translateY(1.8px) scale(.88,.75) }
+        71% { transform: translateY(-.11px) scale(1.044,1.08) }
+        83% { transform: translateY(.05px) scale(.98,.96) }
+      }
+      @keyframes si_ratatui_blink {
+        0%, 49%, 100% { transform: translateX(0) scale(1) }
+        10% { transform: translateX(0) scale(1.08,.32) }
+        24% { transform: translateX(2.75px) scale(.93,1.16) }
+        34%, 40% { transform: translateX(2.35px) scale(1) }
+        61% { transform: translateX(2.75px) scale(1.04,.94) }
+        73% { transform: translateX(2.35px) scale(1) }
+        82% { transform: translateX(.1px) scale(1.08,.28) }
+        91% { transform: translateX(0) scale(.95,1.13) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_ratatui_window si_ratatui_auto">
+    <g>
+      <path fill="#1854ED" d="M1.5 15.5h21v2.4q0 .7-.7.7H21v.85q0 .6-.6.6h-.9v.85q0 .6-.6.6H5.1q-.6 0-.6-.6v-.85h-.9q-.6 0-.6-.6v-.85h-.8q-.7 0-.7-.7Z"/>
+      <path fill="#168DF9" d="M5.1 2.5h13.8q.6 0 .6.6V4h.9q.6 0 .6.6v.9h.8q.7 0 .7.7v10.2q0 .7-.7.7H21v.85q0 .6-.6.6h-.9v.85q0 .6-.6.6H5.1q-.6 0-.6-.6v-.85h-.9q-.6 0-.6-.6v-.85h-.8q-.7 0-.7-.7V6.2q0-.7.7-.7H3v-.9q0-.6.6-.6h.9v-.9q0-.6.6-.6Z"/>
+      <g class="si_ratatui_prompt si_ratatui_auto">
+        <g>
+          <path d="M5.65 5.7 8 7.8 5.65 9.9" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </g>
+      <g class="si_ratatui_cell si_ratatui_auto">
+        <g>
+          <rect x="10.95" y="8.4" width="2.5" height="2.5" rx=".51" fill="white"/>
+        </g>
+      </g>
+      <path d="M5.25 13.5h13.5M5.25 17h10.4" fill="none" stroke="#73BFFF" stroke-width="1.88" stroke-linecap="round"/>
+      <g class="si_ratatui_bar si_ratatui_auto">
+        <g>
+          <rect x="4.25" y="12.5" width="15.5" height="2" rx="1" fill="#A8FFF6"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
