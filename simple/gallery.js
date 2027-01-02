@@ -2608,5 +2608,6 @@ const simpleIcons = {
 "si_rocket":{"title":"Rocket","slug":"rocket","hex":"D33847","source":"https://rocket.rs","group":1,"jelly":"Rocket"},
 "si_rocketdotchat":{"title":"Rocket.Chat","slug":"rocketdotchat","hex":"F5455C","source":"https://docs.rocket.chat/docs/media-kit","guidelines":"https://docs.rocket.chat/docs/brand-and-visual-guidelines","group":1,"jelly":"Reply"},
 "si_rocksdb":{"title":"RocksDB","slug":"rocksdb","hex":"2A2A2A","source":"https://github.com/facebook/rocksdb/blob/9ed96703d11a1cf4af0e1c1db0e4a6057a8e5d42/docs/static/logo.svg","license":{"type":"CC-BY-4.0"},"group":8,"jelly":"Database"},
-"si_rockstargames":{"title":"Rockstar Games","slug":"rockstargames","hex":"FCAF17","source":"https://www.rockstargames.com","group":2,"jelly":"Star"}
+"si_rockstargames":{"title":"Rockstar Games","slug":"rockstargames","hex":"FCAF17","source":"https://www.rockstargames.com","group":2,"jelly":"Star"},
+"si_rockwellautomation":{"title":"Rockwell Automation","slug":"rockwellautomation","hex":"CD163F","source":"https://www.rockwellautomation.com/en-ie/company/news.html","group":1,"jelly":"Tools"}
 }

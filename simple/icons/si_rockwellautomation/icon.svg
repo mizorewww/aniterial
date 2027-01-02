@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rockwellautomation" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rockwellautomation_load, svg.si_rockwellautomation:hover .si_rockwellautomation_replay {
+        transform-origin: 12px 12px;
+        animation: var(--si_rockwellautomation_motion) 800ms cubic-bezier(.36,0,.24,1);
+      }
+      svg.si_rockwellautomation:hover .si_rockwellautomation_load {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_rockwellautomation_press {
+        0% { transform: scale(.94,.94) }
+        16% { transform: scale(1.028,.956) }
+        31% { transform: scale(.976,1.023) }
+        50% { transform: scale(1) }
+        61% { transform: scale(1.05,.908) }
+        73% { transform: scale(.976,1.038) }
+        84% { transform: scale(1.011,.988) }
+        94%,100% { transform: scale(1) }
+      }
+      @keyframes si_rockwellautomation_panel {
+        0%,18% { transform: translate(-1.7px,-1.6px) }
+        43% { transform: translate(-.72px,-.66px) }
+        57% { transform: translate(.16px,.12px) }
+        67% { transform: translate(-.07px,-.06px) }
+        79%,100% { transform: translate(0,0) }
+      }
+      @keyframes si_rockwellautomation_upper {
+        0%,12% { stroke-dashoffset: 15 }
+        45%,100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_rockwellautomation_lower {
+        0%,18% { stroke-dashoffset: 26 }
+        58%,100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_rockwellautomation_lock {
+        0% { transform: translateY(-.68px) scale(.87,1.09) }
+        16% { transform: translateY(.15px) scale(1.035,.944) }
+        29% { transform: translateY(-.1px) scale(.99,1.025) }
+        45%,58% { transform: translateY(0) scale(1) }
+        65% { transform: translateY(.22px) scale(1.014,.96) }
+        77% { transform: translateY(-.12px) scale(.984,1.03) }
+        89% { transform: translateY(.05px) scale(1.005,.99) }
+        100% { transform: translateY(0) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_rockwellautomation_rim" maskUnits="userSpaceOnUse" x="-8" y="-8" width="40" height="40">
+      <path fill="white" d="M8.62 1.5H15.38Q16.7 1.5 17.63 2.43L21.57 6.37Q22.5 7.3 22.5 8.62V15.38Q22.5 16.7 21.57 17.63L17.63 21.57Q16.7 22.5 15.38 22.5H8.62Q7.3 22.5 6.37 21.57L2.43 17.63Q1.5 16.7 1.5 15.38V8.62Q1.5 7.3 2.43 6.37L6.37 2.43Q7.3 1.5 8.62 1.5Z"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rockwellautomation_load" style="--si_rockwellautomation_motion:si_rockwellautomation_press">
+    <g class="si_rockwellautomation_replay">
+      <g mask="url(#si_rockwellautomation_rim)">
+        <rect width="24" height="24" fill="#CB123F"/>
+        <g class="si_rockwellautomation_load" style="--si_rockwellautomation_motion:si_rockwellautomation_panel">
+          <g class="si_rockwellautomation_replay">
+            <path fill="#FF4924" d="M-2-2H22L8 8.74H5.9V10.22L-2 16.26Z"/>
+          </g>
+        </g>
+        <g fill="none" stroke="white" stroke-linecap="round">
+          <g class="si_rockwellautomation_load" style="--si_rockwellautomation_motion:si_rockwellautomation_upper">
+            <g class="si_rockwellautomation_replay">
+              <path d="M8 8.74L18 1.07" stroke-width="1.04" stroke-dasharray="15 40"/>
+            </g>
+          </g>
+          <g class="si_rockwellautomation_load" style="--si_rockwellautomation_motion:si_rockwellautomation_lower">
+            <g class="si_rockwellautomation_replay">
+              <path d="M5.9 10.22L3.56 12.01Q3 12.43 3 13.14V15.41Q3 16.3 3.83 16.66L18.3 22.97" stroke-width=".92" stroke-dasharray="26 50"/>
+            </g>
+          </g>
+        </g>
+        <g class="si_rockwellautomation_load" style="--si_rockwellautomation_motion:si_rockwellautomation_lock">
+          <g class="si_rockwellautomation_replay">
+            <path fill="white" fill-rule="evenodd" d="M5 15.03V9.03Q5 7.94 6.08 7.94H8.65C10.76 7.94 11.89 8.95 11.89 10.69C11.89 11.9 11.36 12.72 10.28 13.18L11.42 14.53Q11.61 14.77 11.74 14.47L13.96 9.08Q14.46 7.84 15.83 7.84Q17.18 7.84 17.68 9.08L20.02 14.63C20.35 15.43 19.86 16.18 19.03 16.18Q18.23 16.18 17.92 15.42L17.7 14.88Q17.63 14.7 17.41 14.7H14.17Q13.95 14.7 13.88 14.89L13.64 15.48Q13.35 16.18 12.57 16.18H11.24Q10.48 16.18 10.01 15.56L8.73 13.85Q8.48 13.51 8.05 13.51H7.25V15.03C7.25 16.56 5 16.56 5 15.03ZM7.25 11.77H8.59Q9.72 11.77 9.72 10.72Q9.72 9.71 8.59 9.71H7.52Q7.25 9.71 7.25 9.98ZM14.89 13.03H16.75Q17 13.03 16.91 12.77L16.04 10.52Q15.83 9.98 15.61 10.52L14.73 12.77Q14.63 13.03 14.89 13.03Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
