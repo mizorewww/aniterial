@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_readme" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_readme .si_readme_spine,
+      svg.si_readme:hover .si_readme_spine > g {
+        transform-origin: 12px 16px;
+        animation: si_readme_spring 750ms ease-in-out;
+      }
+      svg.si_readme .si_readme_page,
+      svg.si_readme:hover .si_readme_page > g {
+        transform-origin: 12px 12px;
+        animation: si_readme_open 685ms cubic-bezier(.36,0,.21,1) var(--si_readme_lag,0ms) backwards;
+      }
+      svg.si_readme .si_readme_row,
+      svg.si_readme:hover .si_readme_row > g {
+        transform-origin: 9.36px 11px;
+        animation: si_readme_print 310ms ease-in-out var(--si_readme_lag) backwards;
+      }
+      svg.si_readme:hover .si_readme_spine,
+      svg.si_readme:hover .si_readme_page,
+      svg.si_readme:hover .si_readme_row {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_readme_spring {
+        0% { transform: translateY(.4px) scaleY(.98) }
+        12% { transform: translateY(1px) scaleY(.91) }
+        33% { transform: translateY(-.7px) scaleY(1.045) }
+        51% { transform: translateY(.25px) scaleY(.952) }
+        72% { transform: translateY(-.12px) scaleY(1.018) }
+        100% { transform: translateY(0) scaleY(1) }
+      }
+      @keyframes si_readme_open {
+        0% { transform: scaleX(.41) skewY(11deg) }
+        12% { transform: scaleX(.29) skewY(14deg) }
+        47% { transform: scaleX(1.055) skewY(-5deg) }
+        69% { transform: scaleX(.948) skewY(2.8deg) }
+        86% { transform: scaleX(1.012) skewY(-.7deg) }
+        100% { transform: scaleX(1) skewY(0deg) }
+      }
+      @keyframes si_readme_print {
+        0% { transform: scaleX(.05); opacity: 0 }
+        22% { opacity: 1 }
+        58% { transform: scaleX(1.09) }
+        81% { transform: scaleX(.95) }
+        100% { transform: scaleX(1); opacity: 1 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_readme_spine">
+    <g>
+      <g class="si_readme_page">
+        <g>
+          <path fill="#259FFC" d="M12 7.28C11.54 5.45 10 4.2 8.1 4.2H3.5A2 2 0 0 0 1.5 6.2V14.8A2 2 0 0 0 3.5 16.8H6.15C9.82 16.8 11.19 17.48 11.75 19.46Q11.83 19.72 12 19.72L12.65 17.7V8.3Z"/>
+          <g fill="none" stroke="#FFF" stroke-width="1.44" stroke-linecap="round">
+            <g class="si_readme_row" style="--si_readme_lag:185ms"><g><path d="M9.36 8H4.35"/></g></g>
+            <g class="si_readme_row" style="--si_readme_lag:300ms"><g><path d="M9.36 11H4.35"/></g></g>
+            <g class="si_readme_row" style="--si_readme_lag:415ms"><g><path d="M9.36 14H4.35"/></g></g>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(24 0) scale(-1 1)">
+        <g class="si_readme_page" style="--si_readme_lag:55ms">
+          <g>
+            <path fill="#078AF5" d="M12 7.28C11.54 5.45 10 4.2 8.1 4.2H3.5A2 2 0 0 0 1.5 6.2V14.8A2 2 0 0 0 3.5 16.8H6.15C9.82 16.8 11.19 17.48 11.75 19.46Q11.83 19.72 12 19.72Z"/>
+            <g fill="none" stroke="#FFF" stroke-width="1.44" stroke-linecap="round">
+              <g class="si_readme_row" style="--si_readme_lag:260ms"><g><path d="M9.36 8H4.35"/></g></g>
+              <g class="si_readme_row" style="--si_readme_lag:375ms"><g><path d="M9.36 11H4.35"/></g></g>
+              <g class="si_readme_row" style="--si_readme_lag:490ms"><g><path d="M9.36 14H4.35"/></g></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
