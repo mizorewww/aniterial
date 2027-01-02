@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_seagate">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_seagate_coil,.si_seagate_recoil {transform-origin:12px 12px}
+      .si_seagate_tail,.si_seagate_retail {transform-origin:21.8px 6.7px}
+      .si_seagate_coil,svg.si_seagate:hover .si_seagate_recoil {animation:si_seagate_wind 750ms ease-in-out}
+      .si_seagate_tail,svg.si_seagate:hover .si_seagate_retail {animation:si_seagate_receive 800ms ease-in-out}
+      .si_seagate_send,svg.si_seagate:hover .si_seagate_resend {animation:si_seagate_transfer 800ms linear}
+      svg.si_seagate:hover .si_seagate_coil,svg.si_seagate:hover .si_seagate_tail {transform:none!important}
+      svg.si_seagate:hover .si_seagate_send {opacity:0!important}
+      @keyframes si_seagate_wind {
+        0% {transform:rotate(-6deg) scale(.89,.93)}
+        15% {transform:rotate(-11deg) scale(.95,.83)}
+        42% {transform:rotate(4deg) scale(1.015,1.052)}
+        66% {transform:rotate(-2deg) scale(.982,.964)}
+        86% {transform:rotate(.8deg) scale(1.008,1.015)}
+        100% {transform:rotate(0deg) scale(1)}
+      }
+      @keyframes si_seagate_transfer {
+        0%,5% {stroke-dashoffset:5;stroke-width:.72;opacity:0}
+        10% {stroke-dashoffset:0;stroke-width:.72;opacity:1}
+        32% {stroke-dashoffset:-28;stroke-width:1.22}
+        48% {stroke-dashoffset:-50;stroke-width:.86}
+        62% {stroke-dashoffset:-69;stroke-width:1.02}
+        80% {stroke-dashoffset:-92;stroke-width:1.65;opacity:1}
+        88%,100% {stroke-dashoffset:-101;stroke-width:2;opacity:0}
+      }
+      @keyframes si_seagate_receive {
+        0%,58% {transform:rotate(0deg)}
+        72% {transform:rotate(-6deg)}
+        85% {transform:rotate(5deg)}
+        93% {transform:rotate(-1.4deg)}
+        100% {transform:rotate(0deg)}
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_seagate_ribbon" d="M9.18 2.38
+      C4.91 4.52 1.5 8.01 1.5 12.03
+      C1.5 14.65 3.24 16.15 5.77 16.15
+      C8.3 16.15 11 14.92 13.55 13.33
+      C15.63 12.03 16.68 10.78 16.68 9.17
+      C16.68 7.7 15.54 6.77 13.94 6.77
+      C11.64 6.77 8.55 9.84 7.29 9.84
+      C6.94 9.84 6.72 9.64 6.72 9.32
+      C6.72 8.67 7.54 8.02 8.54 7.39
+      C10.82 5.96 12.94 4.97 14.88 4.97
+      C17.83 4.97 19.73 6.88 19.73 9.32
+      C19.73 12.92 15.55 16.76 11.25 18.55
+      C10.45 18.88 10.12 19.68 10.42 20.49
+      C10.7 21.26 11.52 21.67 12.33 21.35
+      C17.12 19.46 22.5 14.76 22.5 9.54
+      C22.5 6.09 19.72 3.38 15.58 3.38
+      C12.95 3.38 10.35 4.51 7.71 6.15
+      C6.1 7.15 4.99 8.47 4.99 9.93
+      C4.99 10.98 5.7 11.62 6.79 11.62
+      C9.01 11.62 12.04 8.51 13.38 8.51
+      C14.01 8.51 14.35 8.85 14.35 9.33
+      C14.35 10.01 13.63 10.71 12.5 11.43
+      C10.17 12.91 7.91 14 6.08 14
+      C4.12 14 3.12 12.91 3.12 11.14
+      C3.12 8.32 6.12 5.17 9.65 3.33
+      C10.27 3.01 9.82 2.06 9.18 2.38Z"/>
+    <clipPath id="si_seagate_edge"><use href="#si_seagate_ribbon"/></clipPath>
+    <path id="si_seagate_route" pathLength="100" fill="none" stroke="#e4ff9b" stroke-linecap="round" stroke-dasharray="4 112"
+      d="M9.41 2.86 C5.44 4.9 2.28 8.23 2.28 11.59
+         C2.28 13.8 3.68 15.06 5.91 15.06
+         C8.14 15.06 10.59 13.92 13.02 12.38
+         C14.61 11.37 15.51 10.41 15.51 9.25
+         C15.51 8.29 14.76 7.64 13.66 7.64
+         C11.83 7.64 8.81 10.72 7.03 10.72
+         C6.31 10.72 5.85 10.3 5.85 9.63
+         C5.85 8.55 6.81 7.57 8.12 6.77
+         C10.58 5.25 12.95 4.17 15.23 4.17
+         C18.77 4.17 21.12 6.48 21.12 9.43
+         C21.12 13.88 16.35 18.1 11.79 19.95"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_seagate_coil">
+    <g class="si_seagate_recoil">
+      <use href="#si_seagate_ribbon" fill="#1bc788"/>
+      <g clip-path="url(#si_seagate_edge)">
+        <g class="si_seagate_tail">
+          <g class="si_seagate_retail">
+            <path fill="#57b735" d="M21.68 5.7 L21.8 6.7 C22.33 11.22 18.24 16.26 10.03 18.79 Q8.96 19.12 7.8 19.33 V23H24V5.7Z"/>
+          </g>
+        </g>
+        <g opacity="0" class="si_seagate_send"><use href="#si_seagate_route"/></g>
+        <g opacity="0" class="si_seagate_resend"><use href="#si_seagate_route"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
