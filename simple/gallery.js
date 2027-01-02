@@ -2545,5 +2545,6 @@ const simpleIcons = {
 "si_redmine":{"title":"Redmine","slug":"redmine","hex":"B32024","source":"https://www.redmine.org/projects/redmine/wiki/logo","license":{"type":"CC-BY-SA-2.5"},"group":1,"jelly":"Priority"},
 "si_redox":{"title":"Redox","slug":"redox","hex":"000000","source":"https://github.com/redox-os/assets/blob/4935a777cd7aa44323d3c263b1e0bb4ae864a027/logos/redox/vectorized_logo.svg","group":8,"jelly":"Context"},
 "si_redragon":{"title":"Redragon","slug":"redragon","hex":"E60012","source":"https://redragonshop.com","group":1,"jelly":"Flame"},
-"si_redsys":{"title":"Redsys","slug":"redsys","hex":"DC7C26","source":"https://redsys.es","group":2,"jelly":"Moon"}
+"si_redsys":{"title":"Redsys","slug":"redsys","hex":"DC7C26","source":"https://redsys.es","group":2,"jelly":"Moon"},
+"si_redux":{"title":"Redux","slug":"redux","hex":"764ABC","source":"https://github.com/reduxjs/redux/blob/abb5f892f7e46849e5ca9bc13e75cfbc944a71b6/logo/logo.svg","group":6,"jelly":"Workflow"}
 }

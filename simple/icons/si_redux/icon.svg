@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_redux" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_redux_packet { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_redux_arm { --si_redux_move: si_redux_flex 264ms ease-in-out var(--si_redux_hit) }
+      .si_redux_node { --si_redux_move: si_redux_react 264ms ease-in-out var(--si_redux_hit) }
+      .si_redux_packet { --si_redux_move: si_redux_dispatch 800ms linear }
+      .si_redux_load, .si_redux_play { transform-origin: var(--si_redux_center) }
+      .si_redux_load, svg.si_redux:hover .si_redux_play { animation: var(--si_redux_move) }
+      svg.si_redux:hover .si_redux_load { transform: none !important }
+      svg.si_redux:hover .si_redux_packet { opacity: 1 !important }
+      svg.si_redux:hover .si_redux_packet .si_redux_play { opacity: 0 }
+      @keyframes si_redux_flex {
+        0%, 100% { transform: scale(1) }
+        16% { transform: scale(.989) }
+        43% { transform: scale(1.052) }
+        75% { transform: scale(.988) }
+      }
+      @keyframes si_redux_react {
+        0%, 100% { transform: scale(1) }
+        19% { transform: scale(1.22,.8) }
+        43% { transform: scale(.94,1.24) }
+        68% { transform: scale(1.08,.94) }
+        86% { transform: scale(.98,1.035) }
+      }
+      @keyframes si_redux_dispatch {
+        0%, 90%, 100% { transform: translate(0,0) scale(.2); opacity: 0 }
+        5% { transform: translate(0,0) scale(1.32); opacity: 1 }
+        10% { transform: translate(.66px,.36px) scale(1) }
+        15% { transform: translate(2.87px,2.03px) scale(1) }
+        20% { transform: translate(4.36px,4.08px) scale(1) }
+        24% { transform: translate(4.85px,5.37px) scale(1.23) }
+        29% { transform: translate(4.85px,5.37px) scale(1.36,.88) }
+        34% { transform: translate(3.53px,6.1px) scale(1) }
+        39% { transform: translate(1.04px,6.94px) scale(1) }
+        44% { transform: translate(-1.09px,7.02px) scale(1) }
+        48% { transform: translate(-2.4px,6.75px) scale(1.23) }
+        53% { transform: translate(-2.4px,6.75px) scale(1.36,.88) }
+        58% { transform: translate(-2.44px,5.08px) scale(1) }
+        63% { transform: translate(-1.76px,2.48px) scale(1) }
+        67% { transform: translate(-.7px,.78px) scale(1) }
+        70% { transform: translate(0,0) scale(1.23) }
+        73% { transform: translate(0,0) scale(1.36,.88) }
+        80% { transform: translate(0,0) scale(.84,1.2); opacity: 1 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#7D43D8" stroke-width="1.7" stroke-linecap="round" fill="#9D79FF">
+    <g style="--si_redux_center:10.95px 9.35px;--si_redux_hit:536ms">
+      <g class="si_redux_arm si_redux_load">
+        <g class="si_redux_play">
+          <path fill="none" d="M10.95 9.35C16.35 9.08 21.6 12.45 21.6 16.88C21.6 19.97 18.96 21.89 15.25 21.1"/>
+        </g>
+      </g>
+      <g class="si_redux_node si_redux_load" stroke="none">
+        <g class="si_redux_play"><circle cx="10.95" cy="9.35" r="1.78"/></g>
+      </g>
+    </g>
+    <g style="--si_redux_center:15.8px 14.72px;--si_redux_hit:182ms">
+      <g class="si_redux_arm si_redux_load">
+        <g class="si_redux_play">
+          <path fill="none" d="M15.8 14.72C14.12 18.53 10.63 21.22 6.94 21.22C4.12 21.22 2.4 19.37 2.4 16.81C2.4 15.17 2.94 13.91 3.74 12.95"/>
+        </g>
+      </g>
+      <g class="si_redux_node si_redux_load" stroke="none">
+        <g class="si_redux_play"><circle cx="15.8" cy="14.72" r="1.78"/></g>
+      </g>
+    </g>
+    <g style="--si_redux_center:8.55px 16.1px;--si_redux_hit:374ms">
+      <g class="si_redux_arm si_redux_load">
+        <g class="si_redux_play">
+          <path fill="none" d="M8.55 16.1C7.16 14.16 6.46 11.92 6.46 9.65C6.46 5.58 8.54 2.78 11.78 2.78C14.03 2.78 15.62 4.47 16.29 6.75"/>
+        </g>
+      </g>
+      <g class="si_redux_node si_redux_load" stroke="none">
+        <g class="si_redux_play"><circle cx="8.55" cy="16.1" r="1.78"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_redux_packet si_redux_load" style="--si_redux_center:10.95px 9.35px">
+    <g class="si_redux_play"><circle cx="10.95" cy="9.35" r="1.05" fill="#FFC746"/></g>
+  </g>
+</svg>
