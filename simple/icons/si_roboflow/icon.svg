@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_roboflow" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_roboflow_disc { --si_roboflow_action: si_roboflow_squash; }
+      .si_roboflow_channels { --si_roboflow_action: si_roboflow_wind; }
+      .si_roboflow_comma { --si_roboflow_action: si_roboflow_curl; }
+      .si_roboflow_glint { --si_roboflow_action: si_roboflow_sweep; }
+      .si_roboflow_play, .si_roboflow_replay { transform-origin: 12px 12px; }
+      .si_roboflow_comma, .si_roboflow_comma > .si_roboflow_replay { transform-origin: 8px 14.4px; }
+      .si_roboflow_play, svg.si_roboflow:hover .si_roboflow_replay {
+        animation: var(--si_roboflow_action) 800ms cubic-bezier(.36,0,.27,1);
+      }
+      svg.si_roboflow:hover .si_roboflow_play { transform: none !important; }
+      @keyframes si_roboflow_squash {
+        0%, 94%, 100% { transform: scale(1); }
+        23% { transform: scale(1.055,.91); }
+        48% { transform: scale(.957,1.061); }
+        69% { transform: scale(1.018,.978); }
+      }
+      @keyframes si_roboflow_wind {
+        0%, 94%, 100% { transform: rotate(0deg) scale(1); }
+        28% { transform: rotate(-42deg) scale(.89); }
+        55% { transform: rotate(16deg) scale(1.018); }
+        75% { transform: rotate(-4deg) scale(.993); }
+      }
+      @keyframes si_roboflow_curl {
+        0%, 9%, 100% { transform: translate(0,0) rotate(0deg) scale(1); }
+        35% { transform: translate(-.71px,.06px) rotate(-14deg) scale(.74); }
+        61% { transform: translate(0,.12px) rotate(3deg) scale(1.015); }
+        80% { transform: translate(-.1px,0) rotate(-2deg) scale(.97); }
+      }
+      @keyframes si_roboflow_sweep {
+        0%, 10%, 100% { transform: rotate(0deg); }
+        37% { transform: rotate(51deg); }
+        62% { transform: rotate(-13deg); }
+        81% { transform: rotate(4deg); }
+      }
+    }
+  </style>
+  <g class="si_roboflow_play si_roboflow_disc">
+    <g class="si_roboflow_replay">
+      <circle cx="12" cy="12" r="10.4" fill="#7719E3"/>
+      <g class="si_roboflow_play si_roboflow_glint">
+        <g class="si_roboflow_replay">
+          <path fill="#C481FF" d="M17.15 3.94C19.72 5.58 21.38 8.46 21.55 11.44C21.58 11.83 21.13 11.88 21.06 11.49C20.58 8.8 18.99 6.34 16.62 4.93C15.92 4.51 16.43 3.48 17.15 3.94Z"/>
+        </g>
+      </g>
+      <g class="si_roboflow_play si_roboflow_channels" fill="#FFF">
+        <g class="si_roboflow_replay">
+          <path d="M5.04 9.13C5.88 7.1 8.83 4.74 12.31 4.74C15.54 4.74 18.04 6.34 18.04 8.79C18.04 11.34 15.82 13.24 14.02 14.52C13.2 15.11 12.58 15.69 12.64 16.25C12.7 16.85 13.3 17.12 14.03 17.12C15.4 17.12 16.81 15.84 17.71 14.4C18.33 13.42 19.46 13.96 18.97 15.07C17.87 17.54 15.72 19.31 13.49 19.31C11.43 19.31 9.98 17.78 9.98 16.13C9.98 14.45 11.23 13.29 12.84 12.05C14.1 11.08 14.99 10.11 14.99 9.23C14.99 7.86 13.43 6.94 11.52 6.94C9.47 6.94 7.88 8.11 6.48 9.56C5.68 10.39 4.65 10.06 5.04 9.13Z"/>
+          <g class="si_roboflow_play si_roboflow_comma">
+            <g class="si_roboflow_replay">
+              <path d="M11.63 10.04C11.63 10.49 11.16 10.83 10.59 11.27C8.75 12.68 7.55 13.66 7.55 15.39C7.55 16.31 7.93 17.19 8.28 17.92C8.58 18.55 8.02 18.92 7.44 18.57C5.99 17.69 5.22 16.34 5.22 14.68C5.22 11.98 8.1 9.29 10.5 9.29C11.2 9.29 11.63 9.58 11.63 10.04Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
