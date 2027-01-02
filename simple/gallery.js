@@ -2541,5 +2541,6 @@ const simpleIcons = {
 "si_redhatopenshift":{"title":"Red Hat Open Shift","slug":"redhatopenshift","hex":"EE0000","source":"https://www.openshift.com","group":1,"jelly":"Repost"},
 "si_redash":{"title":"Redash","slug":"redash","hex":"FF7964","source":"https://github.com/getredash/website/blob/c454b523fdaa60218845313904c5498cda7e7b7a/static/assets/images/elements/redash-logo.svg","group":1,"jelly":"Views"},
 "si_redbubble":{"title":"Redbubble","slug":"redbubble","hex":"E41321","source":"https://www.redbubble.com","group":1,"jelly":"Group"},
-"si_reddit":{"title":"Reddit","slug":"reddit","hex":"FF4500","source":"https://www.redditinc.com/brand","guidelines":"https://www.redditinc.com/brand","group":2,"jelly":"Reply"}
+"si_reddit":{"title":"Reddit","slug":"reddit","hex":"FF4500","source":"https://www.redditinc.com/brand","guidelines":"https://www.redditinc.com/brand","group":2,"jelly":"Reply"},
+"si_redmine":{"title":"Redmine","slug":"redmine","hex":"B32024","source":"https://www.redmine.org/projects/redmine/wiki/logo","license":{"type":"CC-BY-SA-2.5"},"group":1,"jelly":"Priority"}
 }
