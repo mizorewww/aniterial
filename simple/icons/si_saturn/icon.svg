@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_saturn" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_saturn_orbit, .si_saturn_orbit_again { transform-origin: 12px 12px }
+      .si_saturn_planet, .si_saturn_planet_again { transform-origin: 12.5px 12.1px }
+      .si_saturn_orbit, svg.si_saturn:hover .si_saturn_orbit_again {
+        animation: si_saturn_tip 750ms ease-in-out;
+      }
+      .si_saturn_planet, svg.si_saturn:hover .si_saturn_planet_again {
+        animation: si_saturn_spring 800ms ease-in-out;
+      }
+      svg.si_saturn:hover .si_saturn_orbit, svg.si_saturn:hover .si_saturn_planet {
+        transform: none !important;
+      }
+      @keyframes si_saturn_tip {
+        0% { transform: rotate(-38deg) scale(.81,.76) }
+        13% { transform: rotate(-44deg) scale(.9,.83) }
+        49% { transform: rotate(9deg) scale(1.02,1.045) }
+        71% { transform: rotate(-3.5deg) scale(.985,.975) }
+        87% { transform: rotate(1deg) scale(1.005,1.008) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_saturn_spring {
+        0% { transform: rotate(27deg) scale(1.06,.98) }
+        20% { transform: rotate(36deg) scale(1.08,1.15) }
+        43% { transform: rotate(3deg) scale(.97,1.07) }
+        55% { transform: rotate(-13deg) scale(1.09,.92) }
+        74% { transform: rotate(5deg) scale(.98,1.04) }
+        89% { transform: rotate(-1.5deg) scale(1.01,.99) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_saturn_crossing">
+      <path d="M0-3H26V16.6C18.4 16.2 5.8 12.45 0 4Z M0 7.85C4.1 12.2 14.3 17.44 25 18.3V25H0Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_saturn_orbit">
+    <g class="si_saturn_orbit_again">
+      <path fill="#EB680B" d="M10.21 7.54C6.83 6.29 2.84 5.28 1.65 6.9C.96 7.84 1.76 9.28 3.52 10.85L3.84 11.09 4.76 10.01 4.47 9.77C3.63 8.98 3.18 8.36 3.56 7.93 4.19 7.22 7.37 7.89 9.73 8.89Z"/>
+      <g clip-path="url(#si_saturn_crossing)">
+        <g class="si_saturn_planet">
+          <g class="si_saturn_planet_again">
+            <path fill="#16C596" d="M13.08 5.74C9.34 5.53 6.16 8.39 6.16 12.1 6.16 15.43 8.78 18.27 12.11 18.5 12.77 18.55 13.07 17.82 12.55 17.4 10.8 16.01 9.93 14.33 9.93 12.39 9.93 10.26 11.21 8.04 13.35 6.83 13.91 6.52 13.76 5.78 13.08 5.74Z"/>
+          </g>
+        </g>
+      </g>
+      <path fill="#FF8016" d="M3.52 10.85C5.13 12.31 7.64 13.93 10.51 15.35 15.31 17.73 20.79 19.21 22.27 17.43 23.39 16.08 21.68 13.68 19.03 11.56 18.36 11.02 17.65 11.73 18.28 12.38 20.11 14.27 20.84 15.56 20.16 16.2 19.34 16.98 15.39 16.05 11.19 14 8.58 12.73 5.97 11.18 4.47 9.77 3.82 9.15 2.82 10.22 3.52 10.85Z"/>
+    </g>
+  </g>
+</svg>
