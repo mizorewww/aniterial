@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qlty" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_qlty_left, .si_qlty_left > g { transform-origin: 3.4px 9.8px }
+      .si_qlty_right, .si_qlty_right > g { transform-origin: 20.6px 9.8px }
+      .si_qlty_cursor, .si_qlty_cursor > g { transform-origin: 17px 21.25px }
+      .si_qlty_left, svg.si_qlty:hover .si_qlty_left > g {
+        animation: si_qlty_open .8s ease-in-out;
+      }
+      .si_qlty_right, svg.si_qlty:hover .si_qlty_right > g {
+        animation: si_qlty_close .8s ease-in-out;
+      }
+      .si_qlty_cursor, svg.si_qlty:hover .si_qlty_cursor > g {
+        animation: si_qlty_type .8s ease-in-out;
+      }
+      svg.si_qlty:hover .si_qlty_auto { transform: none !important }
+      @keyframes si_qlty_open {
+        0% { transform: translateX(0) scale(.87,.86) }
+        17% { transform: translateX(-.48px) scale(.62,.97) }
+        39% { transform: translateX(-.42px) scale(.64,.82) }
+        56% { transform: translateX(0) scale(1.012,.93) }
+        69% { transform: translateX(-.13px) scale(.94,1.02) }
+        83% { transform: translateX(0) scale(1.006,.98) }
+        94%,100% { transform: translateX(0) scale(1) }
+      }
+      @keyframes si_qlty_close {
+        0% { transform: translateX(0) scale(.87,.86) }
+        21% { transform: translateX(.48px) scale(.62,.97) }
+        42% { transform: translateX(.42px) scale(.64,.82) }
+        61% { transform: translateX(0) scale(1.012,.91) }
+        73% { transform: translateX(.13px) scale(.94,1.01) }
+        86% { transform: translateX(0) scale(1.006,.98) }
+        96%,100% { transform: translateX(0) scale(1) }
+      }
+      @keyframes si_qlty_type {
+        0% { transform: translate(-5px,-10.8px) scale(.5,.84) }
+        15% {
+          transform: translate(-5px,-12.7px) scale(.62,.69);
+          animation-timing-function: cubic-bezier(.48,0,.88,.72);
+        }
+        36% { transform: translate(-5px,-4px) scale(.41,1.16) }
+        43% { transform: translate(-5px,.42px) scale(.62,.66) }
+        52% { transform: translate(-4px,-.14px) scale(.57,.91) }
+        68% { transform: translate(.58px,.04px) scale(1.1,.87) }
+        79% { transform: translate(-.32px,.05px) scale(.92,1.04) }
+        90% { transform: translate(.1px,0) scale(1.025,.96) }
+        100% { transform: translate(0,0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_qlty_left si_qlty_auto">
+      <g>
+        <path d="M9.35 3.2 3.4 9.8l5.95 6.6" stroke="#008481" stroke-width="3.75"/>
+        <path d="M9.35 2.73 3.4 9.33l5.95 6.6" stroke="#00C9BA" stroke-width="2.7"/>
+      </g>
+    </g>
+    <g class="si_qlty_right si_qlty_auto">
+      <g>
+        <path d="M14.65 3.2 20.6 9.8l-5.95 6.6" stroke="#008481" stroke-width="3.75"/>
+        <path d="M14.65 2.73 20.6 9.33l-5.95 6.6" stroke="#00C9BA" stroke-width="2.7"/>
+      </g>
+    </g>
+    <g class="si_qlty_cursor si_qlty_auto">
+      <g>
+        <path d="M13.95 21.25h6.1" stroke="#008481" stroke-width="2.9"/>
+        <path d="M13.95 20.74h6.1" stroke="#00C9BA" stroke-width="1.8"/>
+      </g>
+    </g>
+  </g>
+</svg>
