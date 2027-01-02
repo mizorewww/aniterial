@@ -2600,5 +2600,6 @@ const simpleIcons = {
 "si_rive":{"title":"Rive","slug":"rive","hex":"1D1D1D","source":"https://rive.app","group":8,"jelly":"Workflow"},
 "si_roadmapdotsh":{"title":"roadmap.sh","slug":"roadmapdotsh","hex":"000000","source":"https://roadmap.sh","group":8,"jelly":"RunLog"},
 "si_roamresearch":{"title":"Roam Research","slug":"roamresearch","hex":"343A40","source":"https://roamresearch.com/#/app/help/page/Vu1MmjinS","group":5,"jelly":"Globe"},
-"si_robinhood":{"title":"Robinhood","slug":"robinhood","hex":"CCFF00","source":"https://press.robinhood.com","group":4,"jelly":"Sprout"}
+"si_robinhood":{"title":"Robinhood","slug":"robinhood","hex":"CCFF00","source":"https://press.robinhood.com","group":4,"jelly":"Sprout"},
+"si_roblox":{"title":"Roblox","slug":"roblox","hex":"000000","source":"https://www.roblox.com","guidelines":"https://en.help.roblox.com/hc/en-us/articles/115001708126-Roblox-Name-and-Logo-Community-Usage-Guidelines","group":8,"jelly":"Board"}
 }
