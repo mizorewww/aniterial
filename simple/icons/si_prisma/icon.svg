@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_prisma" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Prisma">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_prisma_body { transform-origin: 12px 12px }
+      .si_prisma_rim { transform-origin: 12.4px 1.55px }
+      .si_prisma_glint { transform-origin: 8.18px 9.39px }
+      .si_prisma_body.si_prisma_load, svg.si_prisma:hover .si_prisma_body.si_prisma_replay {
+        animation: si_prisma_bounce 740ms ease-in-out
+      }
+      .si_prisma_rim.si_prisma_load, svg.si_prisma:hover .si_prisma_rim.si_prisma_replay {
+        animation: si_prisma_unfold 760ms cubic-bezier(.33,0,.22,1)
+      }
+      .si_prisma_glint.si_prisma_load, svg.si_prisma:hover .si_prisma_glint.si_prisma_replay {
+        animation: si_prisma_flash 800ms ease-in-out
+      }
+      svg.si_prisma:hover .si_prisma_load { transform: none !important }
+      @keyframes si_prisma_bounce {
+        0% { transform: translateY(1.25px) rotate(-7deg) scale(.85,.88) }
+        15% { transform: translateY(2px) rotate(-5deg) scale(1.06,.76) }
+        37% { transform: translateY(-.27px) rotate(3deg) scale(.98,1.026) }
+        56% { transform: translateY(.4px) rotate(-2deg) scale(1.04,.96) }
+        76% { transform: translateY(-.1px) rotate(.8deg) scale(.99,1.013) }
+        100% { transform: translateY(0) rotate(0) scale(1) }
+      }
+      @keyframes si_prisma_unfold {
+        0% { transform: rotate(12deg) scaleX(.57) rotate(-12deg) }
+        13% { transform: rotate(12deg) scaleX(.4) rotate(-12deg) }
+        44% { transform: rotate(12deg) scaleX(1.12) rotate(-12deg) }
+        65% { transform: rotate(12deg) scaleX(.95) rotate(-12deg) }
+        83% { transform: rotate(12deg) scaleX(1.018) rotate(-12deg) }
+        100% { transform: rotate(12deg) scaleX(1) rotate(-12deg) }
+      }
+      @keyframes si_prisma_flash {
+        0%, 22% { transform: translate(-1.85px,2.95px) scale(0) }
+        45% { transform: translate(-.72px,1.15px) scale(.86) }
+        63% { transform: translate(.58px,-.93px) scale(1.14) }
+        80% { transform: translate(-.2px,.32px) scale(.93) }
+        100% { transform: translate(0,0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_prisma_body si_prisma_load">
+    <g class="si_prisma_body si_prisma_replay">
+      <g class="si_prisma_rim si_prisma_load">
+        <g class="si_prisma_rim si_prisma_replay">
+          <path fill="#00BD86" d="M12.23 1.55C12.78 1.49 13.23 1.77 13.48 2.3L20.64 17.33C21.01 18.12 20.62 18.9 19.81 19.14L8.72 22.43Q8.23 22.58 7.84 22.39L8.4 19.61L9.07 19.92C8.94 20.44 9.18 20.66 9.63 20.52L18.5 17.89Q19.09 17.71 18.82 17.15L13.4 5.49C13.23 5.13 12.81 5.18 12.7 5.6L11.78 4.8Z"/>
+        </g>
+      </g>
+      <path fill="#1555D9" d="M12.4 1.86L12.71 5.6L9.03 20.12Q8.71 21.65 8.12 22.48C7.75 22.44 7.46 22.2 7.24 21.86L3.44 16.04Q3.09 15.51 3.24 14.99L9.06 10.08Z"/>
+      <path fill="#24ABFF" d="M12.39 1.54C11.94 1.5 11.53 1.71 11.26 2.14L3.48 14.52Q3.19 14.98 3.2 15.31L9.94 10.54L12.43 2.19Z"/>
+      <g class="si_prisma_glint si_prisma_load">
+        <g class="si_prisma_glint si_prisma_replay">
+          <path d="M7.46 10.53L8.9 8.25" fill="none" stroke="white" stroke-width="1.32" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
