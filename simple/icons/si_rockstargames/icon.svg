@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_rockstargames">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rockstargames_letter, .si_rockstargames_letterReplay { transform-origin: 8px 15.3px }
+      .si_rockstargames_star, .si_rockstargames_starReplay { transform-origin: 16.6px 16.8px }
+      .si_rockstargames_letter, svg.si_rockstargames:hover .si_rockstargames_letterReplay {
+        animation: si_rockstargames_kick 740ms cubic-bezier(.35,0,.35,1);
+      }
+      .si_rockstargames_star, svg.si_rockstargames:hover .si_rockstargames_starReplay {
+        animation: si_rockstargames_land 800ms cubic-bezier(.33,0,.34,1);
+      }
+      svg.si_rockstargames:hover .si_rockstargames_letter,
+      svg.si_rockstargames:hover .si_rockstargames_star { transform: none !important; opacity: 1 !important }
+      @keyframes si_rockstargames_kick {
+        0%   { transform: translate(.3px,.2px) rotate(-5deg) scale(.89,.8) }
+        17%  { transform: translate(0,-.18px) rotate(1.8deg) scale(.96,1.028) }
+        35%  { transform: translate(-.2px,0) rotate(-2deg) scale(.99,.975) }
+        47%  { transform: translate(-.2px,0) rotate(-1deg) scale(1,1) }
+        57%  { transform: translate(0,.78px) rotate(3deg) scale(1.045,.895) }
+        73%  { transform: translate(-.22px,-.16px) rotate(-1.4deg) scale(.98,1.025) }
+        87%  { transform: translate(0,.1px) rotate(.6deg) scale(1.01,.986) }
+        100% { transform: translate(0,0) rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_rockstargames_land {
+        0%, 8% { opacity: 0; transform: translate(-3px,-2.5px) rotate(-65deg) scale(.13,.13) }
+        15%  { opacity: 1; transform: translate(-.4px,-4.65px) rotate(-46deg) scale(.4,.44) }
+        30%  { transform: translate(2.3px,-7.45px) rotate(-20deg) scale(.66,.65); animation-timing-function: cubic-bezier(.45,0,.76,.46) }
+        46%  { transform: translate(.75px,-1.85px) rotate(-5deg) scale(.9,1.01); animation-timing-function: ease-out }
+        52%  { transform: translate(0,1px) rotate(3deg) scale(1.06,.82) }
+        67%  { transform: translate(.38px,-1.13px) rotate(-5deg) scale(.94,1.025) }
+        79%  { transform: translate(0,.32px) rotate(2deg) scale(1.025,.954) }
+        90%  { transform: translate(.08px,-.2px) rotate(-1deg) scale(.99,1.012) }
+        100% { transform: translate(0,0) rotate(0deg) scale(1,1) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_rockstargames_R">
+      <path clip-rule="evenodd" d="M6.07 1.62H11.05C14.21 1.62 15.83 3.04 15.83 5.4C15.83 7.48 14.71 8.91 12.31 9.36C13.03 9.86 13.1 10.64 13.07 11.59C13.04 12.64 13 13.55 13.38 14.29L12.92 15.62C10.6 15.76 9.23 15.22 9.27 13.02L9.28 12.48C9.31 11.28 8.85 10.79 7.66 10.79H6.06L5.34 13.72C5.1 14.72 4.35 15.27 3.25 15.27C1.98 15.27 1.24 14.35 1.52 13.14L3.94 3.34C4.21 2.19 4.85 1.62 6.07 1.62Z
+        M7.86 4.65Q7.52 4.65 7.43 5L6.8 7.53Q6.72 7.88 7.08 7.88H9.37C10.94 7.88 11.77 7.19 11.77 6.05C11.77 5.15 11.19 4.65 10.07 4.65Z"/>
+    </clipPath>
+    <clipPath id="si_rockstargames_rim">
+      <path clip-rule="evenodd" d="M17.62 10.95C18.18 10.95 18.53 11.29 18.71 11.97L19.28 14.04L21.48 14.21C22.7 14.3 23.01 15.44 22.04 16.19L19.98 17.77L20.34 20.73C20.49 21.99 19.59 22.57 18.57 21.86L16.22 20.2L13.44 21.94C12.36 22.63 11.4 21.88 11.86 20.64L12.94 17.79L11.13 16.13C10.2 15.28 10.69 14.25 11.84 14.15L14.79 14.02L16.51 11.51C16.78 11.14 17.16 10.95 17.62 10.95Z
+        M17.29 13.1L17.86 15.09Q18 15.48 18.46 15.53L20.44 15.67L18.71 16.98Q18.3 17.28 18.38 17.79L18.65 19.87L16.77 18.57Q16.3 18.24 15.82 18.55L13.99 19.71L14.73 17.84Q14.93 17.32 14.48 16.92L13.12 15.65L15.32 15.52Q15.77 15.49 16.03 15.07Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rockstargames_letter">
+    <g class="si_rockstargames_letterReplay">
+      <g clip-path="url(#si_rockstargames_R)">
+        <path fill="#FFBF22" d="M0 0H17V17H0Z"/>
+        <path fill="#F19110" d="M0 10.8C3.1 14.1 4.83 11.72 7.78 11.93C10.66 12.13 11.29 14.06 15.1 13.41V17H0Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_rockstargames_star">
+    <g class="si_rockstargames_starReplay">
+      <g clip-path="url(#si_rockstargames_rim)">
+        <path fill="#FFBF22" d="M10 10H24V24H10Z"/>
+        <path fill="#F19110" d="M10 15.24C13.99 17.79 15.85 15.51 18.88 16.04C21.04 16.42 22.44 15.93 24 14.48V24H10Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
