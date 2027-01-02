@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sensu" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_sensu_frame { transform-origin: 12px 12px; --si_sensu_motion: si_sensu_spring .75s }
+      .si_sensu_inner { transform-origin: 12px 16.8px; --si_sensu_motion: si_sensu_emit .68s }
+      .si_sensu_outer { transform-origin: 12px 12px; --si_sensu_motion: si_sensu_relay .8s }
+      .si_sensu_start, svg.si_sensu:hover .si_sensu_replay {
+        animation: var(--si_sensu_motion) cubic-bezier(.38,0,.24,1)
+      }
+      svg.si_sensu:hover .si_sensu_start { transform: none !important; stroke: inherit !important }
+      @keyframes si_sensu_emit {
+        0%, 100% { transform: translateY(0) scale(1); stroke: #3fa72b }
+        16% { transform: translateY(1.55px) scale(.7,.65); stroke: #339b2a }
+        37% { transform: translateY(-.55px) scale(1.17,1.32); stroke: #94df41 }
+        59% { transform: translateY(.25px) scale(.96,.87); stroke: #3fa72b }
+        80% { transform: translateY(-.08px) scale(1.02,1.06) }
+      }
+      @keyframes si_sensu_relay {
+        0%, 16%, 100% { transform: translateY(0) scale(1); stroke: #78c544 }
+        28% { transform: translateY(.34px) scale(1,.86); stroke: #55b635 }
+        48% { transform: translateY(-.15px) scale(1.03,1.33); stroke: #98dc45 }
+        68% { transform: translateY(.12px) scale(1,.88); stroke: #70bf40 }
+        84% { transform: translateY(-.04px) scale(1,1.045); stroke: #78c544 }
+      }
+      @keyframes si_sensu_spring {
+        0%, 100% { transform: translateY(0) scale(1); stroke: #78c544 }
+        15% { transform: translateY(.68px) scale(1.055,.87) }
+        35% { transform: translateY(-.08px) scale(.967,1.042); stroke: #78c544 }
+        45% { transform: translateY(.12px) scale(1.015,.97) }
+        60% { transform: translateY(-.31px) scale(1.054,1.048); stroke: #8fd743 }
+        79% { transform: translateY(.1px) scale(.985,.975); stroke: #78c544 }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_sensu_window">
+      <path d="M12 2.9 21.1 12 12 21.1 2.9 12Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#78c544">
+    <g class="si_sensu_frame si_sensu_start">
+      <g class="si_sensu_frame si_sensu_replay">
+        <g clip-path="url(#si_sensu_window)">
+          <g stroke="#3fa72b">
+            <g class="si_sensu_inner si_sensu_start">
+              <g class="si_sensu_inner si_sensu_replay">
+                <path d="M5.25 16.8A10.9 10.9 0 0 1 18.75 16.8"/>
+              </g>
+            </g>
+          </g>
+          <g stroke="#78c544">
+            <g class="si_sensu_outer si_sensu_start">
+              <g class="si_sensu_outer si_sensu_replay">
+                <path d="M2.9 12A14 14 0 0 1 21.1 12"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <path d="M11 3.2Q12 2.2 13 3.2L20.8 11Q21.8 12 20.8 13L13 20.8Q12 21.8 11 20.8L3.2 13Q2.2 12 3.2 11Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
