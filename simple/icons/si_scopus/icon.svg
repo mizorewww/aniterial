@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_scopus" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_scopus_s, .si_scopus_s > g { transform-origin: 5.5px 12px }
+      .si_scopus_c, .si_scopus_c > g { transform-origin: 16.9px 12px }
+      .si_scopus_s, svg.si_scopus:hover .si_scopus_s > g {
+        animation: si_scopus_set 710ms ease-in-out backwards;
+      }
+      .si_scopus_c, svg.si_scopus:hover .si_scopus_c > g {
+        animation: si_scopus_set 710ms 60ms ease-in-out backwards;
+      }
+      .si_scopus_line, svg.si_scopus:hover .si_scopus_line > path {
+        animation: si_scopus_write 500ms cubic-bezier(.34,.05,.21,1) backwards;
+      }
+      .si_scopus_glint, svg.si_scopus:hover .si_scopus_glint > path {
+        animation: si_scopus_light 390ms 350ms ease-in-out backwards;
+      }
+      .si_scopus_c .si_scopus_line, svg.si_scopus:hover .si_scopus_c .si_scopus_line > path {
+        animation-delay: 60ms;
+      }
+      .si_scopus_c .si_scopus_glint, svg.si_scopus:hover .si_scopus_c .si_scopus_glint > path {
+        animation-delay: 410ms;
+      }
+      svg.si_scopus:hover .si_scopus_s, svg.si_scopus:hover .si_scopus_c {
+        transform: none !important;
+      }
+      svg.si_scopus:hover .si_scopus_line, svg.si_scopus:hover .si_scopus_glint {
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+        stroke-width: var(--si_scopus_weight) !important;
+      }
+      @keyframes si_scopus_set {
+        0% { transform: translateY(.9px) scale(.82,.7) }
+        50% { transform: translateY(-.35px) scale(.95,1.09) }
+        68% { transform: translateY(.16px) scale(1.038,.936) }
+        84% { transform: translateY(-.06px) scale(.985,1.022) }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+      @keyframes si_scopus_write {
+        0% { opacity: 0; stroke-dashoffset: 104; stroke-width: .7 }
+        9% { opacity: 1 }
+        63% { stroke-width: 2.29 }
+        100% { opacity: 1; stroke-dashoffset: 0; stroke-width: 2.12 }
+      }
+      @keyframes si_scopus_light {
+        0% { opacity: 0; stroke-dashoffset: 104; stroke-width: .22 }
+        15% { opacity: 1 }
+        63% { stroke-dashoffset: 0; stroke-width: .98 }
+        100% { opacity: 1; stroke-dashoffset: 0; stroke-width: .76 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_scopus_s">
+    <g>
+      <g class="si_scopus_line" stroke="#EF6A16" stroke-width="2.12" style="--si_scopus_weight:2.12">
+        <path pathLength="100" stroke-dasharray="102 150" d="M8.2 6.58C7.44 6.18 6.55 6 5.64 6C3.92 6 2.72 7.12 2.72 8.7C2.72 10.23 3.86 11.03 5.54 11.98C7.31 12.98 8.49 13.67 8.49 15.14C8.49 16.83 7.14 18 5.24 18C4.19 18 3.32 17.78 2.63 17.37"/>
+      </g>
+      <g class="si_scopus_glint" stroke="#FFC370" stroke-width=".76" style="--si_scopus_weight:.76">
+        <path pathLength="100" stroke-dasharray="102 150" d="M2.94 7.56C3.34 6.61 4.28 6.06 5.44 6"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_scopus_c">
+    <g>
+      <g class="si_scopus_line" stroke="#EF6A16" stroke-width="2.12" style="--si_scopus_weight:2.12">
+        <path pathLength="100" stroke-dasharray="102 150" d="M21.32 6.67C20.44 6.22 19.48 6 18.26 6C14.87 6 12.42 8.56 12.42 12C12.42 15.44 14.87 18 18.26 18C19.47 18 20.49 17.76 21.37 17.29"/>
+      </g>
+      <g class="si_scopus_glint" stroke="#FFC370" stroke-width=".76" style="--si_scopus_weight:.76">
+        <path pathLength="100" stroke-dasharray="102 150" d="M13.65 8.21C14.63 6.89 16.1 6.11 17.88 6.01"/>
+      </g>
+    </g>
+  </g>
+</svg>
