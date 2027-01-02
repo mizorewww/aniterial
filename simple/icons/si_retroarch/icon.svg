@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_retroarch" width="128" height="128" viewBox="0 0 24 24" fill="#fff">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_retroarch_shell {
+        transform-origin: 12px 12px;
+        --si_retroarch_motion: si_retroarch_spring 750ms;
+      }
+      .si_retroarch_pad {
+        transform-origin: 7.2px 11.45px;
+        --si_retroarch_motion: si_retroarch_steer 425ms;
+      }
+      .si_retroarch_lower {
+        transform-origin: 14.95px 12.7px;
+        --si_retroarch_motion: si_retroarch_tap 460ms 170ms;
+      }
+      .si_retroarch_upper {
+        transform-origin: 18.7px 10px;
+        --si_retroarch_motion: si_retroarch_tap 460ms 340ms;
+      }
+      .si_retroarch_replay { transform-origin: inherit }
+      .si_retroarch_auto, svg.si_retroarch:hover .si_retroarch_replay {
+        animation: var(--si_retroarch_motion) cubic-bezier(.36,0,.28,1);
+      }
+      svg.si_retroarch:hover .si_retroarch_auto {
+        transform: none !important;
+        fill: #fff !important;
+      }
+      @keyframes si_retroarch_spring {
+        0%, 100% { transform: translateY(0) rotate(0deg) scale(1,1) }
+        14% { transform: translateY(.7px) rotate(-4.5deg) scale(1.02,.89) }
+        28% { transform: translateY(-.9px) rotate(1.8deg) scale(.965,1.075) }
+        41% { transform: translateY(.6px) rotate(4deg) scale(1.025,.9) }
+        52% { transform: translateY(-.52px) rotate(-1deg) scale(.985,1.045) }
+        64% { transform: translateY(.75px) rotate(3.5deg) scale(1.03,.865) }
+        79% { transform: translateY(-1.23px) rotate(-2.8deg) scale(.96,1.095) }
+        91% { transform: translateY(.24px) rotate(.8deg) scale(1.012,.965) }
+      }
+      @keyframes si_retroarch_steer {
+        0%, 100% { transform: translateX(0) scale(1,1); fill: #fff }
+        24% { transform: translateX(-.55px) scale(.74,.94); fill: #a2deff }
+        47% { transform: translateX(.27px) scale(1.095,1.02); fill: #fff }
+        68% { transform: translateX(.45px) scale(.86,.97); fill: #c7ecff }
+        84% { transform: translateX(-.1px) scale(1.04,1); fill: #fff }
+      }
+      @keyframes si_retroarch_tap {
+        0%, 100% { transform: translateY(0) scale(1,1); fill: #fff }
+        25%, 32% { transform: translateY(.48px) scale(.8,.67); fill: #124ddd }
+        54% { transform: translateY(-.25px) scale(1.13,1.22); fill: #fff }
+        73% { transform: translateY(.11px) scale(.97,.9); fill: #dff5ff }
+        88% { transform: translateY(-.05px) scale(1.02,1.045); fill: #fff }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_retroarch_auto si_retroarch_shell">
+    <g class="si_retroarch_replay">
+      <path fill="#1554e8" d="M1.6 15H22.4V17.4A1.85 1.85 0 0 1 20.55 19.25H17.95Q17.22 19.25 17.18 18.6Q17.14 18.05 16.55 18.05H16.1Q15.5 18.05 15.46 17.49Q15.42 16.9 14.8 16.9H9.2Q8.58 16.9 8.54 17.49Q8.5 18.05 7.9 18.05H7.45Q6.86 18.05 6.82 18.6Q6.78 19.25 6.05 19.25H3.45A1.85 1.85 0 0 1 1.6 17.4Z"/>
+      <path fill="#269bff" d="M7 4.75H17Q18.2 4.75 18.2 5.95V6.15Q18.2 6.55 18.6 6.55H19Q20.2 6.55 20.2 7.75V8.05Q20.2 8.45 20.6 8.45A1.8 1.8 0 0 1 22.4 10.25V16A1.85 1.85 0 0 1 20.55 17.85H18.15Q17.42 17.85 17.38 17.2Q17.34 16.65 16.75 16.65H16.3Q15.7 16.65 15.66 16.09Q15.62 15.5 15 15.5H9Q8.38 15.5 8.34 16.09Q8.3 16.65 7.7 16.65H7.25Q6.66 16.65 6.62 17.2Q6.58 17.85 5.85 17.85H3.45A1.85 1.85 0 0 1 1.6 16V10.25A1.8 1.8 0 0 1 3.4 8.45Q3.8 8.45 3.8 8.05V7.75Q3.8 6.55 5 6.55H5.4Q5.8 6.55 5.8 6.15V5.95Q5.8 4.75 7 4.75Z"/>
+      <g class="si_retroarch_auto si_retroarch_pad">
+        <g class="si_retroarch_replay">
+          <path d="M6.85 8.25H7.55Q8.3 8.25 8.3 9V10.35H9.65Q10.4 10.35 10.4 11.1V11.8Q10.4 12.55 9.65 12.55H8.3V13.9Q8.3 14.65 7.55 14.65H6.85Q6.1 14.65 6.1 13.9V12.55H4.75Q4 12.55 4 11.8V11.1Q4 10.35 4.75 10.35H6.1V9Q6.1 8.25 6.85 8.25Z"/>
+        </g>
+      </g>
+      <g class="si_retroarch_auto si_retroarch_lower">
+        <g class="si_retroarch_replay">
+          <circle cx="14.95" cy="12.7" r="1.32"/>
+        </g>
+      </g>
+      <g class="si_retroarch_auto si_retroarch_upper">
+        <g class="si_retroarch_replay">
+          <circle cx="18.7" cy="10" r="1.32"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
