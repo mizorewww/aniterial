@@ -2725,5 +2725,6 @@ const simpleIcons = {
 "si_serverfault":{"title":"Server Fault","slug":"serverfault","hex":"E7282D","source":"https://stackoverflow.com/company/logos","guidelines":"https://stackoverflow.com/legal/trademark-guidance","group":1,"jelly":"Table"},
 "si_serverless":{"title":"Serverless","slug":"serverless","hex":"FD5750","source":"https://serverless.com","group":1,"jelly":"Sort"},
 "si_session":{"title":"Session","slug":"session","hex":"000000","source":"https://getsession.org","group":8,"jelly":"Reply"},
-"si_sessionize":{"title":"Sessionize","slug":"sessionize","hex":"1AB394","source":"https://sessionize.com/brand","group":4,"jelly":"Volume"}
+"si_sessionize":{"title":"Sessionize","slug":"sessionize","hex":"1AB394","source":"https://sessionize.com/brand","group":4,"jelly":"Volume"},
+"si_setapp":{"title":"Setapp","slug":"setapp","hex":"E6C3A5","source":"https://setapp.com","group":2,"jelly":"Workspace"}
 }
