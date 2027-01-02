@@ -2654,5 +2654,6 @@ const simpleIcons = {
 "si_ryanair":{"title":"Ryanair","slug":"ryanair","hex":"073590","source":"https://corporate.ryanair.com/media-centre/stock-images-gallery/#album-container-3","group":5,"jelly":"Share"},
 "si_rye":{"title":"Rye","slug":"rye","hex":"000000","source":"https://github.com/mitsuhiko/rye/blob/8b76d2a1a9d44c97ccbbcedceb72bc7437142caf/docs/static/favicon.svg","group":8,"jelly":"Sprout"},
 "si_s7airlines":{"title":"S7 Airlines","slug":"s7airlines","hex":"C4D600","source":"https://www.s7.ru/en/info/s7-airlines/brand/","guidelines":"https://www.s7.ru/en/info/s7-airlines/brand/","group":3,"jelly":"Share"},
-"si_sabanci":{"title":"Sabanci","slug":"sabanci","hex":"004B93","source":"https://www.sabanci.com/en","group":5,"jelly":"Users"}
+"si_sabanci":{"title":"Sabanci","slug":"sabanci","hex":"004B93","source":"https://www.sabanci.com/en","group":5,"jelly":"Users"},
+"si_sage":{"title":"Sage","slug":"sage","hex":"00D639","source":"https://www.sage.com","group":4,"jelly":"Activity"}
 }

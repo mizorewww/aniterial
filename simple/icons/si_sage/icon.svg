@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_sage" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_sage_letter {
+      --park: -110px;
+      --sweep: -91px;
+      stroke-dashoffset: var(--park);
+    }
+    .si_sage_replay { transform-origin: inherit }
+    .si_sage_glint { stroke: #1bcb9c; stroke-dasharray: 21 205 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_sage_letter, svg.si_sage:hover .si_sage_replay {
+        animation: si_sage_roll 440ms ease-in-out var(--beat) backwards,
+                   si_sage_ink 440ms linear var(--beat) backwards;
+      }
+      svg.si_sage:hover .si_sage_letter {
+        transform: none !important;
+        stroke-dashoffset: var(--park) !important;
+      }
+      @keyframes si_sage_roll {
+        0%, 100% { transform: translateY(0) scale(1) }
+        14% { transform: translateY(.32px) scale(1.04,.86) }
+        42% { transform: translateY(-1.27px) scale(.94,1.11) }
+        66% { transform: translateY(.22px) scale(1.04,.91) }
+        84% { transform: translateY(-.22px) scale(.99,1.03) }
+      }
+      @keyframes si_sage_ink {
+        0% { stroke-dashoffset: 25px }
+        21% { stroke-dashoffset: -8px }
+        48% { stroke-dashoffset: -53px }
+        72% { stroke-dashoffset: var(--sweep) }
+        100% { stroke-dashoffset: var(--park) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#00b73d" stroke-width="1.09" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_sage_letter" style="--beat:0ms; transform-origin:3.57px 10.24px">
+      <g class="si_sage_replay">
+        <path id="si_sage_S" pathLength="100" d="M5.47 8.19C5.47 7.1 4.67 6.34 3.56 6.34C2.46 6.34 1.65 7.13 1.65 8.24C1.65 9.51 2.53 9.91 3.58 10.24C4.64 10.58 5.47 11.03 5.47 12.22C5.47 13.35 4.64 14.14 3.56 14.14C2.46 14.14 1.65 13.34 1.65 12.24Q1.65 11.74 1.91 11.32"/>
+        <use class="si_sage_glint" xlink:href="#si_sage_S"/>
+      </g>
+    </g>
+    <g class="si_sage_letter" style="--beat:120ms; transform-origin:9.06px 12px">
+      <g class="si_sage_replay">
+        <path id="si_sage_a" pathLength="100" d="M9.31 14.06C8.08 14.39 7.09 13.39 7.09 12.03C7.09 10.8 7.92 9.86 9.06 9.86C10.25 9.86 11 10.82 11 12.09V14.14"/>
+        <use class="si_sage_glint" xlink:href="#si_sage_a"/>
+      </g>
+    </g>
+    <g class="si_sage_letter" style="--beat:240ms; --sweep:-79px; --park:-70px; transform-origin:14.51px 13.76px">
+      <g class="si_sage_replay">
+        <path id="si_sage_g" pathLength="100" d="M16.18 12.6Q16.42 12.19 16.42 11.74C16.42 10.67 15.6 9.86 14.51 9.86C13.39 9.86 12.6 10.68 12.6 11.79C12.6 13.03 13.44 13.44 14.52 13.78C15.6 14.12 16.42 14.57 16.42 15.76C16.42 16.88 15.6 17.66 14.51 17.66C13.39 17.66 12.6 16.88 12.6 15.8"/>
+        <use class="si_sage_glint" xlink:href="#si_sage_g"/>
+      </g>
+    </g>
+    <g class="si_sage_letter" style="--beat:360ms; transform-origin:20.2px 12px">
+      <g class="si_sage_replay">
+        <path id="si_sage_e" pathLength="100" d="M20.18 11.94H21.99Q22.35 11.94 22.35 11.59C22.35 10.62 21.39 9.86 20.24 9.86C18.98 9.86 18.07 10.8 18.07 12.02C18.07 13.24 18.99 14.14 20.27 14.14Q21.35 14.14 22.1 13.45"/>
+        <use class="si_sage_glint" xlink:href="#si_sage_e"/>
+      </g>
+    </g>
+  </g>
+</svg>
