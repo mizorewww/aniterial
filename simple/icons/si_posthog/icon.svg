@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_posthog" viewBox="0 0 24 24" width="128" height="128" fill="#ff6027">
+  <style>
+    @keyframes si_posthog_plot {
+      0% { transform: scale(.26) }
+      13% { transform: scale(.33,.22) }
+      55% { transform: scale(1.055) }
+      78% { transform: scale(.972) }
+      100% { transform: scale(1) }
+    }
+    @keyframes si_posthog_sample {
+      0% { transform: translate(.25px,-5px) scale(.22,.22) }
+      34% { transform: translate(.5px,-1.7px) scale(.85,1.16) }
+      46% { transform: translate(.36px,0) scale(1.045,.74) }
+      66% { transform: translate(0,-1px) scale(.93,1.06) }
+      82% { transform: translate(0,0) scale(1.04,.94) }
+      100% { transform: translate(0,0) scale(1,1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_posthog .si_posthog_replay { transform-origin: inherit }
+      svg.si_posthog .si_posthog_load,
+      svg.si_posthog:hover .si_posthog_replay {
+        animation: var(--si_posthog_action,si_posthog_plot) .52s ease-in-out var(--si_posthog_delay) backwards;
+      }
+      svg.si_posthog:hover .si_posthog_load { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_posthog_load" style="transform-origin:2.25px 17.25px;--si_posthog_delay:0s">
+    <g class="si_posthog_replay">
+      <path fill="#ffb900" d="M1.5 16.51a.4.4 0 0 1 .68-.28l1.24 1.24a.4.4 0 0 1-.28.68H2.1a.6.6 0 0 1-.6-.6Z"/>
+    </g>
+  </g>
+  <g class="si_posthog_load" style="transform-origin:2.6px 12.4px;--si_posthog_delay:.055s">
+    <g class="si_posthog_replay">
+      <path d="M1.5 11.23a.55.55 0 0 1 .94-.39l6.37 6.37a.55.55 0 0 1-.39.94H6.5a1.1 1.1 0 0 1-.78-.32L1.82 13.93a1.1 1.1 0 0 1-.32-.78Z"/>
+    </g>
+  </g>
+  <g class="si_posthog_load" style="transform-origin:2.6px 7.65px;--si_posthog_delay:.11s">
+    <g class="si_posthog_replay">
+      <path d="M1.5 6.48a.55.55 0 0 1 .94-.39l11.12 11.12a.55.55 0 0 1-.39.94h-1.92a1.1 1.1 0 0 1-.78-.32L1.82 9.18a1.1 1.1 0 0 1-.32-.78Z"/>
+    </g>
+  </g>
+  <g class="si_posthog_load" style="transform-origin:7.35px 7.65px;--si_posthog_delay:.165s">
+    <g class="si_posthog_replay">
+      <path fill="#ffb900" d="M6.25 6.48a.55.55 0 0 1 .94-.39l8.29 8.29a1.1 1.1 0 0 1 .32.78v1.92a.55.55 0 0 1-.94.39L6.57 9.18a1.1 1.1 0 0 1-.32-.78Z"/>
+    </g>
+  </g>
+  <g class="si_posthog_load" style="transform-origin:12.1px 7.65px;--si_posthog_delay:.22s">
+    <g class="si_posthog_replay">
+      <path d="M11 6.48a.55.55 0 0 1 .94-.39l3.54 3.54a1.1 1.1 0 0 1 .32.78v1.92a.55.55 0 0 1-.94.39L11.32 9.18a1.1 1.1 0 0 1-.32-.78Z"/>
+    </g>
+  </g>
+  <g class="si_posthog_load" style="transform-origin:17.25px 18.15px;--si_posthog_delay:.28s;--si_posthog_action:si_posthog_sample">
+    <g class="si_posthog_replay">
+      <path fill="#1473ff" d="M17.25 13a.62.62 0 0 1 1.08-.42l4.18 4.53a.62.62 0 0 1-.46 1.04H18a.75.75 0 0 1-.75-.75Z"/>
+    </g>
+  </g>
+</svg>

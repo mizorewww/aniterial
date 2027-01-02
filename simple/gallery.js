@@ -2374,5 +2374,6 @@ const simpleIcons = {
 "si_portainer":{"title":"Portainer","slug":"portainer","hex":"13BEF9","source":"https://www.portainer.io","group":5,"jelly":"Cloud"},
 "si_portswigger":{"title":"PortSwigger","slug":"portswigger","hex":"FF6633","source":"https://portswigger.net","group":2,"jelly":"Bolt"},
 "si_posit":{"title":"Posit","slug":"posit","hex":"447099","source":"https://docs.posit.co","guidelines":"https://posit.co/about/trademark-guidelines","aliases":{"old":["RStudio"]},"group":5,"jelly":"Model"},
-"si_postcss":{"title":"PostCSS","slug":"postcss","hex":"DD3A0A","source":"https://postcss.org","group":1,"jelly":"Target"}
+"si_postcss":{"title":"PostCSS","slug":"postcss","hex":"DD3A0A","source":"https://postcss.org","group":1,"jelly":"Target"},
+"si_posthog":{"title":"PostHog","slug":"posthog","hex":"000000","source":"https://posthog.com/handbook/company/brand-assets","guidelines":"https://posthog.com/handbook/company/brand-assets","group":8,"jelly":"Priority"}
 }
