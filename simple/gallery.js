@@ -2480,5 +2480,6 @@ const simpleIcons = {
 "si_quasar":{"title":"Quasar","slug":"quasar","hex":"050A14","source":"https://github.com/quasarframework/quasar-art/blob/6300e95687a923cd027dc4b8c356dd4e0cea618f/Brand/Logo/RGB/Icon/Monochrome/Cold%20Black/QUASAR_icon_mono_cold_black_RGB.svg","license":{"type":"custom","url":"https://github.com/quasarframework/quasar-art/blob/6300e95687a923cd027dc4b8c356dd4e0cea618f/LICENSE"},"group":8,"jelly":"Settings"},
 "si_qubesos":{"title":"Qubes OS","slug":"qubesos","hex":"3874D8","source":"https://github.com/QubesOS/qubes-attachment/blob/ed7e552eb8a5fca4e099361d137793d3551b3968/icons/qubes-logo-home.svg","group":5,"jelly":"Model"},
 "si_quest":{"title":"Quest","slug":"quest","hex":"FB4F14","source":"https://brand.quest.com/quest/questlogos","guidelines":"https://brand.quest.com/quest/questlogos","group":2,"jelly":"Search"},
-"si_quickbooks":{"title":"QuickBooks","slug":"quickbooks","hex":"2CA01C","source":"https://design.intuit.com/quickbooks/brand","guidelines":"https://design.intuit.com/quickbooks/brand","group":4,"jelly":"Billing"}
+"si_quickbooks":{"title":"QuickBooks","slug":"quickbooks","hex":"2CA01C","source":"https://design.intuit.com/quickbooks/brand","guidelines":"https://design.intuit.com/quickbooks/brand","group":4,"jelly":"Billing"},
+"si_quicklook":{"title":"QuickLook","slug":"quicklook","hex":"0078D3","source":"https://github.com/QL-Win/QuickLook/blob/f726841d99bbceafd5399e5777b4dba302bf1e51/QuickLook/Resources/app.svg","license":{"type":"GPL-3.0-or-later"},"group":5,"jelly":"Search"}
 }
