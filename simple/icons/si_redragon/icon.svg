@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_redragon" viewBox="0 0 24 24" width="128" height="128" fill="#EC1233">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_redragon_wing { transform-origin: 11px 19px }
+      .si_redragon_neck { transform-origin: 7px 19.8px }
+      .si_redragon_crest { transform-origin: 8px 9.4px }
+      .si_redragon_ember { transform-origin: 7.15px 18.9px }
+      .si_redragon_wing.si_redragon_auto, svg.si_redragon:hover .si_redragon_wing.si_redragon_replay {
+        animation: si_redragon_flare 740ms ease-in-out
+      }
+      .si_redragon_neck.si_redragon_auto, svg.si_redragon:hover .si_redragon_neck.si_redragon_replay {
+        animation: si_redragon_rise 740ms ease-in-out
+      }
+      .si_redragon_crest.si_redragon_auto, svg.si_redragon:hover .si_redragon_crest.si_redragon_replay {
+        animation: si_redragon_sweep 760ms ease-in-out
+      }
+      .si_redragon_ember.si_redragon_auto, svg.si_redragon:hover .si_redragon_ember.si_redragon_replay {
+        animation: si_redragon_flicker 800ms ease-in-out
+      }
+      svg.si_redragon:hover .si_redragon_auto { transform: none !important }
+      @keyframes si_redragon_flare {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        16% { transform: rotate(12deg) scale(.76,.71) }
+        43% { transform: rotate(4deg) scale(1.045,1.14) }
+        68% { transform: rotate(-1deg) scale(.962,.94) }
+        86% { transform: rotate(.65deg) scale(1.01,1.016) }
+      }
+      @keyframes si_redragon_rise {
+        0%, 100% { transform: scale(1) }
+        21% { transform: scale(1.045,.915) }
+        46% { transform: scale(.98,1.056) }
+        72% { transform: scale(1.015,.984) }
+      }
+      @keyframes si_redragon_sweep {
+        0%, 6%, 100% { transform: translateY(0) rotate(0deg) scale(1) }
+        24% { transform: translateY(.8px) rotate(-8deg) scale(.97,.9) }
+        53% { transform: translateY(-.49px) rotate(11deg) scale(1.05,1.04) }
+        73% { transform: translateY(.16px) rotate(-3.2deg) scale(1,.98) }
+        89% { transform: translateY(-.04px) rotate(1deg) scale(1,1.01) }
+      }
+      @keyframes si_redragon_flicker {
+        0%, 15%, 100% { transform: rotate(0deg) scale(1) }
+        33% { transform: rotate(-11deg) scale(1.1,.64) }
+        59% { transform: rotate(8deg) scale(.88,1.26) }
+        77% { transform: rotate(-5deg) scale(1.04,.91) }
+        91% { transform: rotate(2deg) scale(.98,1.04) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_redragon_wing si_redragon_auto">
+    <g class="si_redragon_wing si_redragon_replay">
+      <path d="M15.05 4.83C14.8 4.4 15.15 3.98 15.62 4.13C20.14 5.55 22.53 11.16 22.43 18.93C22.42 19.58 21.69 19.68 21.48 19.08C20.86 17.28 20.1 15.97 19.01 15.2C19.28 16.58 19.17 18.04 18.74 19.25C18.56 19.8 17.86 19.72 17.78 19.17C17.62 17.97 17.21 16.96 16.47 16.37C16.26 17.81 15.5 18.98 14.36 19.59C13.98 19.8 13.61 19.5 13.75 19.08L14.06 18.13C13.25 18.92 12.31 19.4 11.28 19.68C10.8 19.81 10.54 19.27 10.85 18.94C13.2 16.45 14.05 14.37 13.8 11.88C13.75 11.44 14.24 11.25 14.52 11.55C15.07 12.12 15.44 12.8 15.71 13.61C16.25 10.48 16.36 7.11 15.05 4.83Z"/>
+    </g>
+  </g>
+  <g class="si_redragon_neck si_redragon_auto">
+    <g class="si_redragon_neck si_redragon_replay">
+      <path fill="#FF582E" d="M8.05 9.76C7.75 9.24 8.13 8.76 8.71 8.88C10.7 9.29 12.03 10.83 12.03 12.88C12.03 15.6 9.3 16.93 9.32 19.23C9.32 19.55 9.08 19.8 8.76 19.8H4.62C4.21 19.8 3.95 19.48 4.02 19.08C4.65 15.36 9.46 15.22 9.46 12.44C9.46 11.17 8.57 10.65 8.05 9.76Z"/>
+      <g class="si_redragon_ember si_redragon_auto">
+        <g class="si_redragon_ember si_redragon_replay">
+          <path fill="#FFCA45" d="M7.72 16.13C7.98 16 8.2 16.18 8.11 16.47C7.8 17.42 8.29 17.57 8.08 18.23C7.92 18.74 7.43 18.98 6.83 18.93C6.21 18.88 5.86 18.45 5.99 17.88C6.14 17.18 6.96 16.49 7.72 16.13Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_redragon_crest si_redragon_auto">
+    <g class="si_redragon_crest si_redragon_replay">
+      <path fill-rule="evenodd" d="M1.56 9.16C1.4 8.78 1.59 8.46 2.01 8.4C3.43 8.19 4.49 7.27 5.64 6.16C6.08 5.73 6.42 5.65 7.02 5.71C8.18 5.83 8.94 5.17 9.64 4.28C9.94 3.9 10.45 4.14 10.36 4.59C10.21 5.3 9.9 5.94 9.42 6.5C10.55 6.23 11.5 5.59 12.38 4.6C12.68 4.25 13.22 4.5 13.11 4.97C12.76 6.47 11.73 7.57 10.5 8.19C11.28 8.26 11.92 8.13 12.52 7.92C12.95 7.77 13.22 8.23 12.94 8.58C11.99 9.8 10.23 9.94 8.59 9.9C7.52 9.87 7.16 10.34 7.17 11.19C7.2 13.02 6.35 13.8 4.94 13.53C4.27 13.4 3.8 12.99 3.68 12.5C3.58 12.09 3.96 11.91 4.27 12.08C5.27 12.61 5.76 11.88 5.63 10.11C5.6 9.77 5.42 9.68 5.13 9.76L4.65 9.9L4.31 10.58C4.17 10.87 3.84 10.85 3.72 10.59L3.54 10.19L3.07 10.38L2.96 10.94C2.87 11.39 2.39 11.42 2.19 10.99ZM4.69 8.4C4.49 8.56 4.59 8.8 4.84 8.79L6.02 8.7C6.26 8.68 6.41 8.55 6.48 8.33L6.82 7.25C6.9 6.99 6.67 6.88 6.47 7.02Z"/>
+    </g>
+  </g>
+</svg>
