@@ -2502,5 +2502,6 @@ const simpleIcons = {
 "si_radiofrance":{"title":"Radio France","slug":"radiofrance","hex":"2B00E7","source":"https://charte.radiofrance.fr/radiofrance.php","guidelines":"https://charte.radiofrance.fr","aliases":{"dup":[{"title":"Fip","hex":"E2007A"},{"title":"France Culture","hex":"762B84"},{"title":"France Inter","hex":"E20134"},{"title":"France Musique","hex":"A90042"},{"title":"Mouv'","hex":"5DFFA6"}]},"group":5,"jelly":"Voice"},
 "si_radixui":{"title":"Radix UI","slug":"radixui","hex":"161618","source":"https://www.radix-ui.com","group":8,"jelly":"Board"},
 "si_railway":{"title":"Railway","slug":"railway","hex":"0B0D0E","source":"https://railway.app","group":8,"jelly":"Workflow"},
-"si_rainmeter":{"title":"Rainmeter","slug":"rainmeter","hex":"19519B","source":"https://github.com/rainmeter/rainmeter-www/blob/867fd905fda8d1b1083730adcb7f49f1775cb5b0/source/img/logo_blue.ai","group":5,"jelly":"Status"}
+"si_rainmeter":{"title":"Rainmeter","slug":"rainmeter","hex":"19519B","source":"https://github.com/rainmeter/rainmeter-www/blob/867fd905fda8d1b1083730adcb7f49f1775cb5b0/source/img/logo_blue.ai","group":5,"jelly":"Status"},
+"si_rainyun":{"title":"RainYun","slug":"rainyun","hex":"DAD9D9","source":"https://www.rainyun.com","group":8,"jelly":"Cloud"}
 }
