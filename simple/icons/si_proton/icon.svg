@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_proton" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_proton_retrace { display: none }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_proton_bow, .si_proton_rebow { transform-origin: 12px 12px }
+      .si_proton_fold, .si_proton_refold { transform-origin: 6px 14px }
+      .si_proton_trace, svg.si_proton:hover .si_proton_retrace {
+        animation: si_proton_unwind 490ms cubic-bezier(.45,0,.3,1)
+      }
+      .si_proton_bow, svg.si_proton:hover .si_proton_rebow {
+        animation: si_proton_spring 750ms ease-in-out
+      }
+      .si_proton_fold, svg.si_proton:hover .si_proton_refold {
+        animation: si_proton_crease 800ms ease-in-out
+      }
+      svg.si_proton:hover .si_proton_trace { visibility: hidden }
+      svg.si_proton:hover .si_proton_retrace { display: inline }
+      svg.si_proton:hover .si_proton_bow, svg.si_proton:hover .si_proton_fold {
+        transform: none !important
+      }
+      @keyframes si_proton_unwind {
+        from { stroke-dashoffset: 44 }
+        to { stroke-dashoffset: 0 }
+      }
+      @keyframes si_proton_spring {
+        0% { transform: rotate(-10deg) scale(.78,.72) }
+        32% { transform: rotate(5deg) scale(1.09,.86) }
+        61% { transform: rotate(-1.5deg) scale(.96,1.042) }
+        76% { transform: rotate(.8deg) scale(1.035,.946) }
+        90% { transform: rotate(-.3deg) scale(.993,1.014) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_proton_crease {
+        0%, 42% { transform: translateX(-4px) }
+        65% { transform: translateX(2.6px) }
+        80% { transform: translateX(-.85px) }
+        92% { transform: translateX(.24px) }
+        100% { transform: translateX(0) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_proton_ribbon">
+      <path d="M3.75 3.35Q3.75 1.65 5.45 1.65H13.35C17.24 1.65 20.25 4.67 20.25 8.5S17.24 15.35 13.35 15.35H9.55C8.45 15.35 7.6 16.2 7.6 17.3V21.4Q7.6 22.35 6.65 22.35H4.7Q3.75 22.35 3.75 21.4V17.1C3.75 14.1 6.15 11.7 9.15 11.7H13.2C15 11.7 16.4 10.3 16.4 8.5S15 5.3 13.2 5.3H8Q7.6 5.3 7.6 5.7V7.45Q7.6 8.4 6.65 8.4H4.7Q3.75 8.4 3.75 7.45Z"/>
+    </clipPath>
+    <mask id="si_proton_roll" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g fill="none" stroke="white" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="52 60">
+        <path class="si_proton_trace" d="M5.65 8.5V3.5H13.3A5 5 0 0 1 13.3 13.5H9.3Q5.65 13.5 5.65 17.15V23"/>
+        <path class="si_proton_retrace" d="M5.65 8.5V3.5H13.3A5 5 0 0 1 13.3 13.5H9.3Q5.65 13.5 5.65 17.15V23"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_proton_bow">
+    <g class="si_proton_rebow">
+      <g mask="url(#si_proton_roll)">
+        <g clip-path="url(#si_proton_ribbon)">
+          <path fill="#805BFF" d="M1 1H23V23H1Z"/>
+          <path fill="#597EFA" d="M2 10H12V11.7C9.38 11.7 8 13.57 8 16.7V23H2Z"/>
+          <g class="si_proton_fold">
+            <g class="si_proton_refold">
+              <path fill="#45B7FF" d="M0 9.5H12.3L0 21.8Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
