@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_semaphoreci" width="128" height="128" viewBox="0 0 24 24" fill="#08AC75">
+  <style>
+    .si_semaphoreci_rail { transform-origin: 9.18px 14.1px }
+    .si_semaphoreci_pulse { stroke: #08C5E9; stroke-width: 3.55; stroke-linecap: round; stroke-dasharray: 5 21.5; stroke-dashoffset: -12.5; fill: none }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_semaphoreci_send, svg.si_semaphoreci:hover .si_semaphoreci_send > g { animation: si_semaphoreci_launch .8s ease-in-out }
+      .si_semaphoreci_receive, svg.si_semaphoreci:hover .si_semaphoreci_receive > g { animation: si_semaphoreci_catch .8s ease-in-out }
+      svg.si_semaphoreci:hover .si_semaphoreci_send, svg.si_semaphoreci:hover .si_semaphoreci_receive { transform: none !important }
+      .si_semaphoreci_out, svg.si_semaphoreci:hover .si_semaphoreci_out > path { animation: si_semaphoreci_outgoing .8s linear }
+      .si_semaphoreci_in, svg.si_semaphoreci:hover .si_semaphoreci_in > path { animation: si_semaphoreci_incoming .8s linear }
+      svg.si_semaphoreci:hover .si_semaphoreci_pulse { stroke-dashoffset: -12.5 !important }
+      @keyframes si_semaphoreci_launch {
+        0%, 72%, 100% { transform: none }
+        17% { transform: translate(.2px,1.55px) scale(1.08,.78) }
+        36% { transform: translate(.65px,-.8px) scale(.97,1.07) }
+        49% { transform: translate(-.28px,.65px) scale(1.02,.93) }
+        62% { transform: translate(.1px,-.16px) scale(.99,1.02) }
+      }
+      @keyframes si_semaphoreci_catch {
+        0%, 36%, 95%, 100% { transform: none }
+        52% { transform: translate(-.6px,1.7px) scale(.9,1.14) }
+        70% { transform: translate(.5px,.1px) scale(1.07,.88) }
+        84% { transform: translate(-.1px,-.25px) scale(.98,1.04) }
+      }
+      @keyframes si_semaphoreci_outgoing {
+        0% { stroke-dashoffset: 4.1 }
+        18% { stroke-dashoffset: -3.7 }
+        35% { stroke-dashoffset: -12.5 }
+        41% { stroke-dashoffset: -13.7 }
+        52% { stroke-dashoffset: -12 }
+        63%, 100% { stroke-dashoffset: -12.5 }
+      }
+      @keyframes si_semaphoreci_incoming {
+        0%, 32% { stroke-dashoffset: -19.4 }
+        47% { stroke-dashoffset: -12.1 }
+        71% { stroke-dashoffset: 1.5 }
+        90% { stroke-dashoffset: 14.7 }
+        96% { stroke-dashoffset: 13.8 }
+        100% { stroke-dashoffset: 14 }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_semaphoreci_bend" maskUnits="userSpaceOnUse" x="-4" y="4" width="30" height="22">
+      <path fill="white" d="M1.78 12.42 2.95 11.25Q3.55 10.65 4.15 11.25L7.14 14.24C8.27 15.37 10.09 15.37 11.22 14.24L13.93 11.53Q14.75 10.71 15.57 11.53L16.43 12.39Q17.15 13.11 16.43 13.83L13.55 16.71C11.14 19.12 7.22 19.12 4.81 16.71L1.78 13.68Q1.15 13.05 1.78 12.42Z"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_semaphoreci_rail si_semaphoreci_send">
+    <g class="si_semaphoreci_rail">
+      <g mask="url(#si_semaphoreci_bend)">
+        <rect x="1" y="10" width="17" height="9"/>
+        <g class="si_semaphoreci_pulse si_semaphoreci_out">
+          <path d="M2.35 11.85 5.95 15.45C7.73 17.23 10.63 17.23 12.41 15.45L15.98 11.88"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="si_semaphoreci_rail si_semaphoreci_receive">
+      <g class="si_semaphoreci_rail">
+        <g mask="url(#si_semaphoreci_bend)">
+          <rect x="1" y="10" width="17" height="9"/>
+          <g class="si_semaphoreci_pulse si_semaphoreci_in">
+            <path d="M2.35 11.85 5.95 15.45C7.73 17.23 10.63 17.23 12.41 15.45L15.98 11.88"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
