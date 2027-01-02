@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_scrapbox" viewBox="0 0 24 24" width="128" height="128" fill="#fff">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_scrapbox_pile { --si_scrapbox_motion:si_scrapbox_bounce; transform-origin:12px 12px }
+      .si_scrapbox_middle { --si_scrapbox_motion:si_scrapbox_open; transform-origin:12px 12px }
+      .si_scrapbox_top { --si_scrapbox_motion:si_scrapbox_foldDown; transform-origin:12px 6.3px }
+      .si_scrapbox_bottom { --si_scrapbox_motion:si_scrapbox_foldUp; transform-origin:12px 17.7px }
+      .si_scrapbox_left { --si_scrapbox_motion:si_scrapbox_tuckRight; transform-origin:6.48px 9.15px }
+      .si_scrapbox_right { --si_scrapbox_motion:si_scrapbox_tuckLeft; transform-origin:17.52px 14.85px }
+      .si_scrapbox_auto > g { transform-origin:inherit }
+      .si_scrapbox_auto, svg.si_scrapbox:hover .si_scrapbox_auto > g {
+        animation:var(--si_scrapbox_motion) .8s cubic-bezier(.32,0,.25,1)
+      }
+      svg.si_scrapbox:hover .si_scrapbox_auto { transform:none!important; fill:#fff!important }
+      @keyframes si_scrapbox_bounce {
+        0% { transform:scale(.92,.88) }
+        23% { transform:scale(.98,1.04) }
+        45% { transform:scale(1.05,.93) }
+        65% { transform:scale(.985,1.025) }
+        81% { transform:scale(1.007,.992) }
+        94%,100% { transform:scale(1) }
+      }
+      @keyframes si_scrapbox_open {
+        0% { transform:scale(.57,.24) }
+        24% { transform:scale(1.05,1.08) }
+        43% { transform:scale(1.02,.95) }
+        63% { transform:scale(.985,1.025) }
+        82%,100% { transform:scale(1) }
+      }
+      @keyframes si_scrapbox_foldUp {
+        0% { transform:translate(-1.65px,1.3px) rotate(13deg) scale(.63,.23); fill:#91f6b6 }
+        16% { transform:translate(-.81px,.91px) rotate(5deg) scale(.97,.48) }
+        36% { transform:translate(0,-.28px) rotate(0deg) scale(1.02,1.08); fill:#fff }
+        54% { transform:translate(0,.09px) rotate(0deg) scale(.98,.98) }
+        73%,100% { transform:none }
+      }
+      @keyframes si_scrapbox_foldDown {
+        0%,7% { transform:translate(1.65px,-1.3px) rotate(13deg) scale(.63,.23); fill:#91f6b6 }
+        23% { transform:translate(.81px,-.91px) rotate(5deg) scale(.97,.48) }
+        44% { transform:translate(0,.28px) rotate(0deg) scale(1.02,1.08); fill:#fff }
+        62% { transform:translate(0,-.09px) rotate(0deg) scale(.98,.98) }
+        81%,100% { transform:none }
+      }
+      @keyframes si_scrapbox_tuckLeft {
+        0%,36% { transform:translateX(2.1px) scale(.04,.52); opacity:0 }
+        47% { opacity:1 }
+        61% { transform:translateX(-.13px) scale(.99,.91) }
+        76% { transform:translateX(.22px) scale(.9,1.07) }
+        91%,100% { transform:translateX(0) scale(1,1) }
+      }
+      @keyframes si_scrapbox_tuckRight {
+        0%,45% { transform:translateX(-2.1px) scale(.04,.52); opacity:0 }
+        56% { opacity:1 }
+        70% { transform:translateX(.13px) scale(.99,.91) }
+        85% { transform:translateX(-.22px) scale(.9,1.07) }
+        100% { transform:translateX(0) scale(1,1) }
+      }
+      svg.si_scrapbox:hover .si_scrapbox_left, svg.si_scrapbox:hover .si_scrapbox_right { opacity:1!important }
+    }
+  </style>
+  <g class="si_scrapbox_auto si_scrapbox_pile">
+    <g>
+      <circle cx="12" cy="12" r="10.5" fill="#06B63C"/>
+      <g class="si_scrapbox_auto si_scrapbox_middle">
+        <g><path d="M11.28 9.14Q12 8.75 12.72 9.14L16.98 11.5Q17.93 12 16.98 12.5L12.72 14.86Q12 15.25 11.28 14.86L7.02 12.5Q6.07 12 7.02 11.5Z"/></g>
+      </g>
+      <g class="si_scrapbox_auto si_scrapbox_bottom">
+        <g><path d="M11.28 14.84Q12 14.45 12.72 14.84L16.98 17.24Q17.93 17.74 16.98 18.23L12.72 20.37Q12 20.74 11.28 20.37L7.02 18.23Q6.07 17.74 7.02 17.24Z"/></g>
+      </g>
+      <g class="si_scrapbox_auto si_scrapbox_top">
+        <g><path d="M11.28 3.63Q12 3.26 12.72 3.63L16.98 5.77Q17.93 6.26 16.98 6.76L12.72 9.16Q12 9.55 11.28 9.16L7.02 6.76Q6.07 6.26 7.02 5.77Z"/></g>
+      </g>
+      <g class="si_scrapbox_auto si_scrapbox_right">
+        <g><path d="M17.52 13.89Q17.52 13.54 17.19 13.71L15.28 14.66Q14.93 14.85 15.28 15.04L17.19 15.99Q17.52 16.16 17.52 15.81Z"/></g>
+      </g>
+      <g class="si_scrapbox_auto si_scrapbox_left">
+        <g><path d="M6.48 8.19Q6.48 7.84 6.81 8.01L8.72 8.96Q9.07 9.15 8.72 9.34L6.81 10.29Q6.48 10.46 6.48 10.11Z"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
