@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_shikimori" width="128" height="128" viewBox="0 0 24 24" fill="#ffa51c">
+  <style>
+    .si_shikimori_top    {--start:0ms;  --ink:170ms;--lift:295ms;--pin:4px 3px}
+    .si_shikimori_curl   {--start:110ms;--ink:194ms;--lift:312ms;--pin:3.8px 7px}
+    .si_shikimori_bar    {--start:248ms;--ink:206ms;--lift:320ms;--pin:3px 12px}
+    .si_shikimori_hook   {--start:380ms;--ink:208ms;--lift:310ms;--pin:12px 12px}
+    .si_shikimori_left   {--start:482ms;--ink:170ms;--lift:266ms;--pin:6.9px 12.5px}
+    .si_shikimori_right  {--start:555ms;--ink:174ms;--lift:245ms;--pin:16px 12px}
+    .si_shikimori_press,.si_shikimori_press > g {transform-origin:var(--pin)}
+    .si_shikimori_down {--move:si_shikimori_flick}
+    .si_shikimori_guide {fill:none;stroke:white;stroke-linejoin:round;stroke-dasharray:105 150}
+    @media (prefers-reduced-motion:no-preference) {
+      .si_shikimori_guide,svg.si_shikimori:hover .si_shikimori_guide > path {
+        animation:si_shikimori_write var(--ink) cubic-bezier(.27,.08,.45,1) var(--start) backwards
+      }
+      .si_shikimori_press,svg.si_shikimori:hover .si_shikimori_press > g {
+        animation:var(--move,si_shikimori_sweep) var(--lift) ease-in-out var(--start) backwards
+      }
+      svg.si_shikimori:hover .si_shikimori_guide {stroke-dashoffset:0!important;opacity:1!important}
+      svg.si_shikimori:hover .si_shikimori_press {transform:none!important}
+      @keyframes si_shikimori_write {
+        0% {stroke-dashoffset:105;opacity:0}
+        5% {opacity:1}
+        100% {stroke-dashoffset:0;opacity:1}
+      }
+      @keyframes si_shikimori_sweep {
+        0% {transform:scale(.91,.76)}
+        32% {transform:scale(.988,1.09)}
+        56% {transform:scale(1.035,.94)}
+        78% {transform:scale(.99,1.018)}
+        100% {transform:scale(1)}
+      }
+      @keyframes si_shikimori_flick {
+        0% {transform:scale(.8,.79)}
+        37% {transform:scale(1.08,.93)}
+        66% {transform:scale(.98,1.047)}
+        84% {transform:scale(1.018,.984)}
+        100% {transform:scale(1)}
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_shikimori_tip" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_shikimori_guide si_shikimori_top" stroke-width="4.4">
+        <path pathLength="100" d="M2.9 1.6C7 4.1 11.4 2.7 15.4 2.95Q19.4 3 19.3 6.2"/>
+      </g>
+    </mask>
+    <mask id="si_shikimori_turn" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_shikimori_guide si_shikimori_curl" stroke-width="4.25">
+        <path pathLength="100" d="M4.2 3.7Q3.4 7.65 6.4 7.4C11.5 7.3 16.4 6.28 21.1 8.98"/>
+      </g>
+    </mask>
+    <mask id="si_shikimori_cross" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_shikimori_guide si_shikimori_bar" stroke-width="4.6">
+        <path pathLength="100" d="M.6 12.3C7.2 12.4 17.8 8.37 21.3 12.12L23 13.6"/>
+      </g>
+    </mask>
+    <mask id="si_shikimori_bend" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_shikimori_guide si_shikimori_hook" stroke-width="4.1">
+        <path pathLength="100" d="M11.8 10.8C12.25 14 13.23 19.9 11.83 19.9Q10.7 19.9 8.4 17.4"/>
+      </g>
+    </mask>
+    <mask id="si_shikimori_fall" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_shikimori_guide si_shikimori_left" stroke-width="4">
+        <path pathLength="100" d="M6.6 11C7.11 16.3 8.35 18.17 1.95 22.93"/>
+      </g>
+    </mask>
+    <mask id="si_shikimori_finish" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_shikimori_guide si_shikimori_right" stroke-width="4.5">
+        <path pathLength="100" d="M15.7 10.5C17.94 15.84 15.43 16.8 21.9 23"/>
+      </g>
+    </mask>
+  </defs>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="si_shikimori_press si_shikimori_top">
+    <g mask="url(#si_shikimori_tip)">
+      <path d="M3.84 1.7C4.17 1.46 5.43 2.21 7.8 2.1C11.3 2.04 13.08 1.42 15.65 1.55C18.54 1.61 20.02 2.83 19.8 4.84C19.72 5.51 19.18 5.67 18.74 5.23C17.16 3.77 14.53 4.54 11.34 4.37C7.56 4.23 4.43 3.24 3.83 2.05Q3.71 1.81 3.84 1.7Z"/>
+      <path fill="#f36b19" d="M11.34 4.37C14.51 4.08 18.51 1.8 19.8 4.84C19.72 5.51 19.18 5.67 18.74 5.23C17.16 3.77 14.53 4.54 11.34 4.37Z"/>
+    </g>
+  </g>
+  <g class="si_shikimori_press si_shikimori_curl">
+    <g mask="url(#si_shikimori_turn)">
+      <path d="M5.59 4.84C5.83 4.91 5.87 5.16 5.61 5.31C5.11 5.68 5.58 5.98 6.62 6.05C10.48 6.34 17.45 5.42 20.33 8.28C20.58 8.52 20.39 8.78 20.09 8.7C16.16 7.51 12.54 7.69 8.65 8.46C5.64 9.08 2.68 8.85 2.68 6.94C2.68 5.57 4.24 4.34 5.59 4.84Z"/>
+      <path fill="#f36b19" d="M5.61 5.31C5.11 5.68 5.58 5.98 6.62 6.05C4.38 6.64 4.06 5.29 5.59 4.84C5.83 4.91 5.87 5.16 5.61 5.31ZM2.68 6.94C3.45 9.04 7.39 6.92 11.77 7.99Q10.21 8.14 8.65 8.46C5.64 9.08 2.68 8.85 2.68 6.94Z"/>
+    </g>
+  </g>
+  <g class="si_shikimori_press si_shikimori_down si_shikimori_hook">
+    <g mask="url(#si_shikimori_bend)">
+      <path d="M10.96 11.69C11.3 13.87 11.15 16.54 11 17.91C10.91 18.58 10.62 18.63 9.83 18.1C9.49 17.88 9.22 18.08 9.37 18.47C9.82 19.57 11.06 21.26 12.02 21.26C13.56 21.26 14.33 19.73 14.2 17.17C14.1 15.15 13.59 13.24 13.17 11.51Z"/>
+      <path fill="#f36b19" d="M9.37 18.47C11.14 20.86 13.26 19.65 13.81 14.12Q14.15 15.78 14.2 17.17C14.33 19.73 13.56 21.26 12.02 21.26C11.06 21.26 9.82 19.57 9.37 18.47Z"/>
+    </g>
+  </g>
+  <g class="si_shikimori_press si_shikimori_down si_shikimori_left">
+    <g mask="url(#si_shikimori_fall)">
+      <path d="M5.77 12.37C6.29 15.55 6.7 17.66 2.79 21.68C2.27 22.24 2.73 22.63 3.68 22.47C5.11 22.24 7.38 20.26 7.97 18.49C8.57 16.71 7.22 15.41 7.81 12.09Z"/>
+      <path fill="#f36b19" d="M2.79 21.68C5.07 20.78 7.82 18.43 7.81 15.83Q8.44 17.22 7.97 18.49C7.38 20.26 5.11 22.24 3.68 22.47C2.73 22.63 2.27 22.24 2.79 21.68Z"/>
+    </g>
+  </g>
+  <g class="si_shikimori_press si_shikimori_down si_shikimori_right">
+    <g mask="url(#si_shikimori_finish)">
+      <path d="M14.82 11.69C15.94 14.48 15.41 17.6 16.25 19.09C17.16 20.7 19.03 22.7 20.58 22.47C21.77 22.32 21.62 20.98 20.92 20.07C18.16 16.53 18.46 15.05 17.25 11.51Z"/>
+      <path fill="#f36b19" d="M15.68 15.49C16.31 18.26 18.97 20.61 21.3 20.79C21.6 21.54 21.43 22.38 20.58 22.47C19.03 22.7 17.16 20.7 16.25 19.09C15.88 18.42 15.78 17.16 15.68 15.49Z"/>
+    </g>
+  </g>
+  <g class="si_shikimori_press si_shikimori_bar">
+    <g mask="url(#si_shikimori_cross)">
+      <path d="M1.52 12C1.4 10.93 2.21 10.54 3.28 10.53C7.64 10.46 13.69 9.1 18.42 9.79C21.12 10.12 22.48 11.02 22.5 12.36C22.51 13.18 21.58 13.79 20.84 13.32C17.29 11.32 10.01 12.57 4.56 13.75C2.95 14.12 1.69 13.48 1.52 12Z"/>
+      <path fill="#f36b19" d="M1.52 12C2.23 13.54 6.93 12.17 11.93 11.21C16.87 10.25 21.97 10.93 21.43 13.48Q21.13 13.51 20.84 13.32C17.29 11.32 10.01 12.57 4.56 13.75C2.95 14.12 1.69 13.48 1.52 12Z"/>
+    </g>
+  </g>
+</svg>
