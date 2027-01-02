@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_protonmail" width="128" height="128" viewBox="0 0 24 24" fill="#6D4AFF">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_protonmail_pouch, .si_protonmail_pouch > g { transform-origin: 12px 20.5px }
+      .si_protonmail_flap, .si_protonmail_flap > g { transform-origin: 1.5px 5.9px }
+      .si_protonmail_fold, .si_protonmail_fold > g { transform-origin: 19px 20.5px }
+      .si_protonmail_pouch, svg.si_protonmail:hover .si_protonmail_pouch > g {
+        animation: si_protonmail_bounce .8s ease-in-out;
+      }
+      .si_protonmail_flap, svg.si_protonmail:hover .si_protonmail_flap > g {
+        animation: si_protonmail_open .8s cubic-bezier(.32,0,.28,1);
+      }
+      .si_protonmail_fold, svg.si_protonmail:hover .si_protonmail_fold > g {
+        animation: si_protonmail_tuck .8s ease-in-out;
+      }
+      svg.si_protonmail:hover :is(.si_protonmail_pouch,.si_protonmail_flap,.si_protonmail_fold) {
+        transform: none !important;
+      }
+      @keyframes si_protonmail_bounce {
+        0%, 94%, 100% { transform: translateY(0) scale(1) }
+        14% { transform: translateY(.17px) scale(1.035,.925) }
+        37% { transform: translateY(-.74px) scale(.968,1.045) }
+        61% { transform: translateY(.24px) scale(1.04,.91) }
+        77% { transform: translateY(-.15px) scale(.99,1.022) }
+      }
+      @keyframes si_protonmail_open {
+        0%, 10%, 100% { transform: rotate(0) scale(1) }
+        38% { transform: rotate(-25deg) scale(.93,.69) }
+        58% { transform: rotate(0) scale(1) }
+        73% { transform: rotate(-6deg) scale(.99,.94) }
+        88% { transform: rotate(0) scale(1) }
+        94% { transform: rotate(-1deg) scale(1) }
+      }
+      @keyframes si_protonmail_tuck {
+        0%, 18%, 98%, 100% { transform: translateX(0) scale(1) }
+        44% { transform: translateX(.57px) scale(.75,.88) }
+        64% { transform: translateX(0) scale(1.054,1.068) }
+        80% { transform: translateX(.14px) scale(.95,.97) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_protonmail_pouch">
+    <g>
+      <path d="M1.5 8.39Q1.5 7.86 1.93 8.21L8.02 13.27C8.88 13.98 9.83 14.01 10.7 13.27L17.07 7.87Q17.5 7.51 17.5 8.08V20.09Q17.5 20.5 17.09 20.5H5.12C2.69 20.5 1.5 19.31 1.5 16.88Z"/>
+      <g class="si_protonmail_flap">
+        <g>
+          <path fill="#5689FF" d="M1.5 4.49C1.5 3.53 2.31 3.22 3.04 3.82L10.54 9.91C10.87 10.18 11.16 10.28 11.48 10.36Q11.86 10.44 11.53 10.73L10.24 11.82C9.7 12.28 9 12.29 8.44 11.82L1.95 6.43Q1.5 6.06 1.5 5.49Z"/>
+        </g>
+      </g>
+      <g class="si_protonmail_fold">
+        <g>
+          <path d="M19 6.66Q19 6.3 19.28 6.06L21.07 4.53C21.97 3.76 22.5 3.65 22.5 4.78V16.88C22.5 19.14 21.56 20.5 19.42 20.5Q19 20.5 19 20.08Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
