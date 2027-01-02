@@ -2606,5 +2606,6 @@ const simpleIcons = {
 "si_roboflow":{"title":"Roboflow","slug":"roboflow","hex":"6706CE","source":"https://roboflow.com/press","group":6,"jelly":"Repost"},
 "si_robotframework":{"title":"Robot Framework","slug":"robotframework","hex":"000000","source":"https://github.com/robotframework/visual-identity/blob/fadf8cda9f79ea31987a214f0047cca9626327b7/logo/robot-framework.svg","guidelines":"https://github.com/robotframework/visual-identity/blob/fadf8cda9f79ea31987a214f0047cca9626327b7/robot-framework-brand-guidelines.pdf","license":{"type":"CC-BY-NC-SA-4.0"},"group":8,"jelly":"Terminal"},
 "si_rocket":{"title":"Rocket","slug":"rocket","hex":"D33847","source":"https://rocket.rs","group":1,"jelly":"Rocket"},
-"si_rocketdotchat":{"title":"Rocket.Chat","slug":"rocketdotchat","hex":"F5455C","source":"https://docs.rocket.chat/docs/media-kit","guidelines":"https://docs.rocket.chat/docs/brand-and-visual-guidelines","group":1,"jelly":"Reply"}
+"si_rocketdotchat":{"title":"Rocket.Chat","slug":"rocketdotchat","hex":"F5455C","source":"https://docs.rocket.chat/docs/media-kit","guidelines":"https://docs.rocket.chat/docs/brand-and-visual-guidelines","group":1,"jelly":"Reply"},
+"si_rocksdb":{"title":"RocksDB","slug":"rocksdb","hex":"2A2A2A","source":"https://github.com/facebook/rocksdb/blob/9ed96703d11a1cf4af0e1c1db0e4a6057a8e5d42/docs/static/logo.svg","license":{"type":"CC-BY-4.0"},"group":8,"jelly":"Database"}
 }

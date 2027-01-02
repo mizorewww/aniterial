@@ -1,0 +1,1 @@
+Assigned si_rocksdb, brand RocksDB. Simple Icons accent #2A2A2A. Real Jelly source Database.

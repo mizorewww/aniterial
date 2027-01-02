@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rocksdb" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rocksdb_leap {
+        transform-origin: 12px 12px;
+        animation: si_rocksdb_leap 740ms cubic-bezier(.38,0,.24,1);
+      }
+      .si_rocksdb_kick {
+        transform-origin: 8px 12px;
+        animation: si_rocksdb_kick 720ms ease-in-out;
+      }
+      .si_rocksdb_reach {
+        transform-origin: 15.5px 9.5px;
+        animation: si_rocksdb_reach 750ms ease-in-out;
+      }
+      .si_rocksdb_curl {
+        transform-origin: 7.3px 11.9px;
+        animation: si_rocksdb_curl 800ms ease-in-out;
+      }
+      svg.si_rocksdb:hover .si_rocksdb_auto { transform: none !important }
+      svg.si_rocksdb:hover .si_rocksdb_auto > g { transform-origin: inherit; animation: inherit }
+      @keyframes si_rocksdb_leap {
+        0%,100% { transform: none }
+        21% { transform: translate(-1px,1.45px) scale(.87,.89) }
+        49% { transform: translate(.52px,-1.25px) rotate(-2deg) scale(1.018,1.025) }
+        73% { transform: translate(-.18px,.42px) scale(.975,.96) }
+        89% { transform: translate(.06px,-.13px) }
+      }
+      @keyframes si_rocksdb_kick {
+        0%,100% { transform: none }
+        19% { transform: rotate(-9deg) scale(.91,.86) }
+        43% { transform: rotate(5deg) scale(1,1.04) }
+        71% { transform: rotate(-4deg) scale(.98,.93) }
+        88% { transform: rotate(1.5deg) }
+      }
+      @keyframes si_rocksdb_reach {
+        0%,100% { transform: none }
+        19% { transform: rotate(-3deg) scaleX(.72) }
+        41% { transform: rotate(-4deg) scaleX(1.03) }
+        65% { transform: rotate(6deg) scaleX(.96) }
+        84% { transform: rotate(-2deg) }
+      }
+      @keyframes si_rocksdb_curl {
+        0%,100% { transform: none }
+        24% { transform: rotate(18deg) }
+        50% { transform: rotate(-14deg) }
+        72% { transform: rotate(11deg) }
+        88% { transform: rotate(-4deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#269BFA">
+    <path d="M7.7 20.99Q7.7 20.68 8 20.4L10.82 17.8Q11.22 17.43 11.78 17.35L14.42 16.99L16.53 14.91Q17 14.45 17.66 14.45H20.77Q22.4 14.45 22.4 16.1V18L8.3 21.36Z"/>
+    <path fill="#235BE0" d="M7.7 20.99L22.4 16.1V20Q22.4 21.65 20.75 21.65H8.39Q7.7 21.65 7.7 20.99Z"/>
+    <g class="si_rocksdb_auto si_rocksdb_leap">
+      <g>
+        <g class="si_rocksdb_auto si_rocksdb_curl">
+          <g>
+            <path d="M8.14 12.55C4.96 14.55 1.57 12.66 1.57 9.33C1.57 7.01 3.39 4.97 5.54 4.97C7.07 4.97 7.14 7.02 5.65 7.18C4.28 7.33 3.48 8.22 3.48 9.43C3.48 11.39 5.61 12.3 7.15 10.99Z"/>
+          </g>
+        </g>
+        <g class="si_rocksdb_auto si_rocksdb_kick">
+          <g>
+            <path fill="#235BE0" d="M10.93 12.23C9.24 13.55 9.9 15.56 7.73 17.13Q6.93 17.72 6.65 18.69L5.89 21.04C5.54 22.11 3.94 21.69 4.23 20.54L5.11 17.09Q5.27 16.42 5.81 15.79L7.39 12.1Z"/>
+            <path d="M9.66 11.63C8.81 13.08 8.83 14.71 6.62 15.9Q5.66 16.42 4.86 17.23L2.83 19.44C2.07 20.29 .92 19.36 1.63 18.44L3.4 16.18C4.04 15.35 4.83 14.94 5.36 13.67L6.18 11.73Q6.47 11.11 7.24 10.76Z"/>
+          </g>
+        </g>
+        <g class="si_rocksdb_auto si_rocksdb_reach">
+          <g>
+            <path fill="#235BE0" d="M13.49 9.06L15.44 8.87Q16.36 10.36 18.14 10.29C19.33 10.24 20.34 10.36 21.02 10.75C21.94 11.29 21.29 12.72 20.26 12.35C18.54 11.73 17.18 12.48 15.34 11.93Q13.96 11.52 13.49 9.06Z"/>
+            <path d="M14.48 8.23Q16.15 8.56 17.67 8.07C19.32 7.54 20.6 7.34 21.78 7.79C22.91 8.23 22.35 9.79 21.27 9.53C19.11 9.01 17.6 10.69 15.37 10.57Q14.05 10.51 13.61 9.82Z"/>
+          </g>
+        </g>
+        <path d="M5.93 12.23C6.87 9.54 9.59 9.55 12.12 8.12C13.98 7.07 15.54 5 17.32 4.24L17.19 3.19Q17.1 2.24 17.99 2.62L19.25 3.17Q20.62 3.21 21.17 4.18L21.95 4.7Q22.32 4.95 22 5.45L21.64 6Q21.32 6.5 20.66 6.33C18.39 5.76 17.99 7.02 17.22 8.51Q16.36 10.18 15.1 10.43C13.8 11.84 12.3 12.38 10.47 12.91Q8.98 13.34 8.25 14.08L6.11 13.86Z"/>
+        <g fill="#fff">
+          <circle cx="8.15" cy="11.9" r=".84"/>
+          <circle cx="10.91" cy="10.85" r=".79"/>
+          <circle cx="13.46" cy="9.45" r=".76"/>
+          <circle cx="15.73" cy="7.63" r=".73"/>
+          <circle cx="19.67" cy="4.53" r=".56"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
