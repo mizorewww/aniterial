@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rubygems" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rubygems_rim, svg.si_rubygems:hover .si_rubygems_rim > g {
+        transform-origin: 12px 12px;
+        animation: si_rubygems_lock 760ms ease-in-out;
+      }
+      .si_rubygems_stone, svg.si_rubygems:hover .si_rubygems_stone > g {
+        transform-origin: 12px 11.6px;
+        animation: si_rubygems_turn 740ms ease-in-out;
+      }
+      .si_rubygems_facet, svg.si_rubygems:hover .si_rubygems_facet > g {
+        transform-origin: 12px 16.95px;
+        animation: si_rubygems_catch 760ms ease-in-out;
+      }
+      .si_rubygems_glint, svg.si_rubygems:hover .si_rubygems_glint > g {
+        transform-origin: 8.8px 9.8px;
+        animation: si_rubygems_shine 800ms ease-in-out;
+      }
+      svg.si_rubygems:hover .si_rubygems_auto { transform: none !important }
+      svg.si_rubygems:hover .si_rubygems_facet { fill: #ff9d86 !important }
+      svg.si_rubygems:hover .si_rubygems_glint { opacity: 1 !important }
+
+      @keyframes si_rubygems_turn {
+        0%, 100% { transform: translateY(0) rotate(0deg) scale(1) }
+        14% { transform: translateY(.3px) rotate(3deg) scale(1.02,.91) }
+        37% { transform: translateY(-.62px) rotate(-14deg) scale(.56,1.09) }
+        57% { transform: translateY(.58px) rotate(3.5deg) scale(1.035,.89) }
+        76% { transform: translateY(-.17px) rotate(-1.5deg) scale(.96,1.045) }
+        90% { transform: translateY(.06px) rotate(.5deg) scale(1.01,.985) }
+      }
+      @keyframes si_rubygems_catch {
+        0%, 100% { transform: skewX(0deg); fill: #ff9d86 }
+        28% { transform: skewX(10deg); fill: #ff8069 }
+        45% { transform: skewX(-9deg); fill: #ffddbd }
+        64% { transform: skewX(3deg); fill: #ff9178 }
+        82% { transform: skewX(-1deg); fill: #ffab90 }
+      }
+      @keyframes si_rubygems_lock {
+        0%, 44%, 100% { transform: rotate(0deg) scale(1) }
+        60% { transform: rotate(2.5deg) scale(1.065,.935) }
+        77% { transform: rotate(-1.2deg) scale(.99,1.045) }
+        90% { transform: rotate(.4deg) scale(1.012,.986) }
+      }
+      @keyframes si_rubygems_shine {
+        0%, 100% { transform: translateX(0) scale(1); opacity: 1 }
+        19% { transform: translateX(-.32px) scale(.7) }
+        45% { transform: translateX(5.82px) scale(1.18); opacity: 1 }
+        53% { transform: translateX(6.2px) scale(.2); opacity: 0 }
+        56% { transform: translateX(-.4px) scale(.2); opacity: 0 }
+        74% { transform: translateX(.12px) scale(1.18); opacity: 1 }
+        87% { transform: translateX(-.04px) scale(.93) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_rubygems_cut">
+      <path d="M9.18 8.25h5.64q.53 0 .91.38l1.96 1.96q.52.52 0 1.06l-5.01 5.17q-.68.7-1.36 0L6.31 11.65q-.52-.54 0-1.06l1.96-1.96q.38-.38.91-.38Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rubygems_auto si_rubygems_rim" fill="none" stroke="#f04435" stroke-width="1.8" stroke-linejoin="round">
+    <g>
+      <path d="M11.44 2.52q.56-.32 1.12 0l7.4 4.23q.54.31.54.94v8.62q0 .63-.54.94l-7.4 4.23q-.56.32-1.12 0l-7.4-4.23q-.54-.31-.54-.94V7.69q0-.63.54-.94Z"/>
+    </g>
+  </g>
+  <g class="si_rubygems_auto si_rubygems_stone">
+    <g>
+      <g clip-path="url(#si_rubygems_cut)">
+        <path fill="#da213f" d="M5 7h14v11H5Z"/>
+        <path fill="#ff5548" d="M5 7h14v4.12H5Z"/>
+        <g class="si_rubygems_auto si_rubygems_facet" fill="#ff9d86">
+          <g>
+            <path d="M12 8.25l2.57 2.87L12 16.95l-2.57-5.83Z"/>
+          </g>
+        </g>
+        <g class="si_rubygems_auto si_rubygems_glint">
+          <g>
+            <path d="M8.25 10.35l1.1-1.1" fill="none" stroke="white" stroke-width="1.04" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
