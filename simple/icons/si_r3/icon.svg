@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_r3" width="128" height="128" viewBox="0 0 24 24" fill="#f20d32">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_r3_r { transform-origin: 9.95px 4.5px; --si_r3_motion: si_r3_lift; }
+      .si_r3_three { transform-origin: 11.65px 4.5px; --si_r3_motion: si_r3_drop; }
+      .si_r3_dot { transform-origin: 21.4px 14.5px; --si_r3_motion: si_r3_bounce; }
+      .si_r3_auto, svg.si_r3:hover .si_r3_replay {
+        animation: var(--si_r3_motion) .8s ease-in-out;
+      }
+      svg.si_r3:hover .si_r3_auto { transform: none !important; }
+
+      @keyframes si_r3_lift {
+        0%, 63%, 100% { transform: translateY(0) scale(1); }
+        15% { transform: translateY(-.85px) scale(.94,.78); }
+        29% { transform: translateY(0) scale(1.04,1.09); }
+        43% { transform: translateY(-.15px) scale(.98,.965); }
+        54% { transform: translateY(0) scale(1,1.015); }
+      }
+      @keyframes si_r3_drop {
+        0%, 11%, 80%, 100% { transform: translate(0,0) scale(1); }
+        28% { transform: translate(.8px,-.85px) scale(.87,.84); }
+        43% { transform: translate(0,.22px) scale(.98,1.08); }
+        57% { transform: translate(.15px,-.22px) scale(1.02,.965); }
+        69% { transform: translate(0,.06px) scale(.995,1.012); }
+      }
+      @keyframes si_r3_bounce {
+        0%, 28%, 100% { transform: translate(0,0) scale(1); }
+        37% { transform: translate(.18px,0) scale(1.19,.68); animation-timing-function: ease-out; }
+        43% { transform: translate(0,-2.4px) scale(.8,1.35); animation-timing-function: ease-out; }
+        56% { transform: translate(-1.4px,-6px) scale(1.04,.96); animation-timing-function: ease-in; }
+        73% { transform: translate(0,0) scale(.84,1.23); }
+        77% { transform: translate(.24px,0) scale(1.23,.68); animation-timing-function: ease-out; }
+        86% { transform: translate(0,-1.2px) scale(.98,1.04); animation-timing-function: ease-in; }
+        95% { transform: translate(.05px,0) scale(1.07,.93); }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_r3_auto si_r3_r">
+    <g class="si_r3_replay si_r3_r">
+      <path d="M1.4 5.35Q1.4 4.5 2.25 4.5H3.12Q3.81 4.5 3.9 5.18A5 5 0 0 1 6.42 4.5H9.73Q10.09 4.5 9.89 4.8L8.56 6.76Q8.4 7 8.1 7H6.42A2.52 2.52 0 0 0 3.9 9.52V13.6Q3.9 14.5 3 14.5H2.3Q1.4 14.5 1.4 13.6Z"/>
+    </g>
+  </g>
+  <g class="si_r3_auto si_r3_three">
+    <g class="si_r3_replay si_r3_three">
+      <path d="M11.97 4.5H15.72Q16.58 4.5 16.58 5.36V6.66Q16.58 6.98 16.4 7.24L14.78 9.6A5 5 0 1 1 8.83 15.05Q8.77 14.5 9.32 14.5H10.83Q11.3 14.5 11.35 14.98A2.5 2.5 0 1 0 12.83 12.2Q12.5 12.34 12.31 12.01L11.43 10.48Q11.26 10.18 11.46 9.89L13.43 7H10.39Q10.03 7 10.23 6.7L11.56 4.74Q11.72 4.5 11.97 4.5Z"/>
+    </g>
+  </g>
+  <g class="si_r3_auto si_r3_dot">
+    <g class="si_r3_replay si_r3_dot">
+      <circle cx="21.4" cy="13.2" r="1.3" fill="#ff5358"/>
+    </g>
+  </g>
+</svg>
