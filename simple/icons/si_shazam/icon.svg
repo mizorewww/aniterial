@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_shazam">
+  <style>
+    @keyframes si_shazam_pulse {
+      0%,100% { transform:scale(1) }
+      17% { transform:scale(1.045,.925) }
+      37% { transform:scale(.975,1.055) }
+      54% { transform:scale(.945,.955) }
+      69% { transform:scale(1.062,1.038) }
+      85% { transform:scale(.99,.982) }
+    }
+    @keyframes si_shazam_listen {
+      0%,100% { transform:rotate(0) }
+      19% { transform:rotate(-12deg) }
+      41% { transform:rotate(9deg) }
+      53% { transform:rotate(12deg) }
+      68% { transform:rotate(-5deg) }
+      83% { transform:rotate(1.8deg) }
+    }
+    @keyframes si_shazam_call {
+      0%,100% { transform:translate(0,0) }
+      19% { transform:translate(-.64px,.64px) }
+      34% { transform:translate(-.13px,.13px) }
+      49% { transform:translate(-.57px,.57px) }
+      64% { transform:translate(.04px,-.04px) }
+      76% { transform:translate(-.13px,.13px) }
+    }
+    @keyframes si_shazam_reply {
+      0%,10%,100% { transform:translate(0,0) }
+      30% { transform:translate(.64px,-.64px) }
+      44% { transform:translate(.14px,-.14px) }
+      55% { transform:translate(.57px,-.57px) }
+      68% { transform:translate(-.04px,.04px) }
+      83% { transform:translate(.12px,-.12px) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_shazam_disc { --si_shazam_motion:si_shazam_pulse 740ms }
+      .si_shazam_pair { --si_shazam_motion:si_shazam_listen 800ms }
+      .si_shazam_left { --si_shazam_motion:si_shazam_call 800ms }
+      .si_shazam_right { --si_shazam_motion:si_shazam_reply 800ms }
+      .si_shazam_auto,svg.si_shazam:hover .si_shazam_replay {
+        transform-origin:12px 12px;
+        animation:var(--si_shazam_motion) cubic-bezier(.35,0,.24,1);
+      }
+      svg.si_shazam:hover .si_shazam_auto { transform:none!important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_shazam_disc si_shazam_auto">
+    <g class="si_shazam_replay">
+      <circle cx="12" cy="12" r="10.5" fill="#008bff"/>
+      <path fill="#074feb" d="M21.09 6.75A10.5 10.5 0 0 1 6.75 21.09A11 11 0 0 0 21.09 6.75Z"/>
+      <g class="si_shazam_pair si_shazam_auto" fill="none" stroke="#fff" stroke-width="2.36" stroke-linecap="round" stroke-linejoin="round">
+        <g class="si_shazam_replay">
+          <g class="si_shazam_left si_shazam_auto">
+            <g class="si_shazam_replay">
+              <path d="M10.2 5.64 7.38 8.46A3.84 3.84 0 0 0 12.82 13.9L13.9 12.82"/>
+            </g>
+          </g>
+          <g class="si_shazam_right si_shazam_auto">
+            <g class="si_shazam_replay">
+              <path d="M13.8 18.36 16.62 15.54A3.84 3.84 0 0 0 11.18 10.1L10.1 11.18"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
