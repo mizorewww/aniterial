@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_radstudio" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="RAD Studio">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_radstudio_press {
+        0%   { transform: translateY(.85px) scale(.76,.74) }
+        13%  { transform: translateY(.82px) scale(1.065,.865) }
+        30%  { transform: translateY(-.24px) scale(.966,1.058) }
+        49%  { transform: translateY(.15px) scale(1.026,.973) }
+        70%  { transform: translateY(-.05px) scale(.992,1.012) }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+      @keyframes si_radstudio_write {
+        0%   { stroke-dashoffset: 103; opacity: 0 }
+        5%   { opacity: 1 }
+        100% { stroke-dashoffset: 0; opacity: 1 }
+      }
+      @keyframes si_radstudio_lift {
+        0%,100% { transform: translateY(0) scaleY(1) }
+        23% { transform: translateY(.25px) scaleY(.915) }
+        53% { transform: translateY(-.24px) scaleY(1.08) }
+        79% { transform: translateY(.07px) scaleY(.98) }
+      }
+      .si_radstudio_disc {
+        --si_radstudio_motion: si_radstudio_press 680ms ease-in-out;
+      }
+      .si_radstudio_letter {
+        --si_radstudio_motion: si_radstudio_lift 220ms ease-in-out var(--si_radstudio_delay);
+        --si_radstudio_origin: 12px 15px;
+      }
+      .si_radstudio_stroke {
+        --si_radstudio_motion: si_radstudio_write var(--si_radstudio_timing) linear;
+      }
+      .si_radstudio_auto, svg.si_radstudio:hover .si_radstudio_auto > g {
+        transform-origin: var(--si_radstudio_origin, 12px 12px);
+        animation: var(--si_radstudio_motion) backwards;
+      }
+      svg.si_radstudio:hover .si_radstudio_auto {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_radstudio_auto si_radstudio_disc">
+    <g>
+      <circle cx="12" cy="12" r="10.5" fill="#E62431"/>
+      <g fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="101 240">
+        <g class="si_radstudio_auto si_radstudio_letter" style="--si_radstudio_delay:234ms">
+          <g>
+            <g class="si_radstudio_auto si_radstudio_stroke" style="--si_radstudio_timing:180ms 55ms">
+              <g><path pathLength="100" d="M4.05 15V9H5.73C6.74 9 7.4 9.67 7.4 10.64S6.74 12.28 5.73 12.28H4.05"/></g>
+            </g>
+            <g class="si_radstudio_auto si_radstudio_stroke" style="--si_radstudio_timing:68ms 209ms">
+              <g><path pathLength="100" d="M5.36 12.28C6.51 12.28 6.72 13.71 7.4 15"/></g>
+            </g>
+          </g>
+        </g>
+        <g class="si_radstudio_auto si_radstudio_letter" style="--si_radstudio_delay:422ms">
+          <g>
+            <g class="si_radstudio_auto si_radstudio_stroke" style="--si_radstudio_timing:160ms 255ms">
+              <g><path pathLength="100" d="M10.06 15Q10.84 12 11.78 9.36Q11.91 9 12.16 9T12.54 9.36Q13.48 12 14.26 15"/></g>
+            </g>
+            <g class="si_radstudio_auto si_radstudio_stroke" style="--si_radstudio_timing:58ms 402ms">
+              <g><path pathLength="100" stroke-width="1.17" d="M10.58 13.4H13.74"/></g>
+            </g>
+          </g>
+        </g>
+        <g class="si_radstudio_auto si_radstudio_letter" style="--si_radstudio_delay:580ms">
+          <g>
+            <g class="si_radstudio_auto si_radstudio_stroke" style="--si_radstudio_timing:218ms 440ms">
+              <g><path pathLength="100" d="M16.92 15V9H17.65C19.29 9 20.38 10.26 20.38 12S19.29 15 17.65 15Z"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
