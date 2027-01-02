@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_rottentomatoes">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rottentomatoes_fruit { transform-origin: 12px 22.5px }
+      .si_rottentomatoes_mark { transform-origin: 12px 17px }
+      .si_rottentomatoes_crown { transform-origin: 8.55px 5.25px }
+      .si_rottentomatoes_auto.si_rottentomatoes_fruit,
+      svg.si_rottentomatoes:hover .si_rottentomatoes_replay.si_rottentomatoes_fruit {
+        animation: si_rottentomatoes_bounce 750ms ease-in-out
+      }
+      .si_rottentomatoes_auto.si_rottentomatoes_mark,
+      svg.si_rottentomatoes:hover .si_rottentomatoes_replay.si_rottentomatoes_mark {
+        animation: si_rottentomatoes_press 760ms ease-in-out
+      }
+      .si_rottentomatoes_auto.si_rottentomatoes_crown,
+      svg.si_rottentomatoes:hover .si_rottentomatoes_replay.si_rottentomatoes_crown {
+        animation: si_rottentomatoes_flick 800ms ease-in-out
+      }
+      svg.si_rottentomatoes:hover .si_rottentomatoes_auto { transform: none !important }
+      @keyframes si_rottentomatoes_bounce {
+        0%   { transform: translateY(-4.35px) scale(.85,.78); animation-timing-function: ease-in }
+        19%  { transform: translateY(0) scale(.94,.998); animation-timing-function: ease-out }
+        28%  { transform: translateY(0) scale(1.076,.798) }
+        40%  { transform: translateY(0) scale(.955,1.01); animation-timing-function: ease-out }
+        51%  { transform: translateY(-1.65px) scale(.971,.918); animation-timing-function: ease-in }
+        63%  { transform: translateY(0) scale(.984,1); animation-timing-function: ease-out }
+        70%  { transform: translateY(0) scale(1.036,.925) }
+        81%  { transform: translateY(0) scale(.986,1.019) }
+        91%  { transform: translateY(0) scale(1.007,.989) }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+      @keyframes si_rottentomatoes_press {
+        0%, 18% { transform: translateY(-.32px) scale(.98,1.03) }
+        33%  { transform: translateY(.42px) scale(1.02,.84) }
+        44%  { transform: translateY(-.18px) scale(.97,1.08) }
+        55%  { transform: translateY(-.23px) scale(1,1) }
+        73%  { transform: translateY(.2px) scale(1.01,.925) }
+        85%  { transform: translateY(-.08px) scale(.994,1.026) }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+      @keyframes si_rottentomatoes_flick {
+        0%   { transform: rotate(-9deg) scaleY(.92) }
+        18%  { transform: rotate(13deg) scaleY(1.02) }
+        31%  { transform: rotate(-22deg) scaleY(.74) }
+        42%  { transform: rotate(16deg) scaleY(1.03) }
+        54%  { transform: rotate(-9deg) scaleY(.94) }
+        66%  { transform: rotate(11deg) scaleY(.83) }
+        77%  { transform: rotate(-6deg) scaleY(1) }
+        88%  { transform: rotate(3deg) scaleY(.97) }
+        100% { transform: rotate(0) scaleY(1) }
+      }
+    }
+  </style>
+  <g class="si_rottentomatoes_auto si_rottentomatoes_fruit">
+    <g class="si_rottentomatoes_replay si_rottentomatoes_fruit">
+      <path fill="#ff334e" d="M1.6 13.25C1.6 9.52 4.05 6.29 7.17 5.51C9.48 4.93 10.52 3.74 13.56 3.74C18.69 3.74 22.4 7.94 22.4 12.94C22.4 18.68 17.88 22.5 11.83 22.5C10.82 22.5 9.85 22.39 8.95 22.18C4.56 21.16 1.6 17.82 1.6 13.25Z"/>
+      <path fill="#ec1237" d="M22.4 12.94C22.4 18.68 17.88 22.5 11.83 22.5C10.82 22.5 9.85 22.39 8.95 22.18C11.28 20.69 14.62 21.18 18.08 18.86C20.43 17.28 21.75 15.05 22.4 12.94Z"/>
+      <g class="si_rottentomatoes_auto si_rottentomatoes_crown">
+        <g class="si_rottentomatoes_replay si_rottentomatoes_crown">
+          <path fill="#ec1237" d="M7.9 4.26Q7.5 3.45 6.79 2.78C5.97 1.96 7.33 1.02 8.04 1.8Q8.9 2.75 9.19 3.94C9.74 2.19 11.12 2.52 12.02 1.88Q12.42 1.6 12.36 2.14C12.12 4.43 9.8 6.64 6.93 5.98Q5.1 5.56 3.46 6.28C3.16 6.4 3.02 6.26 3.14 5.95C3.99 3.89 6.09 3.08 7.9 4.26Z"/>
+        </g>
+      </g>
+      <g class="si_rottentomatoes_auto si_rottentomatoes_mark">
+        <g class="si_rottentomatoes_replay si_rottentomatoes_mark">
+          <path fill="white" fill-rule="evenodd" d="M5 9.1Q5 7.75 6.35 7.75H9.5C11.39 7.75 12.6 8.64 12.96 10H18.07Q19.45 10 19.45 11.32Q19.45 12.64 18.07 12.64H16.92V17.86Q16.92 19 15.78 19H15.3Q14.16 19 14.16 17.86V12.64H12.47Q11.94 13.35 10.87 13.7L12.52 16.01C12.88 16.52 12.57 17 11.94 17H10.97Q10.27 17 9.92 16.42L8.5 14.15Q8.39 13.95 8.16 13.95H7.76V15.88Q7.76 17 6.64 17H6.12Q5 17 5 15.88ZM7.76 10.21V11.76Q7.76 12.07 8.08 12.07H9.03C10.02 12.07 10.5 11.66 10.5 10.98C10.5 10.3 10.02 9.89 9.03 9.89H8.08Q7.76 9.89 7.76 10.21Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
