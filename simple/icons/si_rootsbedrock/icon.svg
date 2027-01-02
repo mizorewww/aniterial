@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_rootsbedrock" role="img" aria-label="Roots Bedrock">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rootsbedrock_left { --si_rootsbedrock_from: -6px }
+      .si_rootsbedrock_right { --si_rootsbedrock_from: 6px }
+      .si_rootsbedrock_auto, svg.si_rootsbedrock:hover .si_rootsbedrock_replay {
+        transform-origin: 12px var(--si_rootsbedrock_y);
+        animation: si_rootsbedrock_join 540ms cubic-bezier(.35,0,.25,1) var(--si_rootsbedrock_delay) backwards;
+      }
+      .si_rootsbedrock_stack, svg.si_rootsbedrock:hover .si_rootsbedrock_press {
+        transform-origin: 12px 22.5px;
+        animation: si_rootsbedrock_settle 750ms ease-in-out;
+      }
+      svg.si_rootsbedrock:hover .si_rootsbedrock_auto,
+      svg.si_rootsbedrock:hover .si_rootsbedrock_stack { transform: none !important }
+      @keyframes si_rootsbedrock_join {
+        0% { transform: translateX(var(--si_rootsbedrock_from)) scale(.48,.84) }
+        39% { transform: translateX(0) scale(1.035,.89) }
+        61% { transform: translateX(0) scale(.963,1.06) }
+        81% { transform: translateX(0) scale(1.012,.982) }
+        100% { transform: translateX(0) scale(1) }
+      }
+      @keyframes si_rootsbedrock_settle {
+        0%,56%,100% { transform: scale(1) }
+        70% { transform: scale(1.034,.93) }
+        86% { transform: scale(.987,1.018) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rootsbedrock_stack">
+    <g class="si_rootsbedrock_press">
+      <g class="si_rootsbedrock_left" fill="#4355DD">
+        <g class="si_rootsbedrock_auto" style="--si_rootsbedrock_y:22.5px;--si_rootsbedrock_delay:0ms">
+          <g class="si_rootsbedrock_replay">
+            <path d="M1.5 18.11Q1.5 17.25 2.35 17.11L12 15.5V22.5H3.6A2.1 2.1 0 0 1 1.5 20.4Z"/>
+          </g>
+        </g>
+        <g class="si_rootsbedrock_auto" style="--si_rootsbedrock_y:12px;--si_rootsbedrock_delay:145ms">
+          <g class="si_rootsbedrock_replay">
+            <path d="M1.5 11.11Q1.5 10.25 2.35 10.11L12 8.5V12L2.48 13.59Q1.5 13.75 1.5 12.76Z"/>
+          </g>
+        </g>
+        <g class="si_rootsbedrock_auto" style="--si_rootsbedrock_y:8.5px;--si_rootsbedrock_delay:205ms">
+          <g class="si_rootsbedrock_replay">
+            <path d="M1.5 3.6A2.1 2.1 0 0 1 3.6 1.5H12V5L2.48 6.59Q1.5 6.75 1.5 5.76Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_rootsbedrock_right" fill="#7688FA">
+        <g class="si_rootsbedrock_auto" style="--si_rootsbedrock_y:22.5px;--si_rootsbedrock_delay:55ms">
+          <g class="si_rootsbedrock_replay">
+            <path d="M12 19L21.52 17.41Q22.5 17.25 22.5 18.24V20.4A2.1 2.1 0 0 1 20.4 22.5H12Z"/>
+          </g>
+        </g>
+        <g class="si_rootsbedrock_auto" style="--si_rootsbedrock_y:12px;--si_rootsbedrock_delay:100ms">
+          <g class="si_rootsbedrock_replay">
+            <path d="M12 12L21.52 10.41Q22.5 10.25 22.5 11.24V12.89Q22.5 13.75 21.65 13.89L12 15.5Z"/>
+          </g>
+        </g>
+        <g class="si_rootsbedrock_auto" style="--si_rootsbedrock_y:8.5px;--si_rootsbedrock_delay:260ms">
+          <g class="si_rootsbedrock_replay">
+            <path d="M12 1.5H20.4A2.1 2.1 0 0 1 22.5 3.6V5.89Q22.5 6.75 21.65 6.89L12 8.5Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
