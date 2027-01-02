@@ -2712,5 +2712,6 @@ const simpleIcons = {
 "si_semanticuireact":{"title":"Semantic UI React","slug":"semanticuireact","hex":"35BDB2","source":"https://react.semantic-ui.com","group":5,"jelly":"Connect"},
 "si_semanticweb":{"title":"Semantic Web","slug":"semanticweb","hex":"005A9C","source":"https://www.w3.org/2007/10/sw-logos.html","group":5,"jelly":"Model"},
 "si_semanticrelease":{"title":"semantic-release","slug":"semanticrelease","hex":"494949","source":"https://github.com/semantic-release/semantic-release/blob/85bc213f04445a9bb8f19e5d45d6ecd7acccf841/media/semantic-release-logo.svg","group":8,"jelly":"Settings"},
-"si_semaphoreci":{"title":"Semaphore CI","slug":"semaphoreci","hex":"19A974","source":"https://semaphoreci.com","group":4,"jelly":"Link"}
+"si_semaphoreci":{"title":"Semaphore CI","slug":"semaphoreci","hex":"19A974","source":"https://semaphoreci.com","group":4,"jelly":"Link"},
+"si_semrush":{"title":"Semrush","slug":"semrush","hex":"FF642D","source":"https://www.semrush.com","group":2,"jelly":"Flame"}
 }

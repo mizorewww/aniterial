@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_semrush" viewBox="0 0 24 24" width="128" height="128" fill="#ff622d">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_semrush_flight, svg.si_semrush:hover .si_semrush_flight > g {
+        transform-origin: 16.25px 12px;
+        animation: si_semrush_rush 740ms cubic-bezier(.54,0,.25,1);
+      }
+      .si_semrush_flare, svg.si_semrush:hover .si_semrush_flare > g {
+        transform-origin: 11px 10.45px;
+        animation: si_semrush_stream 770ms ease-in-out;
+      }
+      .si_semrush_glint, svg.si_semrush:hover .si_semrush_glint > g {
+        transform-origin: 16.25px 12px;
+        animation: si_semrush_catch 800ms ease-in-out;
+      }
+      svg.si_semrush:hover .si_semrush_auto { transform: none !important }
+      @keyframes si_semrush_rush {
+        0%, 100% { transform: translateX(0) scale(1) }
+        19% { transform: translateX(-4px) scale(.75,1.1) }
+        42% { transform: translateX(.13px) scale(1.065,.85) }
+        55% { transform: translateX(1.48px) scale(.82,1.12) }
+        73% { transform: translateX(-.4px) scale(1.005,.97) }
+        86% { transform: translateX(.16px) scale(.98,1.02) }
+      }
+      @keyframes si_semrush_stream {
+        0%, 100% { transform: scale(1) }
+        21% { transform: scale(.54,1.04) }
+        43% { transform: scale(1.13,.81) }
+        60% { transform: scale(.64,1.06) }
+        77% { transform: scale(1.07,.95) }
+        89% { transform: scale(.96,1.02) }
+      }
+      @keyframes si_semrush_catch {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        17% { transform: rotate(15deg) scale(.91) }
+        40% { transform: rotate(-78deg) scale(.88) }
+        49% { transform: rotate(-61deg) scale(.93) }
+        64% { transform: rotate(30deg) scale(1.02) }
+        79% { transform: rotate(-10deg) scale(.98) }
+        91% { transform: rotate(3deg) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_semrush_flight si_semrush_auto">
+    <g>
+      <path fill-rule="evenodd" d="M16.25 5.75a6.25 6.25 0 0 1 0 12.5C12.08 18.25 7.66 17.07 5.17 15.57c-.79-.48-.52-1.34.34-1.34h2.77c.62 0 .7-.44.11-.71-2.24-1.02-5.12-1.76-6.5-2.93-.75-.64-.35-1.56.56-1.56h6.7c.98 0 1.19-.63.31-.95-1.12-.4-2.48-.63-3.17-1.12-.55-.39-.36-1.21.48-1.21ZM16.25 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 1 0 0-9Z"/>
+      <g class="si_semrush_flare si_semrush_auto">
+        <g>
+          <path fill="#ffca48" d="M4 9.98h4.43c1.62 0 2.51.48 2.51 1.51 0 .97-.96 1.46-1.92.94-1.55-.84-3.37-1.41-5.09-1.65-.51-.07-.51-.8.07-.8Z"/>
+        </g>
+      </g>
+      <g class="si_semrush_glint si_semrush_auto">
+        <g>
+          <path d="M16.42 9.74c1.14.07 2.01.94 2.09 2.08" fill="none" stroke="#ff622d" stroke-width="1.42" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
