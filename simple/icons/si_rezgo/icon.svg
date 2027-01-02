@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rezgo" width="128" height="128" viewBox="0 0 24 24" fill="#FF9B36">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rezgo_dot { transform-origin: 5.4px 4.45px }
+      .si_rezgo_smile { transform-origin: 12px 20.75px }
+      .si_rezgo_stem { transform-origin: 12px 14.55px }
+      svg.si_rezgo > g > g { transform-origin: inherit }
+      .si_rezgo_dot, svg.si_rezgo:hover .si_rezgo_dot > g { animation: si_rezgo_bounce .8s ease-in-out }
+      .si_rezgo_smile, svg.si_rezgo:hover .si_rezgo_smile > g { animation: si_rezgo_rock .8s ease-in-out }
+      .si_rezgo_stem, svg.si_rezgo:hover .si_rezgo_stem > g { animation: si_rezgo_echo .8s ease-in-out }
+      svg.si_rezgo:hover > g { transform: none !important }
+      @keyframes si_rezgo_bounce {
+        0%, 94%, 100% { transform: none }
+        9% { transform: translateY(-.38px) scale(1.09,.91); animation-timing-function: ease-in }
+        27% { transform: translateY(5.85px) scale(.85,1.15); animation-timing-function: ease-out }
+        35% { transform: translateY(7.35px) scale(1.2,.74); animation-timing-function: ease-in }
+        43% { transform: translateY(4.2px) scale(.87,1.14); animation-timing-function: ease-out }
+        60% { transform: translateY(-.7px) scale(1.05,.96) }
+        74% { transform: translateY(.65px) scale(1.08,.91) }
+        85% { transform: translateY(-.18px) scale(.98,1.03) }
+      }
+      @keyframes si_rezgo_rock {
+        0%, 26%, 96%, 100% { transform: none }
+        37% { transform: translateY(.42px) rotate(-7deg) scale(1.01,.84) }
+        55% { transform: translateY(-.37px) rotate(4.5deg) scale(.97,1.1) }
+        71% { transform: translateY(.19px) rotate(-2.5deg) scale(1.02,.96) }
+        85% { transform: rotate(1deg) }
+      }
+      @keyframes si_rezgo_echo {
+        0%, 34%, 100% { transform: none }
+        47% { transform: translateY(.62px) rotate(5deg) scale(1.05,.87) }
+        64% { transform: translateY(-.15px) rotate(-2.5deg) scale(.97,1.01) }
+        78% { transform: translateY(.22px) rotate(1.5deg) scale(1.02,.97) }
+        90% { transform: rotate(-.65deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rezgo_dot">
+    <g><circle cx="5.4" cy="4.45" r="2.5"/></g>
+  </g>
+  <g class="si_rezgo_stem">
+    <g><path d="M12 14.55V8.2C12 5.45 14.15 3.3 16.9 3.3H19.95" fill="none" stroke="#F76C00" stroke-width="3.6" stroke-linecap="round"/></g>
+  </g>
+  <g class="si_rezgo_smile">
+    <g><path d="M3.65 16.1C4.95 18.95 8.28 20.75 12 20.75S19.05 18.95 20.35 16.1" fill="none" stroke="#FF9B36" stroke-width="3.5" stroke-linecap="round"/></g>
+  </g>
+</svg>
