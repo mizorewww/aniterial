@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pytorch" width="128" height="128" viewBox="0 0 24 24" fill="#FF572E">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pytorch_torch, .si_pytorch_torch > g,
+      .si_pytorch_glow, .si_pytorch_glow > g { transform-origin: 12px 13.65px }
+      .si_pytorch_spark, .si_pytorch_spark > g { transform-origin: 15.28px 5.85px }
+      .si_pytorch_torch, svg.si_pytorch:hover .si_pytorch_torch > g { animation: si_pytorch_swing 750ms ease-in-out }
+      .si_pytorch_ink, svg.si_pytorch:hover .si_pytorch_ink > path { animation: si_pytorch_sweep 800ms cubic-bezier(.42,0,.48,1) }
+      .si_pytorch_glow, svg.si_pytorch:hover .si_pytorch_glow > g { animation: si_pytorch_flick 800ms ease-in-out }
+      .si_pytorch_spark, svg.si_pytorch:hover .si_pytorch_spark > g { animation: si_pytorch_ignite 800ms ease-in-out }
+      svg.si_pytorch:hover .si_pytorch_ink { stroke-dashoffset: 0 !important }
+      svg.si_pytorch:hover .si_pytorch_torch,
+      svg.si_pytorch:hover .si_pytorch_glow,
+      svg.si_pytorch:hover .si_pytorch_spark { transform: none !important; opacity: 1 !important }
+      @keyframes si_pytorch_sweep {
+        0% { stroke-dashoffset: 48 }
+        56%, 100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_pytorch_swing {
+        0% { transform: rotate(14deg) scale(.84,.86) }
+        29% { transform: rotate(5deg) scale(.97,1.025) }
+        53% { transform: rotate(-8deg) scale(1.06,.93) }
+        72% { transform: rotate(2deg) scale(.98,1.035) }
+        88% { transform: rotate(-1deg) scale(1.01,.99) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_pytorch_flick {
+        0%, 14% { transform: rotate(80deg) }
+        49% { transform: rotate(-47deg) }
+        69% { transform: rotate(12deg) }
+        85% { transform: rotate(-4deg) }
+        100% { transform: rotate(0deg) }
+      }
+      @keyframes si_pytorch_ignite {
+        0%, 46% { transform: translate(.84px,.45px) scale(.12); opacity: 0 }
+        52% { transform: translate(.5px,-.45px) scale(.58,.81); opacity: 1 }
+        65% { transform: translate(.12px,-2px) scale(1.07,1.2) }
+        79% { transform: translate(0,.11px) scale(1.09,.85) }
+        90% { transform: translate(0,-.33px) scale(.95,1.07) }
+        100% { transform: translate(0,0) scale(1); opacity: 1 }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_pytorch_reveal" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_pytorch_ink">
+        <path d="M14.9 .3 6.77 8.42A7.4 7.4 0 1 0 17.23 8.42" fill="none" stroke="white" stroke-width="4.8" stroke-linecap="round" stroke-dasharray="48 96"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pytorch_torch">
+    <g>
+      <g mask="url(#si_pytorch_reveal)">
+        <path d="M12.06 2.2C12.06 1.55 11.56 1.45 11.13 2L5.74 7.39A8.85 8.85 0 1 0 18.65 7.81C18.38 7.5 17.99 7.5 17.7 7.79L16.63 8.86Q16.16 9.33 16.6 9.88A5.95 5.95 0 1 1 7.79 9.44L11.64 5.59Q12.06 5.17 12.06 4.58Z"/>
+        <g class="si_pytorch_glow">
+          <g>
+            <path fill="#FFC646" d="M6.83 18.99C9.94 21.11 14.06 21.11 17.17 18.99Q17.43 18.81 17.25 19.08C14.8 22.72 9.2 22.72 6.75 19.08Q6.57 18.81 6.83 18.99Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_pytorch_spark">
+        <g>
+          <circle cx="15.28" cy="5.85" r="1.52"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
