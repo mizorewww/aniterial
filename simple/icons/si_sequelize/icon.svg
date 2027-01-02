@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sequelize" width="128" height="128" viewBox="0 0 24 24" fill="#0B83F6">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_sequelize_shell { --si_sequelize_action: si_sequelize_turn 690ms }
+      .si_sequelize_end { --si_sequelize_action: si_sequelize_fold 300ms }
+      .si_sequelize_side { --si_sequelize_action: si_sequelize_close 300ms }
+      .si_sequelize_core { --si_sequelize_action: si_sequelize_seat 800ms }
+      .si_sequelize_part, .si_sequelize_part > g {
+        transform-origin: var(--si_sequelize_at, 12px 12px);
+      }
+      .si_sequelize_part, svg.si_sequelize:hover .si_sequelize_part > g {
+        animation: var(--si_sequelize_action) ease-in-out var(--si_sequelize_delay, 0ms) backwards;
+      }
+      svg.si_sequelize:hover .si_sequelize_part {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_sequelize_turn {
+        0% { transform: rotate(-48deg) scale(.91,.98) }
+        35% { transform: rotate(-10deg) scale(1.025,1.04) }
+        57% { transform: rotate(2.5deg) scale(1.04,1.02) }
+        78% { transform: rotate(-.8deg) scale(1.005,1.025) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_sequelize_fold {
+        0% { transform: scale(.48,.06); opacity: 0 }
+        18% { opacity: 1 }
+        60% { transform: scale(.95,1.055) }
+        81% { transform: scale(1.02,.94) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_sequelize_close {
+        0% { transform: scale(.06,.58); opacity: 0 }
+        18% { opacity: 1 }
+        60% { transform: scale(1.045,.96) }
+        81% { transform: scale(.94,1.015) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_sequelize_seat {
+        0% { transform: translateY(-.8px) rotate(10deg) scale(.9,.9) }
+        24% { transform: translateY(-2.2px) rotate(-6deg) scale(.78,.84) }
+        39% { transform: translateY(-.65px) rotate(-2deg) scale(.77,.91) }
+        51% { transform: translateY(.37px) rotate(0deg) scale(1.02,.81) }
+        64% { transform: translateY(-.09px) scale(.91,1.018) }
+        77% { transform: translateY(.09px) scale(1.01,.94) }
+        89% { transform: translateY(-.04px) scale(.985,1.01) }
+        100% { transform: translateY(0) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_sequelize_cube">
+      <path d="M11.67 9.24Q12 9.05 12.33 9.24L14.21 10.31Q14.54 10.5 14.54 10.89V13.18Q14.54 13.56 14.21 13.75L12.33 14.82Q12 15.01 11.67 14.82L9.79 13.75Q9.46 13.56 9.46 13.18V10.89Q9.46 10.5 9.79 10.31Z"/>
+    </clipPath>
+  </defs>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="si_sequelize_part si_sequelize_shell">
+    <g>
+      <path fill-rule="evenodd" d="M10.94 1.89Q12 1.29 13.06 1.89L20.39 6.03Q21.45 6.63 21.45 7.85V16.15Q21.45 17.37 20.39 17.97L13.06 22.11Q12 22.71 10.94 22.11L3.61 17.97Q2.55 17.37 2.55 16.15V7.85Q2.55 6.63 3.61 6.03Z
+        M11.49 3.74Q12 3.45 12.51 3.74L19.04 7.43Q19.55 7.72 19.55 8.31V15.69Q19.55 16.28 19.04 16.57L12.51 20.26Q12 20.55 11.49 20.26L4.96 16.57Q4.45 16.28 4.45 15.69V8.31Q4.45 7.72 4.96 7.43Z"/>
+      <g class="si_sequelize_part si_sequelize_end" style="--si_sequelize_at:12px 18.45px;--si_sequelize_delay:35ms">
+        <g>
+          <path d="M9.46 15.43Q9.46 15.1 9.76 15.27L11.71 16.38Q12 16.55 12.29 16.38L14.24 15.27Q14.54 15.1 14.54 15.43V17.1Q14.54 17.48 14.21 17.67L12.35 18.72Q12 18.92 11.65 18.72L9.79 17.67Q9.46 17.48 9.46 17.1Z"/>
+        </g>
+      </g>
+      <g fill="#38B4FC" style="--si_sequelize_delay:110ms">
+        <g class="si_sequelize_part si_sequelize_side" style="--si_sequelize_at:6.1px 14.15px">
+          <g>
+            <path d="M5.81 12.9Q5.81 12.55 6.11 12.72L7.8 13.68Q8.08 13.84 8.08 14.16V16.36Q8.08 16.7 7.78 16.53L6.12 15.59Q5.81 15.41 5.81 15.05Z"/>
+          </g>
+        </g>
+        <g class="si_sequelize_part si_sequelize_side" style="--si_sequelize_at:17.9px 14.15px">
+          <g>
+            <path d="M18.19 12.9Q18.19 12.55 17.89 12.72L16.2 13.68Q15.92 13.84 15.92 14.16V16.36Q15.92 16.7 16.22 16.53L17.88 15.59Q18.19 15.41 18.19 15.05Z"/>
+          </g>
+        </g>
+      </g>
+      <g style="--si_sequelize_delay:190ms">
+        <g class="si_sequelize_part si_sequelize_side" style="--si_sequelize_at:6.1px 9.65px">
+          <g>
+            <path d="M5.81 8.95Q5.81 8.59 6.13 8.41L7.99 7.36Q8.26 7.21 8.53 7.36L10.16 8.29Q10.48 8.47 10.16 8.65L8.39 9.65Q8.08 9.83 8.08 10.18V11.94Q8.08 12.28 7.78 12.11L6.1 11.15Q5.81 10.99 5.81 10.65Z"/>
+          </g>
+        </g>
+        <g class="si_sequelize_part si_sequelize_side" style="--si_sequelize_at:17.9px 9.65px">
+          <g>
+            <path d="M18.19 8.95Q18.19 8.59 17.87 8.41L16.01 7.36Q15.74 7.21 15.47 7.36L13.84 8.29Q13.52 8.47 13.84 8.65L15.61 9.65Q15.92 9.83 15.92 10.18V11.94Q15.92 12.28 16.22 12.11L17.9 11.15Q18.19 10.99 18.19 10.65Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_sequelize_part si_sequelize_end" style="--si_sequelize_at:12px 5.5px;--si_sequelize_delay:285ms">
+        <g>
+          <path fill="#38B4FC" d="M11.68 5.26Q12 5.08 12.32 5.26L14.13 6.28Q14.45 6.46 14.13 6.64L12.32 7.66Q12 7.84 11.68 7.66L9.87 6.64Q9.55 6.46 9.87 6.28Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_sequelize_part si_sequelize_core">
+    <g>
+      <g clip-path="url(#si_sequelize_cube)">
+        <path fill="#076FE0" d="M9 9H15V15.1H9Z"/>
+        <path fill="#269CFA" d="M12 11.5L15 10V15.1H12Z"/>
+        <path fill="#5BCBFF" d="M9 9H15V10.32L12 12.03L9 10.32Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
