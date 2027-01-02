@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_shenzhenmetro" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Shenzhen Metro">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_shenzhenmetro_rails, .si_shenzhenmetro_rails > g { transform-origin: 12px 12px }
+      .si_shenzhenmetro_bow, .si_shenzhenmetro_bow > g { transform-origin: 12px 11.2px }
+      .si_shenzhenmetro_train, .si_shenzhenmetro_train > g { transform-origin: 9.45px 3.08px }
+      .si_shenzhenmetro_rails, svg.si_shenzhenmetro:hover .si_shenzhenmetro_rails > g {
+        animation: si_shenzhenmetro_pass .74s ease-in-out;
+      }
+      .si_shenzhenmetro_bow, svg.si_shenzhenmetro:hover .si_shenzhenmetro_bow > g {
+        animation: si_shenzhenmetro_flex .76s ease-in-out;
+      }
+      .si_shenzhenmetro_train, svg.si_shenzhenmetro:hover .si_shenzhenmetro_train > g {
+        animation: si_shenzhenmetro_express .8s ease-in-out;
+      }
+      svg.si_shenzhenmetro:hover .si_shenzhenmetro_auto {
+        transform: none !important;
+        fill: inherit !important;
+      }
+      @keyframes si_shenzhenmetro_pass {
+        0%, 100% { transform: scaleY(1) }
+        9% { transform: scaleY(1.022) }
+        41% { transform: scaleY(.83) }
+        70% { transform: scaleY(1.043) }
+        84% { transform: scaleY(.965) }
+      }
+      @keyframes si_shenzhenmetro_flex {
+        0%, 23%, 100% { transform: translateY(0) scale(1) }
+        43% { transform: translateY(-1.24px) scale(1.075,.77) }
+        61% { transform: translateY(.1px) scale(.966,1.056) }
+        78% { transform: translateY(-.26px) scale(1.022,.953) }
+        90% { transform: translateY(0) scale(.994,1.016) }
+      }
+      @keyframes si_shenzhenmetro_express {
+        0% { transform: translateY(17.84px) scale(1) }
+        8% {
+          transform: translateY(18.04px) scale(1.15,.84);
+          animation-timing-function: cubic-bezier(.54,0,.7,.45);
+        }
+        24%, 54% { fill: #a184ff }
+        38% {
+          transform: translateY(8.92px) scale(.94,1.28);
+          animation-timing-function: cubic-bezier(.31,.56,.6,1);
+          fill: #ffcf48;
+        }
+        66% { transform: translateY(-.54px) scale(1.17,.82) }
+        78% { transform: translateY(.59px) scale(.95,1.1) }
+        90% { transform: translateY(-.14px) scale(1.05,.96) }
+        100% { transform: translateY(0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_shenzhenmetro_auto si_shenzhenmetro_rails">
+    <g>
+      <path d="M9.45 3.08V20.92M14.55 3.08V20.92" stroke="#00994b" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#22d978" stroke-width="3.4" stroke-linecap="round">
+    <g class="si_shenzhenmetro_auto si_shenzhenmetro_bow">
+      <g><path d="M3.47 3.2C3.47 6.98 7.36 9.5 12 9.5S20.53 6.98 20.53 3.2"/></g>
+    </g>
+    <g transform="rotate(180 12 12)">
+      <g class="si_shenzhenmetro_auto si_shenzhenmetro_bow">
+        <g><path d="M3.47 3.2C3.47 6.98 7.36 9.5 12 9.5S20.53 6.98 20.53 3.2"/></g>
+      </g>
+    </g>
+  </g>
+  <g fill="#a184ff">
+    <g class="si_shenzhenmetro_auto si_shenzhenmetro_train">
+      <g><circle cx="9.45" cy="3.08" r="1.62"/></g>
+    </g>
+    <g transform="rotate(180 12 12)">
+      <g class="si_shenzhenmetro_auto si_shenzhenmetro_train">
+        <g><circle cx="9.45" cy="3.08" r="1.62"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
