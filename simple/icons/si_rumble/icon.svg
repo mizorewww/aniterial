@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rumble" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rumble_shell, .si_rumble_shell > g { transform-origin: 12px 12px }
+      .si_rumble_play, .si_rumble_play > g { transform-origin: 11px 12px }
+      .si_rumble_rim, .si_rumble_rim > g { transform-origin: 13px 19px }
+      .si_rumble_shell, svg.si_rumble:hover .si_rumble_shell > g { animation: si_rumble_shake 752ms ease-in-out }
+      .si_rumble_play, svg.si_rumble:hover .si_rumble_play > g { animation: si_rumble_lunge 800ms ease-in-out }
+      .si_rumble_rim, svg.si_rumble:hover .si_rumble_rim > g { animation: si_rumble_wave 800ms ease-in-out }
+      svg.si_rumble:hover .si_rumble_shell,
+      svg.si_rumble:hover .si_rumble_play,
+      svg.si_rumble:hover .si_rumble_rim { transform: none !important }
+      @keyframes si_rumble_lunge {
+        0%, 100% { transform: none }
+        16% { transform: translateX(-1.12px) scale(.79,1.11) }
+        32% { transform: translateX(3.05px) scale(1.19,.85) }
+        41% { transform: translateX(1.85px) scale(.86,1.17) }
+        55% { transform: translateX(-.94px) scale(1.07,.96) }
+        69% { transform: translateX(.52px) scale(.95,1.06) }
+        83% { transform: translateX(-.18px) scale(1.02,.99) }
+      }
+      @keyframes si_rumble_shake {
+        0%, 100% { transform: none }
+        20% { transform: translateX(-.55px) rotate(-1.5deg) scale(.93,1.035) }
+        33% { transform: translateX(-.25px) rotate(1deg) scale(.97,1.01) }
+        41% { transform: translate(1.08px,.53px) rotate(2.8deg) scale(1.058,.883) }
+        50% { transform: translate(-.89px,.16px) rotate(-2.6deg) scale(.94,1.04) }
+        59% { transform: translate(.69px,.47px) rotate(2deg) scale(1.038,.936) }
+        68% { transform: translateX(-.48px) rotate(-1.5deg) scale(.978,1.025) }
+        78% { transform: translate(.29px,.18px) rotate(.8deg) scale(1.012,.98) }
+        89% { transform: translateX(-.13px) rotate(-.35deg) scale(.996,1.007) }
+      }
+      @keyframes si_rumble_wave {
+        0%, 22%, 100% { transform: none }
+        34% { transform: translateY(.57px) rotate(-3deg) }
+        45% { transform: translateY(-1.04px) rotate(5deg) }
+        57% { transform: translateY(.51px) rotate(-3deg) }
+        70% { transform: translateY(-.39px) rotate(2deg) }
+        84% { transform: translateY(.15px) rotate(-.7deg) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_rumble_cut" maskUnits="userSpaceOnUse" x="-6" y="-6" width="36" height="36" style="mask-type:luminance">
+      <path fill="#fff" d="M8.94 1.64C13.39 2.72 17.36 5.36 20.15 8.42C22.01 10.46 21.97 13.63 20.11 15.62C17.02 18.94 13.08 21.35 8.86 22.39C6.41 23 4.09 21.61 3.43 19.12C2.17 14.39 2.19 9.58 3.5 4.97C4.2 2.52 6.53 1.06 8.94 1.64Z"/>
+      <g class="si_rumble_play">
+        <g>
+          <path fill="#000" d="M8.08 9.42C8.23 8.36 9.24 7.88 10.17 8.29C11.57 8.91 13.01 9.79 14.19 10.8C14.99 11.47 14.98 12.61 14.17 13.28C12.97 14.26 11.56 15.08 10.05 15.71C9.06 16.12 8.04 15.5 7.96 14.46C7.82 12.8 7.85 11.09 8.08 9.42Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="si_rumble_shell">
+    <g>
+      <g mask="url(#si_rumble_cut)">
+        <path fill="#85c742" d="M0 0H24V24H0Z"/>
+        <g class="si_rumble_rim">
+          <g>
+            <path fill="#58a819" d="M-2 15.4C2 21.8 8.4 21.4 16.45 17C21.15 14.43 24 11.7 26.5 8.7V27H-2Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
