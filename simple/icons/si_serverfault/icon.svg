@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_serverfault" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Server Fault">
+  <style>
+    .si_serverfault_row { --idle:#ed3039 }
+    .si_serverfault_row > g { fill:var(--idle) }
+    .si_serverfault_bay { --idle:#37aaff; --pivot:1.4px 0px; --cue:si_serverfault_probe 300ms var(--start) }
+    .si_serverfault_in { --pivot:14.85px 0px; --cue:si_serverfault_fault 246ms calc(var(--start) + 96ms) }
+    .si_serverfault_out { --pivot:20.6px 0px; --cue:si_serverfault_clear 200ms var(--reply) }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_serverfault_row > g, svg.si_serverfault:hover .si_serverfault_row > g > g {
+        transform-origin:var(--pivot);
+        animation:var(--cue) cubic-bezier(.36,0,.24,1)
+      }
+      svg.si_serverfault:hover .si_serverfault_row > g {
+        transform:none !important;
+        fill:var(--idle) !important
+      }
+      @keyframes si_serverfault_probe {
+        0%,100% { transform:scale(1); fill:#37aaff }
+        28% { transform:scale(.43,1.09); fill:#176fdf }
+        50% { transform:scale(1.025,.86); fill:#59ceff }
+        70% { transform:scale(.89,1.045); fill:#299aff }
+        86% { transform:scale(1.012,.97) }
+      }
+      @keyframes si_serverfault_fault {
+        0%,100% { transform:scale(1); fill:#ed3039 }
+        18% { transform:scale(.62,1.09); fill:#a51a4c }
+        37% { transform:scale(1.09,.89); fill:#ffbc23 }
+        56% { transform:scale(1,1.04); fill:#ffb31a }
+        76% { transform:scale(.86,.95); fill:#ff5b2d }
+      }
+      @keyframes si_serverfault_clear {
+        0%,100% { transform:translateX(0) scale(1); fill:#ed3039 }
+        20% { transform:translateX(-.45px) scale(.61,1.09); fill:#ac204b }
+        46% { transform:translateX(.26px) scale(1.12,.86); fill:#00d4aa }
+        67% { transform:translateX(.1px) scale(1,1.05); fill:#00cba9 }
+        83% { transform:translateX(-.12px) scale(.93,.98) }
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_serverfault_drive">
+      <rect x="1.4" y="-1" width="9.7" height="2" rx=".76"/>
+      <path d="M1.456-.53Q1.64-1 2.16-1h8.18q.52 0 .704.47Z" fill="#fff" opacity=".23"/>
+    </g>
+    <g id="si_serverfault_lamp">
+      <rect x="-2" y="-1" width="4" height="2" rx=".76"/>
+      <path d="M-1.944-.53Q-1.76-1-1.24-1h2.48q.52 0 .704.47Z" fill="#fff" opacity=".24"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_serverfault_row" transform="translate(0 5)" style="--start:0ms;--reply:600ms">
+    <g class="si_serverfault_bay"><g><use href="#si_serverfault_drive"/></g></g>
+    <g class="si_serverfault_in"><g><use href="#si_serverfault_lamp" x="14.85"/></g></g>
+    <g class="si_serverfault_out"><g><use href="#si_serverfault_lamp" x="20.6"/></g></g>
+  </g>
+  <g class="si_serverfault_row" transform="translate(0 8.5)" style="--start:64ms;--reply:550ms">
+    <g class="si_serverfault_bay"><g><use href="#si_serverfault_drive"/></g></g>
+    <g class="si_serverfault_in"><g><use href="#si_serverfault_lamp" x="14.85"/></g></g>
+    <g class="si_serverfault_out"><g><use href="#si_serverfault_lamp" x="20.6"/></g></g>
+  </g>
+  <g class="si_serverfault_row" transform="translate(0 12)" style="--start:128ms;--reply:500ms">
+    <g class="si_serverfault_bay"><g><use href="#si_serverfault_drive"/></g></g>
+    <g class="si_serverfault_in"><g><use href="#si_serverfault_lamp" x="14.85"/></g></g>
+    <g class="si_serverfault_out"><g><use href="#si_serverfault_lamp" x="20.6"/></g></g>
+  </g>
+  <g class="si_serverfault_row" transform="translate(0 15.5)" style="--start:192ms;--reply:450ms">
+    <g class="si_serverfault_bay"><g><use href="#si_serverfault_drive"/></g></g>
+    <g class="si_serverfault_in"><g><use href="#si_serverfault_lamp" x="14.85"/></g></g>
+    <g class="si_serverfault_out"><g><use href="#si_serverfault_lamp" x="20.6"/></g></g>
+  </g>
+  <g class="si_serverfault_row" transform="translate(0 19)" style="--start:256ms;--reply:400ms">
+    <g class="si_serverfault_bay"><g><use href="#si_serverfault_drive"/></g></g>
+    <g class="si_serverfault_in"><g><use href="#si_serverfault_lamp" x="14.85"/></g></g>
+    <g class="si_serverfault_out"><g><use href="#si_serverfault_lamp" x="20.6"/></g></g>
+  </g>
+</svg>
