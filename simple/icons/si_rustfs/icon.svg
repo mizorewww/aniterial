@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rustfs" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="RustFS">
+  <style>
+    .si_rustfs_run,.si_rustfs_replay { transform-origin:var(--si_rustfs_x) 12px }
+    .si_rustfs_run { fill:var(--si_rustfs_ink) }
+    .si_rustfs_shine { fill:none;stroke:#9df8ff;stroke-width:.24;stroke-linecap:round }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_rustfs_run,svg.si_rustfs:hover .si_rustfs_replay {
+        animation:si_rustfs_send 200ms ease-in-out var(--si_rustfs_send),si_rustfs_receive 200ms ease-in-out var(--si_rustfs_receive)
+      }
+      .si_rustfs_cut,svg.si_rustfs:hover .si_rustfs_edge {
+        animation:si_rustfs_shift 200ms ease-in-out var(--si_rustfs_when)
+      }
+      svg.si_rustfs:hover .si_rustfs_run,svg.si_rustfs:hover .si_rustfs_cut { transform:none!important }
+      svg.si_rustfs:hover .si_rustfs_run { fill:var(--si_rustfs_ink)!important }
+      @keyframes si_rustfs_send {
+        0%,100% { transform:translateY(0) scale(1);fill:var(--si_rustfs_ink) }
+        16% { transform:translateY(.27px) scale(1.04,.88) }
+        43% { transform:translateY(-1.34px) scale(.97,1.14);fill:#20d7e5 }
+        76% { transform:translateY(.19px) scale(1.03,.92) }
+      }
+      @keyframes si_rustfs_receive {
+        0%,100% { transform:translateY(0) scale(1);fill:var(--si_rustfs_ink) }
+        12% { transform:translateY(-.19px) scale(1.04,.92) }
+        40% { transform:translateY(1.12px) scale(.98,1.13);fill:#378bff }
+        70% { transform:translateY(-.23px) scale(1.04,.91) }
+        88% { transform:translateY(.06px) scale(1,1.03) }
+      }
+      @keyframes si_rustfs_shift {
+        0%,100% { transform:translateX(0) }
+        41% { transform:translateX(var(--si_rustfs_move)) }
+        74% { transform:translateX(var(--si_rustfs_recoil)) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_rustfs_arrows" maskUnits="userSpaceOnUse" x="17" y="6" width="10" height="12">
+      <rect x="17" y="6" width="10" height="12" fill="white"/>
+      <g class="si_rustfs_cut" style="--si_rustfs_when:20ms;--si_rustfs_move:-.35px;--si_rustfs_recoil:.11px">
+        <path class="si_rustfs_edge" d="M25 10.32H21.46V10.1Q21.46 9.91 21.3 10.02L20.43 10.69Q20.29 10.8 20.43 10.91L21.3 11.58Q21.46 11.7 21.46 11.5V11.28H25Z"/>
+      </g>
+      <g class="si_rustfs_cut" style="--si_rustfs_when:600ms;--si_rustfs_move:.35px;--si_rustfs_recoil:-.11px">
+        <path class="si_rustfs_edge" d="M18 13.68H21.04V13.9Q21.04 14.09 21.2 13.98L22.07 13.31Q22.21 13.2 22.07 13.09L21.2 12.42Q21.04 12.3 21.04 12.5V12.72H18Z"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rustfs_run" style="--si_rustfs_x:2.55px;--si_rustfs_ink:#00a8c1;--si_rustfs_send:200ms;--si_rustfs_receive:400ms">
+    <g class="si_rustfs_replay">
+      <path fill-rule="evenodd" d="M1 14.31V9.8Q1 9.18 1.62 9.18H2.49C3.61 9.18 4.14 9.77 4.14 10.85C4.14 11.65 3.85 12.16 3.27 12.4L4.13 14.03C4.49 14.72 3.53 15.16 3.2 14.52L2.34 12.71Q2.28 12.58 2.14 12.58H2.02V14.31Q2.02 14.84 1.51 14.84T1 14.31ZM2.02 11.62H2.48Q3.13 11.62 3.13 10.89Q3.13 10.17 2.48 10.17H2.16Q2.02 10.17 2.02 10.31Z"/>
+      <path class="si_rustfs_shine" d="M1.45 9.82Q1.52 9.59 1.94 9.59H2.43"/>
+    </g>
+  </g>
+  <g class="si_rustfs_run" style="--si_rustfs_x:6.53px;--si_rustfs_ink:#156de2;--si_rustfs_send:160ms;--si_rustfs_receive:440ms">
+    <g class="si_rustfs_replay">
+      <path d="M5 9.72Q5 9.4 5.26 9.33L5.7 9.21Q6.02 9.12 6.02 9.46V13Q6.02 13.84 6.55 13.84T7.08 13V9.72Q7.08 9.4 7.34 9.33L7.78 9.21Q8.1 9.12 8.1 9.46V13.06Q8.1 14.89 6.55 14.89T5 13.06Z"/>
+      <path class="si_rustfs_shine" d="M6.09 14.34Q6.54 14.52 7 14.34"/>
+    </g>
+  </g>
+  <g class="si_rustfs_run" style="--si_rustfs_x:10.25px;--si_rustfs_ink:#00a8c1;--si_rustfs_send:120ms;--si_rustfs_receive:480ms">
+    <g class="si_rustfs_replay">
+      <path d="M11.52 9.87C11.46 10.25 11.24 10.37 10.93 10.25C10.45 10.07 9.86 10.08 9.86 10.72C9.86 11.55 11.73 11.42 11.73 13.15C11.73 14.26 11.12 14.89 10.08 14.89Q9.5 14.89 9.09 14.68C8.64 14.45 8.85 13.57 9.42 13.74C10.05 13.94 10.72 13.97 10.72 13.28C10.72 12.35 8.85 12.53 8.85 10.8C8.85 9.73 9.45 9.12 10.45 9.12Q10.92 9.12 11.27 9.27Q11.64 9.42 11.52 9.87Z"/>
+      <path class="si_rustfs_shine" d="M9.6 9.92Q9.88 9.52 10.51 9.52"/>
+    </g>
+  </g>
+  <g class="si_rustfs_run" style="--si_rustfs_x:13.55px;--si_rustfs_ink:#156de2;--si_rustfs_send:80ms;--si_rustfs_receive:520ms">
+    <g class="si_rustfs_replay">
+      <path d="M12.58 9.18H14.53Q15.03 9.18 15.03 9.7T14.53 10.22H14.07V14.31Q14.07 14.84 13.55 14.84T13.03 14.31V10.22H12.58Q12.08 10.22 12.08 9.7T12.58 9.18Z"/>
+      <path class="si_rustfs_shine" d="M12.81 9.59H14.29"/>
+    </g>
+  </g>
+  <g class="si_rustfs_run" style="--si_rustfs_x:17.32px;--si_rustfs_ink:#00a8c1;--si_rustfs_send:40ms;--si_rustfs_receive:560ms">
+    <g class="si_rustfs_replay">
+      <path d="M15.92 14.31V9.82Q15.92 9.18 16.58 9.18H18.31Q18.83 9.18 18.76 9.7Q18.69 10.22 18.24 10.22H16.96V11.59H18.08Q18.53 11.59 18.6 12.1Q18.67 12.61 18.14 12.61H16.96V14.31Q16.96 14.84 16.44 14.84T15.92 14.31Z"/>
+      <path class="si_rustfs_shine" d="M16.4 9.81Q16.48 9.59 16.88 9.59H17.82"/>
+    </g>
+  </g>
+  <g class="si_rustfs_run" style="--si_rustfs_x:21.25px;--si_rustfs_ink:#156de2;--si_rustfs_send:0ms;--si_rustfs_receive:600ms">
+    <g class="si_rustfs_replay">
+      <g mask="url(#si_rustfs_arrows)">
+        <path d="M19.49 10.8C19.49 9.7 20.14 9.12 21.38 9.12Q22.83 9.12 22.83 9.94Q22.83 10.38 22.35 10.42L21.76 11.22C22.61 11.39 23.01 12.27 23.01 13.2C23.01 14.3 22.36 14.88 21.12 14.88Q19.67 14.88 19.67 14.06Q19.67 13.62 20.15 13.58L20.74 12.78C19.89 12.61 19.49 11.73 19.49 10.8Z"/>
+        <path class="si_rustfs_shine" d="M20.33 9.86Q20.76 9.46 21.55 9.55"/>
+      </g>
+    </g>
+  </g>
+</svg>
