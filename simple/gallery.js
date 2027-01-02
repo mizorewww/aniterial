@@ -2462,5 +2462,6 @@ const simpleIcons = {
 "si_qi":{"title":"Qi","slug":"qi","hex":"000000","source":"https://www.wirelesspowerconsortium.com/knowledge-base/retail/qi-logo-guidelines-and-artwork.html","guidelines":"https://www.wirelesspowerconsortium.com/knowledge-base/retail/qi-logo-guidelines-and-artwork.html","group":8,"jelly":"Bolt"},
 "si_qiita":{"title":"Qiita","slug":"qiita","hex":"55C500","source":"https://help.qiita.com/ja/articles/others-brand-guideline","guidelines":"https://help.qiita.com/ja/articles/others-brand-guideline","group":4,"jelly":"Reply"},
 "si_qiskit":{"title":"Qiskit","slug":"qiskit","hex":"6929C4","source":"https://qiskit.org","group":6,"jelly":"Globe"},
-"si_qiwi":{"title":"QIWI","slug":"qiwi","hex":"FF8C00","source":"https://qiwi.com","group":2,"jelly":"Coin"}
+"si_qiwi":{"title":"QIWI","slug":"qiwi","hex":"FF8C00","source":"https://qiwi.com","group":2,"jelly":"Coin"},
+"si_qlik":{"title":"Qlik","slug":"qlik","hex":"009848","source":"https://www.qlik.com","guidelines":"https://www.qlik.com/us/legal/trademarks","group":4,"jelly":"Context"}
 }
