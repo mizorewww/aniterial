@@ -2470,5 +2470,6 @@ const simpleIcons = {
 "si_qodo":{"title":"Qodo","slug":"qodo","hex":"7968FA","source":"https://www.qodo.ai/media-kit","group":5,"jelly":"Code"},
 "si_qt":{"title":"Qt","slug":"qt","hex":"41CD52","source":"https://www.qt.io","guidelines":"https://www.qt.io/brand","group":4,"jelly":"Terminal"},
 "si_quad9":{"title":"Quad9","slug":"quad9","hex":"DC205E","source":"https://github.com/Quad9DNS/documentation/blob/185e1289a33781e23ccea6c952f14e9b8c69234e/docs/images/favicon.svg","aliases":{"aka":["9.9.9.9","Quad9 DNS"]},"group":7,"jelly":"Location"},
-"si_qualcomm":{"title":"Qualcomm","slug":"qualcomm","hex":"3253DC","source":"https://www.qualcomm.com","group":5,"jelly":"Search"}
+"si_qualcomm":{"title":"Qualcomm","slug":"qualcomm","hex":"3253DC","source":"https://www.qualcomm.com","group":5,"jelly":"Search"},
+"si_qualtrics":{"title":"Qualtrics","slug":"qualtrics","hex":"00B4EF","source":"https://www.qualtrics.com/brand-book","guidelines":"https://www.qualtrics.com/brand-book","group":5,"jelly":"Expand"}
 }
