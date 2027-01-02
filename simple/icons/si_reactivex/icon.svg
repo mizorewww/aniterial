@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_reactivex" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      @keyframes si_reactivex_flow {
+        0%,100% { transform:rotate(0deg) scale(1) }
+        14% { transform:rotate(-7deg) scale(.96,.91) }
+        39% { transform:rotate(5deg) scale(.96,1.046) }
+        60% { transform:rotate(-2deg) scale(1.04,.965) }
+        79% { transform:rotate(1.8deg) scale(.99,1.02) }
+      }
+      @keyframes si_reactivex_curl {
+        0%,100% { transform:rotate(0deg) }
+        17% { transform:rotate(-7deg) }
+        42% { transform:rotate(3deg) }
+        68% { transform:rotate(-3.4deg) }
+        84% { transform:rotate(1.4deg) }
+      }
+      @keyframes si_reactivex_emit {
+        0% { stroke-dashoffset:0; stroke-dasharray:.03 130; stroke-width:.45 }
+        12% { stroke-dashoffset:-8; stroke-dasharray:7 130; stroke-width:1 }
+        38% { stroke-dashoffset:-43; stroke-dasharray:13 130; stroke-width:1.55 }
+        60% { stroke-dashoffset:-83; stroke-dasharray:8 130; stroke-width:1.45 }
+        71% { stroke-dashoffset:-99.88; stroke-dasharray:.03 130; stroke-width:3.28 }
+        82% { stroke-width:2.12 }
+        92% { stroke-width:2.77 }
+        100% { stroke-dashoffset:-99.88; stroke-dasharray:.03 130; stroke-width:2.52 }
+      }
+      .si_reactivex_loop { transform-origin:12px 12px }
+      .si_reactivex_crest { transform-origin:11.35px 18.25px }
+      .si_reactivex_loop.si_reactivex_auto, svg.si_reactivex:hover .si_reactivex_loop.si_reactivex_again {
+        animation:si_reactivex_flow .75s ease-in-out
+      }
+      .si_reactivex_crest.si_reactivex_auto, svg.si_reactivex:hover .si_reactivex_crest.si_reactivex_again {
+        animation:si_reactivex_curl .7s .045s ease-in-out
+      }
+      .si_reactivex_pulse.si_reactivex_auto, svg.si_reactivex:hover .si_reactivex_pulse.si_reactivex_again {
+        animation:si_reactivex_emit .8s linear
+      }
+      svg.si_reactivex:hover .si_reactivex_auto { transform:none!important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_reactivex_loop si_reactivex_auto" fill="#ee087d">
+    <g class="si_reactivex_loop si_reactivex_again">
+      <path d="M19.85 5.08C17.8 2.74 15 1.5 11.85 1.5 6.13 1.5 1.5 6.14 1.5 11.95 1.5 17.84 6.11 22.5 11.82 22.5 17.13 22.5 19.18 18.77 21.72 18.24 22.85 18 22.58 16.31 21.39 16.48 18.19 16.94 16.7 19.93 12.61 19.93L11.44 17.78C8.26 17.66 5.75 15.22 5.75 11.95 5.75 8.49 8.46 5.72 11.85 5.72 13.89 5.72 15.23 6.56 16.67 8.02 18.67 10.05 21.74 7.24 19.85 5.08Z"/>
+      <g class="si_reactivex_crest si_reactivex_auto">
+        <g class="si_reactivex_crest si_reactivex_again">
+          <path d="M8.15 16.96C9.1 17.49 10.2 17.78 11.56 17.78 15.05 17.78 15.43 12.22 18.08 11.43 19.16 11.1 19.68 12.59 18.64 13.03 16.63 13.89 15.89 19.93 11.72 20.06L8.17 19.53Z"/>
+        </g>
+      </g>
+      <path fill="#8125ef" d="M16.27 5.68C11.38 2.86 3 7.24 3 13.7 3 17.41 6.04 19.28 9.95 19.28 15.82 19.28 16.49 14.25 19.98 13.83 21.16 13.69 21.35 15.3 20.25 15.52 17.73 16.02 16.27 21 10.47 21 5.35 21 1.5 16.73 1.5 11.95 1.5 5.59 11 1.04 16.27 5.68Z"/>
+      <g class="si_reactivex_pulse si_reactivex_auto" fill="none" stroke="#ffd3f1" stroke-linecap="round" stroke-width="2.52" stroke-dasharray=".03 130" stroke-dashoffset="-99.88">
+        <g class="si_reactivex_pulse si_reactivex_again">
+          <path pathLength="100" d="M20.1 14.68C17.12 15.13 16.03 20.14 10.2 20.14 5.64 20.14 2.23 17.02 2.23 12.91 2.23 5.24 12.74 1.25 18.29 6.56"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
