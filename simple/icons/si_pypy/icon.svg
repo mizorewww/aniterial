@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pypy" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_pypy_load,.si_pypy_replay {
+        transform-origin:12px 12px;
+      }
+      .si_pypy_load,svg.si_pypy:hover .si_pypy_replay {
+        animation:var(--si_pypy_action) var(--si_pypy_time,800ms) cubic-bezier(.35,0,.3,1);
+      }
+      svg.si_pypy:hover .si_pypy_load { transform:none !important }
+      @keyframes si_pypy_flex {
+        0%,100% { transform:scale(1) }
+        16% { transform:scale(1.06,.84) }
+        37% { transform:scale(.91,1.055) }
+        59% { transform:scale(.96,.96) }
+        77% { transform:scale(1.045,.925) }
+        91% { transform:scale(.98,1.025) }
+      }
+      @keyframes si_pypy_loop {
+        0% { transform:rotate(-360deg) }
+        15% { transform:rotate(-379deg); animation-timing-function:cubic-bezier(.38,0,.21,1) }
+        76% { transform:rotate(16deg) }
+        91% { transform:rotate(-4deg) }
+        100% { transform:rotate(0deg) }
+      }
+      @keyframes si_pypy_gold {
+        0%,100% { transform:rotate(0deg) }
+        20% { transform:rotate(10deg) }
+        48% { transform:rotate(-11deg) }
+        75% { transform:rotate(7deg) }
+        90% { transform:rotate(-2deg) }
+      }
+      @keyframes si_pypy_blue {
+        0%,13%,100% { transform:rotate(0deg) }
+        36% { transform:rotate(9deg) }
+        57% { transform:rotate(-14deg) }
+        81% { transform:rotate(6deg) }
+        93% { transform:rotate(-2deg) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_pypy_ring" maskUnits="userSpaceOnUse" x="-18" y="-18" width="60" height="60">
+      <path fill="#fff" fill-rule="evenodd" d="M12 1.55C17.82 1.55 22.3 6.22 22.3 12S17.82 22.45 12 22.45 1.7 17.78 1.7 12 6.18 1.55 12 1.55ZM12 6.3C8.8 6.3 6.34 8.82 6.34 12S8.8 17.7 12 17.7 17.66 15.18 17.66 12 15.2 6.3 12 6.3Z"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pypy_load" style="--si_pypy_action:si_pypy_flex;--si_pypy_time:745ms">
+    <g class="si_pypy_replay">
+      <g mask="url(#si_pypy_ring)">
+        <g class="si_pypy_load" style="--si_pypy_action:si_pypy_loop;--si_pypy_time:755ms">
+          <g class="si_pypy_replay">
+            <path fill="#09ABD7" d="M-4-4H28V28H-4Z"/>
+            <path fill="#F19B0D" d="M-4 12H28V28H-4Z"/>
+            <path fill="#0875AE" d="M17-4L12.35 1.55C9.55 3.62 10.51 5.85 12.91 7.36L16 11H28V-4Z"/>
+            <g class="si_pypy_load" style="--si_pypy_action:si_pypy_gold;--si_pypy_time:780ms">
+              <g class="si_pypy_replay">
+                <path fill="#FFCB24" d="M16-4L15.23 1.57C11.99 1.82 11.16 3.7 13.19 5.22L15.3 6.8Q16.84 7.95 17.2 10.48L13 10.9 9.06 15.57C12.32 17.68 12.09 20.15 7.55 22.78L5 28H28V-4Z"/>
+              </g>
+            </g>
+            <g class="si_pypy_load" style="--si_pypy_action:si_pypy_blue;--si_pypy_time:800ms">
+              <g class="si_pypy_replay">
+                <path fill="#09ABD7" d="M-4 7H10L11 14.35 8.27 15.74 8.99 16.86C10.82 18.29 9.64 19.3 7.84 20.34L3.06 23.1H-4Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -2444,5 +2444,6 @@ const simpleIcons = {
 "si_pycqa":{"title":"PyCQA","slug":"pycqa","hex":"201B44","source":"https://github.com/PyCQA/meta/blob/ac828d8d7eb55501addefb0ceb6496ab15e85ca5/logo/pycqa1-02.svg","license":{"type":"CC-BY-NC-ND-4.0"},"group":5,"jelly":"Workspace"},
 "si_pydantic":{"title":"Pydantic","slug":"pydantic","hex":"E92063","source":"https://github.com/pydantic/pydantic/blob/94c748001a32992a587694b999fb1f3d2f1fc1fe/docs/logo-white.svg","group":7,"jelly":"Gem"},
 "si_pyg":{"title":"PyG","slug":"pyg","hex":"3C2179","source":"https://github.com/pyg-team/pyg_sphinx_theme/blob/4f696513b4b4adf2ba3874574a10a8e8718672fe/pyg_sphinx_theme/static/img/pyg_logo.svg","aliases":{"aka":["PyTorch Geometric"]},"group":6,"jelly":"Connect"},
-"si_pypi":{"title":"PyPI","slug":"pypi","hex":"3775A9","source":"https://pypi.org","group":5,"jelly":"Model"}
+"si_pypi":{"title":"PyPI","slug":"pypi","hex":"3775A9","source":"https://pypi.org","group":5,"jelly":"Model"},
+"si_pypy":{"title":"PyPy","slug":"pypy","hex":"193440","source":"https://www.pypy.org","group":5,"jelly":"Repost"}
 }
