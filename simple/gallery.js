@@ -2439,5 +2439,6 @@ const simpleIcons = {
 "si_purism":{"title":"Purism","slug":"purism","hex":"2D2D2D","source":"https://puri.sm/pr/images/","group":8,"jelly":"Monitor"},
 "si_pushbullet":{"title":"Pushbullet","slug":"pushbullet","hex":"4AB367","source":"https://www.pushbullet.com/press","group":4,"jelly":"Send"},
 "si_pusher":{"title":"Pusher","slug":"pusher","hex":"300D4F","source":"https://pusher.com","group":6,"jelly":"Columns"},
-"si_pwa":{"title":"PWA","slug":"pwa","hex":"5A0FC8","source":"https://github.com/webmaxru/progressive-web-apps-logo/blob/77744cd5c0a4d484bb3d082c6ac458c44202da03/pwalogo-white.svg","guidelines":"https://github.com/webmaxru/progressive-web-apps-logo#readme","aliases":{"aka":["Progressive Web Application"]},"group":6,"jelly":"Workflow"}
+"si_pwa":{"title":"PWA","slug":"pwa","hex":"5A0FC8","source":"https://github.com/webmaxru/progressive-web-apps-logo/blob/77744cd5c0a4d484bb3d082c6ac458c44202da03/pwalogo-white.svg","guidelines":"https://github.com/webmaxru/progressive-web-apps-logo#readme","aliases":{"aka":["Progressive Web Application"]},"group":6,"jelly":"Workflow"},
+"si_pycharm":{"title":"PyCharm","slug":"pycharm","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Code"}
 }

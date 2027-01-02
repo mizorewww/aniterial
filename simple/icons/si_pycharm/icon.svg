@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pycharm" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="PyCharm">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pycharm_leaf { --si_pycharm_action: si_pycharm_unfold; transform-origin: 12px 12px }
+      .si_pycharm_sun { --si_pycharm_action: si_pycharm_flip; transform-origin: 12px 12px }
+      .si_pycharm_tile { --si_pycharm_action: si_pycharm_press; transform-origin: 12px 12px }
+      .si_pycharm_p { --si_pycharm_action: si_pycharm_first; transform-origin: 8.6px 12.9px }
+      .si_pycharm_c { --si_pycharm_action: si_pycharm_second; transform-origin: 15.55px 12.9px }
+      .si_pycharm_cursor { --si_pycharm_action: si_pycharm_return; transform-origin: 6.75px 16.5px }
+      .si_pycharm_play > g { transform-origin: inherit }
+      .si_pycharm_play, svg.si_pycharm:hover .si_pycharm_play > g {
+        animation: var(--si_pycharm_action) .8s cubic-bezier(.36,0,.25,1)
+      }
+      svg.si_pycharm:hover .si_pycharm_play { transform: none !important; opacity: 1 !important }
+      @keyframes si_pycharm_unfold {
+        0% { transform: rotate(-11deg) scale(.8) }
+        14% { transform: rotate(-14deg) scale(.7) }
+        36% { transform: rotate(1deg) scale(1.045) }
+        53% { transform: rotate(-3deg) scale(.94) }
+        72% { transform: rotate(1deg) scale(1.015) }
+        91%,100% { transform: none }
+      }
+      @keyframes si_pycharm_flip {
+        0%,24% { transform: rotate(9deg) scale(.83) }
+        36% { transform: rotate(13deg) scale(.72) }
+        56% { transform: rotate(-1deg) scale(1.045) }
+        72% { transform: rotate(2deg) scale(.95) }
+        85% { transform: rotate(-1deg) scale(1.012) }
+        97%,100% { transform: none }
+      }
+      @keyframes si_pycharm_press {
+        0%,72%,100% { transform: none }
+        13%,35% { transform: translateY(.45px) scale(1.035,.925) }
+        24%,47% { transform: translateY(-.16px) scale(.985,1.04) }
+        59% { transform: translateY(.12px) scale(1.012,.98) }
+      }
+      @keyframes si_pycharm_first {
+        0%,18% { transform: scale(.92,.5); opacity: 0 }
+        22% { opacity: 1 }
+        32% { transform: scale(.98,1.14) }
+        44% { transform: scale(1.02,.935) }
+        58%,100% { transform: none }
+      }
+      @keyframes si_pycharm_second {
+        0%,41% { transform: scale(.92,.5); opacity: 0 }
+        45% { opacity: 1 }
+        55% { transform: scale(.98,1.14) }
+        67% { transform: scale(1.02,.935) }
+        81%,100% { transform: none }
+      }
+      @keyframes si_pycharm_return {
+        0%,9% { transform: translate(0,-4px) scale(.93,1) }
+        20%,31% { transform: translate(6.8px,-4px) scale(.91,1) }
+        44% { transform: translate(6.8px,.45px) scale(1.02,.8) }
+        54% { transform: translate(6.8px,0) scale(.78,1.1) }
+        65% { transform: translate(2px,0) scale(1.64,.93) }
+        77% { transform: translate(-.47px,0) scale(.84,1.18) }
+        88% { transform: translate(.18px,0) scale(1.08,.94) }
+        100% { transform: translate(0,0) scale(1,1) }
+      }
+    }
+  </style>
+  <g class="si_pycharm_play si_pycharm_leaf">
+    <g>
+      <path fill="#00CE70" d="M1.5 7.28c0-1.05.62-1.99 1.6-2.36l8.74-3.29c1.55-.58 3.04.9 2.47 2.44L13.1 7.3 7 9.62v9.14l-4.74-4.67a2.58 2.58 0 0 1-.76-1.83Z"/>
+    </g>
+  </g>
+  <g class="si_pycharm_play si_pycharm_sun">
+    <g>
+      <path fill="#FFDA11" d="M22.5 16.72c0 1.05-.62 1.99-1.6 2.36l-8.74 3.29c-1.55.58-3.04-.9-2.47-2.44l1.21-3.23L17 14.38V5.24l4.74 4.67c.49.48.76 1.14.76 1.83Z"/>
+    </g>
+  </g>
+  <g class="si_pycharm_play si_pycharm_tile">
+    <g>
+      <rect x="4" y="4" width="16" height="16" rx="2.25" fill="#2B1852"/>
+      <g fill="none" stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <g class="si_pycharm_play si_pycharm_p">
+          <g><path d="M6.75 12.5V7.2h1.78c1.2 0 1.91.74 1.91 1.86s-.71 1.9-1.91 1.9H6.75"/></g>
+        </g>
+        <g class="si_pycharm_play si_pycharm_c">
+          <g><path d="M17.32 7.84c-.47-.45-.98-.68-1.59-.68-1.46 0-2.19 1.26-2.19 2.7s.77 2.7 2.21 2.7c.68 0 1.19-.28 1.64-.75"/></g>
+        </g>
+        <g class="si_pycharm_play si_pycharm_cursor">
+          <g><path stroke-width="1.5" d="M6.75 16.5H11.1"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
