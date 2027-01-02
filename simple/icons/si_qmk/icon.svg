@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qmk" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_qmk_cap, svg.si_qmk:hover .si_qmk_cap > g {
+        transform-origin: 12px 18.6px;
+        animation: si_qmk_press 740ms ease-in-out;
+      }
+      .si_qmk_psi, svg.si_qmk:hover .si_qmk_psi > g {
+        transform-origin: 12px 12px;
+        animation: si_qmk_spring 800ms ease-in-out;
+      }
+      .si_qmk_contacts, svg.si_qmk:hover .si_qmk_contacts > g {
+        animation: si_qmk_signal 510ms ease-in-out var(--si_qmk_delay);
+      }
+      svg.si_qmk:hover .si_qmk_cap, svg.si_qmk:hover .si_qmk_psi {
+        transform: none !important;
+      }
+      svg.si_qmk:hover .si_qmk_contacts {
+        stroke: inherit !important;
+        stroke-dasharray: inherit !important;
+      }
+      @keyframes si_qmk_press {
+        0%, 100% { transform: translateY(0) scale(1); }
+        9% { transform: translateY(-.18px) scale(1,1.01); }
+        26%, 33% { transform: translateY(1.27px) scale(1.035,.91); }
+        53% { transform: translateY(-.48px) scale(1,1.034); }
+        70% { transform: translateY(.28px) scale(1.01,.98); }
+        86% { transform: translateY(-.09px) scale(1,1.006); }
+      }
+      @keyframes si_qmk_spring {
+        0%, 14%, 100% { transform: translateY(0) scale(1); }
+        29% { transform: translateY(.28px) scale(1.11,.89); }
+        51% { transform: translateY(-.32px) scale(.94,1.11); }
+        69% { transform: translateY(.14px) scale(1.04,.96); }
+        85% { transform: translateY(-.05px) scale(.99,1.02); }
+      }
+      @keyframes si_qmk_signal {
+        0%, 100% { stroke: #9374ff; stroke-dasharray: 9.8px 18px; }
+        14% { stroke: #7955ee; stroke-dasharray: 8.98px 18px; }
+        36% { stroke: #51caff; stroke-dasharray: 10.53px 18px; }
+        59% { stroke: #b484ff; stroke-dasharray: 9.55px 18px; }
+        79% { stroke: #987bff; stroke-dasharray: 9.95px 18px; }
+      }
+    }
+  </style>
+  <g fill="none" stroke="#9374ff" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="9.8 18">
+    <g class="si_qmk_contacts" style="--si_qmk_delay:180ms">
+      <g>
+        <path d="M12 12V1 M12 12V23 M12 12H1 M12 12H23"/>
+      </g>
+    </g>
+    <g class="si_qmk_contacts" style="--si_qmk_delay:235ms">
+      <g>
+        <path d="M9.25 12V1 M9.25 12V23 M14.75 12V1 M14.75 12V23
+                 M12 9.25H1 M12 9.25H23 M12 14.75H1 M12 14.75H23"/>
+      </g>
+    </g>
+    <g class="si_qmk_contacts" style="--si_qmk_delay:290ms">
+      <g>
+        <path d="M6.5 12V1 M6.5 12V23 M17.5 12V1 M17.5 12V23
+                 M12 6.5H1 M12 6.5H23 M12 17.5H1 M12 17.5H23"/>
+      </g>
+    </g>
+  </g>
+  <rect x="4" y="5.45" width="16" height="14.55" rx="3" fill="#9650f7"/>
+  <g class="si_qmk_cap">
+    <g>
+      <rect x="4" y="4" width="16" height="14.6" rx="3" fill="#613acb"/>
+      <g class="si_qmk_psi">
+        <g>
+          <path d="M8 7.1V10.4C8 12.71 9.62 13.65 12 13.65S16 12.71 16 10.4V7.1 M12 7.1V15.9"
+                fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

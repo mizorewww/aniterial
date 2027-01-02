@@ -2464,5 +2464,6 @@ const simpleIcons = {
 "si_qiskit":{"title":"Qiskit","slug":"qiskit","hex":"6929C4","source":"https://qiskit.org","group":6,"jelly":"Globe"},
 "si_qiwi":{"title":"QIWI","slug":"qiwi","hex":"FF8C00","source":"https://qiwi.com","group":2,"jelly":"Coin"},
 "si_qlik":{"title":"Qlik","slug":"qlik","hex":"009848","source":"https://www.qlik.com","guidelines":"https://www.qlik.com/us/legal/trademarks","group":4,"jelly":"Context"},
-"si_qlty":{"title":"Qlty","slug":"qlty","hex":"66FAEC","source":"https://brandfetch.com/qlty.sh","guidelines":"https://brandfetch.com/qlty.sh","group":5,"jelly":"Code"}
+"si_qlty":{"title":"Qlty","slug":"qlty","hex":"66FAEC","source":"https://brandfetch.com/qlty.sh","guidelines":"https://brandfetch.com/qlty.sh","group":5,"jelly":"Code"},
+"si_qmk":{"title":"QMK","slug":"qmk","hex":"333333","source":"https://github.com/qmk/qmk.fm/blob/1c3cf365e734a1fb551ccfb7ade6e210ae86e774/src/public/qmk-logo-light.svg","group":8,"jelly":"Memory"}
 }
