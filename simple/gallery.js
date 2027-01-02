@@ -2549,5 +2549,6 @@ const simpleIcons = {
 "si_redux":{"title":"Redux","slug":"redux","hex":"764ABC","source":"https://github.com/reduxjs/redux/blob/abb5f892f7e46849e5ca9bc13e75cfbc944a71b6/logo/logo.svg","group":6,"jelly":"Workflow"},
 "si_reduxsaga":{"title":"Redux-Saga","slug":"reduxsaga","hex":"999999","source":"https://github.com/redux-saga/redux-saga/blob/9d2164946f402e594a0dfe453c6d20fb6f14858f/logo/3840/Redux-Saga-Logo.png","group":8,"jelly":"Connect"},
 "si_redwoodjs":{"title":"RedwoodJS","slug":"redwoodjs","hex":"BF4722","source":"https://redwoodjs.com/brand","guidelines":"https://redwoodjs.com/brand","group":2,"jelly":"Sprout"},
-"si_reebok":{"title":"Reebok","slug":"reebok","hex":"E41D1B","source":"https://www.reebok.com/us","group":1,"jelly":"Share"}
+"si_reebok":{"title":"Reebok","slug":"reebok","hex":"E41D1B","source":"https://www.reebok.com/us","group":1,"jelly":"Share"},
+"si_refine":{"title":"Refine","slug":"refine","hex":"14141F","source":"https://s.refine.dev/refine-brand-assets","guidelines":"https://s.refine.dev/refine-brand-assets","group":8,"jelly":"Status"}
 }

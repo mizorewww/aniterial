@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_refine">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_refine_case, .si_refine_caseReplay { transform-origin: 12px 12px }
+      .si_refine_lip, .si_refine_lipReplay { transform-origin: 12px 14.65px }
+      .si_refine_dot, .si_refine_dotReplay { transform-origin: 12px 8.5px }
+      .si_refine_case, svg.si_refine:hover .si_refine_caseReplay { animation: si_refine_catch 750ms ease-in-out }
+      .si_refine_lip, svg.si_refine:hover .si_refine_lipReplay { animation: si_refine_flex 800ms ease-in-out }
+      .si_refine_dot, svg.si_refine:hover .si_refine_dotReplay { animation: si_refine_slide 800ms ease-in-out }
+      svg.si_refine:hover :is(.si_refine_case,.si_refine_lip,.si_refine_dot) { transform: none !important }
+      @keyframes si_refine_slide {
+        0%, 97%, 100% { transform: translateY(0) scale(1) }
+        9% { transform: translateY(-.2px) scale(1.1,.87); animation-timing-function: ease-in }
+        20% { transform: translateY(3.7px) scale(.84,1.3); animation-timing-function: ease-out }
+        29% { transform: translateY(7.34px) scale(1.16,.77) }
+        37% { transform: translateY(6.51px) scale(.95,1.06) }
+        44% { transform: translateY(7px) scale(1) }
+        51% { transform: translateY(7.14px) scale(1.09,.9); animation-timing-function: ease-in }
+        60% { transform: translateY(3.45px) scale(.82,1.33); animation-timing-function: ease-out }
+        69% { transform: translateY(-.38px) scale(1.16,.76) }
+        77% { transform: translateY(.92px) scale(.93,1.12) }
+        85% { transform: translateY(-.16px) scale(1.06,.93) }
+        92% { transform: translateY(.13px) scale(.98,1.03) }
+      }
+      @keyframes si_refine_catch {
+        0%, 54%, 100% { transform: translateY(0) scale(1) }
+        22% { transform: translateY(-.14px) scale(.98,1.025) }
+        35% { transform: translateY(.45px) scale(1.046,.94) }
+        45% { transform: translateY(-.08px) scale(.99,1.015) }
+        65% { transform: translateY(.15px) scale(.98,1.03) }
+        77% { transform: translateY(-.48px) scale(1.05,.942) }
+        88% { transform: translateY(.14px) scale(.987,1.023) }
+      }
+      @keyframes si_refine_flex {
+        0%, 23%, 53%, 100% { transform: scaleY(1) }
+        32% { transform: scaleY(.93) }
+        42% { transform: scaleY(1.045) }
+        66% { transform: scaleY(.97) }
+        76% { transform: scaleY(1.06) }
+        86% { transform: scaleY(.96) }
+        94% { transform: scaleY(1.014) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_refine_case" fill="#00a285">
+    <g class="si_refine_caseReplay">
+      <g class="si_refine_lip">
+        <g class="si_refine_lipReplay">
+          <path d="M1.5 14.65V15.5C1.5 16.83 2.25 18.04 3.43 18.63L10.43 22.13C11.42 22.62 12.58 22.62 13.57 22.13L20.57 18.63C21.75 18.04 22.5 16.83 22.5 15.5V14.65Q22.3 15.65 20 16.7L13.3 20Q12 20.65 10.7 20L4 16.7Q1.7 15.65 1.5 14.65Z"/>
+        </g>
+      </g>
+      <path fill="#1ec994" fill-rule="evenodd" d="M10.43 1.87C11.42 1.38 12.58 1.38 13.57 1.87L20.57 5.37C21.75 5.96 22.5 7.17 22.5 8.5V14.65C22.5 15.98 21.75 17.19 20.57 17.78L13.57 21.28C12.58 21.77 11.42 21.77 10.43 21.28L3.43 17.78C2.25 17.19 1.5 15.98 1.5 14.65V8.5C1.5 7.17 2.25 5.96 3.43 5.37ZM8.5 8.5A3.5 3.5 0 0 1 15.5 8.5V15.5A3.5 3.5 0 0 1 8.5 15.5Z"/>
+      <g class="si_refine_dot">
+        <g class="si_refine_dotReplay">
+          <circle cx="12" cy="8.5" r="1.75"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
