@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_raycast" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_raycast_part, svg.si_raycast:hover .si_raycast_part > g {
+        transform-origin:var(--si_raycast_pivot,0px 0px);
+        animation:var(--si_raycast_motion) 610ms cubic-bezier(.3,0,.25,1) var(--si_raycast_delay,0ms) backwards;
+      }
+      svg.si_raycast:hover .si_raycast_part { transform:none!important; opacity:1!important }
+      @keyframes si_raycast_launch {
+        0% { transform:scale(.46,.18) }
+        26% { transform:scale(1.1,.68) }
+        47% { transform:scale(.95,1.055) }
+        68% { transform:scale(1.025,.971) }
+        87% { transform:scale(.992,1.011) }
+        100% { transform:scale(1) }
+      }
+      @keyframes si_raycast_extend {
+        0% { transform:scale(.1,.78); opacity:0 }
+        12% { opacity:1 }
+        36% { transform:scale(1.083,.94) }
+        58% { transform:scale(.942,1.06) }
+        80% { transform:scale(1.018,.985) }
+        100% { transform:scale(1) }
+      }
+      @keyframes si_raycast_snap {
+        0% { transform:scale(.12); opacity:0 }
+        12% { opacity:1 }
+        37% { transform:scale(1.105) }
+        58% { transform:scale(.92) }
+        81% { transform:scale(1.024) }
+        100% { transform:scale(1) }
+      }
+      @keyframes si_raycast_spark {
+        0% { transform:translate(-1.1px,-1.1px) rotate(-45deg) scale(.15); opacity:0 }
+        12% { opacity:1 }
+        40% { transform:translate(-.38px,-.38px) rotate(12deg) scale(1.17) }
+        62% { transform:translate(.04px,.04px) rotate(-6deg) scale(.92) }
+        81% { transform:translate(-.06px,-.06px) rotate(2deg) scale(1.03) }
+        100% { transform:translate(0,0) rotate(0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#ff505b" stroke-width="1.76" stroke-linecap="round" style="--si_raycast_motion:si_raycast_extend">
+    <g transform="translate(16.92 7.08) rotate(45)">
+      <g class="si_raycast_part" style="--si_raycast_delay:76ms">
+        <g><path d="M-6.84 0H6.84"/></g>
+      </g>
+    </g>
+    <g transform="translate(14.46 9.54) rotate(45)">
+      <g class="si_raycast_part" style="--si_raycast_delay:20ms">
+        <g><path d="M-6.84 0H6.84"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_raycast_part" style="--si_raycast_motion:si_raycast_launch;--si_raycast_pivot:13.2px 10.8px">
+    <g><rect x="9.18" y="6.78" width="8.04" height="8.04" rx="1.47" fill="#ff6135"/></g>
+  </g>
+  <g fill="#ff505b" style="--si_raycast_motion:si_raycast_spark;--si_raycast_pivot:7.04px 7.04px">
+    <g class="si_raycast_part" style="--si_raycast_delay:140ms">
+      <g><rect x="6.14" y="6.14" width="1.8" height="1.8" rx=".48" transform="rotate(45 7.04 7.04)"/></g>
+    </g>
+    <g transform="matrix(0 -1 -1 0 24 24)">
+      <g class="si_raycast_part" style="--si_raycast_delay:190ms">
+        <g><rect x="6.14" y="6.14" width="1.8" height="1.8" rx=".48" transform="rotate(45 7.04 7.04)"/></g>
+      </g>
+    </g>
+  </g>
+  <g style="--si_raycast_motion:si_raycast_snap">
+    <g stroke="#ff505b" stroke-width="1.76" stroke-linecap="round" style="--si_raycast_pivot:6.2px 11.12px">
+      <g class="si_raycast_part" style="--si_raycast_delay:56ms">
+        <g><path d="M4.7 9.62 6.2 11.12"/></g>
+      </g>
+      <g transform="matrix(0 -1 -1 0 24 24)">
+        <g class="si_raycast_part" style="--si_raycast_delay:100ms">
+          <g><path d="M4.7 9.62 6.2 11.12"/></g>
+        </g>
+      </g>
+    </g>
+    <g fill="#ff6135" style="--si_raycast_pivot:6.3px 16.1px">
+      <g class="si_raycast_part" style="--si_raycast_delay:92ms">
+        <g><path d="M1.62 12.69a.884.884 0 0 1 1.25-1.25l3.3 3.3q.38.38.38.93v.3c0 .63-.74.91-1.21.44Z"/></g>
+      </g>
+      <g transform="matrix(0 -1 -1 0 24 24)">
+        <g class="si_raycast_part" style="--si_raycast_delay:134ms">
+          <g><path d="M1.62 12.69a.884.884 0 0 1 1.25-1.25l3.3 3.3q.38.38.38.93v.3c0 .63-.74.91-1.21.44Z"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
