@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_rclone" width="128" height="128" viewBox="0 0 24 24">
+  <title>Rclone</title>
+  <style>
+    @property --si_rclone_once { syntax:"&lt;number&gt;"; inherits:false; initial-value:1 }
+    @property --si_rclone_turn { syntax:"&lt;angle&gt;"; inherits:false; initial-value:0deg }
+    @property --si_rclone_lift { syntax:"&lt;length&gt;"; inherits:false; initial-value:0px }
+    @property --si_rclone_x { syntax:"&lt;number&gt;"; inherits:false; initial-value:1 }
+    @property --si_rclone_y { syntax:"&lt;number&gt;"; inherits:false; initial-value:1 }
+    .si_rclone_roll { transform-origin:12px 13.1px }
+    .si_rclone_link, .si_rclone_tip { transform-origin:12px 8.2px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_rclone_play, svg.si_rclone:hover .si_rclone_replay {
+        transform:translateY(var(--si_rclone_lift)) rotate(var(--si_rclone_turn)) scale(var(--si_rclone_x),var(--si_rclone_y))
+      }
+      .si_rclone_play.si_rclone_roll, svg.si_rclone:hover .si_rclone_replay.si_rclone_roll {
+        animation:si_rclone_sync 740ms cubic-bezier(.42,0,.24,1) var(--si_rclone_once)
+      }
+      .si_rclone_play.si_rclone_link, svg.si_rclone:hover .si_rclone_replay.si_rclone_link {
+        animation:si_rclone_catch 580ms ease-in-out var(--si_rclone_delay) var(--si_rclone_once)
+      }
+      .si_rclone_play.si_rclone_tip, svg.si_rclone:hover .si_rclone_replay.si_rclone_tip {
+        animation:si_rclone_send 640ms ease-in-out var(--si_rclone_delay) var(--si_rclone_once)
+      }
+      svg.si_rclone:hover .si_rclone_play { transform:none !important }
+    }
+    @keyframes si_rclone_sync {
+      0%   { --si_rclone_turn:-120deg }
+      16%  { --si_rclone_lift:-.25px; --si_rclone_turn:-130deg; --si_rclone_x:.98; --si_rclone_y:.92 }
+      70%  { --si_rclone_lift:-.32px; --si_rclone_turn:7deg; --si_rclone_x:1; --si_rclone_y:1.015 }
+      86%  { --si_rclone_lift:0px; --si_rclone_turn:-3deg; --si_rclone_x:.99; --si_rclone_y:1 }
+      100% { --si_rclone_turn:0deg; --si_rclone_x:1 }
+    }
+    @keyframes si_rclone_catch {
+      0%,100% { --si_rclone_lift:0px; --si_rclone_turn:0deg; --si_rclone_x:1; --si_rclone_y:1 }
+      37% { --si_rclone_lift:-.36px; --si_rclone_turn:-19deg; --si_rclone_x:.85; --si_rclone_y:.77 }
+      68% { --si_rclone_lift:-.22px; --si_rclone_turn:4deg; --si_rclone_x:.99; --si_rclone_y:1.035 }
+      84% { --si_rclone_lift:0px; --si_rclone_turn:-1deg; --si_rclone_x:1; --si_rclone_y:.97 }
+    }
+    @keyframes si_rclone_send {
+      0%,100% { --si_rclone_turn:0deg }
+      23% { --si_rclone_turn:29deg }
+      54% { --si_rclone_turn:-46deg }
+      78% { --si_rclone_turn:12deg }
+      91% { --si_rclone_turn:-4deg }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_rclone_hook">
+      <path d="M5.95 7.6A6.08 6.08 0 1 1 17.27 11.24L16.18 13.12Q16 13.43 15.64 13.43H14.42Q14.06 13.43 13.88 13.12L13.29 12.1Q13.1 11.77 13.29 11.44L14.42 9.6A2.8 2.8 0 1 0 9.23 7.78Q9.18 8.04 8.78 8.04H6.4Q5.91 8.04 5.95 7.6Z"/>
+    </clipPath>
+    <path id="si_rclone_packet" fill="#176ee9" d="M12 8.2C15.65 8.55 17.15 6 17.5 1A9.1 9.1 0 1 1 7.4 16Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rclone_roll si_rclone_play" fill="#21b4fb">
+    <g class="si_rclone_roll si_rclone_replay">
+      <g style="--si_rclone_delay:0ms">
+        <g class="si_rclone_link si_rclone_play">
+          <g class="si_rclone_link si_rclone_replay" clip-path="url(#si_rclone_hook)">
+            <rect x="5" y="1" width="14" height="13"/>
+            <g class="si_rclone_tip si_rclone_play">
+              <g class="si_rclone_tip si_rclone_replay"><use xlink:href="#si_rclone_packet"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(120 12 13.1)" style="--si_rclone_delay:80ms">
+        <g class="si_rclone_link si_rclone_play">
+          <g class="si_rclone_link si_rclone_replay" clip-path="url(#si_rclone_hook)">
+            <rect x="5" y="1" width="14" height="13"/>
+            <g class="si_rclone_tip si_rclone_play">
+              <g class="si_rclone_tip si_rclone_replay"><use xlink:href="#si_rclone_packet"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(-120 12 13.1)" style="--si_rclone_delay:160ms">
+        <g class="si_rclone_link si_rclone_play">
+          <g class="si_rclone_link si_rclone_replay" clip-path="url(#si_rclone_hook)">
+            <rect x="5" y="1" width="14" height="13"/>
+            <g class="si_rclone_tip si_rclone_play">
+              <g class="si_rclone_tip si_rclone_replay"><use xlink:href="#si_rclone_packet"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
