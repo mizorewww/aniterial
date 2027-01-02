@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_redhat" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_redhat_replay { display: none }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_redhat_tip, .si_redhat_again { transform-origin: 12px 12px }
+      .si_redhat_tip, svg.si_redhat:hover .si_redhat_again {
+        animation: si_redhat_salute 750ms ease-in-out;
+      }
+      svg.si_redhat:hover .si_redhat_tip { transform: none !important }
+      .si_redhat_brim, svg.si_redhat:hover .si_redhat_replay {
+        transform-origin: 12px 13px;
+        animation: si_redhat_curl 800ms ease-in-out;
+      }
+      svg.si_redhat:hover .si_redhat_brim { visibility: hidden }
+      svg.si_redhat:hover .si_redhat_replay { display: inline }
+
+      @keyframes si_redhat_salute {
+        14% { transform: translateY(.64px) rotate(4deg) scale(1.03,.9) }
+        42% { transform: translateY(-1.85px) rotate(-24deg) scale(.96,1.04) }
+        66% { transform: translateY(.62px) rotate(6deg) scale(1.03,.91) }
+        83% { transform: translateY(-.3px) rotate(-2.5deg) scale(.99,1.03) }
+      }
+      @keyframes si_redhat_curl {
+        22% {
+          transform: skewY(2.2deg) scaleY(1.08);
+          d: path("M4.55 9.66 C4.88 9.61 5.09 9.8 5.08 10.14 C5.02 12.46 10.38 15.52 15.16 15.52 C18.27 15.52 19.52 14.4 19.58 12.81 C19.6 12.47 19.89 12.29 20.18 12.46 C21.68 13.32 22.34 15.15 22.34 16.67 C22.34 19.4 19.96 19.98 16.23 19.98 C9.87 19.98 1.5 15.25 1.5 11.65 C1.5 10.25 2.59 9.9 4.55 9.66Z");
+        }
+        48% {
+          transform: skewY(-2deg) scaleY(.85);
+          d: path("M4.54 10.14 C4.87 10.1 5.06 10.25 5.1 10.58 C5.42 12.97 10.38 15.52 15.16 15.52 C18.27 15.52 19.68 14.27 19.76 12.67 C19.78 12.34 20.03 12.17 20.35 12.27 C21.97 12.76 22.62 13.39 22.62 14.64 C22.62 17.4 19.96 19.67 16.23 19.67 C9.87 19.67 1.5 16.76 1.5 13.03 C1.5 11.51 2.59 10.38 4.54 10.14Z");
+        }
+        69% {
+          transform: skewY(1.6deg) scaleY(1.09);
+          d: path("M4.55 9.66 C4.88 9.61 5.09 9.8 5.08 10.14 C5.02 12.46 10.38 15.52 15.16 15.52 C18.27 15.52 19.52 14.4 19.58 12.81 C19.6 12.47 19.89 12.29 20.18 12.46 C21.68 13.32 22.4 15.14 22.4 16.48 C22.4 19.05 19.96 19.74 16.23 19.74 C9.87 19.74 1.5 15.68 1.5 11.82 C1.5 10.34 2.59 9.9 4.55 9.66Z");
+        }
+        85% { transform: skewY(-.7deg) scaleY(.96) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_redhat_tip">
+    <g class="si_redhat_again">
+      <path fill="#fa1035" d="M6.24 8.41 7.32 5.64C7.7 4.66 8.27 4.19 9.03 4.3 9.64 4.39 10.05 4.95 10.68 4.95 11.48 4.95 11.57 4.04 12.53 4.04 13.32 4.04 15.51 4.88 16.73 5.67 17.39 6.1 17.65 6.61 17.81 7.34L18.6 10.76C18.97 12.37 17.57 13.19 15.48 13.19 11.62 13.19 7.69 11.29 6.42 9.6 6.14 9.22 6.07 8.87 6.24 8.41Z"/>
+      <g fill="#ff405b">
+        <path class="si_redhat_brim" d="M4.55 9.66C4.88 9.61 5.09 9.8 5.08 10.14 5.02 12.46 10.38 15.52 15.16 15.52 18.27 15.52 19.52 14.4 19.58 12.81 19.6 12.47 19.89 12.29 20.18 12.46 21.68 13.32 22.5 14.56 22.5 15.91 22.5 18.47 19.96 19.89 16.23 19.89 9.87 19.89 1.5 15.92 1.5 12.2 1.5 10.68 2.59 9.9 4.55 9.66Z"/>
+        <path class="si_redhat_replay" d="M4.55 9.66C4.88 9.61 5.09 9.8 5.08 10.14 5.02 12.46 10.38 15.52 15.16 15.52 18.27 15.52 19.52 14.4 19.58 12.81 19.6 12.47 19.89 12.29 20.18 12.46 21.68 13.32 22.5 14.56 22.5 15.91 22.5 18.47 19.96 19.89 16.23 19.89 9.87 19.89 1.5 15.92 1.5 12.2 1.5 10.68 2.59 9.9 4.55 9.66Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
