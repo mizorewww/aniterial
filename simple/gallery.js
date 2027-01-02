@@ -2669,5 +2669,6 @@ const simpleIcons = {
 "si_sanic":{"title":"Sanic","slug":"sanic","hex":"FF0D68","source":"https://github.com/sanic-org/sanic-assets/blob/79af646b7948fdfdc3b2f98d8aeedf58eba34b5b/svg/sanic-framework-logo-mono-black.svg","group":7,"jelly":"Voice"},
 "si_sanity":{"title":"Sanity","slug":"sanity","hex":"0D0E12","source":"https://github.com/sanity-io/logos/blob/e298a1ac2757c83910fe08b496a115bc9aef06bd/src/sanityMonogram.tsx","license":{"type":"MIT"},"group":8,"jelly":"Edit"},
 "si_saopaulometro":{"title":"São Paulo Metro","slug":"saopaulometro","hex":"004382","source":"https://commons.wikimedia.org/wiki/File:Sao_Paulo_Metro_Logo.svg","group":5,"jelly":"ArrowRight"},
-"si_sap":{"title":"SAP","slug":"sap","hex":"0FAAFF","source":"https://www.sap.com","group":5,"jelly":"Tag"}
+"si_sap":{"title":"SAP","slug":"sap","hex":"0FAAFF","source":"https://www.sap.com","group":5,"jelly":"Tag"},
+"si_sartorius":{"title":"Sartorius","slug":"sartorius","hex":"FFED00","source":"https://www.sartorius.com","group":3,"jelly":"Tools"}
 }
