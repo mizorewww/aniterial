@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_scan" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Scan">
+  <style>
+    .si_scan_case, .si_scan_s, .si_scan_beam { transform-origin: 12px 12px }
+    .si_scan_glint { transform-origin: 6.05px 6.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_scan_auto.si_scan_case, svg.si_scan:hover .si_scan_replay.si_scan_case { animation: si_scan_press 740ms ease-in-out }
+      .si_scan_auto.si_scan_beam, svg.si_scan:hover .si_scan_replay.si_scan_beam { animation: si_scan_read 800ms linear }
+      .si_scan_auto.si_scan_s, svg.si_scan:hover .si_scan_replay.si_scan_s { animation: si_scan_bounce 800ms ease-in-out }
+      .si_scan_auto.si_scan_glint, svg.si_scan:hover .si_scan_replay.si_scan_glint { animation: si_scan_flash 800ms ease-in-out }
+      svg.si_scan:hover .si_scan_auto { transform: none !important }
+      @keyframes si_scan_press {
+        0%, 31%, 100% { transform: scale(1) }
+        12% { transform: scale(.955, 1.04) }
+        50% { transform: scale(1.045, .94) }
+        69% { transform: scale(.98, 1.03) }
+        86% { transform: scale(1.008, .99) }
+      }
+      @keyframes si_scan_read {
+        0%, 7% { transform: translateY(0) }
+        56%, 100% { transform: translateY(26px) }
+      }
+      @keyframes si_scan_bounce {
+        0%, 30%, 100% { transform: translateY(0) scale(1) }
+        45% { transform: translateY(.7px) scale(1.09, .87) }
+        62% { transform: translateY(-.68px) scale(.955, 1.1) }
+        77% { transform: translateY(.23px) scale(1.035, .96) }
+        89% { transform: translateY(-.08px) scale(.99, 1.015) }
+      }
+      @keyframes si_scan_flash {
+        0%, 100% { transform: translate(0, 0) scale(1) }
+        17% { transform: translate(.29px, -.5px) scale(.54) }
+        28% { transform: translate(-.17px, .29px) scale(1.18) }
+        48% { transform: translate(-.25px, .43px) scale(.81) }
+        70% { transform: translate(.14px, -.24px) scale(1.09) }
+        85% { transform: translate(-.05px, .09px) scale(.96) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_scan_hex">
+      <path d="M9.2 2.2H14.8C16.56 2.2 18.18 3.14 19.05 4.66L21.85 9.56C22.71 11.07 22.71 12.93 21.85 14.44L19.05 19.34C18.18 20.86 16.56 21.8 14.8 21.8H9.2C7.44 21.8 5.82 20.86 4.95 19.34L2.15 14.44C1.29 12.93 1.29 11.07 2.15 9.56L4.95 4.66C5.82 3.14 7.44 2.2 9.2 2.2Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_scan_auto si_scan_case">
+    <g class="si_scan_replay si_scan_case">
+      <g clip-path="url(#si_scan_hex)">
+        <path fill="#0848B9" d="M1 2H23V22H1Z"/>
+        <path fill="#0870EF" d="M1 2H23V12H1Z"/>
+        <g class="si_scan_auto si_scan_beam">
+          <g class="si_scan_replay si_scan_beam">
+            <path fill="#55C6FF" fill-opacity=".52" d="M1-2.75H23V.35H1Z"/>
+            <path fill="#A7ECFF" d="M1 .15H23V1.1H1Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_scan_auto si_scan_glint">
+        <g class="si_scan_replay si_scan_glint">
+          <path fill="none" stroke="#AAE8FF" stroke-width="1.24" stroke-linecap="round" d="M5.4 7.61 6.7 5.39"/>
+        </g>
+      </g>
+      <g class="si_scan_auto si_scan_s">
+        <g class="si_scan_replay si_scan_s">
+          <path fill="#FFF" d="M15.83 7.84Q15.96 8.04 15.76 8.18L14.18 9.24Q14.01 9.36 13.88 9.18C13.43 8.59 12.81 8.22 12.08 8.22C10.98 8.22 10.39 8.66 10.39 9.34C10.39 10.09 11.07 10.29 12.51 10.56C14.79 10.98 16.12 11.95 16.12 14.07C16.12 16.07 14.43 17.62 12.17 17.62C10.35 17.62 8.92 16.96 8.05 15.64Q7.9 15.42 8.09 15.24C8.77 14.57 9.58 14.58 10.38 15.07C10.84 15.35 11.32 15.49 11.96 15.49C13.18 15.49 13.79 15 13.79 14.1C13.79 13.28 13.21 13 11.77 12.78C9.42 12.42 8.05 11.5 8.05 9.36C8.05 7.43 9.69 6 12.13 6C13.74 6 15.05 6.68 15.83 7.84Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
