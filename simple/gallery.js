@@ -2657,5 +2657,6 @@ const simpleIcons = {
 "si_sabanci":{"title":"Sabanci","slug":"sabanci","hex":"004B93","source":"https://www.sabanci.com/en","group":5,"jelly":"Users"},
 "si_sage":{"title":"Sage","slug":"sage","hex":"00D639","source":"https://www.sage.com","group":4,"jelly":"Activity"},
 "si_sagemath":{"title":"SageMath","slug":"sagemath","hex":"3333FF","source":"https://github.com/sagemath/artwork/blob/dc51186a48f46ac9ff29e453491b8daf4c52ca15/sage-logo-2018.svg","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Connect"},
-"si_sahibinden":{"title":"Sahibinden","slug":"sahibinden","hex":"FFE800","source":"https://www.sahibinden.com/favicon.ico","group":3,"jelly":"Archive"}
+"si_sahibinden":{"title":"Sahibinden","slug":"sahibinden","hex":"FFE800","source":"https://www.sahibinden.com/favicon.ico","group":3,"jelly":"Archive"},
+"si_sailfishos":{"title":"Sailfish OS","slug":"sailfishos","hex":"053766","source":"https://sailfishos.org","group":5,"jelly":"Share"}
 }
