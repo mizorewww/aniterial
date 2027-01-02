@@ -12,6 +12,7 @@
         animation: var(--si_norco_move) 660ms cubic-bezier(.35,0,.27,1) var(--si_norco_lag) backwards;
       }
       svg.si_norco:hover .si_norco_load { transform: none !important; stroke-dashoffset: 5 !important }
+      svg.si_norco:hover .si_norco_fold { opacity: 1 !important }
       @keyframes si_norco_launch {
         0% { transform: scale(.82,.82) }
         10% { transform: scale(.79,.71) }
@@ -21,8 +22,9 @@
         93%,100% { transform: scale(1) }
       }
       @keyframes si_norco_whip {
-        0%,15% { transform: scale(.24) }
-        32% { transform: scale(.5) }
+        0%,15% { transform: scale(.24); opacity: 0 }
+        20% { opacity: 0 }
+        32% { transform: scale(.5); opacity: 1 }
         49% { transform: scale(1.085) }
         67% { transform: scale(.95) }
         84% { transform: scale(1.02) }
