@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rocketdotchat" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Rocket.Chat">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_rocketdotchat_launch {
+        0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1, 1) }
+        18% { transform: translate(-.52px, 1.12px) rotate(3deg) scale(.97, .85) }
+        43% { transform: translate(.68px, -2.22px) rotate(-10deg) scale(.95, 1.05) }
+        68% { transform: translate(-.16px, .52px) rotate(2deg) scale(1.025, .94) }
+        85% { transform: translate(.08px, -.25px) rotate(-1deg) scale(.992, 1.02) }
+      }
+      @keyframes si_rocketdotchat_type {
+        0%, 100% { transform: translateY(0) scale(1, 1) }
+        15% { transform: translateY(.42px) scale(1.06, .84) }
+        42% { transform: translateY(-1.92px) scale(.95, 1.12) }
+        69% { transform: translateY(.36px) scale(1.07, .88) }
+        85% { transform: translateY(-.18px) scale(.98, 1.04) }
+      }
+      .si_rocketdotchat_hull, .si_rocketdotchat_hull > g { transform-origin: 12px 12px }
+      .si_rocketdotchat_dot, .si_rocketdotchat_dot > g { transform-origin: var(--si_rocketdotchat_x) 12px }
+      .si_rocketdotchat_hull, svg.si_rocketdotchat:hover .si_rocketdotchat_hull > g {
+        animation: si_rocketdotchat_launch 750ms cubic-bezier(.42, 0, .28, 1)
+      }
+      .si_rocketdotchat_dot, svg.si_rocketdotchat:hover .si_rocketdotchat_dot > g {
+        animation: si_rocketdotchat_type 480ms ease-in-out var(--si_rocketdotchat_delay)
+      }
+      svg.si_rocketdotchat:hover .si_rocketdotchat_hull,
+      svg.si_rocketdotchat:hover .si_rocketdotchat_dot { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rocketdotchat_hull">
+    <g>
+      <g fill="#D61E46">
+        <path d="M3.04 9.6C3.53 7.59 2.89 6.1 1.78 4.55C1.24 3.79 1.63 2.97 2.53 2.83C5.03 2.44 7.45 3.32 9.28 4.78Q9.74 5.15 10.42 5.3L7.66 9.6Z"/>
+        <path d="M3.04 14.4C3.53 16.41 2.89 17.9 1.78 19.45C1.24 20.21 1.63 21.03 2.53 21.17C5.03 21.56 7.45 20.68 9.28 19.22Q9.74 18.85 10.42 18.7L7.66 14.4Z"/>
+      </g>
+      <ellipse cx="12.1" cy="12" rx="10.35" ry="7.55" fill="#F5455C"/>
+      <path fill="#FFF" d="M12.1 6.53C16.76 6.53 20.36 8.96 20.36 12S16.76 17.47 12.1 17.47Q10.56 17.47 9.14 17.11Q8.6 16.98 8.2 17.39C7.4 18.16 6.44 18.73 5.34 18.99Q4.83 19.1 5.03 18.62C5.45 17.63 5.59 16.86 5.53 16.04Q5.51 15.64 5.18 15.32C4.31 14.41 3.84 13.27 3.84 12C3.84 8.96 7.44 6.53 12.1 6.53Z"/>
+      <g fill="#301E53">
+        <g class="si_rocketdotchat_dot" style="--si_rocketdotchat_x:7.95px;--si_rocketdotchat_delay:60ms">
+          <g><circle cx="7.95" cy="12" r="1.31"/></g>
+        </g>
+        <g class="si_rocketdotchat_dot" style="--si_rocketdotchat_x:12.1px;--si_rocketdotchat_delay:190ms">
+          <g><circle cx="12.1" cy="12" r="1.31"/></g>
+        </g>
+        <g class="si_rocketdotchat_dot" style="--si_rocketdotchat_x:16.25px;--si_rocketdotchat_delay:320ms">
+          <g><circle cx="16.25" cy="12" r="1.31"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
