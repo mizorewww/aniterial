@@ -2641,5 +2641,6 @@ const simpleIcons = {
 "si_rubysinatra":{"title":"Ruby Sinatra","slug":"rubysinatra","hex":"000000","source":"https://github.com/sinatra/resources/tree/64c22f9b4bf2e52b5c0c875ba16671f295689efb/logo","group":8,"jelly":"Tag"},
 "si_rubygems":{"title":"RubyGems","slug":"rubygems","hex":"E9573F","source":"https://rubygems.org/pages/about","group":1,"jelly":"Gem"},
 "si_rubymine":{"title":"RubyMine","slug":"rubymine","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos","guidelines":"https://www.jetbrains.com/company/brand","group":8,"jelly":"Code"},
-"si_ruff":{"title":"Ruff","slug":"ruff","hex":"D7FF64","source":"https://astral.sh/ruff","group":4,"jelly":"Bolt"}
+"si_ruff":{"title":"Ruff","slug":"ruff","hex":"D7FF64","source":"https://astral.sh/ruff","group":4,"jelly":"Bolt"},
+"si_rumahweb":{"title":"Rumahweb","slug":"rumahweb","hex":"2EB4E3","source":"https://www.rumahweb.com","group":5,"jelly":"Home"}
 }

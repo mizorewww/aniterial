@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_rumahweb">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_rumahweb_spring {
+        0%, 95%, 100% { transform: translateY(0) scale(1); }
+        11% { transform: translateY(.26px) scale(1.06,.86); }
+        29% { transform: translateY(-.64px) scale(.951,1.12); }
+        49% { transform: translateY(.12px) scale(1.036,.937); }
+        67% { transform: translateY(-.13px) scale(.984,1.033); }
+        82% { transform: translateY(.04px) scale(1.007,.986); }
+      }
+      @keyframes si_rumahweb_flex {
+        0%, 100% { stroke-dashoffset: 4.31; }
+        13% { stroke-dashoffset: 5.18; }
+        34% { stroke-dashoffset: 6.85; }
+        54% { stroke-dashoffset: 5.14; }
+        65% { stroke-dashoffset: 5.58; }
+        82% { stroke-dashoffset: 2.96; }
+        92% { stroke-dashoffset: 4.72; }
+      }
+      @keyframes si_rumahweb_signal {
+        0% { stroke-dashoffset: 6; opacity: 0; }
+        6%, 80% { opacity: 1; }
+        90%, 100% { stroke-dashoffset: -54.5; opacity: 0; }
+      }
+      .si_rumahweb_roof, svg.si_rumahweb:hover .si_rumahweb_roofReplay {
+        transform-origin: 12px 18.5px;
+        animation: si_rumahweb_spring .8s ease-in-out;
+      }
+      .si_rumahweb_tail, svg.si_rumahweb:hover .si_rumahweb_tailReplay {
+        animation: si_rumahweb_flex .8s ease-in-out;
+      }
+      .si_rumahweb_light, svg.si_rumahweb:hover .si_rumahweb_lightReplay {
+        animation: si_rumahweb_signal .8s linear;
+      }
+      svg.si_rumahweb:hover .si_rumahweb_roof { transform: none !important; }
+      svg.si_rumahweb:hover .si_rumahweb_tail { stroke-dashoffset: 4.31 !important; }
+      svg.si_rumahweb:hover .si_rumahweb_light { stroke-dashoffset: 6 !important; opacity: 1 !important; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rumahweb_roof" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_rumahweb_roofReplay">
+      <path stroke="#168FF4" d="M2.65 12.24 8.95 5.94C10.52 4.37 12.33 4.25 13.85 5.77L20.68 12.6C21.52 13.44 21.52 14.8 20.68 15.64S18.48 16.48 17.64 15.64L12.53 10.53C11.69 9.69 10.33 9.69 9.49 10.53 9.07 10.95 8.86 11.5 8.86 12.05"/>
+      <g class="si_rumahweb_tail" stroke-dashoffset="4.31">
+        <g class="si_rumahweb_tailReplay">
+          <path stroke="#12BDDF" stroke-dasharray="14 24" d="M8.86 12.05C8.86 12.6 9.07 13.15 9.49 13.57L16.4 20.48"/>
+        </g>
+      </g>
+      <g class="si_rumahweb_light" stroke-dashoffset="6">
+        <g class="si_rumahweb_lightReplay">
+          <path stroke="#D9F7FF" stroke-width="1.24" stroke-dasharray="5.7 70" d="M2.65 12.24 8.95 5.94C10.52 4.37 12.33 4.25 13.85 5.77L20.68 12.6C21.52 13.44 21.52 14.8 20.68 15.64S18.48 16.48 17.64 15.64L12.53 10.53C11.69 9.69 10.33 9.69 9.49 10.53 9.07 10.95 8.86 11.5 8.86 12.05S9.07 13.15 9.49 13.57L15.65 19.73"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
