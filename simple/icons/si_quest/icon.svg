@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_quest" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_quest .si_quest_pen,
+      svg.si_quest:hover .si_quest_pen > g {
+        transform-origin: var(--si_quest_pivot);
+        animation: var(--si_quest_action,si_quest_write) var(--si_quest_time) ease-in-out var(--si_quest_delay) backwards;
+      }
+      svg.si_quest:hover .si_quest_pen {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_quest_write {
+        0%   { stroke-dashoffset: 102; opacity: 0; transform: translateY(.38px) scale(1.04,.84) }
+        6%   { opacity: 1 }
+        55%  { stroke-dashoffset: 0; transform: translateY(-.5px) scale(.96,1.1) }
+        74%  { transform: translateY(.09px) scale(1.05,.91) }
+        89%  { transform: translateY(-.09px) scale(.99,1.025) }
+        100% { stroke-dashoffset: 0; transform: translateY(0) scale(1) }
+      }
+      @keyframes si_quest_flick {
+        0%   { opacity: 0; transform: rotate(-32deg) scale(.06) }
+        12%  { opacity: 1 }
+        49%  { transform: rotate(9deg) scale(1.18) }
+        73%  { transform: rotate(-4deg) scale(.91) }
+        100% { transform: rotate(0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#EF4712" stroke-width="1.02" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_quest_pen" style="--si_quest_pivot:4.1px 11.9px;--si_quest_time:390ms;--si_quest_delay:0ms">
+      <g>
+        <path pathLength="100" stroke-dasharray="102 250" stroke-width="1.08"
+          d="M6.49 12.61C6.55 12.38 6.58 12.14 6.58 11.88C6.58 10.36 5.53 9.26 4.1 9.26C2.68 9.26 1.62 10.38 1.62 11.88C1.62 13.38 2.68 14.5 4.1 14.5C4.31 14.5 4.51 14.48 4.69 14.43"/>
+      </g>
+    </g>
+    <g class="si_quest_pen" stroke="#FA5053" style="--si_quest_action:si_quest_flick;--si_quest_pivot:5.39px 13.27px;--si_quest_time:310ms;--si_quest_delay:165ms">
+      <g><path d="M5.39 13.27L6.66 14.53"/></g>
+    </g>
+    <g class="si_quest_pen" style="--si_quest_pivot:9.51px 14.5px;--si_quest_time:360ms;--si_quest_delay:120ms">
+      <g><path pathLength="100" stroke-dasharray="102 250" d="M8.5 10.52V13.19C8.5 14.07 8.89 14.5 9.51 14.5S10.52 14.07 10.52 13.19V10.52"/></g>
+    </g>
+    <g class="si_quest_pen" style="--si_quest_pivot:13.7px 12.5px;--si_quest_time:360ms;--si_quest_delay:215ms">
+      <g>
+        <path pathLength="100" stroke-dasharray="102 250" stroke-width=".91"
+          d="M12.48 12.46H14.92C14.92 11.28 14.53 10.47 13.72 10.47C12.89 10.47 12.45 11.29 12.45 12.47C12.45 13.76 12.95 14.53 13.91 14.53C14.25 14.53 14.56 14.43 14.79 14.23"/>
+      </g>
+    </g>
+    <g class="si_quest_pen" style="--si_quest_pivot:17.51px 12.5px;--si_quest_time:360ms;--si_quest_delay:307ms">
+      <g>
+        <path pathLength="100" stroke-dasharray="102 250" stroke-width=".94"
+          d="M18.4 10.75C18.14 10.55 17.82 10.46 17.45 10.46C16.84 10.46 16.47 10.87 16.47 11.39C16.47 12.77 18.57 12.13 18.57 13.52C18.57 14.17 18.08 14.54 17.43 14.54C17.03 14.54 16.71 14.42 16.42 14.19"/>
+      </g>
+    </g>
+    <g stroke="#FA5053">
+      <g class="si_quest_pen" style="--si_quest_pivot:21px 14.5px;--si_quest_time:354ms;--si_quest_delay:398ms">
+        <g><path pathLength="100" stroke-dasharray="102 250" d="M20.87 9.5V13.37C20.87 14.4 21.44 14.7 22.37 14.36"/></g>
+      </g>
+      <g class="si_quest_pen" style="--si_quest_action:si_quest_flick;--si_quest_pivot:20.87px 10.56px;--si_quest_time:258ms;--si_quest_delay:542ms">
+        <g><path stroke-width=".96" d="M20.08 10.56H22.15"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
