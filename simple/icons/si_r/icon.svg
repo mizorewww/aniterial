@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_r" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_r_ring { --si_r_action: si_r_bounce; --si_r_pivot: 12px 10.75px }
+      .si_r_arc { --si_r_action: si_r_sweep; --si_r_rest: -39 }
+      .si_r_body { --si_r_action: si_r_spring; --si_r_pivot: 12px 13px }
+      .si_r_stem { --si_r_action: si_r_rise }
+      .si_r_bowl { --si_r_action: si_r_write }
+      .si_r_leg { --si_r_action: si_r_kick; --si_r_pivot: 15.2px 14.3px }
+      .si_r_load, svg.si_r:hover .si_r_replay {
+        transform-origin: var(--si_r_pivot, 12px 12px);
+        animation: var(--si_r_action) .8s ease-in-out;
+      }
+      svg.si_r:hover .si_r_load {
+        transform: none !important;
+        stroke-dashoffset: var(--si_r_rest, 0) !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_r_bounce {
+        0% { transform: scale(.86, 1.04) }
+        27% { transform: scale(1.057, .94) }
+        48% { transform: scale(.987, 1.035) }
+        69% { transform: scale(1.025, .97) }
+        91%, 100% { transform: scale(1) }
+      }
+      @keyframes si_r_sweep {
+        0% { stroke-dashoffset: 48; opacity: 0 }
+        5% { opacity: 1 }
+        47% { stroke-dashoffset: -52 }
+        66% { stroke-dashoffset: -35 }
+        83% { stroke-dashoffset: -41 }
+        100% { stroke-dashoffset: -39 }
+      }
+      @keyframes si_r_spring {
+        0% { transform: scale(.9, .84) }
+        28% { transform: scale(.93, 1.065) }
+        51% { transform: scale(1.02, .96) }
+        68% { transform: scale(.98, 1.04) }
+        81% { transform: scale(1.01, .98) }
+        94%, 100% { transform: scale(1) }
+      }
+      @keyframes si_r_rise {
+        0% { stroke-dashoffset: 100; opacity: 0 }
+        5% { opacity: 1 }
+        27%, 100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_r_write {
+        0%, 19% { stroke-dashoffset: 102; opacity: 0 }
+        23% { opacity: 1 }
+        57%, 100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_r_kick {
+        0%, 48% { transform: rotate(26deg) scale(0) }
+        69% { transform: rotate(-10deg) scale(1.055) }
+        84% { transform: rotate(5deg) scale(.97) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_r_pen" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_r_bowl si_r_load">
+        <g class="si_r_replay">
+          <path d="M10.75 8.95H15.4C18.87 8.95 18.87 13.7 15.4 13.7H10.75"
+                pathLength="100" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="103 180"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_r_ring si_r_load">
+    <g class="si_r_replay">
+      <path fill="#91B7EB" fill-rule="evenodd" d="M12 3.5C17.83 3.5 22.5 6.74 22.5 10.75S17.83 18 12 18 1.5 14.76 1.5 10.75 6.17 3.5 12 3.5ZM13.1 5.95C8.71 5.95 5.12 8.32 5.12 11.22S8.71 16.48 13.1 16.48 21.08 14.12 21.08 11.22 17.49 5.95 13.1 5.95Z"/>
+      <g class="si_r_arc si_r_load" stroke-dashoffset="-39">
+        <g class="si_r_replay">
+          <path d="M9.6 16.91C5.97 16.17 3.31 13.8 3.31 10.93C3.31 7.52 7.44 4.72 12.12 4.72Q13.98 4.72 15.5 5.1"
+                pathLength="100" fill="none" stroke="#1CC994" stroke-width="1.63" stroke-linecap="round" stroke-dasharray="47 160"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_r_body si_r_load" fill="#1763EB">
+    <g class="si_r_replay">
+      <g class="si_r_stem si_r_load">
+        <g class="si_r_replay">
+          <path d="M10.75 18.95V9.45" pathLength="100" stroke="#1763EB" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="102 160"/>
+        </g>
+      </g>
+      <path mask="url(#si_r_pen)" fill-rule="evenodd" d="M10.75 7.7H15.32C17.93 7.7 19.32 9.14 19.32 11.32 19.32 13.55 17.75 14.95 15.15 14.95H10.75ZM12.5 10.6V12.04Q12.5 12.48 12.94 12.48H14.95C16.65 12.48 16.65 10.16 14.95 10.16H12.94Q12.5 10.16 12.5 10.6Z"/>
+      <g class="si_r_leg si_r_load">
+        <g class="si_r_replay">
+          <path d="M15.2 14.3 18.92 18.95" stroke="#1763EB" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
