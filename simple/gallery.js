@@ -2448,5 +2448,6 @@ const simpleIcons = {
 "si_pypy":{"title":"PyPy","slug":"pypy","hex":"193440","source":"https://www.pypy.org","group":5,"jelly":"Repost"},
 "si_pyscaffold":{"title":"PyScaffold","slug":"pyscaffold","hex":"005CA0","source":"https://github.com/pyscaffold/pyscaffold/blob/3f72bf7894fc73b34af06a90bb5d43aae410ce5d/docs/gfx/logo.svg","group":5,"jelly":"Link"},
 "si_pysyft":{"title":"PySyft","slug":"pysyft","hex":"F1BF7A","source":"https://github.com/OpenMined/openmined-website/blob/db5c223657c8c49ab1ee8db2841fe802f73af31c/src/containers/app/components/repo-icon/assets/syft.svg","group":2,"jelly":"Context"},
-"si_pytest":{"title":"Pytest","slug":"pytest","hex":"0A9EDC","source":"https://github.com/pytest-dev/design/blob/081f06cd2d6cd742e68f593560a2e8c1802feb7c/pytest_logo/pytest_logo.svg","group":5,"jelly":"RunLog"}
+"si_pytest":{"title":"Pytest","slug":"pytest","hex":"0A9EDC","source":"https://github.com/pytest-dev/design/blob/081f06cd2d6cd742e68f593560a2e8c1802feb7c/pytest_logo/pytest_logo.svg","group":5,"jelly":"RunLog"},
+"si_pythonanywhere":{"title":"PythonAnywhere","slug":"pythonanywhere","hex":"1D9FD7","source":"https://www.pythonanywhere.com","group":5,"jelly":"Globe"}
 }

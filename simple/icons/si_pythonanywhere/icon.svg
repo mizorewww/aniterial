@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pythonanywhere" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pythonanywhere_base { --pa-pivot: 10px 18px; --pa-play: si_pythonanywhere_fold 520ms ease-in-out; }
+      .si_pythonanywhere_middle { --pa-pivot: 7px 12px; --pa-play: si_pythonanywhere_fold 520ms 65ms ease-in-out; }
+      .si_pythonanywhere_crown { --pa-pivot: 7px 8px; --pa-play: si_pythonanywhere_fold 520ms 130ms ease-in-out; }
+      .si_pythonanywhere_orbit { --pa-pivot: 17.2px 12px; --pa-play: si_pythonanywhere_launch 740ms ease-in-out; }
+      .si_pythonanywhere_trail { --pa-pivot: 19.05px 7.8px; --pa-play: si_pythonanywhere_flick 600ms 200ms ease-in-out; }
+      .si_pythonanywhere_satellite { --pa-pivot: 17.2px 12px; --pa-play: si_pythonanywhere_fly 700ms 60ms ease-in-out; }
+      .si_pythonanywhere_auto, .si_pythonanywhere_auto > g { transform-origin: var(--pa-pivot); }
+      .si_pythonanywhere_auto, svg.si_pythonanywhere:hover .si_pythonanywhere_auto > g { animation: var(--pa-play); }
+      svg.si_pythonanywhere:hover .si_pythonanywhere_auto { transform: none !important; }
+      @keyframes si_pythonanywhere_fold {
+        0%, 100% { transform: none; }
+        24% { transform: translate(-.16px,.22px) rotate(-4deg) scale(1.02,.84); }
+        52% { transform: translate(.13px,-.19px) rotate(3deg) scale(.95,1.06); }
+        78% { transform: rotate(-1deg) scale(1.01,.97); }
+      }
+      @keyframes si_pythonanywhere_launch {
+        0%, 100% { transform: none; }
+        21% { transform: translate(-.18px,.31px) rotate(-6deg) scale(.94,.89); }
+        48% { transform: translate(.37px,-.43px) rotate(4deg) scale(1.02,1.05); }
+        71% { transform: translate(-.09px,.12px) rotate(-2deg) scale(.98,.98); }
+        88% { transform: translate(.04px,-.08px) rotate(.7deg); }
+      }
+      @keyframes si_pythonanywhere_fly {
+        0%, 100% { transform: none; }
+        19% { transform: translate(-1.55px,2.08px) scale(1.07,.83); }
+        45% { transform: translate(1.24px,-1.69px) scale(.92,1.13); }
+        66% { transform: translate(-.43px,.54px) scale(1.05,.93); }
+        84% { transform: translate(.13px,-.17px) scale(.98,1.02); }
+      }
+      @keyframes si_pythonanywhere_flick {
+        0%, 100% { transform: none; }
+        24% { transform: rotate(-16deg) scale(.91,.84); }
+        52% { transform: rotate(9deg) scale(1.04,1.07); }
+        76% { transform: rotate(-4deg); }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#36ADFA">
+    <g class="si_pythonanywhere_auto si_pythonanywhere_crown">
+      <g>
+        <path d="M6.5 3.78a.78.78 0 0 1 .47 1.49L4.5 6.1l1.34 1.88c.21.3-.14.66-.45.46L2.56 6.62c-.59-.38-.48-1.28.18-1.51Z"/>
+        <path fill="#118FCC" d="M7.96 8.01l.72-3.95a.83.83 0 0 1 1.41-.42l2.4 2.42a.77.77 0 0 1-1.09 1.08L9.82 5.62 8.5 8.21c-.16.3-.6.15-.54-.2Z"/>
+      </g>
+    </g>
+    <g class="si_pythonanywhere_auto si_pythonanywhere_middle">
+      <g>
+        <path fill="#118FCC" d="M2.12 8.42c.12-.38.66-.32.69.09l.16 2.6 1.4-.84a.73.73 0 0 1 .76 1.25l-2.6 1.71c-.6.35-1.32-.17-1.16-.85Z"/>
+        <path d="M9.02 9.71l2.68-1.05c.62-.24 1.24.35 1.04.98l-.9 2.8a.74.74 0 0 1-1.42-.42l.45-1.7-1.68.08c-.43.02-.55-.53-.17-.69Z"/>
+        <path d="M5.35 14.56l.68-2.62a.79.79 0 0 1 1.32-.36l1.78 1.82c.29.3-.05.79-.43.61l-1.55-.76-.35 1.64a.74.74 0 0 1-1.45-.33Z"/>
+      </g>
+    </g>
+    <g class="si_pythonanywhere_auto si_pythonanywhere_base">
+      <g>
+        <path fill="#118FCC" d="M5.85 16.96l3.32-1.17a.78.78 0 1 1 .46 1.49l-3.27.96Z"/>
+        <path d="M6.46 16.99l3 2.18a.69.69 0 0 1-.76 1.15l-3.02-1.95a.8.8 0 0 1 .78-1.38Z"/>
+        <path fill="#118FCC" d="M11.92 17.22c.1-.41.69-.36.71.06l.12 1.98 1.85-.67a.72.72 0 0 1 .6 1.31l-2.98 1.27c-.61.3-1.29-.23-1.14-.89Z"/>
+      </g>
+    </g>
+    <g class="si_pythonanywhere_auto si_pythonanywhere_orbit">
+      <g>
+        <path fill="none" stroke="#36ADFA" stroke-width="1.52" stroke-linecap="round" d="M13.47 14.7c-.44-3.46 2.52-6.8 5.58-6.9M15.6 16.31c3.33-.31 6.13-3.78 5.39-6.53"/>
+        <g class="si_pythonanywhere_auto si_pythonanywhere_trail">
+          <g>
+            <path d="M18.41 7.38c.85-1.19.84-2.14.92-3.51a.59.59 0 0 1 1.18.01l.03 1.35 1.26-.73c.57-.3 1.07.51.54.89l-1.51 1.17c-.5.36-.79.96-1.14 1.65Z"/>
+          </g>
+        </g>
+        <g class="si_pythonanywhere_auto si_pythonanywhere_satellite">
+          <g>
+            <circle cx="17.2" cy="12" r="1.29" fill="#118FCC"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
