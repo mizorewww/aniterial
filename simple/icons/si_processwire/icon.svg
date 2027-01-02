@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_processwire" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_processwire_coil,.si_processwire_coil > g { transform-origin:12px 12px }
+    .si_processwire_tip,.si_processwire_tip > g { transform-origin:12.8px 15px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_processwire_coil,svg.si_processwire:hover .si_processwire_coil > g {
+        animation:si_processwire_wind 750ms ease-in-out
+      }
+      .si_processwire_wire,svg.si_processwire:hover .si_processwire_wire > g {
+        animation:si_processwire_draw 510ms cubic-bezier(.39,.04,.53,1)
+      }
+      .si_processwire_node,svg.si_processwire:hover .si_processwire_node > g {
+        animation:si_processwire_travel 510ms cubic-bezier(.39,.04,.53,1),
+                  si_processwire_land 478ms linear
+      }
+      .si_processwire_tip,svg.si_processwire:hover .si_processwire_tip > g {
+        animation:si_processwire_pop 800ms ease-in-out
+      }
+      svg.si_processwire:hover .si_processwire_coil,svg.si_processwire:hover .si_processwire_tip {
+        transform:none !important
+      }
+      @keyframes si_processwire_wind {
+        0% { transform:rotate(-17deg) scale(.86,.92) }
+        44% { transform:rotate(3deg) scale(1.015,.975) }
+        68% { transform:rotate(-3deg) scale(.956,1.035) }
+        84% { transform:rotate(1.3deg) scale(1.02,.98) }
+        100% { transform:rotate(0deg) scale(1) }
+      }
+      @keyframes si_processwire_draw {
+        from { stroke-dashoffset:100 }
+        to { stroke-dashoffset:0 }
+      }
+      @keyframes si_processwire_travel {
+        from { stroke-dashoffset:0 }
+        to { stroke-dashoffset:-99.84 }
+      }
+      @keyframes si_processwire_land {
+        0%,96% { fill-opacity:0; stroke-opacity:1 }
+        99% { fill-opacity:1; stroke-opacity:1 }
+        100% { fill-opacity:1; stroke-opacity:0 }
+      }
+      @keyframes si_processwire_pop {
+        0%,63% { transform:scale(1) }
+        72% { transform:scale(1.12,.84) }
+        83% { transform:scale(.92,1.18) }
+        92% { transform:scale(1.04,.96) }
+        100% { transform:scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_processwire_spiral" pathLength="100" d="M3.55 15.15C3.15 14.18 2.95 13.12 2.95 12C2.95 7 7 2.95 12 2.95S21.05 7 21.05 12S17 21.05 12 21.05C9.32 21.05 8 20.37 8 17.85V11.98C8 9.71 9.77 8 12 8S16 9.68 16 11.78C16 13.62 14.6 15 12.8 15"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_processwire_coil" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <g class="si_processwire_wire" stroke="#2080E8" stroke-width="2.6" stroke-dasharray="100 150">
+        <g><use href="#si_processwire_spiral"/></g>
+      </g>
+      <g class="si_processwire_tip">
+        <g>
+          <g class="si_processwire_node" stroke-opacity="0">
+            <g>
+              <use href="#si_processwire_spiral" stroke="#9878FF" stroke-width="3.64" stroke-dasharray=".1 150"/>
+              <circle cx="12.8" cy="15" r="1.82" fill="#9878FF"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

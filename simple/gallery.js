@@ -2405,5 +2405,6 @@ const simpleIcons = {
 "si_protools":{"title":"Pro Tools","slug":"protools","hex":"7ACB10","source":"https://cdn-www.avid.com/Content/fonts/avidmoon.ttf","group":4,"jelly":"Voice"},
 "si_probot":{"title":"Probot","slug":"probot","hex":"00B0D8","source":"https://github.com/probot/probot/blob/5d29945dd2116618d63aba9d7a4460b940a85f5d/static/robot.svg","group":5,"jelly":"Memory"},
 "si_processingfoundation":{"title":"Processing Foundation","slug":"processingfoundation","hex":"006699","source":"https://processingfoundation.org","group":5,"jelly":"Edit"},
-"si_processon":{"title":"ProcessOn","slug":"processon","hex":"067BEF","source":"https://www.processon.com/assets/imgs/logo_small.svg","group":5,"jelly":"Board"}
+"si_processon":{"title":"ProcessOn","slug":"processon","hex":"067BEF","source":"https://www.processon.com/assets/imgs/logo_small.svg","group":5,"jelly":"Board"},
+"si_processwire":{"title":"ProcessWire","slug":"processwire","hex":"2480E6","source":"https://processwire.com","group":5,"jelly":"Workflow"}
 }
