@@ -2496,5 +2496,6 @@ const simpleIcons = {
 "si_rabbitmq":{"title":"RabbitMQ","slug":"rabbitmq","hex":"FF6600","source":"https://www.rabbitmq.com","guidelines":"https://www.rabbitmq.com/trademark-guidelines.html","group":2,"jelly":"Memory"},
 "si_racket":{"title":"Racket","slug":"racket","hex":"9F1D20","source":"https://racket-lang.org","group":1,"jelly":"Code"},
 "si_radstudio":{"title":"RAD Studio","slug":"radstudio","hex":"E62431","source":"https://www.embarcadero.com/news/logo","guidelines":"https://www.ideracorp.com/legal/embarcadero","group":1,"jelly":"Terminal"},
-"si_radar":{"title":"Radar","slug":"radar","hex":"007AFF","source":"https://radar.io","group":5,"jelly":"Cursor"}
+"si_radar":{"title":"Radar","slug":"radar","hex":"007AFF","source":"https://radar.io","group":5,"jelly":"Cursor"},
+"si_radarr":{"title":"radarr","slug":"radarr","hex":"FFCB3D","source":"https://github.com/Radarr/Radarr/blob/5f624a147bb62d37b731d9a0ae02bfd338793962/Logo/Radarr.svg","group":3,"jelly":"Play"}
 }

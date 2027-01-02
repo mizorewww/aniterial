@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_radarr" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_radarr_rim, .si_radarr_rim > g { transform-origin: 11px 12px }
+      .si_radarr_play, .si_radarr_play > g { transform-origin: 10.8px 12px }
+      .si_radarr_arch, svg.si_radarr:hover .si_radarr_arch > path {
+        animation: si_radarr_sweep 340ms cubic-bezier(.35,0,.62,1)
+      }
+      .si_radarr_base, svg.si_radarr:hover .si_radarr_base > path {
+        animation: si_radarr_return 240ms 270ms cubic-bezier(.24,.12,.4,1) backwards
+      }
+      .si_radarr_rim, svg.si_radarr:hover .si_radarr_rim > g {
+        animation: si_radarr_flex 740ms ease-in-out
+      }
+      .si_radarr_play, svg.si_radarr:hover .si_radarr_play > g {
+        animation: si_radarr_press 800ms ease-in-out
+      }
+      svg.si_radarr:hover .si_radarr_rim, svg.si_radarr:hover .si_radarr_play {
+        transform: none !important
+      }
+      @keyframes si_radarr_sweep {
+        from { stroke-dashoffset: 40 }
+        to { stroke-dashoffset: 0 }
+      }
+      @keyframes si_radarr_return {
+        from { stroke-dashoffset: 25 }
+        to { stroke-dashoffset: 0 }
+      }
+      @keyframes si_radarr_flex {
+        0% { transform: scale(.85,.9) }
+        32% { transform: scale(.94,1.025) }
+        55% { transform: scale(1.075,.975) }
+        74% { transform: scale(.985,1.035) }
+        89% { transform: scale(1.013,.994) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_radarr_press {
+        0% { transform: translateX(0) scale(.88) }
+        29% { transform: translateX(-1.05px) scale(.6,.77) }
+        47% { transform: translateX(1.1px) scale(1.04,.74) }
+        65% { transform: translateX(-.34px) scale(.93,1.045) }
+        80% { transform: translateX(.17px) scale(1.015,.96) }
+        92% { transform: translateX(-.05px) scale(.992,1.01) }
+        100% { transform: translateX(0) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_radarr_upper" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_radarr_arch" fill="none" stroke="white" stroke-width="5" stroke-dasharray="40 50">
+        <path d="M3.8 21V5.5C3.8 3.3 5.8 2.12 7.75 3.22L18.93 9.51Q20.35 10.31 20.42 12L20.44 13.5"/>
+      </g>
+    </mask>
+    <mask id="si_radarr_lower" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_radarr_base" fill="none" stroke="white" stroke-width="5" stroke-dasharray="25 30">
+        <path d="M22.8 11.75L19 14.16 7.7 20.61Q6.24 21.48 4.8 21L2.1 20.1"/>
+      </g>
+    </mask>
+  </defs>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="si_radarr_rim" fill="#FFBF1A">
+    <g>
+      <path mask="url(#si_radarr_upper)" d="M2.5 17.56V5.49C2.5 2.37 5.61.51 8.38 2.07L19.62 8.39C20.56 8.92 21.18 9.64 21.43 10.5Q21.57 10.98 21.11 11.2L19.63 11.94Q19.19 12.16 19.01 11.7Q18.74 11 18.22 10.71L7.11 4.45C6.12 3.9 5.13 4.44 5.13 5.57V18.52Q5.13 18.98 4.67 19.06C3.44 19.27 2.5 18.78 2.5 17.56Z"/>
+      <path mask="url(#si_radarr_lower)" d="M3.91 20.71C4.79 20.77 5.69 20.36 6.51 19.89L20.39 12.89Q20.95 12.61 20.95 13.24C20.95 14.23 20.37 15 19.28 15.62L8.2 21.91C6.72 22.75 4.78 22.57 3.64 21.29Q3.1 20.66 3.91 20.71Z"/>
+    </g>
+  </g>
+  <g class="si_radarr_play" fill="#339EFF">
+    <g>
+      <path d="M7.7 8.73C7.7 7.56 8.67 7.02 9.68 7.59L15.78 10.96C16.68 11.46 16.68 12.54 15.78 13.04L9.68 16.41C8.67 16.98 7.7 16.44 7.7 15.27Z"/>
+    </g>
+  </g>
+</svg>
