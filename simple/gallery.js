@@ -2571,5 +2571,6 @@ const simpleIcons = {
 "si_rescript":{"title":"ReScript","slug":"rescript","hex":"E6484F","source":"https://rescript-lang.org/brand","group":1,"jelly":"Code"},
 "si_rescuetime":{"title":"RescueTime","slug":"rescuetime","hex":"161A3B","source":"https://www.rescuetime.com/press","group":5,"jelly":"History"},
 "si_researchgate":{"title":"ResearchGate","slug":"researchgate","hex":"00CCBB","source":"https://www.researchgate.net","group":5,"jelly":"GraduationCap"},
-"si_resend":{"title":"Resend","slug":"resend","hex":"000000","source":"https://resend.com/brand","guidelines":"https://resend.com/brand","group":8,"jelly":"Send"}
+"si_resend":{"title":"Resend","slug":"resend","hex":"000000","source":"https://resend.com/brand","guidelines":"https://resend.com/brand","group":8,"jelly":"Send"},
+"si_resharper":{"title":"ReSharper","slug":"resharper","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Terminal"}
 }
