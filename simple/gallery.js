@@ -2442,5 +2442,6 @@ const simpleIcons = {
 "si_pwa":{"title":"PWA","slug":"pwa","hex":"5A0FC8","source":"https://github.com/webmaxru/progressive-web-apps-logo/blob/77744cd5c0a4d484bb3d082c6ac458c44202da03/pwalogo-white.svg","guidelines":"https://github.com/webmaxru/progressive-web-apps-logo#readme","aliases":{"aka":["Progressive Web Application"]},"group":6,"jelly":"Workflow"},
 "si_pycharm":{"title":"PyCharm","slug":"pycharm","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Code"},
 "si_pycqa":{"title":"PyCQA","slug":"pycqa","hex":"201B44","source":"https://github.com/PyCQA/meta/blob/ac828d8d7eb55501addefb0ceb6496ab15e85ca5/logo/pycqa1-02.svg","license":{"type":"CC-BY-NC-ND-4.0"},"group":5,"jelly":"Workspace"},
-"si_pydantic":{"title":"Pydantic","slug":"pydantic","hex":"E92063","source":"https://github.com/pydantic/pydantic/blob/94c748001a32992a587694b999fb1f3d2f1fc1fe/docs/logo-white.svg","group":7,"jelly":"Gem"}
+"si_pydantic":{"title":"Pydantic","slug":"pydantic","hex":"E92063","source":"https://github.com/pydantic/pydantic/blob/94c748001a32992a587694b999fb1f3d2f1fc1fe/docs/logo-white.svg","group":7,"jelly":"Gem"},
+"si_pyg":{"title":"PyG","slug":"pyg","hex":"3C2179","source":"https://github.com/pyg-team/pyg_sphinx_theme/blob/4f696513b4b4adf2ba3874574a10a8e8718672fe/pyg_sphinx_theme/static/img/pyg_logo.svg","aliases":{"aka":["PyTorch Geometric"]},"group":6,"jelly":"Connect"}
 }

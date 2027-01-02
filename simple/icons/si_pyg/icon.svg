@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pyg" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_pyg_flex {
+        0%   { transform:rotate(-8deg) scale(.83,.85) }
+        15%  { transform:rotate(-4deg) scale(1.024,.88) }
+        35%  { transform:rotate(2.6deg) scale(.98,1.04) }
+        57%  { transform:rotate(-1.8deg) scale(1.028,.985) }
+        78%  { transform:rotate(.7deg) scale(.994,1.012) }
+        100% { transform:rotate(0deg) scale(1) }
+      }
+      @keyframes si_pyg_link {
+        0%   { stroke-dashoffset:10.5; opacity:0 }
+        6%   { opacity:1 }
+        100% { stroke-dashoffset:0; opacity:1 }
+      }
+      @keyframes si_pyg_fire {
+        0%   { transform:scale(.15); opacity:0 }
+        8%   { opacity:1 }
+        35%  { transform:scale(1.22,1.15) }
+        57%  { transform:scale(.9,1.03) }
+        76%  { transform:scale(1.05,.98) }
+        100% { transform:scale(1); opacity:1 }
+      }
+      svg.si_pyg .si_pyg_play, svg.si_pyg:hover .si_pyg_play > g {
+        transform-origin:var(--si_pyg_at,12px 12px);
+        animation:var(--si_pyg_action) cubic-bezier(.36,.04,.33,1) backwards;
+      }
+      svg.si_pyg:hover .si_pyg_play {
+        transform:none !important;
+        stroke-dashoffset:0 !important;
+        opacity:1 !important;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_pyg_shell">
+      <path d="M9.24 1.77Q9.68 1.48 10.26 1.48H19.12Q20.19 1.48 20.42 2.59L22.44 12.17Q22.57 12.79 22.36 13.42L21.01 17.43Q20.82 17.98 20.3 18.32L14.39 22.22Q13.89 22.57 13.21 22.44L6.56 21.07Q5.9 20.93 5.56 20.42L1.79 14.62Q1.42 14.05 1.55 13.35L2.91 6.78Q3.05 6.04 3.65 5.65Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pyg_play" style="--si_pyg_action:si_pyg_flex 740ms">
+    <g>
+      <g clip-path="url(#si_pyg_shell)">
+        <path fill="#6835d9" d="M0 0H24V24H0Z"/>
+        <path fill="#4163f5" d="M0 0H11L9 4.9 4.5 10.5 0 15.9Z"/>
+        <path fill="#4094ff" d="M0 0H13L17.5 4.6 9 4.9 0 6.7Z"/>
+        <path fill="#8b51f2" d="M6.15 0H21.4L17.5 4.6Z"/>
+        <path fill="#7136dc" d="M21.4 0 17.5 4.6 20.15 12.15 24 13.15V0Z"/>
+        <path fill="#5330c3" d="M24 13.15 20.15 12.15 14.9 19 24 17.6Z"/>
+        <path fill="#6240e9" d="M24 17.6 14.9 19 13.2 24H24Z"/>
+        <path fill="#42249c" d="M13.2 24 14.9 19 7 17.55 5 24Z"/>
+        <path fill="#5432cb" d="M5 24 7 17.55 4.5 10.5 0 15.9V24Z"/>
+        <path fill="#8052f6" d="M9 4.9 17.5 4.6 16.05 8.1 11.8 7.4Z"/>
+        <path fill="#6943ea" d="M9 4.9 11.8 7.4 8 11.8 4.5 10.5Z"/>
+        <path fill="#5084ff" d="M17.5 4.6 20.15 12.15 15.5 13.7 16.05 8.1Z"/>
+        <path fill="#6840de" d="M20.15 12.15 14.9 19 15.5 13.7Z"/>
+        <path fill="#5424b6" d="M15.5 13.7 14.9 19 7 17.55 11.35 16.15Z"/>
+        <path fill="#565cf5" d="M7 17.55 4.5 10.5 8 11.8 11.35 16.15Z"/>
+        <path fill="#5727bf" d="M8 11.8 11.8 7.4 12.2 11.8 15.5 13.7 11.35 16.15Z"/>
+        <path fill="#813ee9" d="M11.8 7.4 16.05 8.1 12.2 11.8Z"/>
+        <path fill="#6e30dc" d="M12.2 11.8 16.05 8.1 15.5 13.7Z"/>
+        <g fill="none" stroke="white" stroke-width=".57" stroke-linecap="round" stroke-dasharray="10 12">
+          <g class="si_pyg_play" style="--si_pyg_action:si_pyg_link 195ms 65ms">
+            <g><path d="M12.2 11.8 11.8 7.4M12.2 11.8 16.05 8.1M12.2 11.8 15.5 13.7M12.2 11.8 11.35 16.15M12.2 11.8H8"/></g>
+          </g>
+          <g class="si_pyg_play" style="--si_pyg_action:si_pyg_link 218ms 196ms">
+            <g><path d="M11.8 7.4 16.05 8.1M16.05 8.1 15.5 13.7M15.5 13.7 11.35 16.15M11.35 16.15 8 11.8M8 11.8 11.8 7.4"/></g>
+          </g>
+          <g class="si_pyg_play" style="--si_pyg_action:si_pyg_link 233ms 264ms">
+            <g><path d="M11.8 7.4 9 4.9M16.05 8.1 17.5 4.6M15.5 13.7 20.15 12.15M15.5 13.7 14.9 19M11.35 16.15 7 17.55M8 11.8 4.5 10.5"/></g>
+          </g>
+          <g class="si_pyg_play" style="--si_pyg_action:si_pyg_link 280ms 424ms">
+            <g><path d="M9 4.9 17.5 4.6M17.5 4.6 20.15 12.15M20.15 12.15 14.9 19M14.9 19 7 17.55M7 17.55 4.5 10.5M4.5 10.5 9 4.9"/></g>
+          </g>
+          <g class="si_pyg_play" style="--si_pyg_action:si_pyg_link 250ms 550ms">
+            <g><path d="M9 4.9 2 6.29M17.5 4.6 9 1.15M17.5 4.6 20.8 .7M20.15 12.15 23.2 12.94M14.9 19 21.5 17.98M14.9 19 13.45 23.25M7 17.55 5.65 21.9M4.5 10.5 1 14.7"/></g>
+          </g>
+        </g>
+        <g fill="white">
+          <g class="si_pyg_play" style="--si_pyg_at:12.2px 11.8px;--si_pyg_action:si_pyg_fire 340ms">
+            <g><circle cx="12.2" cy="11.8" r="1.08"/></g>
+          </g>
+          <g style="--si_pyg_action:si_pyg_fire 295ms 145ms">
+            <g class="si_pyg_play" style="--si_pyg_at:11.8px 7.4px"><g><circle cx="11.8" cy="7.4" r=".93"/></g></g>
+            <g class="si_pyg_play" style="--si_pyg_at:16.05px 8.1px"><g><circle cx="16.05" cy="8.1" r=".93"/></g></g>
+            <g class="si_pyg_play" style="--si_pyg_at:15.5px 13.7px"><g><circle cx="15.5" cy="13.7" r=".93"/></g></g>
+            <g class="si_pyg_play" style="--si_pyg_at:11.35px 16.15px"><g><circle cx="11.35" cy="16.15" r=".93"/></g></g>
+            <g class="si_pyg_play" style="--si_pyg_at:8px 11.8px"><g><circle cx="8" cy="11.8" r=".93"/></g></g>
+          </g>
+          <g style="--si_pyg_action:si_pyg_fire 352ms 365ms">
+            <g class="si_pyg_play" style="--si_pyg_at:9px 4.9px"><g><circle cx="9" cy="4.9" r=".96"/></g></g>
+            <g class="si_pyg_play" style="--si_pyg_at:17.5px 4.6px"><g><circle cx="17.5" cy="4.6" r=".96"/></g></g>
+            <g class="si_pyg_play" style="--si_pyg_at:20.15px 12.15px"><g><circle cx="20.15" cy="12.15" r=".96"/></g></g>
+            <g class="si_pyg_play" style="--si_pyg_at:14.9px 19px"><g><circle cx="14.9" cy="19" r=".96"/></g></g>
+            <g class="si_pyg_play" style="--si_pyg_at:7px 17.55px"><g><circle cx="7" cy="17.55" r=".96"/></g></g>
+            <g class="si_pyg_play" style="--si_pyg_at:4.5px 10.5px"><g><circle cx="4.5" cy="10.5" r=".96"/></g></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
