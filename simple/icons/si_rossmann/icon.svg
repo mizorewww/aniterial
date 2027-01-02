@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rossmann" viewBox="0 0 24 24" width="128" height="128" fill="none" stroke="#ED0346" stroke-linecap="round" stroke-linejoin="round">
+  <title>Rossmann</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rossmann_ring { --si_rossmann_pose: si_rossmann_react; transform-origin: 12px 12px }
+      .si_rossmann_horse { --si_rossmann_pose: si_rossmann_bound; transform-origin: 12px 13px }
+      .si_rossmann_hind { --si_rossmann_pose: si_rossmann_push; transform-origin: 9.2px 13px }
+      .si_rossmann_far { --si_rossmann_pose: si_rossmann_lift; transform-origin: 12.55px 13px }
+      .si_rossmann_knee { --si_rossmann_pose: si_rossmann_fold; transform-origin: 15.1px 12.5px }
+      .si_rossmann_lead { --si_rossmann_pose: si_rossmann_reach; transform-origin: 18.1px 12.5px }
+      .si_rossmann_tail { --si_rossmann_pose: si_rossmann_flick; transform-origin: 8.1px 11px }
+      .si_rossmann_motion, svg.si_rossmann:hover .si_rossmann_motion > g {
+        animation: var(--si_rossmann_pose) 800ms cubic-bezier(.38,0,.25,1)
+      }
+      .si_rossmann_motion > g { transform-origin: inherit }
+      svg.si_rossmann:hover .si_rossmann_motion { transform: none !important }
+      @keyframes si_rossmann_react {
+        0%,94%,100% { transform: scale(1) }
+        15% { transform: scale(1.043,.928) }
+        40% { transform: scale(.968,1.056) }
+        67% { transform: scale(1.036,.945) }
+        81% { transform: scale(.989,1.017) }
+      }
+      @keyframes si_rossmann_bound {
+        0%,93%,100% { transform: translate(0,0) rotate(0deg) }
+        14% { transform: translate(-.09px,.25px) rotate(1.6deg) }
+        38% { transform: translate(.21px,-.65px) rotate(-2.4deg) }
+        62% { transform: translate(.06px,.3px) rotate(1.8deg) }
+        78% { transform: translate(-.05px,-.15px) rotate(-.7deg) }
+      }
+      @keyframes si_rossmann_push {
+        0%,93%,100% { transform: rotate(0deg) scaleY(1) }
+        12% { transform: rotate(-5deg) scaleY(.93) }
+        39% { transform: rotate(16deg) scaleY(.77) }
+        62% { transform: rotate(-7deg) scaleY(.91) }
+        78% { transform: rotate(3deg) scaleY(1.01) }
+      }
+      @keyframes si_rossmann_lift {
+        0%,97%,100% { transform: rotate(0deg) scaleY(1) }
+        16% { transform: rotate(-4deg) scaleY(.95) }
+        44% { transform: rotate(12deg) scaleY(.8) }
+        66% { transform: rotate(-6deg) scaleY(.93) }
+        81% { transform: rotate(3deg) scaleY(1.01) }
+      }
+      @keyframes si_rossmann_fold {
+        0%,93%,100% { transform: rotate(0deg) }
+        13% { transform: rotate(13deg) }
+        41% { transform: rotate(-19deg) }
+        64% { transform: rotate(12deg) }
+        80% { transform: rotate(-5deg) }
+      }
+      @keyframes si_rossmann_reach {
+        0%,90%,100% { transform: rotate(0deg) }
+        10% { transform: rotate(8deg) }
+        34% { transform: rotate(-23deg) }
+        61% { transform: rotate(8deg) }
+        76% { transform: rotate(-4deg) }
+      }
+      @keyframes si_rossmann_flick {
+        0%,100% { transform: rotate(0deg) }
+        19% { transform: rotate(-14deg) }
+        47% { transform: rotate(13deg) }
+        69% { transform: rotate(-12deg) }
+        85% { transform: rotate(5deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" stroke="none" fill="transparent"/>
+  <g class="si_rossmann_motion si_rossmann_ring"><g>
+    <g class="si_rossmann_motion si_rossmann_horse"><g>
+      <g stroke="#FF4627">
+        <g class="si_rossmann_motion si_rossmann_tail"><g>
+          <path stroke-width="1.22" d="M8.65 11H6.5Q5.3 11 5.3 12.2V13.7"/>
+        </g></g>
+        <g class="si_rossmann_motion si_rossmann_hind"><g>
+          <path stroke-width="1.6" d="M9.2 13 7.55 16.36 11.92 21.15"/>
+        </g></g>
+        <g class="si_rossmann_motion si_rossmann_far"><g>
+          <path stroke-width="1.6" d="M12.55 13 10.9 16.36 14.95 20.67"/>
+        </g></g>
+      </g>
+      <g stroke-width="1.5">
+        <g class="si_rossmann_motion si_rossmann_knee"><g>
+          <path d="M15.1 12.5 13.77 15.43"/>
+        </g></g>
+        <g class="si_rossmann_motion si_rossmann_lead"><g>
+          <path d="M18.1 12.5 16.77 15.43"/>
+        </g></g>
+        <path d="M13.6 12.5H18.1"/>
+      </g>
+      <path fill="#ED0346" stroke="none" d="M8.8 10.32H12.4Q12.84 10.32 13.04 9.94L14.44 7.11H17.23L15.62 11.86Q15.05 13.85 13.05 13.85H8.8C7.62 13.85 6.92 13.12 6.92 12.09S7.68 10.32 8.8 10.32Z"/>
+    </g></g>
+    <path stroke-width="1.5" d="M4.07 6.95H19.93M14 6.95 14.95 5.61"/>
+    <circle cx="12" cy="12" r="9.6" stroke-width="1.8"/>
+  </g></g>
+</svg>
