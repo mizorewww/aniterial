@@ -1,0 +1,75 @@
+<svg class="si_prdotco" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_prdotco_turn, .si_prdotco_fold { transform-origin: 12px 12px }
+      .si_prdotco_load.si_prdotco_turn,
+      svg.si_prdotco:hover .si_prdotco_play.si_prdotco_turn {
+        animation: si_prdotco_wind 750ms ease-in-out
+      }
+      .si_prdotco_load.si_prdotco_tail,
+      svg.si_prdotco:hover .si_prdotco_play.si_prdotco_tail {
+        animation: si_prdotco_reach 750ms cubic-bezier(.42,0,.3,1) var(--si_prdotco_lag,0ms)
+      }
+      .si_prdotco_load.si_prdotco_fold,
+      svg.si_prdotco:hover .si_prdotco_play.si_prdotco_fold {
+        animation: si_prdotco_roll 800ms ease-in-out
+      }
+      svg.si_prdotco:hover .si_prdotco_load { transform: none !important }
+      svg.si_prdotco:hover .si_prdotco_load.si_prdotco_tail { stroke-dashoffset: 0 !important }
+      @keyframes si_prdotco_wind {
+        0%, 100% { transform: rotate(0deg) scale(1,1) }
+        23% { transform: rotate(34deg) scale(.86,1.1) }
+        51% { transform: rotate(-21deg) scale(1,.9) }
+        73% { transform: rotate(6deg) scale(.97,1.04) }
+        88% { transform: rotate(-2deg) scale(1,.99) }
+      }
+      @keyframes si_prdotco_reach {
+        0%, 100% { stroke-dashoffset: 0 }
+        25% { stroke-dashoffset: 3.7 }
+        51% { stroke-dashoffset: -.56 }
+        72% { stroke-dashoffset: .47 }
+        87% { stroke-dashoffset: -.12 }
+      }
+      @keyframes si_prdotco_roll {
+        0%, 100% { transform: rotate(0deg) }
+        20% { transform: rotate(-13deg) }
+        45% { transform: rotate(14deg) }
+        68% { transform: rotate(-6deg) }
+        84% { transform: rotate(2deg) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_prdotco_loop" maskUnits="userSpaceOnUse" x="-12" y="-12" width="48" height="48">
+      <g fill="none" stroke="white" stroke-width="3.2" stroke-linecap="round">
+        <circle cx="12" cy="12" r="4.8"/>
+        <g stroke-dasharray="7.78 20">
+          <g class="si_prdotco_tail si_prdotco_load">
+            <g class="si_prdotco_tail si_prdotco_play">
+              <path d="M8.606 8.606 2.6 14.612"/>
+            </g>
+          </g>
+          <g class="si_prdotco_tail si_prdotco_load" style="--si_prdotco_lag:50ms">
+            <g class="si_prdotco_tail si_prdotco_play">
+              <path d="M15.394 15.394 21.4 9.388"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_prdotco_turn si_prdotco_load">
+    <g class="si_prdotco_turn si_prdotco_play">
+      <g mask="url(#si_prdotco_loop)">
+        <rect width="24" height="24" fill="#45B5FF"/>
+        <g class="si_prdotco_fold si_prdotco_load">
+          <g class="si_prdotco_fold si_prdotco_play" fill="#0080FF">
+            <path d="M0 11.8C3.6 11.7 7.33 8.35 9.31 10.32L11 11.3 13.52 9.4C10.35 5.64 7.6 6.45 4.4 7.45H0Z"/>
+            <path d="M24 12.2C20.4 12.3 16.67 15.65 14.69 13.68L13 12.7 10.48 14.6C13.65 18.36 16.4 17.55 19.6 16.55H24Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
