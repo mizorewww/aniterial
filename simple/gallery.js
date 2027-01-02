@@ -2682,5 +2682,6 @@ const simpleIcons = {
 "si_scaleway":{"title":"Scaleway","slug":"scaleway","hex":"4F0599","source":"https://ultraviolet.scaleway.com","guidelines":"https://ultraviolet.scaleway.com","group":6,"jelly":"Link"},
 "si_scan":{"title":"Scan","slug":"scan","hex":"004C97","source":"https://www.scan.co.uk","group":5,"jelly":"Gem"},
 "si_scania":{"title":"Scania","slug":"scania","hex":"041E42","source":"https://digitaldesign.scania.com/resources/brand/logotype","guidelines":"https://digitaldesign.scania.com/resources/brand/logotype","group":5,"jelly":"Approval"},
-"si_schneiderelectric":{"title":"Schneider Electric","slug":"schneiderelectric","hex":"3DCD58","source":"https://www.se.com/us/en/assets/739/media/202250/SE_logo-LIO-white_header.svg","group":4,"jelly":"Connect"}
+"si_schneiderelectric":{"title":"Schneider Electric","slug":"schneiderelectric","hex":"3DCD58","source":"https://www.se.com/us/en/assets/739/media/202250/SE_logo-LIO-white_header.svg","group":4,"jelly":"Connect"},
+"si_scikitlearn":{"title":"scikit-learn","slug":"scikitlearn","hex":"F7931E","source":"https://github.com/scikit-learn/scikit-learn/blob/c5ef2e985c13119001aa697e446ebb3dbcb326e5/doc/logos/scikit-learn-logo.svg","group":2,"jelly":"Knowledge"}
 }
