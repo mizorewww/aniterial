@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sentry" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes si_sentry_ping {
+      0%,60%,100% { transform:scale(1); stroke:#ffb329 }
+      9% { transform:scale(1.04,.85); stroke:#ff8e23 }
+      20% { transform:scale(.975,1.1); stroke:#ffc838 }
+      31% { transform:scale(1.035,.96); stroke:#ffb329 }
+      44% { transform:scale(.99,1.018) }
+    }
+    @keyframes si_sentry_echo {
+      0%,12%,100% { transform:scale(1) }
+      24% { transform:scale(.978,.92) }
+      36% { transform:scale(1.042,1.06) }
+      48% { transform:scale(.985,.975) }
+      63% { transform:scale(1.01,1.026) }
+      77% { transform:scale(.991,.982) }
+      90% { transform:scale(1.004,1.007) }
+    }
+    @keyframes si_sentry_alarm {
+      0%,35%,100% { transform:scale(1) }
+      48% { transform:scale(1.02,.969) }
+      63% { transform:scale(.971,1.09) }
+      77% { transform:scale(1.047,.973) }
+      89% { transform:scale(.99,1.014) }
+    }
+    @keyframes si_sentry_rise {
+      0%,11% { stroke-dashoffset:11 }
+      46%,100% { stroke-dashoffset:-20 }
+    }
+    @keyframes si_sentry_flash {
+      0%,32% { stroke-dashoffset:11 }
+      58% { stroke-dashoffset:-12 }
+      66% { stroke-dashoffset:-14 }
+      94%,100% { stroke-dashoffset:-47 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_sentry_ping,.si_sentry_ping_r { transform-origin:5.16px 14.26px }
+      .si_sentry_echo,.si_sentry_echo_r,.si_sentry_alarm,.si_sentry_alarm_r { transform-origin:15.77px 20.39px }
+      .si_sentry_ping,svg.si_sentry:hover .si_sentry_ping_r { animation:si_sentry_ping .8s ease-in-out }
+      .si_sentry_echo,svg.si_sentry:hover .si_sentry_echo_r { animation:si_sentry_echo .8s ease-in-out }
+      .si_sentry_alarm,svg.si_sentry:hover .si_sentry_alarm_r { animation:si_sentry_alarm .756s ease-in-out }
+      .si_sentry_rise,svg.si_sentry:hover .si_sentry_rise_r { animation:si_sentry_rise .8s linear }
+      .si_sentry_flash,svg.si_sentry:hover .si_sentry_flash_r { animation:si_sentry_flash .8s linear }
+      svg.si_sentry:hover .si_sentry_auto { transform:none!important }
+      svg.si_sentry:hover .si_sentry_ping { stroke:#ffb329!important }
+      svg.si_sentry:hover .si_sentry_wake { stroke-dashoffset:11!important }
+    }
+  </style>
+  <defs>
+    <path id="si_sentry_peak" d="M15.77 20.39C15.77 15.28 13.06 10.69 8.66 8.19L11.02 4.09C11.5 3.24 12.5 3.24 12.98 4.09L21.5 18.77C21.98 19.59 21.47 20.39 20.5 20.39H19.32"/>
+    <path id="si_sentry_band" d="M5.16 14.26 6.93 11.2C10.22 13.08 12.2 16.56 12.2 20.39H15.77"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#7040ed" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_sentry_alarm si_sentry_auto">
+      <g class="si_sentry_alarm_r">
+        <use href="#si_sentry_peak"/>
+        <g class="si_sentry_flash si_sentry_wake" stroke="#ffb329" stroke-dasharray="9 80" stroke-dashoffset="11">
+          <g class="si_sentry_flash_r"><use href="#si_sentry_peak"/></g>
+        </g>
+      </g>
+    </g>
+    <g class="si_sentry_echo si_sentry_auto">
+      <g class="si_sentry_echo_r">
+        <use href="#si_sentry_band"/>
+        <g class="si_sentry_rise si_sentry_wake" stroke="#ffb329" stroke-dasharray="9 80" stroke-dashoffset="11">
+          <g class="si_sentry_rise_r"><use href="#si_sentry_band"/></g>
+        </g>
+        <g class="si_sentry_ping si_sentry_auto" stroke="#ffb329">
+          <g class="si_sentry_ping_r">
+            <path d="M3.39 17.32 2.52 18.83C2.05 19.65 2.57 20.39 3.46 20.39H8.65C8.65 17.82 7.34 15.54 5.16 14.26"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
