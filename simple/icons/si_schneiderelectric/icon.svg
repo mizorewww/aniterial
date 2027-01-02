@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_schneiderelectric" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_schneiderelectric_case { --si_schneiderelectric_action:si_schneiderelectric_snap 750ms }
+      .si_schneiderelectric_face { --si_schneiderelectric_action:si_schneiderelectric_charge 800ms }
+      .si_schneiderelectric_top { --si_schneiderelectric_action:si_schneiderelectric_topContact 720ms }
+      .si_schneiderelectric_base { --si_schneiderelectric_action:si_schneiderelectric_baseContact 720ms }
+      .si_schneiderelectric_in { --si_schneiderelectric_action:si_schneiderelectric_inPulse 630ms }
+      .si_schneiderelectric_out { --si_schneiderelectric_action:si_schneiderelectric_outPulse 620ms 180ms }
+      .si_schneiderelectric_auto,svg.si_schneiderelectric:hover .si_schneiderelectric_auto > g {
+        transform-origin:12px 12px;
+        animation:var(--si_schneiderelectric_action) cubic-bezier(.36,0,.24,1) backwards;
+      }
+      svg.si_schneiderelectric:hover .si_schneiderelectric_auto { transform:none!important }
+      @keyframes si_schneiderelectric_snap {
+        0% { transform:scale(.9,.94) }
+        18% { transform:scale(.94,1.038) }
+        35% { transform:scale(1.048,.9) }
+        54% { transform:scale(.973,1.045) }
+        74% { transform:scale(1.013,.985) }
+        100% { transform:scale(1) }
+      }
+      @keyframes si_schneiderelectric_topContact {
+        0% { transform:translate(.31px,-1.24px) }
+        18% { transform:translate(.38px,-1.52px) }
+        36% { transform:translate(-.1px,.4px) }
+        58% { transform:translate(.043px,-.172px) }
+        78% { transform:translate(-.018px,.072px) }
+        100% { transform:translate(0,0) }
+      }
+      @keyframes si_schneiderelectric_baseContact {
+        0% { transform:translate(-.33px,1.32px) }
+        12% { transform:translate(-.38px,1.52px) }
+        33% { transform:translate(.1px,-.4px) }
+        53% { transform:translate(-.05px,.2px) }
+        74% { transform:translate(.02px,-.08px) }
+        100% { transform:translate(0,0) }
+      }
+      @keyframes si_schneiderelectric_inPulse {
+        0% { transform:translateX(-1.8px) }
+        33% { transform:translateX(.5px) }
+        58% { transform:translateX(-.48px) }
+        79% { transform:translateX(.13px) }
+        100% { transform:translateX(0) }
+      }
+      @keyframes si_schneiderelectric_outPulse {
+        0% { transform:translateX(1.75px) }
+        30% { transform:translateX(-.52px) }
+        53% { transform:translateX(.57px) }
+        75% { transform:translateX(-.17px) }
+        100% { transform:translateX(0) }
+      }
+      @keyframes si_schneiderelectric_charge {
+        0%,24% { transform:translate(.6px,.94px) }
+        47% { transform:translate(-.46px,-.54px) }
+        67% { transform:translate(.21px,.25px) }
+        84% { transform:translate(-.09px,-.09px) }
+        100% { transform:translate(0,0) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_schneiderelectric_oval" maskUnits="userSpaceOnUse" x="-8" y="-8" width="40" height="40">
+      <path fill="white" d="M15.9 1.8C20.02 1.8 22.5 4.3 22.5 8.05C22.5 14.92 15 22.2 8.1 22.2C3.98 22.2 1.5 19.7 1.5 15.95C1.5 9.08 9 1.8 15.9 1.8Z"/>
+    </mask>
+  </defs>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="si_schneiderelectric_auto si_schneiderelectric_case">
+    <g>
+      <g mask="url(#si_schneiderelectric_oval)">
+        <path fill="#339CFF" d="M.5 .5H23.5V23.5H.5Z"/>
+        <g class="si_schneiderelectric_auto si_schneiderelectric_face">
+          <g>
+            <path fill="#31C94F" d="M0 0H24V5Q21.9 4.68 21.74 8.05C21.43 14.47 14.23 21.16 7.62 21.16C4 21.16 1.65 19.48 0 15Z"/>
+          </g>
+        </g>
+        <g fill="white">
+          <g class="si_schneiderelectric_auto si_schneiderelectric_in">
+            <g>
+              <path d="M0 8.35H6.35a.9.9 0 0 1 0 1.8H0ZM0 11.9H5.27a.9.9 0 0 1 0 1.8H0Z"/>
+            </g>
+          </g>
+          <g class="si_schneiderelectric_auto si_schneiderelectric_out">
+            <g>
+              <path d="M24 10.3H18.73a.9.9 0 0 0 0 1.8H24ZM24 13.85H17.65a.9.9 0 0 0 0 1.8H24Z"/>
+            </g>
+          </g>
+          <g class="si_schneiderelectric_auto si_schneiderelectric_top">
+            <g>
+              <path d="M9.4 12.4L10.1 9.6C10.67 7.3 12.86 5.78 15.46 5.78H18.89Q19.59 5.78 19.42 6.46L19.08 7.82Q18.94 8.4 18.33 8.4H16.39C15.55 8.4 15.3 8.8 15.1 9.6L14.4 12.4Z"/>
+            </g>
+          </g>
+          <g class="si_schneiderelectric_auto si_schneiderelectric_base">
+            <g>
+              <path d="M14.6 11.6L13.9 14.4C13.33 16.7 11.14 18.22 8.54 18.22H5.11Q4.41 18.22 4.58 17.54L4.92 16.18Q5.06 15.6 5.67 15.6H7.61C8.45 15.6 8.7 15.2 8.9 14.4L9.6 11.6Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

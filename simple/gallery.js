@@ -2681,5 +2681,6 @@ const simpleIcons = {
 "si_scalar":{"title":"Scalar","slug":"scalar","hex":"1A1A1A","source":"https://scalar.com","group":8,"jelly":"Expand"},
 "si_scaleway":{"title":"Scaleway","slug":"scaleway","hex":"4F0599","source":"https://ultraviolet.scaleway.com","guidelines":"https://ultraviolet.scaleway.com","group":6,"jelly":"Link"},
 "si_scan":{"title":"Scan","slug":"scan","hex":"004C97","source":"https://www.scan.co.uk","group":5,"jelly":"Gem"},
-"si_scania":{"title":"Scania","slug":"scania","hex":"041E42","source":"https://digitaldesign.scania.com/resources/brand/logotype","guidelines":"https://digitaldesign.scania.com/resources/brand/logotype","group":5,"jelly":"Approval"}
+"si_scania":{"title":"Scania","slug":"scania","hex":"041E42","source":"https://digitaldesign.scania.com/resources/brand/logotype","guidelines":"https://digitaldesign.scania.com/resources/brand/logotype","group":5,"jelly":"Approval"},
+"si_schneiderelectric":{"title":"Schneider Electric","slug":"schneiderelectric","hex":"3DCD58","source":"https://www.se.com/us/en/assets/739/media/202250/SE_logo-LIO-white_header.svg","group":4,"jelly":"Connect"}
 }
