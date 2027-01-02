@@ -2632,5 +2632,6 @@ const simpleIcons = {
 "si_rsocket":{"title":"RSocket","slug":"rsocket","hex":"EF0092","source":"https://rsocket.io/img/r-socket-pink.svg","group":7,"jelly":"Workflow"},
 "si_rss":{"title":"RSS","slug":"rss","hex":"FFA500","source":"https://en.wikipedia.org/wiki/Feed_icon","group":2,"jelly":"Volume"},
 "si_rstudioide":{"title":"RStudio IDE","slug":"rstudioide","hex":"75AADB","source":"https://www.rstudio.com/about/logos","guidelines":"https://www.rstudio.com/about/logos","group":5,"jelly":"Terminal"},
-"si_rte":{"title":"RTÉ","slug":"rte","hex":"00A7B3","source":"https://www.rte.ie/archives/","group":5,"jelly":"Voice"}
+"si_rte":{"title":"RTÉ","slug":"rte","hex":"00A7B3","source":"https://www.rte.ie/archives/","group":5,"jelly":"Voice"},
+"si_rtl":{"title":"RTL","slug":"rtl","hex":"FA002E","source":"https://www.rtl.de","group":1,"jelly":"Board"}
 }
