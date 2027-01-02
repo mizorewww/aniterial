@@ -2691,5 +2691,6 @@ const simpleIcons = {
 "si_scrapbox":{"title":"Scrapbox","slug":"scrapbox","hex":"06B632","source":"https://scrapbox.io/nota-press","group":4,"jelly":"Model"},
 "si_scrapy":{"title":"Scrapy","slug":"scrapy","hex":"60A839","source":"https://github.com/scrapy/scrapy.org/blob/d8e296f68c30664ffee3d142dd5d4c288d1e77c6/_brand/Scrapy%20Logo.eps","group":4,"jelly":"Tools"},
 "si_scratch":{"title":"Scratch","slug":"scratch","hex":"855CD6","source":"https://github.com/LLK/scratch-link/blob/027e3754ba6db976495e905023d5ac5e730dccfc/Assets/Windows/SVG/Windows%20Tray%20400x400.svg","group":6,"jelly":"Code"},
-"si_screencastify":{"title":"Screencastify","slug":"screencastify","hex":"FF8282","source":"https://www.screencastify.com","group":1,"jelly":"Play"}
+"si_screencastify":{"title":"Screencastify","slug":"screencastify","hex":"FF8282","source":"https://www.screencastify.com","group":1,"jelly":"Play"},
+"si_scrimba":{"title":"Scrimba","slug":"scrimba","hex":"2B283A","source":"https://scrimba.com","group":5,"jelly":"Sort"}
 }

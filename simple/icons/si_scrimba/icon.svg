@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_scrimba" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_scrimba_part, .si_scrimba_part > g {
+        transform-origin: var(--si_scrimba_pivot);
+      }
+      .si_scrimba_part, svg.si_scrimba:hover .si_scrimba_part > g {
+        animation: var(--si_scrimba_motion) cubic-bezier(.32,0,.22,1) backwards;
+      }
+      svg.si_scrimba:hover .si_scrimba_part {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_scrimba_type {
+        0% { stroke-dashoffset: 7px; transform: scale(1,.91) }
+        22%,29% { stroke-dashoffset: 4.3px; transform: scale(1,1) }
+        54% { stroke-dashoffset: 0; transform: scale(1.05,.9) }
+        71% { stroke-dashoffset: .5px; transform: scale(1,1.04) }
+        86% { stroke-dashoffset: 0; transform: scale(1.014,.985) }
+        100% { stroke-dashoffset: 0; transform: scale(1,1) }
+      }
+      @keyframes si_scrimba_glint {
+        0% { transform: translateX(-5.35px) scaleX(.22) }
+        22%,29% { transform: translateX(-3.05px) scaleX(.6) }
+        54% { transform: translateX(-.55px) scaleX(.84) }
+        73% { transform: translateX(.15px) scaleX(1.05) }
+        100% { transform: translateX(0) scaleX(1) }
+      }
+      @keyframes si_scrimba_edit {
+        0% { transform: scale(.64,.95) }
+        27%,36% { transform: scale(1.36,.91) }
+        60% { transform: scale(.83,1.05) }
+        78% { transform: scale(1.06,.97) }
+        100% { transform: scale(1,1) }
+      }
+      @keyframes si_scrimba_prompt {
+        0% { transform: translateY(-1.3px) scale(.76,.78) }
+        21% { transform: translateY(-3.65px) scale(.92,1.02); animation-timing-function: ease-in }
+        47% { transform: translateY(0) scale(1.16,.74) }
+        65% { transform: translateY(-.9px) scale(.91,1.09) }
+        81% { transform: translateY(0) scale(1.05,.93) }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#8055F5" stroke-linecap="round" stroke-width="3.68">
+    <g class="si_scrimba_part" style="--si_scrimba_pivot:11.01px 6.9px;--si_scrimba_motion:si_scrimba_type 390ms">
+      <g>
+        <path d="M12.85 6.9H20.61" stroke-dasharray="8 24"/>
+        <g class="si_scrimba_part" style="--si_scrimba_pivot:19.3px 6.25px;--si_scrimba_motion:si_scrimba_glint 390ms">
+          <g><path d="M18 6.25h2.6" stroke="#BB9CFF" stroke-width="1.03"/></g>
+        </g>
+      </g>
+    </g>
+    <g class="si_scrimba_part" style="--si_scrimba_pivot:11.14px 12px;--si_scrimba_motion:si_scrimba_edit 390ms 135ms">
+      <g><path d="M12.98 12h3.18"/></g>
+    </g>
+    <g class="si_scrimba_part" style="--si_scrimba_pivot:6.56px 17.1px;--si_scrimba_motion:si_scrimba_type 390ms 410ms">
+      <g>
+        <path d="M8.4 17.1H16.16" stroke-dasharray="8 24"/>
+        <g class="si_scrimba_part" style="--si_scrimba_pivot:14.85px 16.45px;--si_scrimba_motion:si_scrimba_glint 390ms 410ms">
+          <g><path d="M13.55 16.45h2.6" stroke="#BB9CFF" stroke-width="1.03"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_scrimba_part" style="--si_scrimba_pivot:5.16px 18.94px;--si_scrimba_motion:si_scrimba_prompt 400ms 222ms">
+    <g><circle cx="3.32" cy="17.1" r="1.84" fill="#8055F5"/></g>
+  </g>
+</svg>
