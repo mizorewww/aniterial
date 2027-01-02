@@ -2484,5 +2484,6 @@ const simpleIcons = {
 "si_quicklook":{"title":"QuickLook","slug":"quicklook","hex":"0078D3","source":"https://github.com/QL-Win/QuickLook/blob/f726841d99bbceafd5399e5777b4dba302bf1e51/QuickLook/Resources/app.svg","license":{"type":"GPL-3.0-or-later"},"group":5,"jelly":"Search"},
 "si_quicktime":{"title":"QuickTime","slug":"quicktime","hex":"1C69F0","source":"https://support.apple.com/quicktime","group":5,"jelly":"Play"},
 "si_quicktype":{"title":"quicktype","slug":"quicktype","hex":"159588","source":"https://github.com/glideapps/quicktype-xcode/blob/2f9a8d2ef2466358341142c3881d54e065b30a8c/media/logo.svg","group":5,"jelly":"Terminal"},
-"si_quizlet":{"title":"Quizlet","slug":"quizlet","hex":"4255FF","source":"https://quizlet.com","group":5,"jelly":"Knowledge"}
+"si_quizlet":{"title":"Quizlet","slug":"quizlet","hex":"4255FF","source":"https://quizlet.com","group":5,"jelly":"Knowledge"},
+"si_quora":{"title":"Quora","slug":"quora","hex":"B92B27","source":"https://www.quora.com","group":1,"jelly":"Mention"}
 }
