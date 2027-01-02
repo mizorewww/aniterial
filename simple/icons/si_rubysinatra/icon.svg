@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rubysinatra" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rubysinatra_tip {
+        transform-origin: 12px 14.5px;
+        --si_rubysinatra_motion: si_rubysinatra_tip 740ms;
+      }
+      .si_rubysinatra_brim {
+        transform-origin: 12px 13.6px;
+        --si_rubysinatra_motion: si_rubysinatra_brim 770ms;
+      }
+      .si_rubysinatra_ribbon {
+        transform-origin: 12px 12.6px;
+        --si_rubysinatra_motion: si_rubysinatra_ribbon 800ms;
+      }
+      .si_rubysinatra_start, svg.si_rubysinatra:hover .si_rubysinatra_replay {
+        animation: var(--si_rubysinatra_motion) cubic-bezier(.42,0,.28,1);
+      }
+      svg.si_rubysinatra:hover .si_rubysinatra_start { transform: none !important }
+      @keyframes si_rubysinatra_tip {
+        0%, 100% { transform: translateY(0) rotate(0) scale(1) }
+        16% { transform: translateY(.45px) rotate(6deg) scale(1.018,.86) }
+        44% { transform: translateY(-1.65px) rotate(-24deg) scale(.97,1.04) }
+        69% { transform: translateY(.44px) rotate(5deg) scale(1.014,.91) }
+        86% { transform: translateY(-.18px) rotate(-2deg) scale(.996,1.025) }
+      }
+      @keyframes si_rubysinatra_brim {
+        0%, 100% { transform: skewY(0) scaleY(1) }
+        14% { transform: skewY(-3deg) scaleY(.86) }
+        32% { transform: skewY(7deg) scaleY(1.1) }
+        51% { transform: skewY(-5deg) scaleY(.88) }
+        68% { transform: skewY(3deg) scaleY(1.14) }
+        84% { transform: skewY(-1.6deg) scaleY(.97) }
+      }
+      @keyframes si_rubysinatra_ribbon {
+        0%, 9%, 100% { transform: translateY(0) skewY(0) }
+        22% { transform: translateY(.32px) skewY(-3deg) }
+        39% { transform: translateY(-.3px) skewY(5deg) }
+        55% { transform: translateY(-.47px) skewY(-6deg) }
+        71% { transform: translateY(.37px) skewY(3.8deg) }
+        85% { transform: translateY(-.18px) skewY(-1.9deg) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_rubysinatra_crown">
+      <path d="M5.5 13.45C5.6 12.47 5.75 11.44 6.05 10.51C6.44 9.32 6.84 8.95 7.08 7.67C7.43 5.83 8.22 5.05 9.91 5.05C12.05 5.05 15.32 6.01 17.19 6.56C18.23 6.86 18.57 7.31 18.62 8.37L18.83 12.95C18.92 14.58 15.44 15.46 11.66 15.46C8.36 15.46 5.37 14.68 5.5 13.45Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_rubysinatra_tip si_rubysinatra_start">
+    <g class="si_rubysinatra_tip si_rubysinatra_replay">
+      <g class="si_rubysinatra_brim si_rubysinatra_start">
+        <g class="si_rubysinatra_brim si_rubysinatra_replay">
+          <path fill="#6346DC" d="M1.55 14.99C1.55 12.87 3.19 11.72 6.51 10.6C9.87 9.47 15.99 8.82 18.84 9.76C21.31 10.57 22.45 11.4 22.45 13.03C22.45 15.4 20.04 16.81 16.32 17.72C13.7 18.36 10.25 18.95 7.51 18.95C4.18 18.95 1.55 17.21 1.55 14.99Z"/>
+        </g>
+      </g>
+      <g clip-path="url(#si_rubysinatra_crown)">
+        <path fill="#9553E6" d="M4 4H20V17H4Z"/>
+        <path fill="#763DCC" d="M7.79 5.29C8.86 7.23 8.74 9.41 5.75 9.85L5.4 6Z"/>
+        <g class="si_rubysinatra_ribbon si_rubysinatra_start">
+          <g class="si_rubysinatra_ribbon si_rubysinatra_replay">
+            <path fill="#FF752D" d="M4 9.2L5.89 10.65C6.51 12.08 9.48 12.72 11.95 12.72C15.44 12.72 18.33 11.86 18.81 10.04L20 9V17H4Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
