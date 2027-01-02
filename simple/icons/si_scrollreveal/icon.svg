@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_scrollreveal" width="128" height="128" viewBox="0 0 24 24" fill="#FFC536">
+  <title>ScrollReveal</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_scrollreveal_rise {
+        0%   { opacity: 0; transform: translateY(var(--si_scrollreveal_drop)) scale(.88,.32) }
+        15%  { opacity: 1 }
+        42%  { transform: translateY(-.53px) scale(.92,1.08) }
+        63%  { transform: translateY(.24px) scale(1.09,.93) }
+        82%  { transform: translateY(-.09px) scale(.98,1.025) }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+      @keyframes si_scrollreveal_bob {
+        0%   { opacity: 0; transform: translateY(var(--si_scrollreveal_drop)) scale(.7,.54) }
+        18%  { opacity: 1 }
+        38%  { transform: translateY(-.65px) scale(.87,1.16) }
+        59%  { transform: translateY(.26px) scale(1.16,.84) }
+        80%  { transform: translateY(-.13px) scale(.95,1.06) }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+      svg.si_scrollreveal .si_scrollreveal_part,
+      svg.si_scrollreveal:hover .si_scrollreveal_part > rect {
+        animation: var(--si_scrollreveal_motion,si_scrollreveal_rise) var(--si_scrollreveal_time,420ms)
+                   cubic-bezier(.27,.06,.25,1) var(--si_scrollreveal_wait) backwards;
+      }
+      svg.si_scrollreveal .si_scrollreveal_part > rect { transform-origin: inherit }
+      svg.si_scrollreveal:hover .si_scrollreveal_part {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_scrollreveal_part" style="transform-origin:3px 13px;--si_scrollreveal_wait:0ms;--si_scrollreveal_drop:6.7px">
+    <rect x="1.5" y="4" width="3" height="9" rx="1.5"/>
+  </g>
+  <g class="si_scrollreveal_part" style="transform-origin:9px 20px;--si_scrollreveal_wait:230ms;--si_scrollreveal_drop:2.6px">
+    <rect x="7.5" y="11" width="3" height="9" rx="1.5"/>
+  </g>
+  <g class="si_scrollreveal_part" style="transform-origin:15px 20px;--si_scrollreveal_wait:150ms;--si_scrollreveal_drop:2.6px;--si_scrollreveal_time:535ms">
+    <rect x="13.5" y="4" width="3" height="16" rx="1.5"/>
+  </g>
+  <g class="si_scrollreveal_part" style="transform-origin:21px 13px;--si_scrollreveal_wait:225ms;--si_scrollreveal_drop:6.7px">
+    <rect x="19.5" y="4" width="3" height="9" rx="1.5"/>
+  </g>
+  <g fill="#F89B06" style="--si_scrollreveal_motion:si_scrollreveal_bob">
+    <g class="si_scrollreveal_part" style="transform-origin:3px 20px;--si_scrollreveal_wait:155ms;--si_scrollreveal_drop:2.6px">
+      <rect x="1.5" y="16" width="3" height="4" rx="1.5"/>
+    </g>
+    <g class="si_scrollreveal_part" style="transform-origin:9px 8px;--si_scrollreveal_wait:75ms;--si_scrollreveal_drop:8.8px">
+      <rect x="7.5" y="4" width="3" height="4" rx="1.5"/>
+    </g>
+    <g class="si_scrollreveal_part" style="transform-origin:21px 20px;--si_scrollreveal_wait:380ms;--si_scrollreveal_drop:2.6px">
+      <rect x="19.5" y="16" width="3" height="4" rx="1.5"/>
+    </g>
+  </g>
+</svg>
