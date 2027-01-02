@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rolldown" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_rolldown_roll {
+      0%, 94%, 100% { transform: translateY(0) rotate(0deg) scale(1,1) }
+      16% { transform: translateY(-.38px) rotate(-3.4deg) scale(1.045,.84);
+            animation-timing-function: cubic-bezier(.43,0,.8,.42) }
+      34% { transform: translateY(1.95px) rotate(1.8deg) scale(.87,1.18);
+            animation-timing-function: cubic-bezier(.22,.63,.35,1) }
+      44% { transform: translateY(5.45px) rotate(1deg) scale(1.055,.815) }
+      63% { transform: translateY(-.35px) rotate(-2.1deg) scale(.96,1.035) }
+      79% { transform: translateY(.55px) rotate(.6deg) scale(1.015,.972) }
+    }
+    @keyframes si_rolldown_land {
+      0%, 29%, 100% { transform: translateY(0) scale(1,1) }
+      38% { transform: translateY(.45px) scale(.975,1.035) }
+      49% { transform: translateY(.48px) scale(1.065,.78) }
+      67% { transform: translateY(-.65px) scale(.956,1.044) }
+      83% { transform: translateY(.18px) scale(1.017,.966) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rolldown_top, .si_rolldown_top > g { transform-origin: 12px 1.75px }
+      .si_rolldown_base, .si_rolldown_base > g { transform-origin: 12px 22.65px }
+      .si_rolldown_top, svg.si_rolldown:hover .si_rolldown_top > g {
+        animation: si_rolldown_roll .8s ease-in-out
+      }
+      .si_rolldown_base, svg.si_rolldown:hover .si_rolldown_base > g {
+        animation: si_rolldown_land .8s ease-in-out
+      }
+      svg.si_rolldown:hover > g { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rolldown_base">
+    <g>
+      <path fill="#FF3C12" d="M3.6 9.65H20.4C22 9.65 22.86 11.53 21.82 12.75L13.46 22.01C12.68 22.87 11.32 22.87 10.54 22.01L2.18 12.75C1.14 11.53 2 9.65 3.6 9.65Z"/>
+    </g>
+  </g>
+  <g class="si_rolldown_top">
+    <g>
+      <path fill="#FF910A" d="M4.65 1.75H19.35C20.89 1.75 21.75 3.55 20.74 4.76L13.47 13.34C12.7 14.25 11.3 14.25 10.53 13.34L3.26 4.76C2.25 3.55 3.11 1.75 4.65 1.75Z"/>
+    </g>
+  </g>
+</svg>
