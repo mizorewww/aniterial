@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_renault" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_renault_press,.si_renault_repress{transform-origin:12px 12px}
+    .si_renault_glint,.si_renault_reglint{transform-origin:8.62px 5.19px}
+    @media (prefers-reduced-motion:no-preference){
+      @keyframes si_renault_pull{
+        0%{stroke-dashoffset:39px}
+        47%{stroke-dashoffset:16px}
+        72%{stroke-dashoffset:5.5px}
+        84%{stroke-dashoffset:6.65px}
+        100%{stroke-dashoffset:0}
+      }
+      @keyframes si_renault_fold{
+        0%{transform:scale(1.06,.84)}
+        28%{transform:scale(1.15,.75)}
+        60%{transform:scale(.97,1.045)}
+        77%{transform:scale(1.042,.963)}
+        91%{transform:scale(.99,1.011)}
+        100%{transform:scale(1)}
+      }
+      @keyframes si_renault_flash{
+        0%,37%{transform:translate(-2.8px,4.8px) scale(.1);opacity:0}
+        55%{transform:translate(-1.46px,2.5px) scale(.82);opacity:1}
+        72%{transform:translate(.46px,-.79px) scale(1.12)}
+        87%{transform:translate(-.12px,.21px) scale(.95)}
+        100%{transform:translate(0,0) scale(1)}
+      }
+      .si_renault_left,svg.si_renault:hover .si_renault_left path{animation:si_renault_pull 635ms ease-in-out}
+      .si_renault_right,svg.si_renault:hover .si_renault_right path{animation:si_renault_pull 650ms ease-in-out 55ms backwards}
+      .si_renault_press,svg.si_renault:hover .si_renault_repress{animation:si_renault_fold 750ms ease-in-out}
+      .si_renault_glint,svg.si_renault:hover .si_renault_reglint{animation:si_renault_flash 800ms ease-in-out}
+      svg.si_renault:hover .si_renault_press,svg.si_renault:hover .si_renault_glint{transform:none!important;opacity:1!important}
+      svg.si_renault:hover .si_renault_left,svg.si_renault:hover .si_renault_right{stroke-dashoffset:0!important}
+    }
+  </style>
+  <defs>
+    <mask id="si_renault_west" maskUnits="userSpaceOnUse" x="-2" y="-2" width="28" height="28">
+      <g class="si_renault_left">
+        <path d="M10.32 2.28 4.64 12 10.32 21.72 16 12 13.68 8.03" fill="none" stroke="white" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="44 48"/>
+      </g>
+    </mask>
+    <mask id="si_renault_east" maskUnits="userSpaceOnUse" x="-2" y="-2" width="28" height="28">
+      <g class="si_renault_right">
+        <path d="M13.68 21.72 19.36 12 13.68 2.28 8 12 10.32 15.97" fill="none" stroke="white" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="44 48"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_renault_press">
+    <g class="si_renault_repress">
+      <g mask="url(#si_renault_west)">
+        <path fill="#FFAD00" d="M3 1H17V23H3Z"/>
+        <path fill="#ED9200" d="M3 12H8V18H3ZM12 6H17V12H12Z"/>
+        <path fill="#FFCB10" d="M4.5 19 8.5 12 10.32 20.17 9 22.43H6Z"/>
+        <g class="si_renault_glint">
+          <g class="si_renault_reglint">
+            <path d="M8.04 6.18 9.2 4.2" fill="none" stroke="#FFF9DE" stroke-width=".59" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g mask="url(#si_renault_east)">
+        <path fill="#FFC20A" d="M7 1H21V23H7Z"/>
+        <path fill="#FFAC00" d="M15.2 1.2 21 10V12H16L13.68 3.83Z"/>
+        <path fill="#ED9200" d="M12 12H21V23H12Z"/>
+        <path fill="#FFAB00" d="M7 12H12V17H7Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
