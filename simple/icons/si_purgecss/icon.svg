@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_purgecss" width="128" height="128" viewBox="0 0 24 24">
+  <title>PurgeCSS</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_purgecss_press {
+        0%, 100% { transform: scale(1); }
+        15% { transform: translateY(.85px) scale(1.052,.88); }
+        36% { transform: translateY(-.31px) scale(.953,1.045); }
+        55% { transform: translateY(.26px) scale(1.025,.961); }
+        74% { transform: scale(.99,1.013); }
+      }
+      @keyframes si_purgecss_rise {
+        0% { transform: translateY(14px) scale(1.12,.77); }
+        12% { transform: translateY(9px) scale(1.1,.85); }
+        40% { transform: translateY(0) scale(.944,1.073); }
+        58% { transform: translateY(0) scale(1.052,.95); }
+        77% { transform: translateY(0) scale(.989,1.012); }
+        100% { transform: translateY(0) scale(1); }
+      }
+      @keyframes si_purgecss_punch {
+        0%, 32% { opacity: 0; transform: translateX(-.62px) scale(.15,.36); }
+        38% { opacity: 1; }
+        55% { transform: translateX(.16px) scale(1.1,.93); }
+        70% { transform: translateX(-.15px) scale(.89,1.036); }
+        85% { transform: translateX(.05px) scale(1.035,.981); }
+        100% { transform: translateX(0) scale(1); }
+      }
+      .si_purgecss_disk { transform-origin: 12px 12px; }
+      .si_purgecss_letter { transform-origin: 10.6px 22.5px; }
+      .si_purgecss_counter { transform-origin: 13px 9.3px; }
+      .si_purgecss_disk.si_purgecss_load, svg.si_purgecss:hover .si_purgecss_disk.si_purgecss_replay {
+        animation: si_purgecss_press 740ms ease-in-out;
+      }
+      .si_purgecss_letter.si_purgecss_load, svg.si_purgecss:hover .si_purgecss_letter.si_purgecss_replay {
+        animation: si_purgecss_rise 760ms ease-in-out;
+      }
+      .si_purgecss_counter.si_purgecss_load, svg.si_purgecss:hover .si_purgecss_counter.si_purgecss_replay {
+        animation: si_purgecss_punch 800ms ease-in-out;
+      }
+      svg.si_purgecss:hover .si_purgecss_load { transform: none !important; opacity: 1 !important; }
+    }
+  </style>
+  <defs>
+    <mask id="si_purgecss_rim" maskUnits="userSpaceOnUse" x="-8" y="-8" width="40" height="56" mask-type="alpha">
+      <circle cx="12" cy="12" r="10.5" fill="white"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_purgecss_disk si_purgecss_load">
+    <g class="si_purgecss_disk si_purgecss_replay">
+      <g mask="url(#si_purgecss_rim)">
+        <rect width="24" height="24" fill="#5061eb"/>
+        <g class="si_purgecss_letter si_purgecss_load">
+          <g class="si_purgecss_letter si_purgecss_replay">
+            <path fill="white" d="M9.75 26V5.72Q9.75 4.85 10.62 4.85H11.85C14.46 4.85 16.45 6.82 16.45 9.3S14.46 13.75 11.85 13.75H11.5V26Z"/>
+            <g class="si_purgecss_counter si_purgecss_load">
+              <g class="si_purgecss_counter si_purgecss_replay">
+                <path fill="#158ff1" d="M11.5 6.79Q11.5 6.06 12.13 6.46C13.58 7.38 14.89 8.32 14.89 9.3S13.58 11.22 12.13 12.14Q11.5 12.54 11.5 11.81Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
