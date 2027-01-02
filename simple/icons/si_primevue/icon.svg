@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_primevue">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_primevue_plate, .si_primevue_plate > g { transform-origin: 12px 8px }
+      .si_primevue_cap, .si_primevue_cap > g { transform-origin: 12px 12px }
+      .si_primevue_glint, .si_primevue_glint > g { transform-origin: 18px 5.75px }
+      .si_primevue_plate, svg.si_primevue:hover .si_primevue_plate > g {
+        animation: si_primevue_stack 610ms cubic-bezier(.38,0,.21,1) var(--si_primevue_lag,0ms) backwards
+      }
+      .si_primevue_cap, svg.si_primevue:hover .si_primevue_cap > g {
+        animation: si_primevue_unfold 740ms ease-in-out
+      }
+      .si_primevue_glint, svg.si_primevue:hover .si_primevue_glint > g {
+        animation: si_primevue_sparkle 800ms ease-in-out
+      }
+      svg.si_primevue:hover .si_primevue_auto { transform: none !important }
+      @keyframes si_primevue_stack {
+        0% { transform: scale(.76,.4) }
+        43% { transform: scale(.96,1.045) }
+        65% { transform: scale(1.04,.92) }
+        83% { transform: scale(.985,1.017) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_primevue_unfold {
+        0% { transform: scale(.88,.72) }
+        18% { transform: scale(.96,.62) }
+        46% { transform: scale(1.045,1.08) }
+        66% { transform: scale(1.018,.93) }
+        84% { transform: scale(.99,1.02) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_primevue_sparkle {
+        0%,30% { transform: rotate(-80deg) scale(.25) }
+        61% { transform: rotate(14deg) scale(1.32) }
+        77% { transform: rotate(-7deg) scale(.8) }
+        90% { transform: rotate(3deg) scale(1.075) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_primevue_plate si_primevue_auto">
+    <g>
+      <path fill="#9D80FD" d="M5.2 15.1Q5.2 14.5 5.85 14.15L11.1 11.55Q12 11.1 12.9 11.55L18.15 14.15Q18.8 14.5 18.8 15.1V16.2Q18.8 16.98 18.2 17.5L13.03 21.95Q12 22.85 10.97 21.95L5.8 17.5Q5.2 16.98 5.2 16.2Z"/>
+    </g>
+  </g>
+  <g class="si_primevue_plate si_primevue_auto" style="--si_primevue_lag:65ms">
+    <g>
+      <path fill="#067C5B" d="M3.9 9.3Q3.9 8.52 4.65 8.91L11.2 12.3Q12 12.72 12.8 12.3L19.35 8.91Q20.1 8.52 20.1 9.3V13.55Q20.1 14.35 19.47 14.86L13.55 19.76Q13.02 20.2 12.34 20.2H11.66Q10.98 20.2 10.45 19.76L4.53 14.86Q3.9 14.35 3.9 13.55Z"/>
+    </g>
+  </g>
+  <g class="si_primevue_plate si_primevue_auto" style="--si_primevue_lag:125ms">
+    <g>
+      <path fill="#0CA674" d="M2.8 6.95Q2.8 5.93 3.72 6.4L11.3 10.25Q12 10.61 12.7 10.25L20.28 6.4Q21.2 5.93 21.2 6.95V10.46Q21.2 11.33 20.46 11.77L13.02 16.12Q12 16.72 10.98 16.12L3.54 11.77Q2.8 11.33 2.8 10.46Z"/>
+    </g>
+  </g>
+  <g class="si_primevue_cap si_primevue_auto">
+    <g>
+      <path fill="#3CC58D" d="M1.9 4.55Q1.9 4.02 2.23 3.62L3.34 2.26Q3.72 1.8 4.3 1.8H5.65Q6.29 1.8 6.72 2.27L11.48 7.59Q12 8.17 12.52 7.59L17.28 2.27Q17.71 1.8 18.35 1.8H19.7Q20.28 1.8 20.66 2.26L21.77 3.62Q22.1 4.02 22.1 4.55V6.78Q22.1 7.75 21.26 8.2L12.95 12.72Q12 13.24 11.05 12.72L2.74 8.2Q1.9 7.75 1.9 6.78Z"/>
+      <g class="si_primevue_glint si_primevue_auto">
+        <g>
+          <path fill="#FFF" d="M17.67 4.17Q18 3.29 18.33 4.17C18.61 4.94 18.81 5.14 19.58 5.42Q20.46 5.75 19.58 6.08C18.81 6.36 18.61 6.56 18.33 7.33Q18 8.21 17.67 7.33C17.39 6.56 17.19 6.36 16.42 6.08Q15.54 5.75 16.42 5.42C17.19 5.14 17.39 4.94 17.67 4.17Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
