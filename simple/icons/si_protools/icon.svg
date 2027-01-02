@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_protools" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_protools_ring { transform-origin: 12px 12px }
+      .si_protools_wave { transform-origin: 12px 16.35px }
+      .si_protools_ring.si_protools_auto,
+      svg.si_protools:hover .si_protools_ring.si_protools_replay {
+        animation: si_protools_resonate 800ms ease-in-out;
+      }
+      .si_protools_wave.si_protools_auto,
+      svg.si_protools:hover .si_protools_wave.si_protools_replay {
+        animation: si_protools_pulse 740ms cubic-bezier(.35,0,.42,1);
+      }
+      svg.si_protools:hover .si_protools_auto { transform: none !important }
+      @keyframes si_protools_pulse {
+        0%, 100% { transform: skewX(0deg) scale(1,1) }
+        17% { transform: skewX(13deg) scale(1.025,.46) }
+        38% { transform: skewX(-7deg) scale(.99,1.115) }
+        55% { transform: skewX(-4deg) scale(1.02,.74) }
+        72% { transform: skewX(3deg) scale(.995,1.06) }
+        87% { transform: skewX(-1deg) scale(1.006,.96) }
+      }
+      @keyframes si_protools_resonate {
+        0%, 6%, 100% { transform: scale(1,1) }
+        21% { transform: scale(1.055,.92) }
+        41% { transform: scale(.97,1.065) }
+        57% { transform: scale(1.035,.963) }
+        73% { transform: scale(.986,1.023) }
+        88% { transform: scale(1.006,.993) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_protools_ring si_protools_auto">
+    <g class="si_protools_ring si_protools_replay">
+      <circle cx="12" cy="12" r="9.4" stroke="#129248" stroke-width="1.4"/>
+    </g>
+  </g>
+  <g class="si_protools_wave si_protools_auto">
+    <g class="si_protools_wave si_protools_replay">
+      <path d="M3.05 16.35C7.4 14.75 8.14 7.65 12 7.65S16.6 14.75 20.95 16.35"
+            stroke="#7ACB10" stroke-width="3.3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
