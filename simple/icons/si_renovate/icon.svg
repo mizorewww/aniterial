@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_renovate" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_renovate_roll {
+        0% { transform: translateY(-4.15px) }
+        14% { transform: translateY(-4.95px) }
+        64% { transform: translateY(.54px) }
+        84% { transform: translateY(-.16px) }
+        100% { transform: translateY(0) }
+      }
+      @keyframes si_renovate_press {
+        0% { transform: scale(.95,1.08) }
+        15% { transform: scale(1.03,.85) }
+        41% { transform: scale(.98,1.08) }
+        64% { transform: scale(1.035,.86) }
+        84% { transform: scale(.995,1.04) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_renovate_wet {
+        0% { transform: scaleY(.63) }
+        28% { transform: scaleY(1.02) }
+        40%,100% { transform: scaleY(1) }
+      }
+      @keyframes si_renovate_swing {
+        0% { transform: rotate(0deg) scaleY(1) }
+        19% { transform: rotate(9deg) scaleY(1.04) }
+        44% { transform: rotate(-9deg) scaleY(.93) }
+        68% { transform: rotate(6deg) scaleY(.96) }
+        86% { transform: rotate(-2deg) scaleY(1.02) }
+        100% { transform: rotate(0deg) scaleY(1) }
+      }
+      .si_renovate_roll, svg.si_renovate:hover .si_renovate_roll > g {
+        animation: si_renovate_roll .74s cubic-bezier(.4,0,.28,1)
+      }
+      .si_renovate_press, svg.si_renovate:hover .si_renovate_press > g {
+        transform-origin: 0 0;
+        animation: si_renovate_press .74s ease-in-out
+      }
+      .si_renovate_wet, svg.si_renovate:hover .si_renovate_wet > g {
+        transform-origin: 0 0;
+        animation: si_renovate_wet .74s ease-in-out
+      }
+      .si_renovate_swing, svg.si_renovate:hover .si_renovate_swing > g {
+        transform-origin: 0 7.65px;
+        animation: si_renovate_swing .8s ease-in-out
+      }
+      svg.si_renovate:hover .si_renovate_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_renovate_paint" maskUnits="userSpaceOnUse" x="-15" y="-26" width="30" height="40">
+      <g class="si_renovate_auto si_renovate_roll"><g>
+        <rect x="-9" y="-16" width="18" height="16" fill="white"/>
+      </g></g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(11.15 12.15) rotate(-45)">
+    <g mask="url(#si_renovate_paint)">
+      <g class="si_renovate_auto si_renovate_wet"><g>
+        <path fill="#20CFF5" d="M-6.05 0V-6.6a1.55 1.55 0 0 1 3.1 0v1.8a.7.7 0 0 0 1.4 0v-2.46a1.55 1.55 0 0 1 3.1 0v2.07a.7.7 0 0 0 1.4 0V-8.3a1.55 1.55 0 0 1 3.1 0V0Z"/>
+      </g></g>
+    </g>
+    <g class="si_renovate_auto si_renovate_roll"><g>
+      <path d="M6.8 0h.95c1.15 0 1.9.8 1.9 1.9v.95c0 1.3-.98 2.25-2.28 2.25H1.4A1.4 1.4 0 0 0 0 6.5v1.15" stroke="#247BD9" stroke-width="1.36" stroke-linecap="round"/>
+      <g class="si_renovate_auto si_renovate_press"><g>
+        <rect x="-7.35" y="-2.55" width="14.7" height="5.1" rx="1.75" fill="#2384EB"/>
+        <circle cx="-5.13" r=".86" fill="#BBF4FF"/>
+      </g></g>
+      <g class="si_renovate_auto si_renovate_swing"><g>
+        <path fill="#2384EB" d="M-1.58 7.65h3.16l.31 4.05a1.9 1.9 0 1 1-3.78 0Z"/>
+        <circle cy="11.9" r=".76" fill="white"/>
+        <rect x="-2.14" y="6.96" width="4.28" height="1.44" rx=".72" fill="#FF642D"/>
+      </g></g>
+    </g></g>
+  </g>
+</svg>

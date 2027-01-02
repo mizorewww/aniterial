@@ -2562,5 +2562,6 @@ const simpleIcons = {
 "si_removedotbg":{"title":"remove.bg","slug":"removedotbg","hex":"54616C","source":"https://www.remove.bg","group":5,"jelly":"Copy"},
 "si_renpy":{"title":"Ren'Py","slug":"renpy","hex":"FF7F7F","source":"https://renpy.org","group":1,"jelly":"Knowledge"},
 "si_renault":{"title":"Renault","slug":"renault","hex":"FFCC33","source":"https://media.renaultgroup.com","group":3,"jelly":"Gem"},
-"si_render":{"title":"Render","slug":"render","hex":"000000","source":"https://render.com","group":8,"jelly":"Model"}
+"si_render":{"title":"Render","slug":"render","hex":"000000","source":"https://render.com","group":8,"jelly":"Model"},
+"si_renovate":{"title":"Renovate","slug":"renovate","hex":"308BE3","source":"https://github.com/user-attachments/assets/8533178e-b2c4-4e15-bb3d-8df9e19e3760","guidelines":"https://docs.renovatebot.com/logo-brand-guidelines","group":5,"jelly":"Tools"}
 }
