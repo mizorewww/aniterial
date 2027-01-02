@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_readthedocs" width="128" height="128" viewBox="0 0 24 24">
+  <title>Read the Docs</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_readthedocs_book { --si_readthedocs_action: si_readthedocs_bounce 740ms; }
+      .si_readthedocs_left { --si_readthedocs_action: si_readthedocs_fold 660ms; }
+      .si_readthedocs_right { --si_readthedocs_action: si_readthedocs_open 750ms; }
+      .si_readthedocs_line { --si_readthedocs_action: si_readthedocs_read 560ms var(--si_readthedocs_delay); }
+      .si_readthedocs_auto, .si_readthedocs_replay { transform-origin: 9.4px 12px; }
+      .si_readthedocs_line, .si_readthedocs_line > g { transform-origin: 12.25px 12px; }
+      .si_readthedocs_auto, svg.si_readthedocs:hover .si_readthedocs_replay {
+        animation: var(--si_readthedocs_action) cubic-bezier(.32,0,.21,1);
+      }
+      svg.si_readthedocs:hover .si_readthedocs_auto { transform: none !important; }
+      @keyframes si_readthedocs_bounce {
+        0%, 100% { transform: translateY(0) scaleY(1); }
+        21% { transform: translateY(.4px) scaleY(.88); }
+        46% { transform: translateY(-.4px) scaleY(1.012); }
+        68% { transform: translateY(.18px) scaleY(.975); }
+        84% { transform: translateY(-.06px) scaleY(1.006); }
+      }
+      @keyframes si_readthedocs_fold {
+        0%, 100% { transform: scaleX(1) skewY(0deg); }
+        22% { transform: scaleX(.77) skewY(15deg); }
+        43% { transform: scaleX(1.14) skewY(-8deg); }
+        66% { transform: scaleX(.956) skewY(3.2deg); }
+        84% { transform: scaleX(1.018) skewY(-1deg); }
+      }
+      @keyframes si_readthedocs_open {
+        0%, 100% { transform: scaleX(1) skewY(0deg); }
+        21% { transform: scaleX(.69) skewY(-10deg); }
+        47% { transform: scaleX(1.105) skewY(4deg); }
+        67% { transform: scaleX(.962) skewY(-3.5deg); }
+        85% { transform: scaleX(1.013) skewY(1deg); }
+      }
+      @keyframes si_readthedocs_read {
+        0%, 100% { transform: scaleX(1) skewY(0deg); }
+        25% { transform: scaleX(.45) skewY(4deg); }
+        58% { transform: scaleX(1.044) skewY(-2deg); }
+        79% { transform: scaleX(.96) skewY(1.2deg); }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_readthedocs_cutouts" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <rect x="-4" y="-4" width="32" height="32" fill="white"/>
+      <path d="M5.04 4.78Q6.1 4.37 7.39 4.49M5.04 7.64Q6.1 7.23 7.39 7.35M5.04 10.5Q6.1 10.09 7.39 10.21"
+            fill="none" stroke="black" stroke-width="1.37" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_readthedocs_auto si_readthedocs_book" fill="none" stroke="#2869F3" stroke-linejoin="round" stroke-linecap="round">
+    <g class="si_readthedocs_replay">
+      <g class="si_readthedocs_auto si_readthedocs_left">
+        <g class="si_readthedocs_replay">
+          <path mask="url(#si_readthedocs_cutouts)" fill="#329FFA" stroke-width="1.45" paint-order="stroke"
+                d="M9.4 2.74C7.85 2.31 5.89 2.03 4.47 2.53Q3.65 2.82 3.65 3.84V19.28Q3.65 20.67 4.97 20.37C6.38 20.05 7.91 20.18 9.4 20.65Z"/>
+        </g>
+      </g>
+      <g class="si_readthedocs_auto si_readthedocs_right">
+        <g class="si_readthedocs_replay">
+          <path stroke-width="1.5" d="M9.4 2.74C12.83 3.73 15.88 3.55 18.69 2.96Q20.35 2.61 20.35 4.31V19.57Q20.35 20.92 19.02 21.26C15.86 22.08 12.57 21.65 9.4 20.65Z"/>
+          <g stroke-width="1.36">
+            <g class="si_readthedocs_auto si_readthedocs_line" style="--si_readthedocs_delay:60ms">
+              <g class="si_readthedocs_replay"><path d="M12.25 6.08Q14.79 6.76 17.5 6.22"/></g>
+            </g>
+            <g class="si_readthedocs_auto si_readthedocs_line" style="--si_readthedocs_delay:120ms">
+              <g class="si_readthedocs_replay"><path d="M12.25 8.94Q14.79 9.62 17.5 9.08"/></g>
+            </g>
+            <g class="si_readthedocs_auto si_readthedocs_line" style="--si_readthedocs_delay:180ms">
+              <g class="si_readthedocs_replay"><path d="M12.25 11.8Q14.79 12.48 17.5 11.94"/></g>
+            </g>
+            <g class="si_readthedocs_auto si_readthedocs_line" style="--si_readthedocs_delay:240ms">
+              <g class="si_readthedocs_replay"><path d="M12.25 14.66Q14.79 15.34 17.5 14.8"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
