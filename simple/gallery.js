@@ -2368,5 +2368,6 @@ const simpleIcons = {
 "si_pomerium":{"title":"Pomerium","slug":"pomerium","hex":"6F43E7","source":"https://www.pomerium.com/static-img/logo-light-icon.svg","group":6,"jelly":"Columns"},
 "si_pond5":{"title":"Pond5","slug":"pond5","hex":"000000","source":"https://pond5.com","group":8,"jelly":"More"},
 "si_popos":{"title":"Pop!_OS","slug":"popos","hex":"48B9C7","source":"https://github.com/system76/brand/blob/7a31740b54f929b62a165baa61dfb0b5164261e8/Pop_OS%20branding/Pop_icon.svg","group":5,"jelly":"Terminal"},
-"si_porkbun":{"title":"Porkbun","slug":"porkbun","hex":"EF7878","source":"https://porkbun.design","guidelines":"https://porkbun.design/guidelines.html","group":1,"jelly":"Like"}
+"si_porkbun":{"title":"Porkbun","slug":"porkbun","hex":"EF7878","source":"https://porkbun.design","guidelines":"https://porkbun.design/guidelines.html","group":1,"jelly":"Like"},
+"si_porsche":{"title":"Porsche","slug":"porsche","hex":"B12B28","source":"https://www.porsche.com","group":1,"jelly":"Medal"}
 }
