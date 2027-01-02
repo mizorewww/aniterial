@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_redash" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_redash_auto > * { transform-origin: inherit }
+      .si_redash_auto, svg.si_redash:hover .si_redash_auto > * {
+        animation: var(--si_redash_motion) cubic-bezier(.38,0,.26,1) backwards;
+      }
+      svg.si_redash:hover .si_redash_auto { transform: none !important; opacity: 1 !important }
+      @keyframes si_redash_reply {
+        0%,100% { transform: scale(1) }
+        14% { transform: scale(1.055,.865) }
+        33% { transform: scale(.971,1.038) }
+        54% { transform: scale(1.052,.917) }
+        69% { transform: scale(.958,1.046) }
+        85% { transform: scale(1.019,.975) }
+      }
+      @keyframes si_redash_data {
+        0% { transform: scaleY(.08); opacity: 0 }
+        13% { opacity: 1 }
+        40% { transform: scaleY(1.115) }
+        63% { transform: scaleY(.925) }
+        82% { transform: scaleY(1.036) }
+        100% { transform: scaleY(1) }
+      }
+      @keyframes si_redash_tail {
+        0%,18% { transform: skewX(9deg) scaleY(.54) }
+        35% { transform: skewX(-3deg) scaleY(.82) }
+        55% { transform: skewX(7deg) scaleY(.59) }
+        72% { transform: skewX(-9deg) scaleY(1.067) }
+        85% { transform: skewX(4deg) scaleY(.934) }
+        94% { transform: skewX(-1deg) scaleY(1.016) }
+        100% { transform: skewX(0deg) scaleY(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_redash_auto" style="--si_redash_motion:si_redash_reply 748ms;transform-origin:12px 13.9px">
+    <g fill="#ee4946">
+      <g class="si_redash_auto" style="--si_redash_motion:si_redash_tail 800ms;transform-origin:11.25px 16.3px">
+        <path d="M11.25 16.3H18.49L12.19 22.43C11.84 22.77 11.25 22.53 11.25 22.04Z"/>
+      </g>
+      <path d="M19.58 14.96A8.9 8.9 0 0 1 5.51 16.39Q11 12.2 19.58 14.96Z"/>
+      <path fill="#ff6b58" d="M5.51 16.39A8.9 8.9 0 1 1 19.58 14.96C16.1 17.52 9.69 18.13 5.51 16.39Z"/>
+      <g fill="#f9f6ff">
+        <g class="si_redash_auto" style="--si_redash_motion:si_redash_data 400ms 60ms;transform-origin:6.75px 13.9px">
+          <rect x="5.725" y="11.45" width="2.05" height="2.45" rx=".72"/>
+        </g>
+        <g class="si_redash_auto" style="--si_redash_motion:si_redash_data 400ms 145ms;transform-origin:10.25px 13.9px">
+          <rect x="9.225" y="8.65" width="2.05" height="5.25" rx=".72"/>
+        </g>
+        <g class="si_redash_auto" style="--si_redash_motion:si_redash_data 400ms 230ms;transform-origin:13.75px 13.9px">
+          <rect x="12.725" y="10.2" width="2.05" height="3.7" rx=".72"/>
+        </g>
+        <g class="si_redash_auto" style="--si_redash_motion:si_redash_data 400ms 315ms;transform-origin:17.25px 13.9px">
+          <rect x="16.225" y="6.5" width="2.05" height="7.4" rx=".72"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

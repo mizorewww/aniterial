@@ -2538,5 +2538,6 @@ const simpleIcons = {
 "si_redbull":{"title":"Red Bull","slug":"redbull","hex":"DB0A40","source":"https://www.redbull.com","group":1,"jelly":"Sun"},
 "si_redcandlegames":{"title":"Red Candle Games","slug":"redcandlegames","hex":"D23735","source":"https://shop.redcandlegames.com","group":1,"jelly":"Flame"},
 "si_redhat":{"title":"Red Hat","slug":"redhat","hex":"EE0000","source":"https://www.redhat.com/en/about/brand/new-brand/details","group":1,"jelly":"Stop"},
-"si_redhatopenshift":{"title":"Red Hat Open Shift","slug":"redhatopenshift","hex":"EE0000","source":"https://www.openshift.com","group":1,"jelly":"Repost"}
+"si_redhatopenshift":{"title":"Red Hat Open Shift","slug":"redhatopenshift","hex":"EE0000","source":"https://www.openshift.com","group":1,"jelly":"Repost"},
+"si_redash":{"title":"Redash","slug":"redash","hex":"FF7964","source":"https://github.com/getredash/website/blob/c454b523fdaa60218845313904c5498cda7e7b7a/static/assets/images/elements/redash-logo.svg","group":1,"jelly":"Views"}
 }
