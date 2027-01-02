@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pug" width="128" height="128" viewBox="0 0 24 24" fill="#F6AE55">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pug_paw { transform-origin: 12px 12px; --si_pug_motion: si_pug_step }
+      .si_pug_pad { transform-origin: 12px 21.5px; --si_pug_motion: si_pug_press }
+      .si_pug_inner { transform-origin: 12px 9.8px; --si_pug_motion: si_pug_roll }
+      .si_pug_outer { transform-origin: 12px 11px; --si_pug_motion: si_pug_splay }
+      .si_pug_replay { transform-origin: inherit }
+      .si_pug_load, svg.si_pug:hover .si_pug_replay {
+        animation: var(--si_pug_motion) 800ms cubic-bezier(.38,0,.26,1);
+      }
+      svg.si_pug:hover .si_pug_load { transform: none !important }
+      @keyframes si_pug_step {
+        0%, 91%, 100% { transform: none }
+        19% { transform: translateY(-2.2px) rotate(-6deg) scale(.86,.88) }
+        37% { transform: translateY(1.15px) rotate(0deg) scale(1.02,.94) }
+        56% { transform: translateY(-.48px) rotate(1.6deg) scale(.98,1.01) }
+        73% { transform: translateY(.2px) rotate(-.6deg) scale(1,.99) }
+      }
+      @keyframes si_pug_press {
+        0%, 16%, 90%, 100% { transform: none }
+        36% { transform: scale(1.12,.71) }
+        54% { transform: scale(.94,1.055) }
+        72% { transform: scale(1.035,.948) }
+      }
+      @keyframes si_pug_roll {
+        0%, 24%, 95%, 100% { transform: none }
+        43% { transform: translateY(.9px) scale(1.04,.65) }
+        60% { transform: translateY(-.15px) scale(.97,1.09) }
+        78% { transform: translateY(.17px) scale(1.01,.96) }
+      }
+      @keyframes si_pug_splay {
+        0%, 29%, 100% { transform: none }
+        47% { transform: translateY(.38px) scale(1.045,.72) }
+        64% { transform: translateY(-.18px) scale(.98,1.075) }
+        81% { transform: translateY(.08px) scale(1.012,.96) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pug_paw si_pug_load">
+    <g class="si_pug_replay">
+      <g class="si_pug_pad si_pug_load" fill="#A45740">
+        <g class="si_pug_replay">
+          <path d="M10.6 12h2.8c.99 0 1.76.4 2.36 1.18l2.72 3.55c1.86 2.44-.47 5.85-3.24 4.53C14 20.67 13.12 20.35 12 20.35s-2 .32-3.24.91c-2.77 1.32-5.1-2.09-3.24-4.53l2.72-3.55C8.84 12.4 9.61 12 10.6 12Z"/>
+        </g>
+      </g>
+      <g class="si_pug_inner si_pug_load">
+        <g class="si_pug_replay">
+          <ellipse cx="9" cy="6.1" rx="2.25" ry="3.7"/>
+          <ellipse cx="15" cy="6.1" rx="2.25" ry="3.7"/>
+        </g>
+      </g>
+      <g class="si_pug_outer si_pug_load">
+        <g class="si_pug_replay">
+          <ellipse cx="3.9" cy="11" rx="2.1" ry="3.2" transform="rotate(-29 3.9 11)"/>
+          <ellipse cx="20.1" cy="11" rx="2.1" ry="3.2" transform="rotate(29 20.1 11)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
