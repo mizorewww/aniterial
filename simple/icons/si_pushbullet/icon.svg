@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pushbullet" width="128" height="128" viewBox="0 0 24 24" fill="#35B65A">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pushbullet_ring { transform-origin: 12px 12px }
+      .si_pushbullet_bar { transform-origin: 8.3px 12px }
+      .si_pushbullet_tip { transform-origin: 11.2px 12px }
+      svg.si_pushbullet > g > g { transform-origin: inherit }
+      svg.si_pushbullet:hover > g { transform: none !important }
+      .si_pushbullet_ring, svg.si_pushbullet:hover .si_pushbullet_ring > g {
+        animation: si_pushbullet_pulse 800ms ease-in-out;
+      }
+      .si_pushbullet_bar, svg.si_pushbullet:hover .si_pushbullet_bar > g {
+        animation: si_pushbullet_push 800ms cubic-bezier(.38,0,.25,1);
+      }
+      .si_pushbullet_tip, svg.si_pushbullet:hover .si_pushbullet_tip > g {
+        animation: si_pushbullet_send 800ms cubic-bezier(.38,0,.25,1);
+      }
+      @keyframes si_pushbullet_push {
+        0%, 94%, 100% { transform: translateX(0) scale(1) }
+        20% { transform: translateX(-1.2px) scale(1.06,.76) }
+        34% { transform: translateX(.56px) scale(.82,1.13) }
+        48% { transform: translateX(-.85px) scale(1.16,.79) }
+        68% { transform: translateX(-.37px) scale(.96,1.06) }
+        82% { transform: translateX(.1px) scale(1.03,.97) }
+      }
+      @keyframes si_pushbullet_send {
+        0%, 100% { transform: translateX(0) scale(1) }
+        20% { transform: translateX(-1px) scale(.86,1.08) }
+        34% { transform: translateX(.58px) scale(.78,1.13) }
+        48% { transform: translateX(1.48px) scale(1.04,.83) }
+        68% { transform: translateX(-.34px) scale(.96,1.07) }
+        82% { transform: translateX(.16px) scale(1.02,.97) }
+      }
+      @keyframes si_pushbullet_pulse {
+        0%, 94%, 100% { transform: translateX(0) scale(1) }
+        21% { transform: translateX(-.32px) scale(1.01,.97) }
+        34% { transform: translateX(0) scale(.96,1.035) }
+        50% { transform: translateX(.24px) scale(1.06,.93) }
+        70% { transform: translateX(-.12px) scale(.975,1.03) }
+        83% { transform: translateX(.04px) scale(1.01,.99) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pushbullet_ring">
+    <g>
+      <circle cx="12" cy="12" r="9.6" fill="none" stroke="#35B65A" stroke-width="1.65"/>
+    </g>
+  </g>
+  <g class="si_pushbullet_bar">
+    <g>
+      <rect x="7" y="7.65" width="2.6" height="8.7" rx="1" fill="#329BFA"/>
+    </g>
+  </g>
+  <g class="si_pushbullet_tip">
+    <g>
+      <path d="M12.1 7.65H14C16.28 7.65 17.95 9.62 17.95 12S16.28 16.35 14 16.35H12.1C11.56 16.35 11.2 15.99 11.2 15.45V8.55C11.2 8.01 11.56 7.65 12.1 7.65Z"/>
+    </g>
+  </g>
+</svg>
