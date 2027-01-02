@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qdrant" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_qdrant_hook { --si_qdrant_move:si_qdrant_hook; transform-origin:6px 18px }
+      .si_qdrant_stem { --si_qdrant_move:si_qdrant_stem; transform-origin:19px 19px }
+      .si_qdrant_roof { --si_qdrant_move:si_qdrant_roof; transform-origin:12px 7px }
+      .si_qdrant_core { --si_qdrant_move:si_qdrant_core; --si_qdrant_time:800ms; transform-origin:12px 12px }
+      .si_qdrant_replay { transform-origin:inherit }
+      .si_qdrant_auto, svg.si_qdrant:hover .si_qdrant_replay {
+        animation:var(--si_qdrant_move) var(--si_qdrant_time,750ms) cubic-bezier(.35,0,.24,1)
+      }
+      svg.si_qdrant:hover .si_qdrant_auto { transform:none !important }
+      @keyframes si_qdrant_hook {
+        0%,100% { transform:translate(0,0) scale(1) }
+        12% { transform:translate(.18px,-.24px) scale(1,.954) }
+        34% { transform:translate(-1.68px,.7px) scale(.94,1) }
+        57% { transform:translate(0,-.43px) scale(1,1.014) }
+        74% { transform:translate(0,.18px) scale(1,.983) }
+        88% { transform:translate(0,-.06px) scale(1,1.005) }
+      }
+      @keyframes si_qdrant_stem {
+        0%,100% { transform:translate(0,0) scale(1) }
+        13% { transform:translate(-.18px,-.25px) scale(1,.96) }
+        39% { transform:translate(1.68px,1.29px) scale(.96,.95) }
+        62% { transform:translate(0,-.38px) scale(1,1.02) }
+        77% { transform:translate(0,.19px) scale(1,.988) }
+        90% { transform:translate(0,-.05px) scale(1,1.003) }
+      }
+      @keyframes si_qdrant_roof {
+        0%,100% { transform:translateY(0) scale(1) }
+        12% { transform:translateY(.65px) scale(1,.89) }
+        33% { transform:translateY(-1px) scale(.89,.93) }
+        65% { transform:translateY(.58px) scale(1,.9) }
+        82% { transform:translateY(-.09px) scale(1,1.028) }
+        94% { transform:translateY(.04px) scale(1,.99) }
+      }
+      @keyframes si_qdrant_core {
+        0% { transform:translateY(0) scale(1) rotate(0) }
+        13% {
+          transform:translateY(.33px) scale(.91,.77) rotate(-17deg);
+          animation-timing-function:cubic-bezier(.38,.05,.3,1)
+        }
+        63% { transform:translateY(-.43px) scale(.97,1.06) rotate(370deg) }
+        76% { transform:translateY(.48px) scale(1.1,.85) rotate(356deg) }
+        89% { transform:translateY(-.17px) scale(.97,1.05) rotate(362deg) }
+        100% { transform:translateY(0) scale(1) rotate(360deg) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_qdrant_cube">
+      <path d="M11.48 8.5Q12 8.2 12.52 8.5L14.75 9.79Q15.25 10.08 15.25 10.66V13.34Q15.25 13.92 14.75 14.21L12.52 15.5Q12 15.8 11.48 15.5L9.25 14.21Q8.75 13.92 8.75 13.34V10.66Q8.75 10.08 9.25 9.79Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_qdrant_auto si_qdrant_hook">
+    <g class="si_qdrant_replay">
+      <path fill="#E52451" d="M3 7.55Q3 6.69 3.75 7.12L5.7 8.25Q6.45 8.68 6.45 9.54V14.43Q6.45 15.23 7.14 15.63L11.25 18Q12 18.43 12.75 18L14.57 16.95Q15.25 16.56 15.25 17.34V20.04Q15.25 20.74 14.64 21.09L13 22.04Q12 22.62 11 22.04L4.07 18.04Q3 17.42 3 16.19Z"/>
+    </g>
+  </g>
+  <g class="si_qdrant_auto si_qdrant_stem">
+    <g class="si_qdrant_replay">
+      <path fill="#BC1254" d="M17.55 9.54Q17.55 8.68 18.3 8.25L20.25 7.12Q21 6.69 21 7.55V18.96Q21 19.7 20.36 20.07L18.32 21.25Q17.55 21.69 17.55 20.81Z"/>
+    </g>
+  </g>
+  <g class="si_qdrant_auto si_qdrant_roof">
+    <g class="si_qdrant_replay">
+      <path fill="#FF6081" d="M3 7.55Q3 6.57 4.07 5.95L11 1.95Q12 1.37 13 1.95L19.93 5.95Q21 6.57 21 7.55L17.55 9.54Q17.55 8.77 16.86 8.37L12.75 6Q12 5.57 11.25 6L7.14 8.37Q6.45 8.77 6.45 9.54Z"/>
+    </g>
+  </g>
+  <g class="si_qdrant_auto si_qdrant_core">
+    <g class="si_qdrant_replay">
+      <g clip-path="url(#si_qdrant_cube)">
+        <path fill="#E52451" d="M8 8H16V16H8Z"/>
+        <path fill="#BC1254" d="M12 9H16V16H12Z"/>
+        <path fill="#FF6081" d="M8 7H16V9.69L12 12 8 9.69Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

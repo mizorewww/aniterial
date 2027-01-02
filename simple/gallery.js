@@ -2455,5 +2455,6 @@ const simpleIcons = {
 "si_qantas":{"title":"Qantas","slug":"qantas","hex":"E40000","source":"https://www.qantas.com","group":1,"jelly":"Checkpoint"},
 "si_qase":{"title":"Qase","slug":"qase","hex":"4F46DC","source":"https://qase.io","license":{"type":"custom","url":"https://github.com/simple-icons/simple-icons/pull/9907#issuecomment-1831377594"},"group":5,"jelly":"Reasoning"},
 "si_qatarairways":{"title":"Qatar Airways","slug":"qatarairways","hex":"5C0D34","source":"https://www.qatarairways.com/press-releases/en-WW/media_kits","group":7,"jelly":"Share"},
-"si_qbittorrent":{"title":"qbittorrent","slug":"qbittorrent","hex":"2F67BA","source":"https://github.com/qbittorrent/qBittorrent/blob/73028f9930d9ab9d89edb60ed4aedb66d75669d9/src/icons/qbittorrent-tray-light.svg","group":5,"jelly":"Download"}
+"si_qbittorrent":{"title":"qbittorrent","slug":"qbittorrent","hex":"2F67BA","source":"https://github.com/qbittorrent/qBittorrent/blob/73028f9930d9ab9d89edb60ed4aedb66d75669d9/src/icons/qbittorrent-tray-light.svg","group":5,"jelly":"Download"},
+"si_qdrant":{"title":"Qdrant","slug":"qdrant","hex":"DC244C","source":"https://qdrant.tech/img/brand-resources-logos/qdrant-brandmark-white.svg","guidelines":"https://qdrant.tech/brand-resources/","group":1,"jelly":"Model"}
 }
