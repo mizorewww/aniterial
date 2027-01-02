@@ -2424,5 +2424,6 @@ const simpleIcons = {
 "si_protonvpn":{"title":"Proton VPN","slug":"protonvpn","hex":"66DEB1","source":"https://proton.me/media/kit","group":4,"jelly":"Approval"},
 "si_protondb":{"title":"ProtonDB","slug":"protondb","hex":"F50057","source":"https://www.protondb.com","group":7,"jelly":"Database"},
 "si_protractor":{"title":"Protractor","slug":"protractor","hex":"ED163A","source":"https://github.com/angular/protractor/blob/4bc80d1a459542d883ea9200e4e1f48d265d0fda/logo.svg","group":1,"jelly":"Target"},
-"si_proxmox":{"title":"Proxmox","slug":"proxmox","hex":"E57000","source":"https://www.proxmox.com/en/news/media-kit","guidelines":"https://www.proxmox.com/en/news/media-kit","group":2,"jelly":"Close"}
+"si_proxmox":{"title":"Proxmox","slug":"proxmox","hex":"E57000","source":"https://www.proxmox.com/en/news/media-kit","guidelines":"https://www.proxmox.com/en/news/media-kit","group":2,"jelly":"Close"},
+"si_pterodactyl":{"title":"Pterodactyl","slug":"pterodactyl","hex":"10539F","source":"https://github.com/pterodactyl/panel/blob/eaf46429f2a001469fb5f18f7891ce8e5be7f049/public/favicons/favicon-96x96.png","group":5,"jelly":"Share"}
 }
