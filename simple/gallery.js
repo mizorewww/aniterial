@@ -2390,5 +2390,6 @@ const simpleIcons = {
 "si_prestashop":{"title":"PrestaShop","slug":"prestashop","hex":"DF0067","source":"https://prestashop.com/brand-book","group":7,"jelly":"Cart"},
 "si_presto":{"title":"Presto","slug":"presto","hex":"5890FF","source":"https://github.com/prestodb/presto/blob/414ab2a6bbdcca6479c2615b048920adac34dd20/presto-docs/src/main/resources/logo/web/fb/dark-blue/Presto_FB_Lockups_DARKBLUE_BG-14.svg","group":5,"jelly":"More"},
 "si_prettier":{"title":"Prettier","slug":"prettier","hex":"F7B93E","source":"https://github.com/prettier/prettier-logo/blob/06997b307e0608ebee2044dafa0b9429d6b5a103/images/prettier-icon-clean-centred.svg","group":2,"jelly":"Sort"},
-"si_pretzel":{"title":"Pretzel","slug":"pretzel","hex":"1BB3A4","source":"https://www.pretzel.rocks","group":5,"jelly":"Music"}
+"si_pretzel":{"title":"Pretzel","slug":"pretzel","hex":"1BB3A4","source":"https://www.pretzel.rocks","group":5,"jelly":"Music"},
+"si_prevention":{"title":"Prevention","slug":"prevention","hex":"44C1C5","source":"https://prevention.com","group":5,"jelly":"Columns"}
 }

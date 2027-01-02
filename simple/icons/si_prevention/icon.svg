@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_prevention" width="128" height="128" viewBox="0 0 24 24" fill="#008894" fill-rule="evenodd">
+  <style>
+    @media (max-width:32px) {
+      .si_prevention_type { transform-origin:12px 12px; transform:scaleY(1.24) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_prevention_letter, .si_prevention_letter > g { transform-origin:12px 14.25px }
+      .si_prevention_letter, svg.si_prevention:hover .si_prevention_letter > g {
+        animation:si_prevention_print 380ms ease-in-out var(--beat)
+      }
+      .si_prevention_dot, .si_prevention_dot > g { transform-origin:17.5px 9.89px }
+      .si_prevention_dot, svg.si_prevention:hover .si_prevention_dot > g {
+        animation:si_prevention_bounce 520ms ease-in-out 280ms
+      }
+      svg.si_prevention:hover .si_prevention_letter,
+      svg.si_prevention:hover .si_prevention_dot { transform:none!important }
+      svg.si_prevention:hover .si_prevention_letter { fill:#008894!important }
+      @keyframes si_prevention_print {
+        0%,100% { transform:translateY(0) scaleY(1); fill:#008894 }
+        17% { transform:translateY(0) scaleY(.89) }
+        46% { transform:translateY(-.31px) scaleY(1.1); fill:#03a7ae }
+        74% { transform:translateY(0) scaleY(.96) }
+      }
+      @keyframes si_prevention_bounce {
+        0%,100% { transform:translateY(0) scale(1,1) }
+        12% { transform:translateY(.26px) scale(1.16,.82) }
+        25% { transform:translateY(-.92px) scale(.93,1.18) }
+        42% { transform:translateY(-1.6px) scale(1.06,1.06) }
+        66% { transform:translateY(.17px) scale(1.16,.81) }
+        81% { transform:translateY(-.31px) scale(.97,1.06) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_prevention_type">
+    <g class="si_prevention_letter" style="--beat:0ms"><g>
+      <path d="M1.13 13.9v-3.72q0-.45.47-.45h.67c.97 0 1.49.52 1.49 1.47 0 .98-.58 1.54-1.51 1.54h-.38v1.16a.37.37 0 0 1-.74 0Zm.74-3.5v1.67h.36c.52 0 .81-.29.81-.86 0-.55-.27-.81-.8-.81Z"/>
+    </g></g>
+    <g class="si_prevention_letter" style="--beat:40ms"><g>
+      <path d="M4.06 13.93v-2.62a.32.32 0 0 1 .64 0v.15c.15-.31.34-.49.59-.49.2 0 .31.14.31.33 0 .2-.1.33-.33.35-.36.03-.54.35-.54.92v1.36a.335.335 0 0 1-.67 0Z"/>
+    </g></g>
+    <g class="si_prevention_letter" style="--beat:80ms"><g>
+      <path d="M6.15 12.88h1.27q.31 0 .31-.33c0-1.03-.39-1.58-1.09-1.58-.73 0-1.14.64-1.14 1.66 0 1.05.44 1.64 1.27 1.64.3 0 .56-.07.74-.21.26-.22.03-.68-.29-.53-.14.07-.27.12-.45.12-.39 0-.58-.24-.62-.77Zm.01-.56c.04-.5.21-.78.48-.78.3 0 .45.27.47.78Z"/>
+    </g></g>
+    <g class="si_prevention_letter" style="--beat:120ms"><g>
+      <path d="M7.81 11.41c-.12-.46.53-.62.64-.17l.46 1.94.47-1.94c.11-.45.75-.29.63.17l-.7 2.52q-.09.34-.41.34t-.4-.34Z"/>
+    </g></g>
+    <g class="si_prevention_letter" style="--beat:160ms"><g>
+      <path d="M10.65 12.88h1.27q.31 0 .31-.33c0-1.03-.39-1.58-1.09-1.58-.73 0-1.14.64-1.14 1.66 0 1.05.44 1.64 1.27 1.64.3 0 .56-.07.74-.21.26-.22.03-.68-.29-.53-.14.07-.27.12-.45.12-.39 0-.58-.24-.62-.77Zm.01-.56c.04-.5.21-.78.48-.78.3 0 .45.27.47.78Z"/>
+    </g></g>
+    <g class="si_prevention_letter" style="--beat:200ms"><g>
+      <path d="M12.54 13.93V11.3a.32.32 0 0 1 .64 0v.05c.16-.25.4-.38.7-.38.56 0 .86.41.86 1.1v1.86a.335.335 0 0 1-.67 0v-1.8c0-.35-.1-.53-.36-.53-.29 0-.5.25-.5.7v1.63a.335.335 0 0 1-.67 0Z"/>
+    </g></g>
+    <g class="si_prevention_letter" style="--beat:240ms"><g>
+      <path d="M15.36 11.65h-.13a.31.31 0 0 1 0-.62h.13v-.5c0-.21.13-.31.32-.39.22-.09.35.01.35.23v.66h.41a.31.31 0 0 1 0 .62h-.41v1.61c0 .3.1.41.35.36.19-.04.33.06.35.25.03.24-.15.4-.57.4-.57 0-.8-.35-.8-1.01Z"/>
+    </g></g>
+    <g class="si_prevention_letter" style="--beat:280ms"><g>
+      <path d="M17.16 11.32a.34.34 0 0 1 .68 0v2.61a.34.34 0 0 1-.68 0Z"/>
+    </g></g>
+    <g class="si_prevention_letter" style="--beat:320ms"><g>
+      <path d="M19.24 10.97c.76 0 1.15.63 1.15 1.65 0 1.01-.39 1.65-1.15 1.65s-1.14-.64-1.14-1.65c0-1.02.39-1.65 1.14-1.65Zm0 .61c-.36 0-.49.4-.49 1.04 0 .63.13 1.04.49 1.04s.5-.41.5-1.04c0-.64-.14-1.04-.5-1.04Z"/>
+    </g></g>
+    <g class="si_prevention_letter" style="--beat:360ms"><g>
+      <path d="M20.68 13.93V11.3a.32.32 0 0 1 .64 0v.05c.16-.25.4-.38.7-.38.56 0 .86.41.86 1.1v1.86a.335.335 0 0 1-.67 0v-1.8c0-.35-.1-.53-.36-.53-.29 0-.5.25-.5.7v1.63a.335.335 0 0 1-.67 0Z"/>
+    </g></g>
+    <g class="si_prevention_dot" fill="#9476f7"><g>
+      <circle cx="17.5" cy="9.89" r=".44"/>
+    </g></g>
+  </g>
+</svg>
