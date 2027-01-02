@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_razer" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_razer_knot { transform-origin: 0 0; --si_razer_action: si_razer_coil 735ms ease-in-out }
+      .si_razer_arm { transform-origin: -1.12px -1.68px; --si_razer_action: si_razer_wave 540ms ease-in-out var(--si_razer_lag) }
+      .si_razer_end { transform-origin: -9.35px -1.52px; --si_razer_action: si_razer_flick 660ms ease-in-out var(--si_razer_lag) }
+      .si_razer_load, svg.si_razer:hover .si_razer_play { animation: var(--si_razer_action) }
+      svg.si_razer:hover .si_razer_load { transform: none !important }
+      @keyframes si_razer_coil {
+        0%, 100% { transform: rotate(0) scale(1) }
+        24% { transform: rotate(-13deg) scale(.94,.9) }
+        50% { transform: rotate(5deg) scale(1.015,1.01) }
+        75% { transform: rotate(-2deg) scale(.99,1) }
+      }
+      @keyframes si_razer_wave {
+        0%, 100% { transform: skewY(0) scale(1) }
+        23% { transform: skewY(7deg) scale(.87,1.06) }
+        49% { transform: skewY(-5deg) scale(1.035,.93) }
+        73% { transform: skewY(2deg) scale(.985,1.03) }
+      }
+      @keyframes si_razer_flick {
+        0%, 16%, 100% { transform: rotate(0) scale(1) }
+        35% { transform: rotate(24deg) scale(1.1,.85) }
+        58% { transform: rotate(-13deg) scale(.94,1.03) }
+        78% { transform: rotate(6deg) scale(1.03,.98) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_razer_hook" fill="#00b680" d="M-2.1-2.12C-2.67.67-.63 2.52 2.06 2.23 4.18 2.01 5.49.5 5.12-1.22 4.87-2.35 3.9-3.05 2.96-2.96 2.45-2.91 2.37-2.39 2.8-2.14 4.26-1.27 3.54.44 1.84.38.56.33-.37-.42-.08-1.83Z"/>
+    <path id="si_razer_bend" fill="#45dd1b" d="M-10.4-2.3C-9.89-.22-8.94.76-7.35.76-3.65.76-4.97-4.84-2.99-4.84-1.93-4.84-1.78-3.82-2.1-2.12-2.32-1.02-2.18-.36-1.94.21-1.32-.24-.6-.54-.02-.58-.21-1.29.16-2.57.16-3.49.16-5.52-1.18-6.9-3.06-6.9-6.98-6.9-5.8-1.31-7.45-1.31-8.1-1.31-8.48-2.1-8.79-2.99Z"/>
+    <path id="si_razer_tip" fill="#45dd1b" d="M-11.61-3.69Q-11.63-4.4-10.93-4.43L-9.68-4.48C-9.14-4.5-8.65-4.11-8.6-3.54L-8.5-2.43Q-8.45-1.82-9.11-1.78L-10.45-1.73C-11-1.71-11.5-2.12-11.54-2.68Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(13.2 10.9)">
+    <g class="si_razer_knot si_razer_load">
+      <g class="si_razer_knot si_razer_play">
+        <use xlink:href="#si_razer_hook"/>
+        <use xlink:href="#si_razer_hook" transform="rotate(120)"/>
+        <use xlink:href="#si_razer_hook" transform="rotate(240)"/>
+        <g style="--si_razer_lag:0ms">
+          <g class="si_razer_arm si_razer_load">
+            <g class="si_razer_arm si_razer_play">
+              <use xlink:href="#si_razer_bend"/>
+              <g class="si_razer_end si_razer_load">
+                <g class="si_razer_end si_razer_play"><use xlink:href="#si_razer_tip"/></g>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="rotate(120)" style="--si_razer_lag:70ms">
+          <g class="si_razer_arm si_razer_load">
+            <g class="si_razer_arm si_razer_play">
+              <use xlink:href="#si_razer_bend"/>
+              <g class="si_razer_end si_razer_load">
+                <g class="si_razer_end si_razer_play"><use xlink:href="#si_razer_tip"/></g>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="rotate(240)" style="--si_razer_lag:140ms">
+          <g class="si_razer_arm si_razer_load">
+            <g class="si_razer_arm si_razer_play">
+              <use xlink:href="#si_razer_bend"/>
+              <g class="si_razer_end si_razer_load">
+                <g class="si_razer_end si_razer_play"><use xlink:href="#si_razer_tip"/></g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
