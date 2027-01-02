@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_roll20" viewBox="0 0 24 24" width="128" height="128">
+  <title>Roll20</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_roll20_die { transform-origin: 12px 12px }
+      .si_roll20_base { transform-origin: 12px 23px }
+      .si_roll20_value { transform-origin: 12px 12.35px }
+      .si_roll20_shine { transform-origin: 5px 7.8px }
+      .si_roll20_auto.si_roll20_die, svg.si_roll20:hover .si_roll20_replay.si_roll20_die {
+        animation: si_roll20_roll 740ms ease-in-out
+      }
+      .si_roll20_auto.si_roll20_base, svg.si_roll20:hover .si_roll20_replay.si_roll20_base {
+        animation: si_roll20_turn 730ms ease-in-out
+      }
+      .si_roll20_auto.si_roll20_value, svg.si_roll20:hover .si_roll20_replay.si_roll20_value {
+        animation: si_roll20_land 800ms ease-in-out
+      }
+      .si_roll20_auto.si_roll20_shine, svg.si_roll20:hover .si_roll20_replay.si_roll20_shine {
+        animation: si_roll20_flash 800ms ease-in-out
+      }
+      svg.si_roll20:hover .si_roll20_auto { transform: none !important }
+      @keyframes si_roll20_roll {
+        0% { transform: translate(-1px,.9px) scale(.86,.86) rotate(-64deg); animation-timing-function: ease-out }
+        24% { transform: translate(-.38px,-.68px) scale(.96,.98) rotate(-32deg); animation-timing-function: ease-in }
+        45% { transform: translate(.2px,.93px) scale(1.055,.9) rotate(9deg) }
+        64% { transform: translate(-.08px,-.22px) scale(.98,1.035) rotate(-4deg) }
+        83% { transform: translate(.04px,.1px) scale(1.01,.99) rotate(1.4deg) }
+        100% { transform: translate(0,0) scale(1,1) rotate(0deg) }
+      }
+      @keyframes si_roll20_turn {
+        0% { transform: skewX(32deg) scaleX(.56) }
+        21% { transform: skewX(21deg) scaleX(.8) }
+        49% { transform: skewX(-19deg) scaleX(.86) }
+        69% { transform: skewX(7deg) scaleX(1.04) }
+        85% { transform: skewX(-3deg) scaleX(.97) }
+        100% { transform: skewX(0deg) scaleX(1) }
+      }
+      @keyframes si_roll20_land {
+        0% { transform: translateY(.45px) rotate(-12deg) scale(.91,.84) }
+        34% { transform: translateY(.03px) rotate(-7deg) scale(.95,.91) }
+        50% { transform: translateY(.37px) rotate(5deg) scale(1.045,.92) }
+        68% { transform: translateY(-.08px) rotate(-2.5deg) scale(.98,1.025) }
+        83% { transform: translateY(.08px) rotate(1deg) scale(1.01,.99) }
+        100% { transform: translateY(0) rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_roll20_flash {
+        0%, 34% { transform: translate(-.52px,.65px) scale(.56) }
+        60% { transform: translate(.16px,-.2px) scale(1.15) }
+        80% { transform: translate(-.07px,.08px) scale(.93) }
+        100% { transform: translate(0,0) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_roll20_shell">
+      <path d="M10.72 1.75Q12 1.03 13.28 1.75L20.35 5.73Q21.65 6.46 21.65 7.96V16.04Q21.65 17.54 20.35 18.27L13.28 22.25Q12 22.97 10.72 22.25L3.65 18.27Q2.35 17.54 2.35 16.04V7.96Q2.35 6.46 3.65 5.73Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_roll20_die si_roll20_auto">
+    <g class="si_roll20_die si_roll20_replay">
+      <g clip-path="url(#si_roll20_shell)">
+        <path fill="#f83e99" d="M1 1H23V23H1Z"/>
+        <path fill="#ff79bf" d="M1 6.85L12 3.55 23 6.85V17H1Z"/>
+        <g class="si_roll20_base si_roll20_auto">
+          <g class="si_roll20_base si_roll20_replay">
+            <path fill="#b90064" d="M4.3 16.8H19.7L12 23Z"/>
+          </g>
+        </g>
+        <path fill="#df007e" d="M12 1.58L21.7 17H2.3Z"/>
+        <g class="si_roll20_shine si_roll20_auto">
+          <g class="si_roll20_shine si_roll20_replay">
+            <path d="M4.13 8.7L5.87 6.9" stroke="white" stroke-linecap="round" stroke-width="1.42"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_roll20_value si_roll20_auto" fill="none" stroke="white" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round">
+        <g class="si_roll20_value si_roll20_replay">
+          <path d="M7.58 11.08C7.82 9.61 10.5 9.54 10.5 11.2C10.5 12.53 7.86 13.23 7.5 14.72H10.55"/>
+          <path d="M14.9 9.96C13.82 9.96 13.35 10.88 13.35 12.35S13.82 14.77 14.9 14.77S16.45 13.82 16.45 12.35S15.98 9.96 14.9 9.96Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
