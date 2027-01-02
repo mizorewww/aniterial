@@ -40,7 +40,7 @@
   <g class="si_qantas_fin">
     <g>
       <g mask="url(#si_qantas_profile)">
-        <path fill="#eb1020" d="M0 0H24V24H0Z"/>
+        <path fill="#eb1020" d="M1.38 3.4H4.9Q8.5 3.4 11.4 6.2L22.78 17.28V20.62H6.17L.98 6.92V4.15Z"/>
         <g class="si_qantas_rim">
           <g>
             <path fill="#ff4a65" d="M1.1975 6.6278Q1.475 6.492 1.75 6.38C5.62 4.8 10.27 7.12 17.45 13.4L19.75 14.6374L10.65 5.98C8.88 4.26 6.7 3.6 4.17 3.6H2.37Q1.34 3.6 1.31 4.59Z"/>
