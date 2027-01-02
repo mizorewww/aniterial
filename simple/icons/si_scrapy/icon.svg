@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_scrapy" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_scrapy_tool, .si_scrapy_stroke { transform-origin: 12px 12px }
+      .si_scrapy_grip, .si_scrapy_flex { transform-origin: 12.75px 12px }
+      .si_scrapy_tool, svg.si_scrapy:hover .si_scrapy_stroke {
+        animation: si_scrapy_scrape 750ms cubic-bezier(.38,0,.26,1);
+      }
+      .si_scrapy_grip, svg.si_scrapy:hover .si_scrapy_flex {
+        animation: si_scrapy_recoil 800ms cubic-bezier(.35,0,.24,1);
+      }
+      svg.si_scrapy:hover .si_scrapy_tool, svg.si_scrapy:hover .si_scrapy_grip {
+        transform: none !important;
+      }
+      @keyframes si_scrapy_scrape {
+        0%, 100% { transform: rotate(0deg) translateX(0) scale(1,1) }
+        27% { transform: rotate(14deg) translateX(1.25px) scale(.85,.96) }
+        54% { transform: rotate(-9deg) translateX(-.85px) scale(.915,1.05) }
+        65% { transform: rotate(-7deg) translateX(-1.38px) scale(.84,1.1) }
+        84% { transform: rotate(3deg) translateX(.22px) scale(.995,.98) }
+      }
+      @keyframes si_scrapy_recoil {
+        0%, 100% { transform: rotate(0deg) }
+        20% { transform: rotate(-6deg) }
+        39% { transform: rotate(8deg) }
+        63% { transform: rotate(-10deg) }
+        79% { transform: rotate(4deg) }
+        91% { transform: rotate(-1.5deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <circle cx="12" cy="12" r="9.95" fill="none" stroke="#60AE34" stroke-width="1.1"/>
+  <g transform="rotate(-34 12 12)">
+    <g class="si_scrapy_tool">
+      <g class="si_scrapy_stroke">
+        <path fill="#FF682D" d="M5.7 8.93C8.1 8.93 10.04 9.54 11.61 10.47Q12.13 10.8 12.74 10.8H13.3V13.2H12.74Q12.13 13.2 11.61 13.53C10.04 14.46 8.1 15.07 5.7 15.07Q5.21 15.07 5.21 14.55V9.45Q5.21 8.93 5.7 8.93Z"/>
+        <path fill="#E94C0B" d="M5.93 8.93V15.07H5.59Q4.9 15.07 4.9 14.38V9.62Q4.9 8.93 5.59 8.93Z"/>
+        <g class="si_scrapy_grip">
+          <g class="si_scrapy_flex">
+            <path fill="#5746C2" fill-rule="evenodd" d="M12.65 10.71L17.92 10.27A1.735 1.735 0 1 1 17.92 13.73L12.65 13.29Z M17.29 12a.78.78 0 1 0 1.56 0 .78.78 0 1 0-1.56 0Z"/>
+            <circle cx="13.93" cy="12" r=".51" fill="#FFE9B5"/>
+            <circle cx="15.87" cy="12" r=".51" fill="#FFE9B5"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

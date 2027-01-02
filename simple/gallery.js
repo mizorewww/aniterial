@@ -2688,5 +2688,6 @@ const simpleIcons = {
 "si_scipy":{"title":"SciPy","slug":"scipy","hex":"8CAAE6","source":"https://github.com/scikit-image/skimage-branding/blob/eafb65cbc3a700e3d9c8ba2ba15788fcc8703984/logo/scipy.svg","group":5,"jelly":"Activity"},
 "si_scopus":{"title":"Scopus","slug":"scopus","hex":"E9711C","source":"https://www.scopus.com","group":2,"jelly":"Search"},
 "si_scpfoundation":{"title":"SCP Foundation","slug":"scpfoundation","hex":"FFFFFF","source":"https://scp-wiki.wikidot.com","group":8,"jelly":"Target"},
-"si_scrapbox":{"title":"Scrapbox","slug":"scrapbox","hex":"06B632","source":"https://scrapbox.io/nota-press","group":4,"jelly":"Model"}
+"si_scrapbox":{"title":"Scrapbox","slug":"scrapbox","hex":"06B632","source":"https://scrapbox.io/nota-press","group":4,"jelly":"Model"},
+"si_scrapy":{"title":"Scrapy","slug":"scrapy","hex":"60A839","source":"https://github.com/scrapy/scrapy.org/blob/d8e296f68c30664ffee3d142dd5d4c288d1e77c6/_brand/Scrapy%20Logo.eps","group":4,"jelly":"Tools"}
 }
