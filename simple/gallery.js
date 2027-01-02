@@ -2369,5 +2369,6 @@ const simpleIcons = {
 "si_pond5":{"title":"Pond5","slug":"pond5","hex":"000000","source":"https://pond5.com","group":8,"jelly":"More"},
 "si_popos":{"title":"Pop!_OS","slug":"popos","hex":"48B9C7","source":"https://github.com/system76/brand/blob/7a31740b54f929b62a165baa61dfb0b5164261e8/Pop_OS%20branding/Pop_icon.svg","group":5,"jelly":"Terminal"},
 "si_porkbun":{"title":"Porkbun","slug":"porkbun","hex":"EF7878","source":"https://porkbun.design","guidelines":"https://porkbun.design/guidelines.html","group":1,"jelly":"Like"},
-"si_porsche":{"title":"Porsche","slug":"porsche","hex":"B12B28","source":"https://www.porsche.com","group":1,"jelly":"Medal"}
+"si_porsche":{"title":"Porsche","slug":"porsche","hex":"B12B28","source":"https://www.porsche.com","group":1,"jelly":"Medal"},
+"si_portableappsdotcom":{"title":"PortableApps.com","slug":"portableappsdotcom","hex":"818F95","source":"https://github.com/simple-icons/simple-icons/pull/12366#issuecomment-2551561301","group":8,"jelly":"Export"}
 }

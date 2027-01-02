@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_portableappsdotcom" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_portableappsdotcom_launch {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        21% { transform: rotate(6deg) scale(.79,.87) }
+        46% { transform: rotate(-1.3deg) scale(1.015,1.01) }
+        66% { transform: rotate(1.6deg) scale(.945,.97) }
+        84% { transform: rotate(-.45deg) scale(1.005,1.003) }
+      }
+      @keyframes si_portableappsdotcom_recoil {
+        0%, 100% { transform: translate(0,0) rotate(0deg) scale(1) }
+        23% { transform: translate(-.25px,.64px) rotate(5deg) scale(1.045,.88) }
+        49% { transform: translate(.43px,-.39px) rotate(-4deg) scale(.956,1.045) }
+        70% { transform: translate(-.13px,.17px) rotate(1.5deg) scale(1.027,.976) }
+        87% { transform: translate(.05px,-.04px) rotate(-.4deg) scale(.992,1.007) }
+      }
+      @keyframes si_portableappsdotcom_sweep {
+        0%, 100% { transform: rotate(0deg) }
+        30% { transform: rotate(27deg) }
+        56% { transform: rotate(-34deg) }
+        75% { transform: rotate(11deg) }
+        90% { transform: rotate(-3deg) }
+      }
+      .si_portableappsdotcom_disc, .si_portableappsdotcom_rim { transform-origin: 12px 12px }
+      .si_portableappsdotcom_arrow { transform-origin: 1.6px 11.5px }
+      .si_portableappsdotcom_disc.si_portableappsdotcom_load,
+      svg.si_portableappsdotcom:hover .si_portableappsdotcom_disc.si_portableappsdotcom_replay {
+        animation: si_portableappsdotcom_recoil 750ms ease-in-out
+      }
+      .si_portableappsdotcom_arrow.si_portableappsdotcom_load,
+      svg.si_portableappsdotcom:hover .si_portableappsdotcom_arrow.si_portableappsdotcom_replay {
+        animation: si_portableappsdotcom_launch 720ms cubic-bezier(.38,0,.25,1)
+      }
+      .si_portableappsdotcom_rim.si_portableappsdotcom_load,
+      svg.si_portableappsdotcom:hover .si_portableappsdotcom_rim.si_portableappsdotcom_replay {
+        animation: si_portableappsdotcom_sweep 800ms ease-in-out
+      }
+      svg.si_portableappsdotcom:hover .si_portableappsdotcom_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_portableappsdotcom_cut" maskUnits="userSpaceOnUse" x="-24" y="-24" width="72" height="72">
+      <circle cx="12" cy="12" r="10.4" fill="white"/>
+      <g class="si_portableappsdotcom_arrow si_portableappsdotcom_load">
+        <g class="si_portableappsdotcom_arrow si_portableappsdotcom_replay">
+          <path fill="black" d="M-6 3H2.36Q4.49 3 3.42 5.78C1.94 9.62 4.06 12.62 7.08 12.62C9.14 12.62 11.13 11.7 12.61 10.16Q12.97 9.79 12.6 9.42L11.31 8.13C10.79 7.61 11.17 6.76 11.9 6.76H18.32Q19.56 6.76 19.56 8V14.65C19.56 15.39 18.69 15.75 18.16 15.22L16.98 14.04Q16.61 13.67 16.24 14.06C14.14 16.32 12.27 18.08 9.12 18.08C5.64 18.08 3.18 15.85 2.27 12.18Q2.1 11.5 1.44 11.5H-6Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_portableappsdotcom_disc si_portableappsdotcom_load">
+    <g class="si_portableappsdotcom_disc si_portableappsdotcom_replay">
+      <g mask="url(#si_portableappsdotcom_cut)">
+        <rect width="24" height="24" fill="#1998ff"/>
+        <g class="si_portableappsdotcom_rim si_portableappsdotcom_load">
+          <g class="si_portableappsdotcom_rim si_portableappsdotcom_replay">
+            <path fill="#0861e9" d="M0 12.6C4 23.1 20 23.1 24 12.6L30 10V30H-6V10Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
