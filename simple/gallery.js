@@ -2427,5 +2427,6 @@ const simpleIcons = {
 "si_proxmox":{"title":"Proxmox","slug":"proxmox","hex":"E57000","source":"https://www.proxmox.com/en/news/media-kit","guidelines":"https://www.proxmox.com/en/news/media-kit","group":2,"jelly":"Close"},
 "si_pterodactyl":{"title":"Pterodactyl","slug":"pterodactyl","hex":"10539F","source":"https://github.com/pterodactyl/panel/blob/eaf46429f2a001469fb5f18f7891ce8e5be7f049/public/favicons/favicon-96x96.png","group":5,"jelly":"Share"},
 "si_pubg":{"title":"PUBG","slug":"pubg","hex":"F4B942","source":"https://krafton.com/en/about/brandcenter","group":2,"jelly":"Warning"},
-"si_publons":{"title":"Publons","slug":"publons","hex":"336699","source":"https://publons.com/about/the-publons-logo","guidelines":"https://publons.com/about/the-publons-logo","group":5,"jelly":"File"}
+"si_publons":{"title":"Publons","slug":"publons","hex":"336699","source":"https://publons.com/about/the-publons-logo","guidelines":"https://publons.com/about/the-publons-logo","group":5,"jelly":"File"},
+"si_pubmed":{"title":"PubMed","slug":"pubmed","hex":"326599","source":"https://pubmed.ncbi.nlm.nih.gov","group":5,"jelly":"Knowledge"}
 }
