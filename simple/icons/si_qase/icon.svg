@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qase" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_qase_ring { transform-origin: 11.85px 11.95px }
+      .si_qase_hook { transform-origin: 12px 12.75px }
+      .si_qase_ring.si_qase_load,
+      svg.si_qase:hover .si_qase_ring.si_qase_replay {
+        animation: si_qase_squeeze 740ms ease-in-out;
+      }
+      .si_qase_hook.si_qase_load,
+      svg.si_qase:hover .si_qase_hook.si_qase_replay {
+        animation: si_qase_unfurl 800ms ease-in-out;
+      }
+      svg.si_qase:hover .si_qase_load { transform: none !important }
+      @keyframes si_qase_squeeze {
+        0%, 100% { transform: translate(0,0) rotate(45deg) scale(1) rotate(-45deg) }
+        23% { transform: translate(-.3px,-.35px) rotate(45deg) scale(.8,1.1) rotate(-45deg) }
+        43% { transform: translate(.27px,.28px) rotate(45deg) scale(1.1,.92) rotate(-45deg) }
+        64% { transform: translate(-.12px,-.12px) rotate(45deg) scale(.95,1.035) rotate(-45deg) }
+        83% { transform: translate(.05px,.05px) rotate(45deg) scale(1.018,.985) rotate(-45deg) }
+      }
+      @keyframes si_qase_unfurl {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        27% { transform: rotate(-25deg) scale(.65,.7) }
+        47% { transform: rotate(4deg) scale(1,1.035) }
+        63% { transform: rotate(-8deg) scale(.99,.96) }
+        79% { transform: rotate(2.8deg) scale(.984,1.012) }
+        91% { transform: rotate(-1deg) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_qase_ring si_qase_load">
+    <g class="si_qase_ring si_qase_replay">
+      <path fill="#5448e2" fill-rule="evenodd" d="M11.85 1.7a10.25 10.25 0 1 1 0 20.5a10.25 10.25 0 1 1 0-20.5Z
+        M11.85 5.9a6.05 6.05 0 1 0 0 12.1a6.05 6.05 0 1 0 0-12.1Z"/>
+    </g>
+  </g>
+  <g class="si_qase_hook si_qase_load">
+    <g class="si_qase_hook si_qase_replay">
+      <path fill="#9778ff" d="M9.66 14.3C9.56 12.3 10.65 11 12.37 11
+        C14.4 11 15.47 12.6 16.66 14.25
+        C18.1 16.25 19.42 18.6 21.57 17.84
+        C22.1 17.65 22.43 17.89 22.46 18.52
+        C22.58 20.84 21.39 22.2 19.48 22.2
+        C16.79 22.2 15.28 19.31 13.87 17.53
+        C12.73 16.08 12.04 14.51 10.36 14.99
+        C9.9 15.12 9.69 14.9 9.66 14.3Z"/>
+    </g>
+  </g>
+</svg>
