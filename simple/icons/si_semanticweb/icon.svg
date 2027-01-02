@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_semanticweb" width="128" height="128" viewBox="0 0 24 24" fill="#345DF0">
+  <style>
+    .si_semanticweb_replay { display: none }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_semanticweb:hover .si_semanticweb_load { visibility: hidden }
+      svg.si_semanticweb:hover .si_semanticweb_replay { display: inline }
+      .si_semanticweb_load .si_semanticweb_face,
+      svg.si_semanticweb:hover .si_semanticweb_replay .si_semanticweb_face {
+        transform-origin: 11.14px 17.9px;
+        animation: si_semanticweb_open 635ms cubic-bezier(.32,0,.24,1) var(--si_semanticweb_delay,0ms) backwards;
+      }
+      .si_semanticweb_load .si_semanticweb_sheet,
+      svg.si_semanticweb:hover .si_semanticweb_replay .si_semanticweb_sheet {
+        transform-origin: 12px 7.35px;
+        animation: si_semanticweb_lift 800ms cubic-bezier(.38,0,.23,1);
+      }
+      @keyframes si_semanticweb_open {
+        0%   { transform: scale(.15,.78) skewY(-25deg) }
+        39%  { transform: scale(1.09,.92) skewY(-3deg) }
+        63%  { transform: scale(.96,1.05) skewY(-1deg) }
+        83%  { transform: scale(1.015,.985) skewY(0deg) }
+        100% { transform: scale(1,1) skewY(0deg) }
+      }
+      @keyframes si_semanticweb_lift {
+        0%, 18% {
+          transform: translateY(-.82px) scale(.76,.55);
+          d: path("M3.09 6.84 L11.3 3.36 Q12 3.07 12.73 3.38 C15.26 4.44 17.96 5.65 20.58 6.74 C21.26 7.02 21.31 7.56 20.65 7.89 C18.22 9.13 15.23 10.71 12.78 11.93 Q12 12.29 11.25 11.91 L3.04 7.82 C2.52 7.56 2.54 7.07 3.09 6.84 Z");
+        }
+        35% {
+          transform: translateY(.12px) scale(1.035,.91);
+          d: path("M3.09 6.84 L11.3 3.36 Q12 3.07 12.73 3.38 C15.26 4.44 18.53 6.1 21.03 5.39 C21.67 5.2 21.89 5.64 21.53 6.14 C19.76 8.59 16.14 10.36 12.78 11.93 Q12 12.29 11.25 11.91 L3.04 7.82 C2.52 7.56 2.54 7.07 3.09 6.84 Z");
+        }
+        56% {
+          transform: translateY(-1.15px) scale(.945,.85);
+          d: path("M3.09 6.84 L11.3 3.36 Q12 3.07 12.73 3.38 C16.56 4.95 18.9 3.7 19.84 1.44 C20.07 .89 20.76 .99 20.77 1.59 C20.84 6.12 17.75 9.56 12.78 11.93 Q12 12.29 11.25 11.91 L3.04 7.82 C2.52 7.56 2.54 7.07 3.09 6.84 Z");
+        }
+        75% {
+          transform: translateY(.16px) scale(1.017,.99);
+          d: path("M3.09 6.84 L11.3 3.36 Q12 3.07 12.73 3.38 C16.16 4.78 19.3 5.41 21.24 3.11 C21.61 2.67 22.17 2.97 21.99 3.57 C20.82 7.3 17.88 9.5 12.78 11.93 Q12 12.29 11.25 11.91 L3.04 7.82 C2.52 7.56 2.54 7.07 3.09 6.84 Z");
+        }
+        88% {
+          transform: translateY(-.14px) scale(.998,1.01);
+          d: path("M3.09 6.84 L11.3 3.36 Q12 3.07 12.73 3.38 C16.16 4.78 19.43 4.56 20.8 1.66 C21.04 1.15 21.7 1.27 21.61 1.88 C20.95 6.29 17.88 9.48 12.78 11.93 Q12 12.29 11.25 11.91 L3.04 7.82 C2.52 7.56 2.54 7.07 3.09 6.84 Z");
+        }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+      @supports not (d: path("M0 0L1 1")) {
+        .si_semanticweb_load .si_semanticweb_sheet,
+        svg.si_semanticweb:hover .si_semanticweb_replay .si_semanticweb_sheet {
+          animation-name: si_semanticweb_hide;
+        }
+        .si_semanticweb_load .si_semanticweb_fold,
+        svg.si_semanticweb:hover .si_semanticweb_replay .si_semanticweb_fold {
+          transform-origin: 12px 7.35px;
+          animation: si_semanticweb_lift 800ms cubic-bezier(.38,0,.23,1), si_semanticweb_show 800ms;
+        }
+        .si_semanticweb_load .si_semanticweb_tip,
+        svg.si_semanticweb:hover .si_semanticweb_replay .si_semanticweb_tip {
+          transform-origin: 12px 7.35px;
+          animation: si_semanticweb_curl 800ms cubic-bezier(.38,0,.23,1);
+        }
+        @keyframes si_semanticweb_show { 0%,100% { opacity: 1 } }
+        @keyframes si_semanticweb_hide { 0%,100% { opacity: 0 } }
+        @keyframes si_semanticweb_curl {
+          0%,18% { transform: skewY(29deg) }
+          35%    { transform: skewY(20deg) }
+          56%    { transform: skewY(-2deg) }
+          75%    { transform: skewY(8deg) }
+          88%    { transform: skewY(-1deg) }
+          100%   { transform: skewY(0deg) }
+        }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_semanticweb_spine" d="M3.09 6.84 11.3 3.36Q11.87 3.12 12.46 3.29V12.03Q11.86 12.22 11.25 11.91L3.04 7.82C2.52 7.56 2.54 7.07 3.09 6.84Z"/>
+    <path id="si_semanticweb_leaf" d="M12 3.22Q12.36 3.22 12.73 3.38C16.16 4.78 19.45 4.64 20.96 1.78C21.22 1.28 21.85 1.45 21.74 2.04C20.91 6.32 17.88 9.48 12.78 11.93Q12.38 12.11 12 12.11Z"/>
+    <clipPath id="si_semanticweb_edge"><path d="M10 0H23V6.84L10 13.46Z"/></clipPath>
+    <path id="si_semanticweb_panel" d="M3.6 10.06 10.31 13.42Q11.14 13.84 11.14 14.77V21.66C11.14 22.49 10.54 22.86 9.79 22.48L3 19.09Q2.16 18.67 2.16 17.75V10.88C2.16 10.05 2.79 9.65 3.6 10.06Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_semanticweb_load">
+    <g class="si_semanticweb_fold" opacity="0" fill="#159FFA">
+      <use href="#si_semanticweb_spine"/>
+      <g clip-path="url(#si_semanticweb_edge)"><use class="si_semanticweb_tip" href="#si_semanticweb_leaf"/></g>
+    </g>
+    <g class="si_semanticweb_face"><use href="#si_semanticweb_panel"/></g>
+    <g transform="translate(24 0) scale(-1 1)" style="--si_semanticweb_delay:65ms">
+      <g class="si_semanticweb_face"><use href="#si_semanticweb_panel"/></g>
+    </g>
+    <path class="si_semanticweb_sheet" fill="#159FFA" d="M3.09 6.84 L11.3 3.36 Q12 3.07 12.73 3.38 C16.16 4.78 19.45 4.64 20.96 1.78 C21.22 1.28 21.85 1.45 21.74 2.04 C20.91 6.32 17.88 9.48 12.78 11.93 Q12 12.29 11.25 11.91 L3.04 7.82 C2.52 7.56 2.54 7.07 3.09 6.84 Z"/>
+  </g>
+  <g class="si_semanticweb_replay">
+    <g class="si_semanticweb_fold" opacity="0" fill="#159FFA">
+      <use href="#si_semanticweb_spine"/>
+      <g clip-path="url(#si_semanticweb_edge)"><use class="si_semanticweb_tip" href="#si_semanticweb_leaf"/></g>
+    </g>
+    <g class="si_semanticweb_face"><use href="#si_semanticweb_panel"/></g>
+    <g transform="translate(24 0) scale(-1 1)" style="--si_semanticweb_delay:65ms">
+      <g class="si_semanticweb_face"><use href="#si_semanticweb_panel"/></g>
+    </g>
+    <path class="si_semanticweb_sheet" fill="#159FFA" d="M3.09 6.84 L11.3 3.36 Q12 3.07 12.73 3.38 C16.16 4.78 19.45 4.64 20.96 1.78 C21.22 1.28 21.85 1.45 21.74 2.04 C20.91 6.32 17.88 9.48 12.78 11.93 Q12 12.29 11.25 11.91 L3.04 7.82 C2.52 7.56 2.54 7.07 3.09 6.84 Z"/>
+  </g>
+</svg>

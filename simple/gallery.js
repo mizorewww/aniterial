@@ -2709,5 +2709,6 @@ const simpleIcons = {
 "si_sellfy":{"title":"Sellfy","slug":"sellfy","hex":"21B352","source":"https://sellfy.com/about/","group":4,"jelly":"Cart"},
 "si_semanticscholar":{"title":"Semantic Scholar","slug":"semanticscholar","hex":"1857B6","source":"https://www.semanticscholar.org/about","group":5,"jelly":"Knowledge"},
 "si_semanticui":{"title":"Semantic UI","slug":"semanticui","hex":"00B5AD","source":"https://semantic-ui.com","group":5,"jelly":"Status"},
-"si_semanticuireact":{"title":"Semantic UI React","slug":"semanticuireact","hex":"35BDB2","source":"https://react.semantic-ui.com","group":5,"jelly":"Connect"}
+"si_semanticuireact":{"title":"Semantic UI React","slug":"semanticuireact","hex":"35BDB2","source":"https://react.semantic-ui.com","group":5,"jelly":"Connect"},
+"si_semanticweb":{"title":"Semantic Web","slug":"semanticweb","hex":"005A9C","source":"https://www.w3.org/2007/10/sw-logos.html","group":5,"jelly":"Model"}
 }
