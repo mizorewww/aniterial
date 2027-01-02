@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_processon" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_processon_key { transform-origin: 12px 20.9px; }
+      .si_processon_o { transform-origin: 7.7px 16.95px; }
+      .si_processon_n { transform-origin: 17.5px 16.8px; }
+      .si_processon_auto.si_processon_key, svg.si_processon:hover .si_processon_replay.si_processon_key {
+        animation: si_processon_press 740ms ease-in-out;
+      }
+      .si_processon_auto.si_processon_o, svg.si_processon:hover .si_processon_replay.si_processon_o {
+        animation: si_processon_lift 800ms ease-in-out;
+      }
+      .si_processon_auto.si_processon_n, svg.si_processon:hover .si_processon_replay.si_processon_n {
+        animation: si_processon_follow 800ms ease-in-out;
+      }
+      svg.si_processon:hover .si_processon_auto { transform: none !important; }
+      @keyframes si_processon_press {
+        0%, 100% { transform: translateY(0) scaleY(1); }
+        23% { transform: translateY(1.36px) scaleY(.942); }
+        42% { transform: translateY(-.51px) scaleY(1.014); }
+        61% { transform: translateY(.31px) scaleY(.99); }
+        80% { transform: translateY(-.12px) scaleY(1.004); }
+      }
+      @keyframes si_processon_lift {
+        0%, 7%, 92%, 100% { transform: translateY(0) scale(1); }
+        22% { transform: translateY(.18px) scale(1.024,.83); }
+        42% { transform: translateY(-1.4px) scale(.94,1.1); }
+        58% { transform: translateY(.14px) scale(1.02,.91); }
+        73% { transform: translateY(-.32px) scale(.99,1.03); }
+      }
+      @keyframes si_processon_follow {
+        0%, 17%, 100% { transform: translateY(0) scale(1); }
+        35% { transform: translateY(.23px) scale(1.03,.76); }
+        55% { transform: translateY(-2.1px) scale(.94,1.16); }
+        70% { transform: translateY(.15px) scale(1.025,.9); }
+        85% { transform: translateY(-.42px) scale(.99,1.045); }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <path fill="#1748CF" d="M1.5 9H22.5V18.15C22.5 20.82 20.82 22.5 18.15 22.5H5.85C3.18 22.5 1.5 20.82 1.5 18.15Z"/>
+  <g class="si_processon_auto si_processon_key">
+    <g class="si_processon_replay si_processon_key" fill="#fff">
+      <path fill="#087BEF" d="M5.85 1.5H18.15C20.82 1.5 22.5 3.18 22.5 5.85V16.8C22.5 19.33 20.82 20.9 18.15 20.9H5.85C3.18 20.9 1.5 19.33 1.5 16.8V5.85C1.5 3.18 3.18 1.5 5.85 1.5Z"/>
+      <g class="si_processon_auto si_processon_o">
+        <g class="si_processon_replay si_processon_o">
+          <path fill-rule="evenodd" d="M7.7 6C10.59 6 12.4 8.19 12.4 11.47C12.4 14.76 10.59 16.95 7.7 16.95C4.81 16.95 3 14.76 3 11.47C3 8.19 4.81 6 7.7 6ZM7.7 7.94C6.12 7.94 5.22 9.37 5.22 11.47C5.22 13.58 6.12 15.01 7.7 15.01C9.28 15.01 10.18 13.58 10.18 11.47C10.18 9.37 9.28 7.94 7.7 7.94Z"/>
+        </g>
+      </g>
+      <g class="si_processon_auto si_processon_n">
+        <g class="si_processon_replay si_processon_n">
+          <path d="M14 10.1C14 9.46 14.39 9.08 15 9.08C15.58 9.08 15.95 9.43 15.98 10.08C16.51 9.35 17.31 8.95 18.26 8.95C20.03 8.95 21 10.16 21 12.25V15.7C21 16.4 20.6 16.8 19.91 16.8C19.22 16.8 18.82 16.4 18.82 15.7V12.53C18.82 11.46 18.4 10.88 17.59 10.88C16.75 10.88 16.15 11.55 16.15 12.53V15.7C16.15 16.4 15.76 16.8 15.07 16.8C14.39 16.8 14 16.4 14 15.7Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
