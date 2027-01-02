@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_samsclub" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_samsclub_fold {
+        0%, 100% { transform: scale(1); }
+        21% { transform: scale(.81,.53); }
+        46% { transform: scale(1.065,1.17); }
+        65% { transform: scale(.955,.91); }
+        82% { transform: scale(1.016,1.036); }
+      }
+      @keyframes si_samsclub_glint {
+        0%, 100% { transform: translate(0,0) scale(1); }
+        24% { transform: translate(-1.65px,1.65px) scale(.57); }
+        56% { transform: translate(1.52px,-1.52px) scale(1.16); }
+        77% { transform: translate(-.47px,.47px) scale(.88); }
+        90% { transform: translate(.14px,-.14px) scale(1.04); }
+      }
+      .si_samsclub_left, .si_samsclub_right { transform-origin: 11.2px 12px; }
+      .si_samsclub_shine { transform-origin: 6.85px 7.92px; }
+      .si_samsclub_auto, svg.si_samsclub:hover .si_samsclub_replay {
+        animation: si_samsclub_fold .75s cubic-bezier(.34,0,.31,1);
+      }
+      .si_samsclub_right.si_samsclub_auto, svg.si_samsclub:hover .si_samsclub_right.si_samsclub_replay {
+        animation-delay: .05s;
+      }
+      .si_samsclub_shine.si_samsclub_auto, svg.si_samsclub:hover .si_samsclub_shine.si_samsclub_replay {
+        animation: si_samsclub_glint .8s cubic-bezier(.4,0,.3,1);
+      }
+      svg.si_samsclub:hover .si_samsclub_auto { transform: none !important; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_samsclub_left si_samsclub_auto">
+    <g class="si_samsclub_left si_samsclub_replay">
+      <path fill="#095DDB" d="M1.51 11.84H4.93Q4.82 12.1 5.07 12.35L10.79 18.07Q11.2 18.48 11.2 19.07V19.33Q11.2 19.91 10.79 20.32L10.45 20.66Q9.96 21.15 9.47 20.66L2.03 13.22C1.62 12.81 1.46 12.34 1.51 11.84Z"/>
+      <path fill="#128BFA" d="M1.5 12C1.5 11.52 1.68 11.13 2.03 10.78L9.47 3.34Q9.96 2.85 10.45 3.34L10.79 3.68Q11.2 4.09 11.2 4.67V4.93Q11.2 5.52 10.79 5.93L5.07 11.65Q4.9 11.82 4.9 12Z"/>
+      <g class="si_samsclub_shine si_samsclub_auto">
+        <g class="si_samsclub_shine si_samsclub_replay">
+          <path d="M5.85 8.92 7.85 6.92" stroke="white" stroke-width="1.04" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(24 0) scale(-1 1)">
+    <g class="si_samsclub_right si_samsclub_auto">
+      <g class="si_samsclub_right si_samsclub_replay">
+        <path fill="#00ACDC" d="M1.51 11.84H4.93Q4.82 12.1 5.07 12.35L10.79 18.07Q11.2 18.48 11.2 19.07V19.33Q11.2 19.91 10.79 20.32L10.45 20.66Q9.96 21.15 9.47 20.66L2.03 13.22C1.62 12.81 1.46 12.34 1.51 11.84Z"/>
+        <path fill="#2ED0F6" d="M1.5 12C1.5 11.52 1.68 11.13 2.03 10.78L9.47 3.34Q9.96 2.85 10.45 3.34L10.79 3.68Q11.2 4.09 11.2 4.67V4.93Q11.2 5.52 10.79 5.93L5.07 11.65Q4.9 11.82 4.9 12Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
