@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_screencastify" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_screencastify_camera, svg.si_screencastify:hover .si_screencastify_camera > g {
+        transform-origin: 7.5px 12px;
+        animation: si_screencastify_capture 640ms ease-in-out;
+      }
+      .si_screencastify_wing, svg.si_screencastify:hover .si_screencastify_wing > g {
+        transform-origin: 7.5px 8.125px;
+        animation: si_screencastify_open 660ms ease-in-out backwards;
+      }
+      .si_screencastify_lower, svg.si_screencastify:hover .si_screencastify_lower > g {
+        animation-delay: 48ms;
+      }
+      .si_screencastify_tip, svg.si_screencastify:hover .si_screencastify_tip > g {
+        transform-origin: 17.25px 12px;
+        animation: si_screencastify_play 800ms ease-in-out;
+      }
+      svg.si_screencastify:hover .si_screencastify_load {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_screencastify_capture {
+        0%   { transform: translateX(-4px) scale(.22,.28); opacity: 0 }
+        9%   { opacity: 1 }
+        27%  { transform: translateX(.3px) scale(1.12,.9) }
+        41%  { transform: translateX(0) scale(.93,1.06) }
+        55%  { transform: translateX(0) scale(1,1) }
+        69%  { transform: translateX(0) scale(1.085,.96) }
+        82%  { transform: translateX(0) scale(.965,1.025) }
+        100% { transform: translateX(0) scale(1,1) }
+      }
+      @keyframes si_screencastify_open {
+        0%,17% { transform: rotate(-24deg) scale(.08,.23); opacity: 0 }
+        24%    { opacity: 1 }
+        48%    { transform: rotate(-3deg) scale(1.04,1.14) }
+        64%    { transform: rotate(1deg) scale(.935,.93) }
+        79%    { transform: rotate(0deg) scale(1.015,1.035) }
+        100%   { transform: rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_screencastify_play {
+        0%,32% { transform: translateX(-8.9px) scale(.17,.17); opacity: 0 }
+        42%    { transform: translateX(-7.3px) scale(.58,.4); opacity: 1; animation-timing-function: ease-in }
+        52%    { transform: translateX(-4px) scale(.93,.4); animation-timing-function: ease-out }
+        65%    { transform: translateX(.12px) scale(1.12,.88) }
+        76%    { transform: translateX(0) scale(.89,1.08) }
+        87%    { transform: translateX(0) scale(1.045,.97) }
+        100%   { transform: translateX(0) scale(1,1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_screencastify_camera si_screencastify_load" fill="#ff3858">
+    <g>
+      <path d="M7.5 8.125V15.875H3.08C2.04 15.875 1.5 15.32 1.5 14.3V9.7C1.5 8.68 2.04 8.125 3.08 8.125Z"/>
+    </g>
+  </g>
+  <g fill="#ff797d">
+    <g class="si_screencastify_wing si_screencastify_load">
+      <g>
+        <path d="M7.5 8.125V5.02C7.5 3.81 8.29 3.38 9.3 3.96L17.25 8.55 14.05 10.4V9.4Q14.05 8.125 12.77 8.125Z"/>
+      </g>
+    </g>
+    <g transform="translate(0 24) scale(1 -1)">
+      <g class="si_screencastify_wing si_screencastify_lower si_screencastify_load">
+        <g>
+          <path d="M7.5 8.125V5.02C7.5 3.81 8.29 3.38 9.3 3.96L17.25 8.55 14.05 10.4V9.4Q14.05 8.125 12.77 8.125Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_screencastify_tip si_screencastify_load" fill="#ff3858">
+    <g>
+      <path d="M17.25 8.55 21.77 11.16C22.25 11.44 22.5 11.68 22.5 12S22.25 12.56 21.77 12.84L17.25 15.45Z"/>
+    </g>
+  </g>
+</svg>
