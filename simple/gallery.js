@@ -2570,5 +2570,6 @@ const simpleIcons = {
 "si_republicofgamers":{"title":"Republic of Gamers","slug":"republicofgamers","hex":"FF0029","source":"https://rog.asus.com","aliases":{"aka":["ASUS ROG","ROG"]},"group":1,"jelly":"Eye"},
 "si_rescript":{"title":"ReScript","slug":"rescript","hex":"E6484F","source":"https://rescript-lang.org/brand","group":1,"jelly":"Code"},
 "si_rescuetime":{"title":"RescueTime","slug":"rescuetime","hex":"161A3B","source":"https://www.rescuetime.com/press","group":5,"jelly":"History"},
-"si_researchgate":{"title":"ResearchGate","slug":"researchgate","hex":"00CCBB","source":"https://www.researchgate.net","group":5,"jelly":"GraduationCap"}
+"si_researchgate":{"title":"ResearchGate","slug":"researchgate","hex":"00CCBB","source":"https://www.researchgate.net","group":5,"jelly":"GraduationCap"},
+"si_resend":{"title":"Resend","slug":"resend","hex":"000000","source":"https://resend.com/brand","guidelines":"https://resend.com/brand","group":8,"jelly":"Send"}
 }
