@@ -10,7 +10,7 @@
       91%,100% { transform: none }
     }
     @keyframes si_amg_trail {
-      0% { transform: translate(-.79px,1.5px) scale(.22); opacity: .12 }
+      0% { transform: translate(-.79px,1.5px) scale(.22); opacity: 0 }
       38% { transform: translate(.32px,-.61px) scale(1); opacity: 1 }
       58% { transform: translate(-.14px,.27px) scale(.94) }
       76% { transform: translate(.05px,-.095px) scale(1) }
@@ -23,13 +23,21 @@
       78% { transform: translateY(-.05px) scale(.99,1.04) }
       94%,100% { transform: none }
     }
+    @media (max-width: 32px) {
+      svg.si_amg > .si_amg_optical {
+        transform-origin: 12px 12px;
+        transform: scaleY(1.65)
+      }
+    }
     @media (prefers-reduced-motion: no-preference) {
       .si_amg_run, .si_amg_run > g { transform-origin: var(--si_amg_x) 12px }
+      svg.si_amg:hover .si_amg_run { opacity: 1 !important; transform: none !important }
       .si_amg_run, svg.si_amg:hover .si_amg_run > g {
         animation: var(--si_amg_action) calc(800ms - var(--si_amg_delay)) cubic-bezier(.36,0,.24,1) var(--si_amg_delay) backwards
       }
     }
   </style>
+  <g class="si_amg_optical">
   <g class="si_amg_run" style="--si_amg_action:si_amg_launch;--si_amg_x:1.4px;--si_amg_delay:0ms">
     <g>
       <g fill="#9879ff" style="--si_amg_action:si_amg_trail">
@@ -77,5 +85,6 @@
         </g>
       </g>
     </g>
+  </g>
   </g>
 </svg>
