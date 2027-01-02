@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_polars" width="128" height="128" viewBox="0 0 24 24" fill="#0075fa">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_polars_bar { transform-origin: 12px var(--si_polars_y) }
+      .si_polars_bar > rect { transform-origin: inherit }
+      .si_polars_bar, svg.si_polars:hover .si_polars_bar > rect {
+        animation: var(--si_polars_motion,si_polars_rise) 480ms cubic-bezier(.33,0,.24,1) var(--si_polars_delay) backwards;
+      }
+      svg.si_polars:hover .si_polars_bar { transform: none !important }
+      .si_polars_bases { --si_polars_motion: si_polars_extend }
+      @keyframes si_polars_rise {
+        0% { transform: scaleY(.44) }
+        13% { transform: scaleY(.32) }
+        46% { transform: scaleY(1.19) }
+        67% { transform: scaleY(.93) }
+        84% { transform: scaleY(1.035) }
+        100% { transform: scaleY(1) }
+      }
+      @keyframes si_polars_extend {
+        0% { transform: translateY(0) scaleY(.55) }
+        36% { transform: translateY(.8px) scaleY(1.12) }
+        58% { transform: translateY(0) scaleY(.84) }
+        79% { transform: translateY(.18px) scaleY(1.04) }
+        100% { transform: translateY(0) scaleY(1) }
+      }
+      @keyframes si_polars_tip {
+        0% { transform: translateY(0) scaleY(1) }
+        16% { transform: translateY(.45px) scaleY(.68) }
+        46% { transform: translateY(-1.85px) scaleY(1.2) }
+        68% { transform: translateY(.3px) scaleY(.88) }
+        84% { transform: translateY(-.25px) scaleY(1.04) }
+        100% { transform: translateY(0) scaleY(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g>
+    <g class="si_polars_bar" style="--si_polars_y:17.6px;--si_polars_delay:0ms">
+      <rect x=".95" y="13.25" width="1.3" height="4.35" rx=".5" fill="#319aff"/>
+    </g>
+    <g class="si_polars_bar" style="--si_polars_y:12.55px;--si_polars_delay:40ms">
+      <rect x="3.55" y="8.85" width="1.3" height="3.7" rx=".5"/>
+    </g>
+    <g class="si_polars_bar" style="--si_polars_y:13.95px;--si_polars_delay:80ms">
+      <rect x="6.15" y="6.65" width="1.3" height="7.3" rx=".5"/>
+    </g>
+    <g class="si_polars_bar" style="--si_polars_y:9.15px;--si_polars_delay:120ms">
+      <rect x="8.75" y="6.2" width="1.3" height="2.95" rx=".5" fill="#319aff"/>
+    </g>
+    <g class="si_polars_bar" style="--si_polars_y:14.05px;--si_polars_delay:160ms">
+      <rect x="11.35" y="6.55" width="1.3" height="7.5" rx=".5"/>
+    </g>
+    <g class="si_polars_bar" style="--si_polars_y:12.2px;--si_polars_delay:200ms">
+      <rect x="13.95" y="6.6" width="1.3" height="5.6" rx=".5"/>
+    </g>
+    <g class="si_polars_bar" style="--si_polars_y:11.85px;--si_polars_delay:240ms">
+      <rect x="16.55" y="6.95" width="1.3" height="4.9" rx=".5" fill="#319aff"/>
+    </g>
+    <g class="si_polars_bar" style="--si_polars_y:11.9px;--si_polars_delay:280ms">
+      <rect x="19.15" y="7.95" width="1.3" height="3.95" rx=".5"/>
+    </g>
+    <g class="si_polars_bar" style="--si_polars_y:10.95px;--si_polars_delay:320ms;--si_polars_motion:si_polars_tip">
+      <rect x="21.75" y="10" width="1.3" height="1.9" rx=".5" fill="#319aff"/>
+    </g>
+  </g>
+  <g class="si_polars_bases">
+    <g class="si_polars_bar" style="--si_polars_y:13.95px;--si_polars_delay:115ms">
+      <rect x="3.55" y="13.95" width="1.3" height="2.1" rx=".5" fill="#319aff"/>
+    </g>
+    <g class="si_polars_bar" style="--si_polars_y:15.35px;--si_polars_delay:155ms">
+      <rect x="6.15" y="15.35" width="1.3" height="2.25" rx=".5"/>
+    </g>
+    <g class="si_polars_bar" style="--si_polars_y:10.55px;--si_polars_delay:195ms">
+      <rect x="8.75" y="10.55" width="1.3" height="3.4" rx=".5"/>
+    </g>
+    <g class="si_polars_bar" style="--si_polars_y:13.6px;--si_polars_delay:275ms">
+      <rect x="13.95" y="13.6" width="1.3" height="4" rx=".5" fill="#319aff"/>
+    </g>
+  </g>
+</svg>
