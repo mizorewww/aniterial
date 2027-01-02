@@ -22,6 +22,10 @@
       .si_apachehive_auto, svg.si_apachehive:hover .si_apachehive_auto > g {
         animation: var(--si_apachehive_motion) var(--si_apachehive_time,.8s) ease-in-out var(--si_apachehive_delay,0s) backwards;
       }
+      svg.si_apachehive:hover .si_apachehive_auto {
+        transform: none !important;
+        opacity: 1 !important;
+      }
     }
     @keyframes si_apachehive_land {
       0% { transform: scale(.78,.72) }
@@ -48,11 +52,12 @@
       94%,100% { transform: none }
     }
     @keyframes si_apachehive_fill {
-      0% { transform: translateY(-.6px) rotate(-28deg) scale(.18) }
+      0% { opacity: 0; transform: translateY(-.6px) rotate(-28deg) scale(.18) }
+      20% { opacity: 1 }
       44% { transform: rotate(4deg) scale(1.06,.94) }
       66% { transform: scale(.92,1.04) }
       85% { transform: scale(1.02,.98) }
-      100% { transform: none }
+      100% { opacity: 1; transform: none }
     }
   </style>
   <defs>
