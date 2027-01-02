@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_progate" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_progate_stem, .si_progate_loop, .si_progate_stem > g, .si_progate_loop > g {
+        transform-origin: 10.7px 21.3px;
+      }
+      .si_progate_stem, svg.si_progate:hover .si_progate_stem > g {
+        animation: si_progate_write 320ms cubic-bezier(.3,.1,.68,.92),
+                   si_progate_flex 720ms ease-in-out;
+      }
+      .si_progate_loop, svg.si_progate:hover .si_progate_loop > g {
+        animation: si_progate_write 360ms cubic-bezier(.3,.1,.62,.95) 316ms backwards,
+                   si_progate_curl 484ms ease-in-out 316ms backwards;
+      }
+      svg.si_progate:hover .si_progate_stem, svg.si_progate:hover .si_progate_loop {
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+        transform: none !important;
+      }
+      @keyframes si_progate_write {
+        0% { stroke-dashoffset: 102; opacity: 0 }
+        5% { opacity: 1 }
+        100% { stroke-dashoffset: 0; opacity: 1 }
+      }
+      @keyframes si_progate_flex {
+        0% { transform: scale(1.15,.7) }
+        21% { transform: scale(.97,1.11) }
+        44% { transform: scale(1.08,.93) }
+        64% { transform: scale(.97,1.04) }
+        82% { transform: scale(1.014,.984) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_progate_curl {
+        0% { transform: rotate(5deg) scale(.9,.84) }
+        40% { transform: rotate(3deg) scale(1.1,.92) }
+        71% { transform: rotate(-1deg) scale(.96,1.03) }
+        86% { transform: rotate(1deg) scale(1.02,.98) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_progate_stem">
+      <g>
+        <path stroke="#903BE4" pathLength="100" stroke-dasharray="102 200"
+          d="M4.95 15.25V5.95Q4.95 4.6 6.3 4.76L9.57 5.14Q10.7 5.27 10.7 6.4V21.3"/>
+      </g>
+    </g>
+    <g class="si_progate_loop">
+      <g>
+        <path stroke="#6973FF" pathLength="100" stroke-dasharray="102 200"
+          d="M10.7 21.3C9.46 21.12 8.12 20.78 7.12 20.36C5.52 19.69 5.98 18.78 7.62 17.92C10.76 16.26 14.82 15.23 17.26 12.98C18.61 11.74 19.1 10.06 19.1 8.42C19.1 5.42 17.03 3.07 13.98 2.7"/>
+      </g>
+    </g>
+  </g>
+</svg>
