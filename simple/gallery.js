@@ -2627,5 +2627,6 @@ const simpleIcons = {
 "si_ros":{"title":"ROS","slug":"ros","hex":"22314E","source":"https://www.ros.org/press-kit/","guidelines":"https://www.ros.org/press-kit/","group":5,"jelly":"Group"},
 "si_rossmann":{"title":"Rossmann","slug":"rossmann","hex":"C3002D","source":"https://www.rossmann.de","group":1,"jelly":"Cart"},
 "si_rotaryinternational":{"title":"Rotary International","slug":"rotaryinternational","hex":"F7A81B","source":"https://www.rotary.org/en","guidelines":"https://my.rotary.org/en/rotary-identity-guidelines","group":2,"jelly":"Settings"},
-"si_rottentomatoes":{"title":"Rotten Tomatoes","slug":"rottentomatoes","hex":"FA320A","source":"https://commons.wikimedia.org/wiki/File:Rottentomatoesalternativelogo.svg","group":1,"jelly":"Stop"}
+"si_rottentomatoes":{"title":"Rotten Tomatoes","slug":"rottentomatoes","hex":"FA320A","source":"https://commons.wikimedia.org/wiki/File:Rottentomatoesalternativelogo.svg","group":1,"jelly":"Stop"},
+"si_roundcube":{"title":"Roundcube","slug":"roundcube","hex":"37BEFF","source":"https://roundcube.net","group":5,"jelly":"Mail"}
 }

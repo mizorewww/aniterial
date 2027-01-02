@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_roundcube" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_roundcube_pearl, svg.si_roundcube:hover .si_roundcube_pearl > g {
+        transform-origin: 12px 9.05px;
+        animation: si_roundcube_rise 750ms ease-in-out;
+      }
+      .si_roundcube_glint, svg.si_roundcube:hover .si_roundcube_glint > g {
+        transform-origin: 12px 11px;
+        animation: si_roundcube_glide 800ms ease-in-out;
+      }
+      .si_roundcube_panel, svg.si_roundcube:hover .si_roundcube_panel > g {
+        transform-origin: 11.3px 22.3px;
+        animation: si_roundcube_clasp var(--si_roundcube_time, 740ms) ease-in-out;
+      }
+      svg.si_roundcube:hover .si_roundcube_auto { transform: none !important }
+      @keyframes si_roundcube_rise {
+        0%   { transform: translateY(2.1px) scale(1.03,.95) }
+        12%  { transform: translateY(2.7px) scale(1.07,.86) }
+        42%  { transform: translateY(-1.05px) scale(.96,1.012) }
+        66%  { transform: translateY(.55px) scale(1.045,.92) }
+        83%  { transform: translateY(-.2px) scale(.985,1.02) }
+        100% { transform: translateY(0) scale(1) }
+      }
+      @keyframes si_roundcube_glide {
+        0%,14% { transform: translateY(.35px) scaleX(.9) }
+        35%    { transform: translateY(-.56px) scaleX(.93) }
+        50%    { transform: translateY(.42px) scaleX(.96) }
+        72%    { transform: translateY(-.38px) scaleX(1.03) }
+        87%    { transform: translateY(.14px) scaleX(.98) }
+        100%   { transform: translateY(0) scaleX(1) }
+      }
+      @keyframes si_roundcube_clasp {
+        0%   { transform: translateX(0) rotate(-2deg) scale(.99,.97) }
+        15%  { transform: translateX(0) rotate(.5deg) scale(1.015,1.01) }
+        40%  { transform: translateX(-.24px) rotate(-5.5deg) scale(.93,.955) }
+        61%  { transform: translateX(0) rotate(.45deg) scale(1.015,1.01) }
+        73%  { transform: translateX(-.08px) rotate(-2.25deg) scale(.99,.95) }
+        87%  { transform: translateX(0) rotate(.25deg) scale(1,1.008) }
+        100% { transform: translateX(0) rotate(0) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_roundcube_opening">
+      <path d="M0 0H24V7.97L12 14.57 0 7.97Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g clip-path="url(#si_roundcube_opening)">
+    <path fill="#137ADA" d="M2.52 8.84 5.94 6.9Q6.58 6.53 7.37 7.05L12 9 16.63 7.05Q17.42 6.53 18.06 6.9L21.48 8.84Q22.18 9.26 21.37 9.89L12 16 2.63 9.89Q1.82 9.26 2.52 8.84Z"/>
+    <g class="si_roundcube_auto si_roundcube_pearl">
+      <g>
+        <circle cx="12" cy="9.05" r="7.05" fill="#22B9FB"/>
+        <circle cx="12" cy="9.05" r="5.68" fill="#fff"/>
+        <g class="si_roundcube_auto si_roundcube_glint">
+          <g>
+            <path fill="#97DEFF" d="M7.53 10.47C7.35 9.95 7.8 9.68 8.23 10.02Q12 12.84 15.77 10.02C16.2 9.68 16.65 9.95 16.47 10.47A4.69 4.69 0 0 1 7.53 10.47Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_roundcube_auto si_roundcube_panel">
+    <g>
+      <path fill="#1ACBC6" d="M1.55 12.28Q1.55 10.76 2.87 11.48L10.78 15.91Q11.3 16.2 11.3 16.81V21.47Q11.3 22.71 10.2 22.09L2.81 17.95Q1.55 17.25 1.55 15.85Z"/>
+    </g>
+  </g>
+  <g transform="translate(24 0) scale(-1 1)" style="--si_roundcube_time:800ms">
+    <g class="si_roundcube_auto si_roundcube_panel">
+      <g>
+        <path fill="#069AF4" d="M1.55 12.28Q1.55 10.76 2.87 11.48L10.78 15.91Q11.3 16.2 11.3 16.81V21.47Q11.3 22.71 10.2 22.09L2.81 17.95Q1.55 17.25 1.55 15.85Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
