@@ -2517,5 +2517,6 @@ const simpleIcons = {
 "si_ray":{"title":"Ray","slug":"ray","hex":"028CF0","source":"https://github.com/ray-project/ray/blob/6522935291caa120e83697c6c9b3a450617c9283/dashboard/client/src/logo.svg","group":5,"jelly":"Branch"},
 "si_raycast":{"title":"Raycast","slug":"raycast","hex":"FF6363","source":"https://www.raycast.com/press","guidelines":"https://www.raycast.com/press","group":1,"jelly":"Priority"},
 "si_raylib":{"title":"Raylib","slug":"raylib","hex":"000000","source":"https://github.com/raysan5/raylib/blob/e7a486fa81adac1833253c849ca73c5b3f7ef361/logo/raylib_512x512.png","group":8,"jelly":"Code"},
-"si_razer":{"title":"Razer","slug":"razer","hex":"00FF00","source":"https://press.razer.com","group":4,"jelly":"Repost"}
+"si_razer":{"title":"Razer","slug":"razer","hex":"00FF00","source":"https://press.razer.com","group":4,"jelly":"Repost"},
+"si_razorpay":{"title":"Razorpay","slug":"razorpay","hex":"0C2451","source":"https://razorpay.com/newsroom/brand-assets/","guidelines":"https://razorpay.com/newsroom/brand-assets/","group":5,"jelly":"ArrowRight"}
 }

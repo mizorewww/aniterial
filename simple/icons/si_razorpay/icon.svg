@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_razorpay" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_razorpay_arrow { transform-origin: 11.8px 22.4px }
+      .si_razorpay_wedge { transform-origin: 10.2px 22.4px }
+      .si_razorpay_load.si_razorpay_arrow, svg.si_razorpay:hover .si_razorpay_play.si_razorpay_arrow {
+        animation: si_razorpay_launch 750ms cubic-bezier(.38,0,.28,1)
+      }
+      .si_razorpay_load.si_razorpay_wedge, svg.si_razorpay:hover .si_razorpay_play.si_razorpay_wedge {
+        animation: si_razorpay_follow 800ms cubic-bezier(.38,0,.28,1)
+      }
+      svg.si_razorpay:hover .si_razorpay_load { transform: none !important }
+      @keyframes si_razorpay_launch {
+        0%, 100% { transform: none }
+        19% { transform: translate(0,.32px) skewX(4deg) scale(1.07,.79) }
+        36% { transform: translate(.2px,-.17px) skewX(-.7deg) scale(.97,1.018) }
+        46% { transform: translate(1.12px,-2.86px) skewX(1.5deg) scale(1,.89) }
+        65% { transform: translate(0,.32px) skewX(1.5deg) scale(1.04,.92) }
+        81% { transform: translate(.11px,-.2px) skewX(-.3deg) scale(.99,1.012) }
+      }
+      @keyframes si_razorpay_follow {
+        0%, 100% { transform: none }
+        17% { transform: translate(-.32px,.5px) skewX(6deg) scale(1.05,.7) }
+        26% { transform: translate(-.47px,.28px) skewX(5deg) scale(1.07,.74) }
+        43% { transform: translate(-.18px,-.83px) skewX(-.6deg) scale(.98,1.018) }
+        59% { transform: translate(-.19px,.47px) skewX(2deg) scale(1.035,.88) }
+        78% { transform: translate(0,-.21px) skewX(-.3deg) scale(.99,1.013) }
+        89% { transform: translate(0,.06px) skewX(.25deg) scale(1.008,.985) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_razorpay_load si_razorpay_arrow">
+    <g class="si_razorpay_play si_razorpay_arrow">
+      <path fill="#2855CE" d="M10.98 7.32 20.05 1.43A.73.73 0 0 1 21.15 2.23L15.96 21.6Q15.75 22.4 14.91 22.4H12.56A.71.71 0 0 1 11.87 21.51L15.47 8.09Q15.67 7.34 15.02 7.76L10.65 10.6A.62.62 0 0 1 9.71 9.92L10.19 8.14Q10.32 7.75 10.98 7.32Z"/>
+    </g>
+  </g>
+  <g class="si_razorpay_load si_razorpay_wedge">
+    <g class="si_razorpay_play si_razorpay_wedge">
+      <path fill="#269FFF" d="M4.91 16.17 11.98 11.58A.68.68 0 0 1 13.01 12.33L10.51 21.63Q10.3 22.4 9.5 22.4H3.48A.74.74 0 0 1 2.77 21.47L3.93 17.16Q4.06 16.72 4.91 16.17Z"/>
+    </g>
+  </g>
+</svg>
