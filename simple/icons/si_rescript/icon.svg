@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rescript" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rescript_key { transform-origin: 12px 21.25px; --si_rescript_move: si_rescript_press }
+      .si_rescript_stem { transform-origin: 9px 17.5px; --si_rescript_move: si_rescript_tap }
+      .si_rescript_dot { transform-origin: 15.5px 9px; --si_rescript_move: si_rescript_period }
+      .si_rescript_auto, svg.si_rescript:hover .si_rescript_replay {
+        animation: var(--si_rescript_move) .8s ease-in-out;
+      }
+      svg.si_rescript:hover .si_rescript_auto { transform: none !important }
+      @keyframes si_rescript_press {
+        0%, 84%, 100% { transform: translateY(0) scaleY(1) }
+        16% { transform: translateY(.9px) scaleY(.92) }
+        30% { transform: translateY(-.2px) scaleY(1.032) }
+        46% { transform: translateY(.82px) scaleY(.95) }
+        61% { transform: translateY(-.12px) scaleY(1.018) }
+        73% { transform: translateY(.08px) scaleY(.993) }
+      }
+      @keyframes si_rescript_tap {
+        0%, 68%, 100% { transform: scale(1,1) }
+        15% { transform: scale(1.2,.6) }
+        30% { transform: scale(.9,1.16) }
+        45% { transform: scale(1.045,.92) }
+        56% { transform: scale(.98,1.035) }
+      }
+      @keyframes si_rescript_period {
+        0%, 15% { transform: translateY(0) scale(1,1) }
+        26% { transform: translateY(-1.4px) scale(1.05,.94); animation-timing-function: ease-in }
+        40% { transform: translateY(5.25px) scale(.88,1.24); animation-timing-function: ease-out }
+        45% { transform: translateY(6.8px) scale(1.2,.72); animation-timing-function: ease-in }
+        50% { transform: translateY(4.95px) scale(.9,1.2); animation-timing-function: ease-out }
+        65% { transform: translateY(-1.85px) scale(1.05,.95); animation-timing-function: ease-in }
+        79% { transform: translateY(.66px) scale(1.1,.87) }
+        89% { transform: translateY(-.24px) scale(.96,1.05) }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+    }
+  </style>
+  <path fill="#C63479" d="M1.7 12h20.6v4.9c0 3.87-1.53 5.4-5.4 5.4H7.1c-3.87 0-5.4-1.53-5.4-5.4Z"/>
+  <g class="si_rescript_key si_rescript_auto">
+    <g class="si_rescript_key si_rescript_replay">
+      <path fill="#F44353" d="M7.1 1.7h9.8c3.87 0 5.4 1.53 5.4 5.4v8.75c0 3.87-1.53 5.4-5.4 5.4H7.1c-3.87 0-5.4-1.53-5.4-5.4V7.1c0-3.87 1.53-5.4 5.4-5.4Z"/>
+      <g class="si_rescript_stem si_rescript_auto">
+        <g class="si_rescript_stem si_rescript_replay">
+          <path fill="#FFF" d="M9 6.35h2v9.5c0 1.08-.57 1.65-1.65 1.65h-.7C7.57 17.5 7 16.93 7 15.85v-7.5c0-1.3.7-2 2-2Z"/>
+        </g>
+      </g>
+      <g class="si_rescript_dot si_rescript_auto">
+        <g class="si_rescript_dot si_rescript_replay">
+          <circle fill="#FFF" cx="15.5" cy="9" r="2.4"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
