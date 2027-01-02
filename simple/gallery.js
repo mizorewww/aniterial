@@ -2727,5 +2727,6 @@ const simpleIcons = {
 "si_session":{"title":"Session","slug":"session","hex":"000000","source":"https://getsession.org","group":8,"jelly":"Reply"},
 "si_sessionize":{"title":"Sessionize","slug":"sessionize","hex":"1AB394","source":"https://sessionize.com/brand","group":4,"jelly":"Volume"},
 "si_setapp":{"title":"Setapp","slug":"setapp","hex":"E6C3A5","source":"https://setapp.com","group":2,"jelly":"Workspace"},
-"si_setuptools":{"title":"Setuptools","slug":"setuptools","hex":"336790","source":"https://github.com/pypa/setuptools/blob/c3f486f0f7ebf8fa141dfd7314cbcaba7370db0b/docs/images/logo.svg","guidelines":"https://setuptools.pypa.io/en/latest/artwork.html","license":{"type":"MIT"},"group":5,"jelly":"Tools"}
+"si_setuptools":{"title":"Setuptools","slug":"setuptools","hex":"336790","source":"https://github.com/pypa/setuptools/blob/c3f486f0f7ebf8fa141dfd7314cbcaba7370db0b/docs/images/logo.svg","guidelines":"https://setuptools.pypa.io/en/latest/artwork.html","license":{"type":"MIT"},"group":5,"jelly":"Tools"},
+"si_sfml":{"title":"SFML","slug":"sfml","hex":"8CC445","source":"https://www.sfml-dev.org/download/goodies/","group":4,"jelly":"Gem"}
 }
