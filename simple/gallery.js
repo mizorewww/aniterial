@@ -2552,5 +2552,6 @@ const simpleIcons = {
 "si_reebok":{"title":"Reebok","slug":"reebok","hex":"E41D1B","source":"https://www.reebok.com/us","group":1,"jelly":"Share"},
 "si_refine":{"title":"Refine","slug":"refine","hex":"14141F","source":"https://s.refine.dev/refine-brand-assets","guidelines":"https://s.refine.dev/refine-brand-assets","group":8,"jelly":"Status"},
 "si_refinedgithub":{"title":"Refined GitHub","slug":"refinedgithub","hex":"9E95B7","source":"https://github.com/refined-github/refined-github/blob/f30ca4a22528e9720e23b85d4cd38f074d64b179/media/icon.svg","group":6,"jelly":"Code"},
-"si_reflex":{"title":"Reflex","slug":"reflex","hex":"6E56CF","source":"https://reflex.dev/logos/light/reflex.svg","group":5,"jelly":"Workspace"}
+"si_reflex":{"title":"Reflex","slug":"reflex","hex":"6E56CF","source":"https://reflex.dev/logos/light/reflex.svg","group":5,"jelly":"Workspace"},
+"si_rekaui":{"title":"Reka UI","slug":"rekaui","hex":"16A353","source":"https://reka-ui.com","group":4,"jelly":"Sprout"}
 }

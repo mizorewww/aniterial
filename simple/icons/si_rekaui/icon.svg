@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_rekaui">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rekaui_ribbon, .si_rekaui_ribbon > g { transform-origin: 16px 15px }
+      .si_rekaui_leaf, .si_rekaui_leaf > g { transform-origin: 8.55px 10px }
+      .si_rekaui_ribbon, svg.si_rekaui:hover .si_rekaui_ribbon > g {
+        animation: si_rekaui_tuck 740ms cubic-bezier(.38,0,.22,1);
+      }
+      .si_rekaui_leaf, svg.si_rekaui:hover .si_rekaui_leaf > g {
+        animation: si_rekaui_swing 800ms cubic-bezier(.4,0,.23,1);
+      }
+      svg.si_rekaui:hover .si_rekaui_ribbon, svg.si_rekaui:hover .si_rekaui_leaf {
+        transform: none !important;
+      }
+      @keyframes si_rekaui_tuck {
+        0%   { transform: translate(.15px,-1px) rotate(14deg) scale(.6,.68) }
+        30%  { transform: translate(0,-.16px) rotate(-3.5deg) scale(.99,1.065) }
+        52%  { transform: translate(0,-.5px) rotate(3.4deg) scale(1.035,.976) }
+        73%  { transform: translate(0,0) rotate(-1deg) scale(.99,1.026) }
+        100% { transform: none }
+      }
+      @keyframes si_rekaui_swing {
+        0%   { transform: translate(-.65px,3.6px) rotate(38deg) scale(.42,.48) }
+        15%  { transform: translate(-1px,4px) rotate(45deg) scale(.52,.44) }
+        48%  { transform: translate(-.82px,.56px) rotate(-5deg) scale(.93,1.04) }
+        66%  { transform: translate(-.6px,.36px) rotate(4deg) scale(1,.94) }
+        83%  { transform: translate(0,.14px) rotate(-1.6deg) scale(.99,1.012) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rekaui_ribbon">
+    <g>
+      <path fill="#009F77" d="M7.14 2.6H15.58C20.02 2.6 22.45 5.02 22.45 8.74C22.45 11.22 21.52 12.98 19.55 14.04C19.07 14.3 18.94 14.79 19.24 15.25L22.28 19.86C22.7 20.51 22.27 21.25 21.51 21.25H17.17Q16.52 21.25 16.19 20.68L13.99 16.86Q13.74 16.42 13.99 15.98L16.87 11.16C17.85 9.48 16.63 7.39 14.68 7.39H8.11L6.31 4.06C5.94 3.37 6.39 2.6 7.14 2.6Z"/>
+    </g>
+  </g>
+  <g class="si_rekaui_leaf">
+    <g>
+      <path fill="#23CC98" d="M2.45 8.89H14.68C15.46 8.89 15.95 9.74 15.56 10.42L9.45 20.93C9.05 21.62 8.07 21.62 7.67 20.93L1.56 10.42C1.17 9.74 1.66 8.89 2.45 8.89Z"/>
+    </g>
+  </g>
+</svg>
