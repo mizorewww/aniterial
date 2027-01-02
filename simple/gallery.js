@@ -2659,5 +2659,6 @@ const simpleIcons = {
 "si_sagemath":{"title":"SageMath","slug":"sagemath","hex":"3333FF","source":"https://github.com/sagemath/artwork/blob/dc51186a48f46ac9ff29e453491b8daf4c52ca15/sage-logo-2018.svg","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Connect"},
 "si_sahibinden":{"title":"Sahibinden","slug":"sahibinden","hex":"FFE800","source":"https://www.sahibinden.com/favicon.ico","group":3,"jelly":"Archive"},
 "si_sailfishos":{"title":"Sailfish OS","slug":"sailfishos","hex":"053766","source":"https://sailfishos.org","group":5,"jelly":"Share"},
-"si_sailsdotjs":{"title":"Sails.js","slug":"sailsdotjs","hex":"14ACC2","source":"https://sailsjs.com/logos","guidelines":"https://sailsjs.com/logos","group":5,"jelly":"Send"}
+"si_sailsdotjs":{"title":"Sails.js","slug":"sailsdotjs","hex":"14ACC2","source":"https://sailsjs.com/logos","guidelines":"https://sailsjs.com/logos","group":5,"jelly":"Send"},
+"si_salla":{"title":"Salla","slug":"salla","hex":"BAF3E6","source":"https://brand.salla.com","guidelines":"https://brand.salla.com","group":4,"jelly":"Cart"}
 }
