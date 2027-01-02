@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qbittorrent" width="128" height="128" viewBox="0 0 24 24" fill="#2D71CB">
+  <title>qBittorrent</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_qbittorrent_ring {
+        --si_qbittorrent_motion: si_qbittorrent_progress .75s;
+        --si_qbittorrent_pivot: 12px 12px;
+      }
+      .si_qbittorrent_q {
+        --si_qbittorrent_motion: si_qbittorrent_download .72s;
+        --si_qbittorrent_pivot: 10.3px 12px;
+      }
+      .si_qbittorrent_b {
+        --si_qbittorrent_motion: si_qbittorrent_upload .8s;
+        --si_qbittorrent_pivot: 13.7px 12px;
+      }
+      .si_qbittorrent_auto, svg.si_qbittorrent:hover .si_qbittorrent_auto > g {
+        transform-origin: var(--si_qbittorrent_pivot);
+        animation: var(--si_qbittorrent_motion) ease-in-out;
+      }
+      svg.si_qbittorrent:hover .si_qbittorrent_auto {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_qbittorrent_progress {
+        0% { stroke-dashoffset: 82; transform: scale(1); }
+        17% { transform: scale(1.035,.95); }
+        42% { transform: scale(1.01,1.065); }
+        54% { transform: scale(1.02,1.055); }
+        71% { stroke-dashoffset: 0; transform: scale(1.022,.982); }
+        87% { transform: scale(1,1.012); }
+        100% { stroke-dashoffset: 0; transform: scale(1); }
+      }
+      @keyframes si_qbittorrent_download {
+        0% { transform: translateY(0) scale(1); }
+        18% { transform: translateY(-1.9px) scale(.97,.78); }
+        42% { transform: translateY(.55px) scale(.95,1.05); }
+        55% { transform: translateY(.31px) scale(1.02,.91); }
+        72% { transform: translateY(-.38px) scale(.99,1.02); }
+        88% { transform: translateY(.12px) scale(1,.99); }
+        100% { transform: translateY(0) scale(1); }
+      }
+      @keyframes si_qbittorrent_upload {
+        0%, 9% { transform: translateY(0) scale(1); }
+        26% { transform: translateY(1.9px) scale(.97,.78); }
+        49% { transform: translateY(-.55px) scale(.95,1.05); }
+        61% { transform: translateY(-.31px) scale(1.02,.91); }
+        76% { transform: translateY(.38px) scale(.99,1.02); }
+        89% { transform: translateY(-.12px) scale(1,.99); }
+        100% { transform: translateY(0) scale(1); }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_qbittorrent_auto si_qbittorrent_ring">
+    <g>
+      <path d="M12 2.32a9.68 9.68 0 1 1 0 19.36a9.68 9.68 0 1 1 0-19.36Z"
+            fill="none" stroke="#40B2FB" stroke-width="1.64" stroke-linecap="round"
+            pathLength="100" stroke-dasharray="102 110"/>
+    </g>
+  </g>
+  <g class="si_qbittorrent_auto si_qbittorrent_q">
+    <g>
+      <path fill-rule="evenodd" d="M9.48 8.82C9.03 8.32 8.45 8.08 7.72 8.08C5.83 8.08 4.65 9.69 4.65 12C4.65 14.31 5.83 15.92 7.72 15.92C8.43 15.92 9.02 15.67 9.42 15.22V18.09A.89.89 0 0 0 11.2 18.09V9.02C11.2 7.99 9.75 7.83 9.48 8.82ZM7.95 9.7C8.97 9.7 9.47 10.6 9.47 12C9.47 13.4 8.97 14.3 7.95 14.3C6.94 14.3 6.39 13.4 6.39 12C6.39 10.6 6.94 9.7 7.95 9.7Z"/>
+    </g>
+  </g>
+  <g class="si_qbittorrent_auto si_qbittorrent_b">
+    <g>
+      <path fill-rule="evenodd" d="M14.52 15.18C14.97 15.68 15.55 15.92 16.28 15.92C18.17 15.92 19.35 14.31 19.35 12C19.35 9.69 18.17 8.08 16.28 8.08C15.57 8.08 14.98 8.33 14.58 8.78V5.91A.89.89 0 0 0 12.8 5.91V14.98C12.8 16.01 14.25 16.17 14.52 15.18ZM16.05 14.3C15.03 14.3 14.53 13.4 14.53 12C14.53 10.6 15.03 9.7 16.05 9.7C17.06 9.7 17.61 10.6 17.61 12C17.61 13.4 17.06 14.3 16.05 14.3Z"/>
+    </g>
+  </g>
+</svg>
