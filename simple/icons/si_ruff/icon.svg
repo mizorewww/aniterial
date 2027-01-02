@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ruff" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ruff_key { transform-origin: 12px 22.4px }
+      .si_ruff_cap { transform-origin: 12px 20.8px }
+      .si_ruff_r { transform-origin: 12px 11.3px }
+      .si_ruff_slot { transform-origin: 12px 10px }
+      .si_ruff_key.si_ruff_auto, svg.si_ruff:hover .si_ruff_key.si_ruff_replay { animation: si_ruff_press .74s ease-in-out }
+      .si_ruff_cap.si_ruff_auto, svg.si_ruff:hover .si_ruff_cap.si_ruff_replay { animation: si_ruff_travel .74s ease-in-out }
+      .si_ruff_r.si_ruff_auto, svg.si_ruff:hover .si_ruff_r.si_ruff_replay { animation: si_ruff_spring .8s ease-in-out }
+      .si_ruff_slot.si_ruff_auto, svg.si_ruff:hover .si_ruff_slot.si_ruff_replay { animation: si_ruff_scan .8s ease-in-out }
+      svg.si_ruff:hover .si_ruff_auto { transform: none !important }
+      @keyframes si_ruff_press {
+        0%, 8%, 100% { transform: scale(1) }
+        27%, 33% { transform: scale(1.055,.909) }
+        52% { transform: scale(.978,1.035) }
+        69% { transform: scale(1.017,.978) }
+        85% { transform: scale(.995,1.007) }
+      }
+      @keyframes si_ruff_travel {
+        0%, 100% { transform: translateY(0) }
+        24%, 32% { transform: translateY(1.46px) }
+        50% { transform: translateY(-.11px) }
+        67% { transform: translateY(.44px) }
+        84% { transform: translateY(-.05px) }
+      }
+      @keyframes si_ruff_spring {
+        0%, 100% { transform: translateY(0) scale(1) }
+        12% { transform: translateY(-.47px) scale(.97,1.06) }
+        30% { transform: translateY(.77px) scale(1.105,.893) }
+        51% { transform: translateY(-.89px) scale(.946,1.128) }
+        68% { transform: translateY(.37px) scale(1.045,.952) }
+        84% { transform: translateY(-.16px) scale(.988,1.021) }
+      }
+      @keyframes si_ruff_scan {
+        0%, 18%, 100% { transform: translateX(0) scaleX(1) }
+        34% { transform: translateX(-1.24px) scaleX(.53) }
+        50% { transform: translateX(-.18px) scaleX(1.42) }
+        65% { transform: translateX(1.35px) scaleX(.63) }
+        83% { transform: translateX(-.28px) scaleX(1.09) }
+      }
+    }
+  </style>
+  <g class="si_ruff_key si_ruff_auto">
+    <g class="si_ruff_key si_ruff_replay">
+      <path fill="#FFC442" d="M1.65 13h20.7v3.45c0 3.98-1.99 5.95-5.95 5.95H7.6c-3.96 0-5.95-1.97-5.95-5.95Z"/>
+      <g class="si_ruff_cap si_ruff_auto">
+        <g class="si_ruff_cap si_ruff_replay" fill="#D7FF64">
+          <path d="M7.6 1.6h8.8c4 0 6 1.98 6 5.95v7.3c0 3.97-2 5.95-6 5.95H7.6c-4 0-6-1.98-6-5.95v-7.3c0-3.97 2-5.95 6-5.95Z"/>
+          <g class="si_ruff_r si_ruff_auto">
+            <g class="si_ruff_r si_ruff_replay">
+              <path fill="#320D49" d="M7.2 6h8.72c.99 0 1.53.56 1.53 1.54v3.24c0 .8-.43 1.22-1.21 1.22h-.94v1.7h1.77q.38 0 .38.38v2.04q0 .68-.68.68h-3.51q-.36 0-.36-.36v-2.89h-1.8v2.89q0 .36-.36.36H7.2q-.65 0-.65-.65v-9.5Q6.55 6 7.2 6Z"/>
+              <g class="si_ruff_slot si_ruff_auto">
+                <g class="si_ruff_slot si_ruff_replay">
+                  <rect x="10" y="9.1" width="4" height="1.8" rx=".21"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

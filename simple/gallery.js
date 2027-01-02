@@ -2640,5 +2640,6 @@ const simpleIcons = {
 "si_rubyonrails":{"title":"Ruby on Rails","slug":"rubyonrails","hex":"D30001","source":"https://github.com/simple-icons/simple-icons/issues/9619#issuecomment-1735150580","guidelines":"https://rubyonrails.org/trademarks/","group":1,"jelly":"Workflow"},
 "si_rubysinatra":{"title":"Ruby Sinatra","slug":"rubysinatra","hex":"000000","source":"https://github.com/sinatra/resources/tree/64c22f9b4bf2e52b5c0c875ba16671f295689efb/logo","group":8,"jelly":"Tag"},
 "si_rubygems":{"title":"RubyGems","slug":"rubygems","hex":"E9573F","source":"https://rubygems.org/pages/about","group":1,"jelly":"Gem"},
-"si_rubymine":{"title":"RubyMine","slug":"rubymine","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos","guidelines":"https://www.jetbrains.com/company/brand","group":8,"jelly":"Code"}
+"si_rubymine":{"title":"RubyMine","slug":"rubymine","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos","guidelines":"https://www.jetbrains.com/company/brand","group":8,"jelly":"Code"},
+"si_ruff":{"title":"Ruff","slug":"ruff","hex":"D7FF64","source":"https://astral.sh/ruff","group":4,"jelly":"Bolt"}
 }
