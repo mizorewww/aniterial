@@ -1,0 +1,88 @@
+<svg class="si_prek" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_prek_stamp, .si_prek_stampReplay { transform-origin: 12px 12px }
+      .si_prek_rim, .si_prek_rimReplay { transform-origin: 12px 10px }
+      .si_prek_tick, .si_prek_tickReplay { transform-origin: 10.6px 15.35px }
+      .si_prek_stamp, svg.si_prek:hover .si_prek_stampReplay {
+        animation: si_prek_stamp 740ms cubic-bezier(.32,0,.3,1)
+      }
+      .si_prek_rim, svg.si_prek:hover .si_prek_rimReplay {
+        animation: si_prek_rim 740ms ease-in-out
+      }
+      .si_prek_tick, svg.si_prek:hover .si_prek_tickReplay {
+        animation: si_prek_check 800ms linear
+      }
+      svg.si_prek:hover :is(.si_prek_stamp, .si_prek_rim, .si_prek_tick) { transform: none !important }
+      svg.si_prek:hover .si_prek_tick { opacity: 1 !important; stroke-dashoffset: 0 !important }
+      @keyframes si_prek_stamp {
+        0% { transform: translateY(-2.5px) rotate(-11deg) scale(.58); animation-timing-function: ease-in }
+        20% { transform: translateY(-1.95px) rotate(-4deg) scale(.8,.84); animation-timing-function: ease-in }
+        33% { transform: translateY(2px) rotate(0deg) scale(1.115,.85) }
+        50% { transform: translateY(-.15px) rotate(1.3deg) scale(.965,1.024) }
+        67% { transform: translateY(.33px) rotate(-.5deg) scale(1.02,.979) }
+        85% { transform: translateY(-.08px) rotate(0deg) scale(.994,1.006) }
+        100% { transform: none }
+      }
+      @keyframes si_prek_rim {
+        0%, 25% { transform: scaleY(1) }
+        37% { transform: scaleY(.77) }
+        55% { transform: scaleY(1.038) }
+        71% { transform: scaleY(.97) }
+        88% { transform: scaleY(1.01) }
+        100% { transform: none }
+      }
+      @keyframes si_prek_check {
+        0%, 30% { opacity: 0; stroke-dashoffset: 16; transform: scale(.92) }
+        35% { opacity: 1; stroke-dashoffset: 15.6 }
+        49% { stroke-dashoffset: 11.2; transform: scale(.95) }
+        74% { stroke-dashoffset: 0; transform: scale(1.045) }
+        86% { transform: scale(.97) }
+        95% { transform: scale(1.012) }
+        100% { opacity: 1; stroke-dashoffset: 0; transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_prek_stamp">
+    <g class="si_prek_stampReplay">
+      <g class="si_prek_rim">
+        <g class="si_prek_rimReplay">
+          <path fill="#FF981D" d="
+            M3.2 12 2.56 10.04 2.13 9.28
+            Q1.86 8.8 2.39 8.63 L3.17 8.37 Q3.54 8.25 3.39 7.89
+            L3.03 7.04 Q2.82 6.53 3.4 6.48 L4.29 6.4 Q4.67 6.37 4.58 6
+            L4.36 5.09 Q4.22 4.52 4.8 4.64 L5.66 4.81 Q6.06 4.89 6.06 4.48
+            L6.07 3.57 Q6.08 2.98 6.6 3.23 L7.42 3.64 Q7.78 3.82 7.88 3.41
+            L8.11 2.47 Q8.24 1.91 8.68 2.28 L9.4 2.9 Q9.69 3.15 9.88 2.81
+            L10.43 1.8 Q10.73 1.25 11.08 1.76 L11.72 2.67 Q12 3.06 12.28 2.67
+            L12.92 1.76 Q13.27 1.25 13.57 1.8 L14.12 2.81 Q14.31 3.15 14.6 2.9
+            L15.32 2.28 Q15.76 1.91 15.89 2.47 L16.12 3.41 Q16.22 3.82 16.58 3.64
+            L17.4 3.23 Q17.92 2.98 17.93 3.57 L17.94 4.48 Q17.94 4.89 18.34 4.81
+            L19.2 4.64 Q19.78 4.52 19.64 5.09 L19.42 6 Q19.33 6.37 19.71 6.4
+            L20.6 6.48 Q21.18 6.53 20.97 7.04 L20.61 7.89 Q20.46 8.25 20.83 8.37
+            L21.61 8.63 Q22.14 8.8 21.87 9.28 L21.44 10.04 20.8 12Z"/>
+        </g>
+      </g>
+      <path fill="#F54629" d="
+        M2.15 11.25 Q2.15 9.83 2.92 9.65 L3.95 9.41 Q4.34 9.32 4.4 8.91
+        L4.62 7.4 Q4.71 6.77 5.32 6.94 L5.75 7.06 Q6.19 7.18 6.4 6.78
+        L6.9 5.83 Q7.15 5.35 7.61 5.62 L8.13 5.92 Q8.54 6.16 8.78 5.75
+        L9.26 4.93 Q9.55 4.44 9.98 4.8 L10.43 5.18 Q10.8 5.49 11.1 5.1
+        L11.66 4.38 Q12 3.95 12.34 4.38 L12.9 5.1 Q13.2 5.49 13.57 5.18
+        L14.02 4.8 Q14.45 4.44 14.74 4.93 L15.22 5.75 Q15.46 6.16 15.87 5.92
+        L16.39 5.62 Q16.85 5.35 17.1 5.83 L17.6 6.78 Q17.81 7.18 18.25 7.06
+        L18.68 6.94 Q19.29 6.77 19.38 7.4 L19.6 8.91 Q19.66 9.32 20.05 9.41
+        L21.08 9.65 Q21.85 9.83 21.85 11.25
+        C21.85 16.36 17.36 19.92 12 19.92 Q11.53 19.92 11.1 19.88
+        Q10.87 19.86 10.71 20.05 C9.92 21 8.72 21.93 7.46 22.43
+        C6.88 22.66 6.43 22.13 6.75 21.62 Q7.41 20.58 7.56 19.42
+        Q7.6 19.08 7.29 18.93 C4.17 17.47 2.15 14.73 2.15 11.25Z"/>
+      <g class="si_prek_tick" stroke-dasharray="16 32">
+        <g class="si_prek_tickReplay">
+          <path d="M7.28 11.68 10.6 15.35 16.22 9.42" fill="none" stroke="#FFF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
