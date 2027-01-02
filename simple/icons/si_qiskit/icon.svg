@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qiskit" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_qiskit_globe, .si_qiskit_axis { transform-origin: 12px 12px }
+      .si_qiskit_north { transform-origin: 8.3px 6.35px }
+      .si_qiskit_south { transform-origin: 15.7px 17.65px }
+      .si_qiskit_load.si_qiskit_globe, svg.si_qiskit:hover .si_qiskit_play.si_qiskit_globe {
+        animation: si_qiskit_tilt 730ms ease-in-out
+      }
+      .si_qiskit_load.si_qiskit_axis, svg.si_qiskit:hover .si_qiskit_play.si_qiskit_axis {
+        animation: si_qiskit_sweep 750ms cubic-bezier(.42,0,.24,1)
+      }
+      .si_qiskit_load.si_qiskit_north, svg.si_qiskit:hover .si_qiskit_play.si_qiskit_north {
+        animation: si_qiskit_pulse 660ms ease-in-out
+      }
+      .si_qiskit_load.si_qiskit_south, svg.si_qiskit:hover .si_qiskit_play.si_qiskit_south {
+        animation: si_qiskit_pulse 660ms 140ms ease-in-out
+      }
+      svg.si_qiskit:hover .si_qiskit_load { transform: none !important }
+      @keyframes si_qiskit_tilt {
+        0%   { transform: rotate(6deg) scale(.97,1.02) }
+        16%  { transform: rotate(12deg) scale(1.04,.89) }
+        49%  { transform: rotate(-6deg) scale(.96,1.04) }
+        72%  { transform: rotate(2deg) scale(1.015,.985) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_qiskit_sweep {
+        0%   { transform: rotate(-113deg) scale(1) }
+        15%  { transform: rotate(-123deg) scale(.82) }
+        57%  { transform: rotate(10deg) scale(1.04) }
+        75%  { transform: rotate(-4deg) scale(.98) }
+        89%  { transform: rotate(1deg) scale(1.01) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_qiskit_pulse {
+        0%, 31% { transform: scale(1,1) }
+        47%     { transform: scale(.8,1.13) }
+        64%     { transform: scale(1.29,1.21) }
+        80%     { transform: scale(.92,.95) }
+        100%    { transform: scale(1,1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_qiskit_load si_qiskit_globe" stroke="#8041EE" stroke-width=".96">
+    <g class="si_qiskit_play si_qiskit_globe">
+      <circle cx="12" cy="12" r="10" stroke-width="1.2"/>
+      <path d="M10.2 2.2C9.68 2.39 9.35 2.68 9.35 3.02C9.35 4.53 14.65 4.53 14.65 3.02C14.65 2.68 14.32 2.39 13.8 2.2
+               M10.2 21.8C9.68 21.61 9.35 21.32 9.35 20.98C9.35 19.47 14.65 19.47 14.65 20.98C14.65 21.32 14.32 21.61 13.8 21.8"/>
+      <ellipse cx="12" cy="7.4" rx="8.78" ry="1.16"/>
+      <ellipse cx="12" cy="12" rx="9.87" ry="1.26"/>
+      <ellipse cx="12" cy="16.6" rx="8.78" ry="1.16"/>
+    </g>
+  </g>
+  <g class="si_qiskit_load si_qiskit_axis" fill="#21ACF4">
+    <g class="si_qiskit_play si_qiskit_axis">
+      <path d="M8.3 6.35 15.7 17.65" stroke="#21ACF4" stroke-width="1.32" stroke-linecap="round"/>
+      <g class="si_qiskit_load si_qiskit_north">
+        <circle class="si_qiskit_play si_qiskit_north" cx="8.3" cy="6.35" r="1.38"/>
+      </g>
+      <g class="si_qiskit_load si_qiskit_south">
+        <circle class="si_qiskit_play si_qiskit_south" cx="15.7" cy="17.65" r="1.38"/>
+      </g>
+    </g>
+  </g>
+</svg>
