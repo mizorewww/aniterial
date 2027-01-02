@@ -3,13 +3,13 @@
     @media (prefers-reduced-motion: no-preference) {
       .si_rumble_shell, .si_rumble_shell > g { transform-origin: 12px 12px }
       .si_rumble_play, .si_rumble_play > g { transform-origin: 11px 12px }
-      .si_rumble_rim, .si_rumble_rim > g { transform-origin: 13px 19px }
+      .si_rumble_rim, .si_rumble_replay { transform-origin: 13px 19px }
       .si_rumble_shell, svg.si_rumble:hover .si_rumble_shell > g { animation: si_rumble_shake 752ms ease-in-out }
       .si_rumble_play, svg.si_rumble:hover .si_rumble_play > g { animation: si_rumble_lunge 800ms ease-in-out }
-      .si_rumble_rim, svg.si_rumble:hover .si_rumble_rim > g { animation: si_rumble_wave 800ms ease-in-out }
+      .si_rumble_rim, svg.si_rumble:hover .si_rumble_replay { animation: si_rumble_wave 800ms ease-in-out }
+      svg.si_rumble:hover .si_rumble_ink { clip-path: url(#si_rumble_hover) }
       svg.si_rumble:hover .si_rumble_shell,
-      svg.si_rumble:hover .si_rumble_play,
-      svg.si_rumble:hover .si_rumble_rim { transform: none !important }
+      svg.si_rumble:hover .si_rumble_play { transform: none !important }
       @keyframes si_rumble_lunge {
         0%, 100% { transform: none }
         16% { transform: translateX(-1.12px) scale(.79,1.11) }
@@ -41,7 +41,14 @@
     }
   </style>
   <defs>
-    <mask id="si_rumble_cut" maskUnits="userSpaceOnUse" x="-6" y="-6" width="36" height="36" style="mask-type:luminance">
+    <path id="si_rumble_back" d="M9.15 .81C13.78 1.94 17.91 4.67 20.79 7.84C22.95 10.21 22.91 13.88 20.74 16.21C17.53 19.67 13.44 22.1 9.07 23.21C6.12 23.96 3.41 22.19 2.61 19.34C1.31 14.41 1.34 9.45 2.69 4.74C3.51 1.84 6.29 .12 9.15 .81Z"/>
+    <clipPath id="si_rumble_load">
+      <path class="si_rumble_rim" d="M-2 15.4C2 21.8 8.4 21.4 16.45 17C21.15 14.43 24 11.7 26.5 8.7V27H-2Z"/>
+    </clipPath>
+    <clipPath id="si_rumble_hover">
+      <path class="si_rumble_replay" d="M-2 15.4C2 21.8 8.4 21.4 16.45 17C21.15 14.43 24 11.7 26.5 8.7V27H-2Z"/>
+    </clipPath>
+    <mask id="si_rumble_cut" maskUnits="userSpaceOnUse" x="-24" y="-24" width="72" height="72" style="mask-type:luminance">
       <path fill="#fff" d="M8.94 1.64C13.39 2.72 17.36 5.36 20.15 8.42C22.01 10.46 21.97 13.63 20.11 15.62C17.02 18.94 13.08 21.35 8.86 22.39C6.41 23 4.09 21.61 3.43 19.12C2.17 14.39 2.19 9.58 3.5 4.97C4.2 2.52 6.53 1.06 8.94 1.64Z"/>
       <g class="si_rumble_play">
         <g>
@@ -54,12 +61,8 @@
   <g class="si_rumble_shell">
     <g>
       <g mask="url(#si_rumble_cut)">
-        <path fill="#85c742" d="M0 0H24V24H0Z"/>
-        <g class="si_rumble_rim">
-          <g>
-            <path fill="#58a819" d="M-2 15.4C2 21.8 8.4 21.4 16.45 17C21.15 14.43 24 11.7 26.5 8.7V27H-2Z"/>
-          </g>
-        </g>
+        <use href="#si_rumble_back" fill="#85c742"/>
+        <use class="si_rumble_ink" href="#si_rumble_back" fill="#58a819" clip-path="url(#si_rumble_load)"/>
       </g>
     </g>
   </g>
