@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_protodotio">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_protodotio_ring { transform-origin: 12px 12px; --si_protodotio_motion: si_protodotio_pulse .75s }
+      .si_protodotio_ship { transform-origin: 12px 11.5px; --si_protodotio_motion: si_protodotio_launch .75s }
+      .si_protodotio_wings { transform-origin: 12px 14px; --si_protodotio_motion: si_protodotio_flex .78s }
+      .si_protodotio_fire { transform-origin: 12px 16.5px; --si_protodotio_motion: si_protodotio_thrust .8s }
+      .si_protodotio_replay { transform-origin: inherit }
+      .si_protodotio_auto, svg.si_protodotio:hover .si_protodotio_replay {
+        animation: var(--si_protodotio_motion) cubic-bezier(.37,0,.27,1)
+      }
+      svg.si_protodotio:hover .si_protodotio_auto { transform: none !important }
+      @keyframes si_protodotio_pulse {
+        0%,100% { transform: scale(1) }
+        18% { transform: scale(1.045,.972) }
+        35% { transform: scale(.984,1.066) }
+        61% { transform: scale(1.016,.982) }
+        80% { transform: scale(.995,1.009) }
+      }
+      @keyframes si_protodotio_launch {
+        0%,100% { transform: translateY(0) scale(1) }
+        18% { transform: translateY(1.42px) scale(1.08,.8) }
+        35% { transform: translateY(-1.26px) scale(.93,1.075) }
+        59% { transform: translateY(.39px) scale(1.035,.963) }
+        79% { transform: translateY(-.15px) scale(.99,1.012) }
+      }
+      @keyframes si_protodotio_flex {
+        0%,100% { transform: scale(1) }
+        15% { transform: scale(.86,.94) }
+        28% { transform: scale(1.15,.93) }
+        43% { transform: scale(.91,1.09) }
+        65% { transform: scale(1.05,.97) }
+        82% { transform: scale(.98,1.02) }
+      }
+      @keyframes si_protodotio_thrust {
+        0%,100% { transform: scale(1) }
+        13% { transform: scale(.88,.48) }
+        24% { transform: scale(1.19,1.28) }
+        32% { transform: scale(1.05,1.56) }
+        40% { transform: scale(.89,.84) }
+        47% { transform: scale(1.08,1.25) }
+        56% { transform: scale(.93,.7) }
+        69% { transform: scale(1.04,1.14) }
+        82% { transform: scale(.98,.91) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_protodotio_auto si_protodotio_ring">
+    <g class="si_protodotio_replay">
+      <circle cx="12" cy="12" r="9.625" fill="none" stroke="#28A7BE" stroke-width="1.75"/>
+    </g>
+  </g>
+  <g class="si_protodotio_auto si_protodotio_ship">
+    <g class="si_protodotio_replay">
+      <g class="si_protodotio_auto si_protodotio_wings">
+        <g class="si_protodotio_replay" fill="#8377F9">
+          <path d="M10.24 12.88C8.93 13.56 8.03 15.22 7.95 16.92Q7.92 17.38 8.27 17.54Q8.57 17.69 8.94 17.39Q10.17 16.41 11.71 16.21Z"/>
+          <path d="M13.76 12.88C15.07 13.56 15.97 15.22 16.05 16.92Q16.08 17.38 15.73 17.54Q15.43 17.69 15.06 17.39Q13.83 16.41 12.29 16.21Z"/>
+        </g>
+      </g>
+      <g class="si_protodotio_auto si_protodotio_fire">
+        <g class="si_protodotio_replay">
+          <path fill="#FFBD36" d="M11 15.6C10.43 16.52 10.91 17.91 11.76 18.8Q12 19.05 12.24 18.8C13.09 17.91 13.57 16.52 13 15.6Z"/>
+        </g>
+      </g>
+      <path fill="#13AFC1" d="M11.5 5.91Q12 5.43 12.5 5.91C14.14 7.48 14.91 9.53 14.91 11.58C14.91 13.74 13.96 15.68 12.36 17.13Q12 17.45 11.64 17.13C10.04 15.68 9.09 13.74 9.09 11.58C9.09 9.53 9.86 7.48 11.5 5.91Z"/>
+      <circle cx="12" cy="10.45" r="1.61" fill="#FFF"/>
+      <circle cx="12" cy="10.45" r=".78" fill="#249FB7"/>
+    </g>
+  </g>
+</svg>
