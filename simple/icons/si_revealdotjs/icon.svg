@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_revealdotjs" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_revealdotjs_rear { --si_revealdotjs_action: si_revealdotjs_follow; --si_revealdotjs_pivot: 3.5px 12px }
+      .si_revealdotjs_frame { --si_revealdotjs_action: si_revealdotjs_pass; --si_revealdotjs_pivot: 12px 12px }
+      .si_revealdotjs_slide { --si_revealdotjs_action: si_revealdotjs_advance; --si_revealdotjs_pivot: 19.25px 12px }
+      .si_revealdotjs_move, svg.si_revealdotjs:hover .si_revealdotjs_move > g {
+        transform-origin: var(--si_revealdotjs_pivot);
+        animation: var(--si_revealdotjs_action) .8s cubic-bezier(.37,0,.22,1);
+      }
+      svg.si_revealdotjs:hover .si_revealdotjs_move {
+        transform: none !important;
+        stroke-width: 2.7 !important;
+      }
+      @keyframes si_revealdotjs_advance {
+        0%,93%,100% { transform: translateX(0) scale(1); stroke-width: 2.7 }
+        13% { transform: translateX(-.42px) scale(.96,.92); stroke-width: 2.8 }
+        36% { transform: translateX(-.35px) scale(.25,.69); stroke-width: 10.7 }
+        61% { transform: translateX(.14px) scale(1.028,1.065); stroke-width: 2.64 }
+        77% { transform: translateX(-.12px) scale(.963,.973); stroke-width: 2.8 }
+      }
+      @keyframes si_revealdotjs_pass {
+        0%,10%,97%,100% { transform: translateX(0) scale(1) }
+        28% { transform: translateX(-.88px) scale(.945,1.04) }
+        43% { transform: translateX(-1.77px) scale(.9,.86) }
+        66% { transform: translateX(.06px) scale(1.045,1.025) }
+        83% { transform: translateX(-.16px) scale(.988,.985) }
+      }
+      @keyframes si_revealdotjs_follow {
+        0%,14%,100% { transform: translateX(0) scale(1) }
+        30% { transform: translateX(-.55px) scale(.91,.89) }
+        45% { transform: translateX(-1.08px) scale(.6,.76) }
+        72% { transform: translateX(-.07px) scale(1.16,1.11) }
+        87% { transform: translateX(-.16px) scale(.92,.96) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_revealdotjs_page" d="M7.8 7.64Q7.8 6.45 8.93 6.06L17.04 2.98C18.25 2.52 19.25 3.22 19.25 4.54V19.46C19.25 20.78 18.25 21.48 17.04 21.02L8.93 17.94Q7.8 17.55 7.8 16.36Z"/>
+    <mask id="si_revealdotjs_spacing" maskUnits="userSpaceOnUse" x="-8" y="-8" width="40" height="40">
+      <rect x="-8" y="-8" width="40" height="40" fill="white"/>
+      <g class="si_revealdotjs_move si_revealdotjs_slide" fill="black" stroke="black" stroke-width="2.7">
+        <g><use href="#si_revealdotjs_page"/></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_revealdotjs_move si_revealdotjs_rear" fill="#FFC609">
+    <g>
+      <path d="M3.5 5.97V18.03L2.49 17.8Q1.35 17.54 1.35 16.24V7.76Q1.35 6.46 2.49 6.2Z"/>
+    </g>
+  </g>
+  <g mask="url(#si_revealdotjs_spacing)">
+    <g class="si_revealdotjs_move si_revealdotjs_frame">
+      <g>
+        <path stroke="#FF7914" stroke-width="1.6" stroke-linejoin="round" d="M5.65 4.35Q5.65 2.68 7.26 3.03L20.55 5.87Q21.85 6.14 21.85 7.55V16.45Q21.85 17.86 20.55 18.13L7.26 20.97Q5.65 21.32 5.65 19.65Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_revealdotjs_move si_revealdotjs_slide" fill="#FFC609">
+    <g><use href="#si_revealdotjs_page"/></g>
+  </g>
+</svg>
