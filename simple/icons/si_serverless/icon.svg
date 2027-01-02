@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_serverless" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_serverless_packet { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_serverless_slab, svg.si_serverless:hover .si_serverless_slab > path {
+        transform-origin: var(--si_serverless_pivot);
+        animation: si_serverless_route 500ms cubic-bezier(.35,0,.25,1) var(--si_serverless_delay);
+      }
+      .si_serverless_packet, svg.si_serverless:hover .si_serverless_packet > circle {
+        transform-origin: 11.9px 3px;
+        animation: si_serverless_send 600ms linear;
+      }
+      svg.si_serverless:hover .si_serverless_slab,
+      svg.si_serverless:hover .si_serverless_packet { transform: none !important }
+      svg.si_serverless:hover .si_serverless_packet { opacity: 1 !important }
+      svg.si_serverless:hover .si_serverless_packet > circle { opacity: 0 }
+      @keyframes si_serverless_route {
+        0%, 100% { transform: translateX(0) scale(1,1) }
+        6% { transform: translateX(0) scale(1.022,.93) }
+        20%, 35% { transform: translateX(var(--si_serverless_shift)) scale(var(--si_serverless_compress),1.16) }
+        57% { transform: translateX(0) scale(1.049,.87) }
+        76% { transform: translateX(0) scale(.978,1.055) }
+        89% { transform: translateX(0) scale(1.008,.98) }
+      }
+      @keyframes si_serverless_send {
+        0% { opacity: 0; transform: translate(.3px,-.9px) scale(.1); fill: #987afa }
+        10% { opacity: 1; transform: translate(0,0) scale(1); fill: #987afa }
+        85% { opacity: 1; transform: translate(-6px,18px) scale(1); fill: #fd5750 }
+        100% { opacity: 0; transform: translate(-6.4px,19.2px) scale(.1); fill: #fd5750 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#987afa" style="--si_serverless_shift:-.5px">
+    <g class="si_serverless_slab" style="--si_serverless_pivot:1.5px 6px;--si_serverless_compress:.86;--si_serverless_delay:0ms">
+      <path d="M3.1 4.4H9.1Q9.93 4.4 9.67 5.19L9.06 7.02Q8.87 7.6 8.25 7.6H3.1a1.6 1.6 0 0 1 0-3.2Z"/>
+    </g>
+    <g class="si_serverless_slab" style="--si_serverless_pivot:1.5px 12px;--si_serverless_compress:.81;--si_serverless_delay:150ms">
+      <path d="M3.1 10.4H7.1Q7.93 10.4 7.67 11.19L7.06 13.02Q6.87 13.6 6.25 13.6H3.1a1.6 1.6 0 0 1 0-3.2Z"/>
+    </g>
+    <g class="si_serverless_slab" style="--si_serverless_pivot:1.5px 18px;--si_serverless_compress:.72;--si_serverless_delay:300ms">
+      <path d="M3.1 16.4H5.1Q5.93 16.4 5.67 17.19L5.06 19.02Q4.87 19.6 4.25 19.6H3.1a1.6 1.6 0 0 1 0-3.2Z"/>
+    </g>
+  </g>
+  <g fill="#fd5750" style="--si_serverless_shift:.5px">
+    <g class="si_serverless_slab" style="--si_serverless_pivot:22.5px 6px;--si_serverless_compress:.89;--si_serverless_delay:0ms">
+      <path d="M13.55 4.4H20.9a1.6 1.6 0 0 1 0 3.2H12.7Q11.87 7.6 12.13 6.81L12.74 4.98Q12.93 4.4 13.55 4.4Z"/>
+    </g>
+    <g class="si_serverless_slab" style="--si_serverless_pivot:22.5px 12px;--si_serverless_compress:.91;--si_serverless_delay:150ms">
+      <path d="M11.55 10.4H20.9a1.6 1.6 0 0 1 0 3.2H10.7Q9.87 13.6 10.13 12.81L10.74 10.98Q10.93 10.4 11.55 10.4Z"/>
+    </g>
+    <g class="si_serverless_slab" style="--si_serverless_pivot:22.5px 18px;--si_serverless_compress:.92;--si_serverless_delay:300ms">
+      <path d="M9.55 16.4H20.9a1.6 1.6 0 0 1 0 3.2H8.7Q7.87 19.6 8.13 18.81L8.74 16.98Q8.93 16.4 9.55 16.4Z"/>
+    </g>
+  </g>
+  <g class="si_serverless_packet" fill="#987afa">
+    <circle cx="11.9" cy="3" r=".87"/>
+  </g>
+</svg>
