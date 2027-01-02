@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_polkadot" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_polkadot_orbit {
+        0%   { transform: rotate(-60deg) }
+        12%  { transform: rotate(-65deg) }
+        69%  { transform: rotate(4deg) }
+        86%  { transform: rotate(-1deg) }
+        100% { transform: rotate(0deg) }
+      }
+      @keyframes si_polkadot_pulse {
+        0%,100% { transform: translateY(0) scale(1,1) }
+        31% { transform: translateY(3.6px) scale(.4,.72) }
+        58% { transform: translateY(-.62px) scale(1.07,.86) }
+        78% { transform: translateY(.28px) scale(.92,1.08) }
+      }
+      .si_polkadot_ring, .si_polkadot_spin {
+        transform-origin: 12px 12px;
+        --si_polkadot_motion: si_polkadot_orbit 760ms cubic-bezier(.4,0,.24,1);
+      }
+      .si_polkadot_node, .si_polkadot_bounce {
+        transform-origin: 12px 3.67px;
+        --si_polkadot_motion: si_polkadot_pulse 440ms ease-in-out var(--si_polkadot_lag,0ms);
+      }
+      .si_polkadot_ring, .si_polkadot_node,
+      svg.si_polkadot:hover .si_polkadot_spin, svg.si_polkadot:hover .si_polkadot_bounce {
+        animation: var(--si_polkadot_motion);
+      }
+      svg.si_polkadot:hover .si_polkadot_ring, svg.si_polkadot:hover .si_polkadot_node {
+        transform: none !important;
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_polkadot_oval">
+      <path fill="#e6007a" d="M14.976 2.374A3.72 2.16 0 0 1 9.024 4.966Q11 3.05 14.976 2.374Z"/>
+      <path fill="#ff466e" d="M9.024 4.966A3.72 2.16 0 0 1 14.976 2.374C13.93 4.17 11.33 5.2 9.024 4.966Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_polkadot_ring">
+    <g class="si_polkadot_spin">
+      <g transform="rotate(60 12 12)">
+        <g class="si_polkadot_node"><use class="si_polkadot_bounce" href="#si_polkadot_oval"/></g>
+      </g>
+      <g transform="rotate(120 12 12)" style="--si_polkadot_lag:72ms">
+        <g class="si_polkadot_node"><use class="si_polkadot_bounce" href="#si_polkadot_oval"/></g>
+      </g>
+      <g transform="rotate(180 12 12)" style="--si_polkadot_lag:144ms">
+        <g class="si_polkadot_node"><use class="si_polkadot_bounce" href="#si_polkadot_oval"/></g>
+      </g>
+      <g transform="rotate(240 12 12)" style="--si_polkadot_lag:216ms">
+        <g class="si_polkadot_node"><use class="si_polkadot_bounce" href="#si_polkadot_oval"/></g>
+      </g>
+      <g transform="rotate(300 12 12)" style="--si_polkadot_lag:288ms">
+        <g class="si_polkadot_node"><use class="si_polkadot_bounce" href="#si_polkadot_oval"/></g>
+      </g>
+      <g style="--si_polkadot_lag:360ms">
+        <g class="si_polkadot_node"><use class="si_polkadot_bounce" href="#si_polkadot_oval"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
