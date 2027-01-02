@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_scala" width="128" height="128" viewBox="0 0 24 24" fill="#e93230">
+  <title>Scala</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_scala_unroll {
+        0%   { transform: skewY(12deg) scale(.055,.28); opacity: 0 }
+        10%  { transform: skewY(10deg) scale(.19,.56); opacity: 1 }
+        47%  { transform: skewY(-1.5deg) scale(1.055,.93) }
+        69%  { transform: skewY(.32deg) scale(.98,1.018) }
+        86%  { transform: skewY(-.12deg) scale(1.007,.996) }
+        100% { transform: skewY(0deg) scale(1,1) }
+      }
+      @keyframes si_scala_curl {
+        0%, 16% { transform: translateY(-.9px) skewY(9deg) }
+        51%     { transform: translateY(.39px) skewY(1.6deg) }
+        70%     { transform: translateY(-.17px) skewY(2deg) }
+        86%     { transform: translateY(.07px) skewY(-.25deg) }
+        100%    { transform: translateY(0) skewY(0deg) }
+      }
+      .si_scala_strip, .si_scala_stripReplay { transform-origin: 5.45px 6.5px }
+      .si_scala_lip, .si_scala_lipReplay { transform-origin: 18.55px 2.42px }
+      .si_scala_strip, svg.si_scala:hover .si_scala_stripReplay {
+        animation: si_scala_unroll 520ms cubic-bezier(.31,0,.24,1) var(--si_scala_delay) backwards;
+      }
+      .si_scala_lip, svg.si_scala:hover .si_scala_lipReplay {
+        animation: si_scala_curl 560ms ease-in-out var(--si_scala_delay) backwards;
+      }
+      svg.si_scala:hover .si_scala_strip, svg.si_scala:hover .si_scala_lip {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_scala_ribbon" d="M6.3 4.04C9.68 3.93 15.64 2.94 17.6 1.64C18.04 1.35 18.55 1.61 18.55 2.12V5.65C18.55 6.14 18.34 6.46 17.91 6.72C15.97 7.88 9.74 8.92 6.36 9.03C5.84 9.05 5.45 8.68 5.45 8.17V4.93C5.45 4.42 5.79 4.06 6.3 4.04Z"/>
+    <clipPath id="si_scala_edge"><use href="#si_scala_ribbon"/></clipPath>
+    <path id="si_scala_fold" fill="#ff692c" d="M4 3.56C11.15 3.69 17.67 3.92 18.55 2.42L19 1.9V0H4Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(0 13.4)" style="--si_scala_delay:0ms">
+    <g class="si_scala_strip"><g class="si_scala_stripReplay">
+      <use href="#si_scala_ribbon"/>
+      <g clip-path="url(#si_scala_edge)">
+        <g class="si_scala_lip"><g class="si_scala_lipReplay"><use href="#si_scala_fold"/></g></g>
+      </g>
+    </g></g>
+  </g>
+  <g transform="translate(0 6.7)" style="--si_scala_delay:120ms">
+    <g class="si_scala_strip"><g class="si_scala_stripReplay">
+      <use href="#si_scala_ribbon"/>
+      <g clip-path="url(#si_scala_edge)">
+        <g class="si_scala_lip"><g class="si_scala_lipReplay"><use href="#si_scala_fold"/></g></g>
+      </g>
+    </g></g>
+  </g>
+  <g style="--si_scala_delay:240ms">
+    <g class="si_scala_strip"><g class="si_scala_stripReplay">
+      <use href="#si_scala_ribbon"/>
+      <g clip-path="url(#si_scala_edge)">
+        <g class="si_scala_lip"><g class="si_scala_lipReplay"><use href="#si_scala_fold"/></g></g>
+      </g>
+    </g></g>
+  </g>
+</svg>
