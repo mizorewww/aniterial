@@ -2723,5 +2723,6 @@ const simpleIcons = {
 "si_sequelize":{"title":"Sequelize","slug":"sequelize","hex":"52B0E7","source":"https://github.com/sequelize/website/blob/e6a482fa58a839b15ace80e3c8901ed2887be45e/static/img/logo-simple.svg","group":5,"jelly":"Database"},
 "si_servbay":{"title":"ServBay","slug":"servbay","hex":"00103C","source":"https://www.servbay.com","group":5,"jelly":"Link"},
 "si_serverfault":{"title":"Server Fault","slug":"serverfault","hex":"E7282D","source":"https://stackoverflow.com/company/logos","guidelines":"https://stackoverflow.com/legal/trademark-guidance","group":1,"jelly":"Table"},
-"si_serverless":{"title":"Serverless","slug":"serverless","hex":"FD5750","source":"https://serverless.com","group":1,"jelly":"Sort"}
+"si_serverless":{"title":"Serverless","slug":"serverless","hex":"FD5750","source":"https://serverless.com","group":1,"jelly":"Sort"},
+"si_session":{"title":"Session","slug":"session","hex":"000000","source":"https://getsession.org","group":8,"jelly":"Reply"}
 }

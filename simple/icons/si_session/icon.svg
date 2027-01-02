@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_session" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_session_note,svg.si_session:hover .si_session_note>g{opacity:0}
+    @media (prefers-reduced-motion:no-preference){
+      .si_session_auto,svg.si_session:hover .si_session_auto>g{
+        transform-origin:var(--si_session_pivot);
+        animation:var(--si_session_action) var(--si_session_time,.8s) cubic-bezier(.38,0,.22,1) var(--si_session_delay,0s);
+      }
+      svg.si_session:hover .si_session_auto{transform:none!important;opacity:1!important}
+      .si_session_ask{--si_session_action:si_session_ask;--si_session_pivot:12px 9.25px}
+      .si_session_reply{--si_session_action:si_session_reply;--si_session_pivot:12px 14.75px}
+      .si_session_words{--si_session_action:si_session_words;--si_session_time:.36s;--si_session_pivot:12px 5.85px;--si_session_y:1.35px}
+      .si_session_reply .si_session_words{--si_session_delay:.28s;--si_session_time:.39s;--si_session_pivot:12px 18.15px;--si_session_y:-1.35px}
+      .si_session_link{--si_session_action:si_session_link;--si_session_pivot:12px 12px}
+      @keyframes si_session_ask{
+        0%,96%,100%{transform:skewX(0deg) scale(1)}
+        12%{transform:skewX(5deg) scale(1.09,.84)}
+        26%{transform:skewX(-3deg) scale(.96,1.079)}
+        40%{transform:skewX(1deg) scale(1.03,.95)}
+        55%{transform:skewX(0deg) scale(.99,1.02)}
+        73%{transform:skewX(-2deg) scale(1.034,.939)}
+        85%{transform:skewX(1deg) scale(.99,1.023)}
+      }
+      @keyframes si_session_reply{
+        0%,100%{transform:skewX(0deg) scale(1)}
+        15%{transform:skewX(2deg) scale(.966,1.042)}
+        37%{transform:skewX(5deg) scale(1.1,.83)}
+        54%{transform:skewX(-3deg) scale(.954,1.078)}
+        68%{transform:skewX(1.5deg) scale(1.047,.923)}
+        83%{transform:skewX(-1deg) scale(.979,1.035)}
+        93%{transform:skewX(.4deg) scale(1.007,.989)}
+      }
+      @keyframes si_session_words{
+        0%,100%{opacity:0;transform:translateY(var(--si_session_y)) scale(.19,.45)}
+        31%{opacity:1;transform:translateY(0) scale(1.105,1.09)}
+        53%{opacity:1;transform:translateY(0) scale(.98,.96)}
+        67%{opacity:1;transform:translateY(0) scale(1)}
+      }
+      @keyframes si_session_link{
+        0%,26%,86%,100%{opacity:0;transform:translateY(-2.7px)}
+        32%,80%{opacity:1;transform:translateY(-1.5px)}
+        41%,71%{opacity:1;transform:translateY(1.5px)}
+        47%,64%{opacity:0;transform:translateY(2.7px)}
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke-width="1.68" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_session_auto si_session_ask">
+      <g>
+        <path stroke="#1CA8F6" d="M12 9.25h5.14a3.4 3.4 0 0 0 0-6.8H8.13A4.67 4.67 0 0 0 3.46 7.12c0 1.8 1 3.37 2.58 4.17L12 14.25"/>
+        <g class="si_session_auto si_session_note si_session_words" fill="#1CA8F6">
+          <g>
+            <circle cx="8.6" cy="5.85" r=".94"/>
+            <circle cx="12" cy="5.85" r=".94"/>
+            <circle cx="15.4" cy="5.85" r=".94"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_session_auto si_session_reply">
+      <g>
+        <path stroke="#2074F3" d="M12 14.75H6.86a3.4 3.4 0 0 0 0 6.8h9.01a4.67 4.67 0 0 0 4.67-4.67c0-1.8-1-3.37-2.58-4.17L12 9.75"/>
+        <g class="si_session_auto si_session_note si_session_words" fill="#2074F3">
+          <g>
+            <circle cx="8.6" cy="18.15" r=".94"/>
+            <circle cx="12" cy="18.15" r=".94"/>
+            <circle cx="15.4" cy="18.15" r=".94"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <path stroke="#3853C6" d="M12 9.25v5.5"/>
+    <g class="si_session_auto si_session_note si_session_link">
+      <g><circle cx="12" cy="12" r=".83" fill="#71EAFF"/></g>
+    </g>
+  </g>
+</svg>
