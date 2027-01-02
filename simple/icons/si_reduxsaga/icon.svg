@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_reduxsaga" viewBox="0 0 24 24" width="128" height="128" fill="none" stroke-linecap="round" stroke-width="1.14">
+  <style>
+    .si_reduxsaga_flow {
+      stroke:#ffbf39;
+      stroke-dasharray:2.3 32;
+      stroke-dashoffset:3;
+      --si_reduxsaga_motion:si_reduxsaga_send linear;
+    }
+    .si_reduxsaga_pin {
+      fill:currentColor;
+      --si_reduxsaga_motion:si_reduxsaga_pop ease-in-out;
+    }
+    .si_reduxsaga_part,.si_reduxsaga_part > g {
+      transform-origin:var(--si_reduxsaga_pivot);
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_reduxsaga_part,.si_reduxsaga_flow,
+      svg.si_reduxsaga:hover .si_reduxsaga_part > g,
+      svg.si_reduxsaga:hover .si_reduxsaga_flow > g {
+        animation:var(--si_reduxsaga_motion) var(--si_reduxsaga_time);
+      }
+      svg.si_reduxsaga:hover .si_reduxsaga_part {transform:none!important}
+      svg.si_reduxsaga:hover .si_reduxsaga_pin {fill:currentColor!important}
+      svg.si_reduxsaga:hover .si_reduxsaga_flow {stroke-dashoffset:3!important}
+      @keyframes si_reduxsaga_knot {
+        0%,100% {transform:translateX(0) scale(1,1)}
+        18% {transform:translateX(-.27px) scale(1.045,.89)}
+        46% {transform:translateX(.24px) scale(.93,1.105)}
+        72% {transform:translateX(-.12px) scale(1.025,.96)}
+      }
+      @keyframes si_reduxsaga_loop {
+        0%,100% {transform:translateX(0) scale(1,1)}
+        27% {transform:translateX(-.2px) scale(.94,1.12)}
+        52% {transform:translateX(.16px) scale(1.04,.91)}
+        77% {transform:translateX(-.04px) scale(.99,1.035)}
+      }
+      @keyframes si_reduxsaga_pop {
+        0%,100% {transform:scale(1,1);fill:currentColor}
+        18% {transform:scale(1.06,.81);fill:currentColor}
+        44% {transform:scale(1.22,1.25);fill:#ffbf39}
+        77% {transform:scale(.95,.97);fill:currentColor}
+      }
+      @keyframes si_reduxsaga_send {
+        from {stroke-dashoffset:3}
+        to {stroke-dashoffset:-13}
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_reduxsaga_left" pathLength="12" d="M11.1 13.37C10.32 15.78 7.49 17.88 5.02 17.88C1.61 17.88 1.14 14.68 3.28 12.22"/>
+    <path id="si_reduxsaga_arch" pathLength="12" d="M6.56 15.3C5.5 14.23 4.89 12.76 4.89 11.02C4.89 8.26 6.36 6.1 8.34 6.1C9.83 6.1 11.05 7.34 11.5 9.01"/>
+    <path id="si_reduxsaga_cross" pathLength="12" d="M7.24 10.49C9.9 9.72 13.82 11.82 14.61 14.13"/>
+    <path id="si_reduxsaga_tail" pathLength="12" d="M14.09 17.32C13.04 18.13 11.29 18.09 9.85 17.59"/>
+    <path id="si_reduxsaga_out" pathLength="12" d="M13.72 10.09C16.26 8.72 20.03 9.44 21.14 11.38"/>
+    <path id="si_reduxsaga_back" pathLength="12" d="M21.46 13.62C20.31 16.58 15.23 16.95 12.97 14.92"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_reduxsaga_part" style="--si_reduxsaga_pivot:8px 12px;--si_reduxsaga_motion:si_reduxsaga_knot ease-in-out;--si_reduxsaga_time:470ms">
+    <g>
+      <g stroke="#168fed">
+        <use href="#si_reduxsaga_left"/>
+        <use href="#si_reduxsaga_cross"/>
+        <use href="#si_reduxsaga_tail"/>
+      </g>
+      <use href="#si_reduxsaga_arch" stroke="#7151ed"/>
+      <g class="si_reduxsaga_flow" style="--si_reduxsaga_time:200ms 45ms"><g><use href="#si_reduxsaga_left"/></g></g>
+      <g class="si_reduxsaga_flow" style="--si_reduxsaga_time:216ms 178ms"><g><use href="#si_reduxsaga_arch"/></g></g>
+      <g class="si_reduxsaga_flow" style="--si_reduxsaga_time:160ms 275ms"><g><use href="#si_reduxsaga_cross"/></g></g>
+      <g class="si_reduxsaga_flow" style="--si_reduxsaga_time:115ms 685ms"><g><use href="#si_reduxsaga_tail"/></g></g>
+      <g class="si_reduxsaga_part si_reduxsaga_pin" color="#168fed" style="--si_reduxsaga_pivot:11.1px 13.37px;--si_reduxsaga_time:195ms">
+        <g><circle cx="11.1" cy="13.37" r="1.04"/></g>
+      </g>
+      <g class="si_reduxsaga_part si_reduxsaga_pin" color="#7151ed" style="--si_reduxsaga_pivot:6.56px 15.3px;--si_reduxsaga_time:200ms 110ms">
+        <g><circle cx="6.56" cy="15.3" r="1.04"/></g>
+      </g>
+      <g class="si_reduxsaga_part si_reduxsaga_pin" color="#168fed" style="--si_reduxsaga_pivot:7.24px 10.49px;--si_reduxsaga_time:190ms 195ms">
+        <g><circle cx="7.24" cy="10.49" r="1.04"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_reduxsaga_part" style="--si_reduxsaga_pivot:17.2px 12.8px;--si_reduxsaga_motion:si_reduxsaga_loop ease-in-out;--si_reduxsaga_time:455ms 298ms">
+    <g>
+      <use href="#si_reduxsaga_out" stroke="#168fed"/>
+      <use href="#si_reduxsaga_back" stroke="#7151ed"/>
+      <g class="si_reduxsaga_flow" style="--si_reduxsaga_time:195ms 363ms"><g><use href="#si_reduxsaga_out"/></g></g>
+      <g class="si_reduxsaga_flow" style="--si_reduxsaga_time:205ms 522ms"><g><use href="#si_reduxsaga_back"/></g></g>
+      <g class="si_reduxsaga_part si_reduxsaga_pin" color="#168fed" style="--si_reduxsaga_pivot:13.72px 10.09px;--si_reduxsaga_time:205ms 307ms">
+        <g><circle cx="13.72" cy="10.09" r="1.04"/></g>
+      </g>
+      <g class="si_reduxsaga_part si_reduxsaga_pin" color="#7151ed" style="--si_reduxsaga_pivot:21.46px 13.62px;--si_reduxsaga_time:225ms 449ms">
+        <g><circle cx="21.46" cy="13.62" r="1.04"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

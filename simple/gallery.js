@@ -2546,5 +2546,6 @@ const simpleIcons = {
 "si_redox":{"title":"Redox","slug":"redox","hex":"000000","source":"https://github.com/redox-os/assets/blob/4935a777cd7aa44323d3c263b1e0bb4ae864a027/logos/redox/vectorized_logo.svg","group":8,"jelly":"Context"},
 "si_redragon":{"title":"Redragon","slug":"redragon","hex":"E60012","source":"https://redragonshop.com","group":1,"jelly":"Flame"},
 "si_redsys":{"title":"Redsys","slug":"redsys","hex":"DC7C26","source":"https://redsys.es","group":2,"jelly":"Moon"},
-"si_redux":{"title":"Redux","slug":"redux","hex":"764ABC","source":"https://github.com/reduxjs/redux/blob/abb5f892f7e46849e5ca9bc13e75cfbc944a71b6/logo/logo.svg","group":6,"jelly":"Workflow"}
+"si_redux":{"title":"Redux","slug":"redux","hex":"764ABC","source":"https://github.com/reduxjs/redux/blob/abb5f892f7e46849e5ca9bc13e75cfbc944a71b6/logo/logo.svg","group":6,"jelly":"Workflow"},
+"si_reduxsaga":{"title":"Redux-Saga","slug":"reduxsaga","hex":"999999","source":"https://github.com/redux-saga/redux-saga/blob/9d2164946f402e594a0dfe453c6d20fb6f14858f/logo/3840/Redux-Saga-Logo.png","group":8,"jelly":"Connect"}
 }
