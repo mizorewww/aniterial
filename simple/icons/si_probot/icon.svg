@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_probot" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Probot">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_probot_board { --si_probot_motion: si_probot_bounce 740ms; transform-origin: 12px 14px }
+      .si_probot_aerial { --si_probot_motion: si_probot_receive 800ms; transform-origin: 5.2px 6.2px }
+      .si_probot_tuner { --si_probot_motion: si_probot_scan 750ms; transform-origin: 8px 14.25px }
+      .si_probot_trim { --si_probot_motion: si_probot_lock 800ms; transform-origin: 17.9px 17.65px }
+      .si_probot_auto, svg.si_probot:hover .si_probot_replay {
+        animation: var(--si_probot_motion) cubic-bezier(.38,0,.22,1)
+      }
+      svg.si_probot:hover .si_probot_auto { transform: none !important }
+      @keyframes si_probot_bounce {
+        0%, 100% { transform: scale(1) }
+        16% { transform: scale(1.045,.89) }
+        36% { transform: scale(.966,1.036) }
+        56% { transform: scale(1.021,.972) }
+        77% { transform: scale(.993,1.009) }
+      }
+      @keyframes si_probot_receive {
+        0%, 100% { transform: rotate(0deg) }
+        14% { transform: rotate(12deg) }
+        34% { transform: rotate(-39deg) }
+        51% { transform: rotate(9deg) }
+        69% { transform: rotate(-8deg) }
+        85% { transform: rotate(3deg) }
+      }
+      @keyframes si_probot_scan {
+        0%, 100% { transform: rotate(0deg) }
+        21% { transform: rotate(-164deg) }
+        50% { transform: rotate(54deg) }
+        69% { transform: rotate(-19deg) }
+        85% { transform: rotate(6deg) }
+      }
+      @keyframes si_probot_lock {
+        0%, 13%, 100% { transform: rotate(0deg) }
+        38% { transform: rotate(171deg) }
+        61% { transform: rotate(-39deg) }
+        77% { transform: rotate(14deg) }
+        90% { transform: rotate(-4deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_probot_board si_probot_auto">
+    <g class="si_probot_board si_probot_replay">
+      <g class="si_probot_aerial si_probot_auto">
+        <g class="si_probot_aerial si_probot_replay">
+          <path d="M4.9 7.1 6.35 3.25" stroke="#9679ff" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="6.35" cy="3.25" r="1.65" fill="#9679ff"/>
+        </g>
+      </g>
+      <rect x="1.5" y="6.1" width="21" height="16.4" rx="2.9" fill="#00b0cc"/>
+      <g fill="none" stroke="#fff" stroke-linecap="round">
+        <circle cx="8" cy="14.25" r="4.35" stroke-width="1.6"/>
+        <g class="si_probot_tuner si_probot_auto">
+          <g class="si_probot_tuner si_probot_replay">
+            <path d="M8 14.25 10.95 11.3" stroke-width="1.4"/>
+          </g>
+        </g>
+        <circle cx="17.9" cy="17.65" r="2.55" stroke-width="1.3"/>
+        <g class="si_probot_trim si_probot_auto">
+          <g class="si_probot_trim si_probot_replay">
+            <path d="M17.9 17.65 15.84 16.46" stroke-width="1.15"/>
+          </g>
+        </g>
+        <path d="M15.35 8h5.1m-5.1 2.32h5.1m-5.1 2.32h5.1" stroke-width="1.04"/>
+      </g>
+    </g>
+  </g>
+</svg>
