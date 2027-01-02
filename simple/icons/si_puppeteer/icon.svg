@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_puppeteer" role="img" aria-label="Puppeteer">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_puppeteer_rig {
+        --si_puppeteer_pivot: 12px 5.35px;
+        --si_puppeteer_motion: si_puppeteer_tug 720ms ease-in-out;
+      }
+      .si_puppeteer_window {
+        --si_puppeteer_pivot: 12px 18.4px;
+        --si_puppeteer_motion: si_puppeteer_swing 760ms ease-in-out;
+      }
+      .si_puppeteer_dot {
+        --si_puppeteer_motion: si_puppeteer_pop 420ms ease-in-out var(--si_puppeteer_lag);
+      }
+      .si_puppeteer_load, svg.si_puppeteer:hover .si_puppeteer_again {
+        transform-origin: var(--si_puppeteer_pivot);
+        animation: var(--si_puppeteer_motion);
+      }
+      svg.si_puppeteer:hover .si_puppeteer_load { transform: none !important }
+      @keyframes si_puppeteer_tug {
+        0%,100% { transform: translateY(0) skewY(0deg) scaleY(1) }
+        14% { transform: translateY(.68px) skewY(-4deg) scaleY(.82) }
+        33% { transform: translateY(-.12px) skewY(9deg) scaleY(.94) }
+        56% { transform: translateY(.12px) skewY(-8.5deg) scaleY(.96) }
+        76% { transform: translateY(-.16px) skewY(3.6deg) scaleY(1.02) }
+        90% { transform: translateY(.07px) skewY(-1.4deg) scaleY(.98) }
+      }
+      @keyframes si_puppeteer_swing {
+        0%,6%,100% { transform: translateY(0) skewY(0deg) scale(1) }
+        19% { transform: translateY(.34px) skewY(-1.7deg) scale(1.025,.93) }
+        39% { transform: translateY(-.32px) skewY(4.6deg) scale(.985,1.025) }
+        60% { transform: translateY(.08px) skewY(-3.8deg) scale(1.02,.95) }
+        79% { transform: translateY(-.12px) skewY(1.7deg) scale(.99,1.027) }
+        91% { transform: translateY(.04px) skewY(-.65deg) scale(1.005,.99) }
+      }
+      @keyframes si_puppeteer_pop {
+        0%,100% { transform: translateY(0) scale(1) }
+        18% { transform: translateY(.24px) scale(1.15,.76) }
+        42% { transform: translateY(-.41px) scale(.9,1.18) }
+        65% { transform: translateY(.19px) scale(1.1,.89) }
+        83% { transform: translateY(-.09px) scale(.98,1.05) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_puppeteer_load si_puppeteer_rig">
+    <g class="si_puppeteer_again" fill="none" stroke-linecap="round">
+      <path stroke="#087f74" stroke-width=".91" d="M4.7 3.15 7.15 15.5M19.3 3.15 16.85 15.5M4.05 7.55 3.2 15.5M19.95 7.55 20.8 15.5"/>
+      <g stroke-width="2.52">
+        <path stroke="#007c70" d="M4.05 8.19 19.3 3.79M4.7 3.79 19.95 8.19"/>
+        <path stroke="#0bb59c" d="M4.05 7.55 19.3 3.15"/>
+        <path stroke="#05d7ac" d="M4.7 3.15 19.95 7.55"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_puppeteer_load si_puppeteer_window">
+    <g class="si_puppeteer_again">
+      <rect x="1.15" y="11.3" width="21.7" height="11.25" rx="2.42" fill="#0ac3a4"/>
+      <path fill="#006f67" d="M2.18 15.4v-1.7a1.42 1.42 0 0 1 1.42-1.42h16.8a1.42 1.42 0 0 1 1.42 1.42v1.7Z"/>
+      <path fill="#fff" d="M2.18 15.1h19.64v5a1.42 1.42 0 0 1-1.42 1.42H3.6a1.42 1.42 0 0 1-1.42-1.42Z"/>
+      <g class="si_puppeteer_load si_puppeteer_dot" style="--si_puppeteer_pivot:4.25px 13.69px;--si_puppeteer_lag:260ms">
+        <g class="si_puppeteer_again"><circle cx="4.25" cy="13.69" r=".76" fill="#ff7889"/></g>
+      </g>
+      <g class="si_puppeteer_load si_puppeteer_dot" style="--si_puppeteer_pivot:6.92px 13.69px;--si_puppeteer_lag:320ms">
+        <g class="si_puppeteer_again"><circle cx="6.92" cy="13.69" r=".76" fill="#ffce46"/></g>
+      </g>
+      <g class="si_puppeteer_load si_puppeteer_dot" style="--si_puppeteer_pivot:9.59px 13.69px;--si_puppeteer_lag:380ms">
+        <g class="si_puppeteer_again"><circle cx="9.59" cy="13.69" r=".76" fill="#72f282"/></g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#00544f" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3.4 19.42v-2.84h.59c.98 0 .98 1.55 0 1.55H3.4"/>
+    <path d="M5.5 17.47v1.28c0 .98 1.18 .86 1.18-.08m0-1.2v1.95"/>
+    <path d="M7.5 17.47v2.77m0-1.81c0-1.31 1.27-1.31 1.27 0s-1.27 1.31-1.27 0Z"/>
+    <path d="M9.56 17.47v2.77m0-1.81c0-1.31 1.27-1.31 1.27 0s-1.27 1.31-1.27 0Z"/>
+    <path d="M11.59 18.4h1.24c0-1.28-1.24-1.28-1.24 0 0 .94 .63 1.25 1.15 .82"/>
+    <path d="M13.97 16.82v2.01q0 .59 .54 .59m-.94-1.95h.91"/>
+    <path d="M15.31 18.4h1.24c0-1.28-1.24-1.28-1.24 0 0 .94 .63 1.25 1.15 .82"/>
+    <path d="M17.34 18.4h1.24c0-1.28-1.24-1.28-1.24 0 0 .94 .63 1.25 1.15 .82"/>
+    <path d="M19.43 17.47v1.95m0-.87q0-1.1 1.14-1.1"/>
+  </g>
+</svg>
