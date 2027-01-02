@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ryanair" width="128" height="128" viewBox="0 0 24 24" fill="#ffbb08">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ryanair_auto, .si_ryanair_replay {
+        transform-origin: var(--si_ryanair_pivot);
+      }
+      .si_ryanair_auto, svg.si_ryanair:hover .si_ryanair_replay {
+        animation: var(--si_ryanair_motion) cubic-bezier(.37,0,.25,1);
+      }
+      svg.si_ryanair:hover .si_ryanair_auto {
+        transform: none !important;
+        fill: #ffbb08 !important;
+      }
+      @keyframes si_ryanair_bounce {
+        0%, 100% { transform: none }
+        14% { transform: translateY(.44px) scale(1.037,.932) }
+        37% { transform: translateY(-.24px) scale(.974,1.027) }
+        60% { transform: translateY(.14px) scale(1.013,.982) }
+        81% { transform: translateY(-.04px) scale(.995,1.006) }
+      }
+      @keyframes si_ryanair_lift {
+        0%, 100% { transform: none }
+        11% { transform: rotate(.38deg) }
+        34% { transform: rotate(-5.6deg) }
+        56% { transform: rotate(.44deg) }
+        76% { transform: rotate(-1.4deg) }
+      }
+      @keyframes si_ryanair_pluck {
+        0%, 100% { transform: none; fill: #ffbb08 }
+        18% { transform: translate(.23px,.21px) rotate(-2.4deg) scale(1.02,.77); fill: #ff8e0d }
+        37% { transform: translate(-.06px,-.14px) rotate(.65deg) scale(.97,1.032); fill: #ffce19 }
+        57% { transform: translate(.1px,.09px) rotate(-.95deg) scale(1.01,.93); fill: #ffb106 }
+        78% { transform: rotate(.25deg) scale(.99,1.014); fill: #ffbf0b }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_ryanair_auto" style="--si_ryanair_pivot:12px 12px;--si_ryanair_motion:si_ryanair_bounce 740ms">
+    <g class="si_ryanair_replay">
+      <path fill="#329bfa" d="M1.83 7.56C1.7 6.1 3.56 4.44 5.54 4.21C4.28 6.83 5.55 7.78 6.23 10.47L5.18 11.32L3.58 10.49C2.64 9.42 2.03 8.37 1.83 7.56Z"/>
+      <path d="M1.83 7.56C2.81 8.76 5.54 8.5 6.23 10.47C7.13 13.02 8.24 14.21 9.6 15.55C11.25 17.17 12.59 19.67 13.02 21.67C13.17 22.37 12.51 22.66 12.06 22.01C10.31 19.47 9.69 18.27 7.2 16.42L4.88 14.64C4.25 14.14 3.8 13.54 3.47 12.83C2.76 11.29 1.99 9.04 1.83 7.56Z"/>
+      <g class="si_ryanair_auto" style="--si_ryanair_pivot:2.7px 6.8px;--si_ryanair_motion:si_ryanair_lift 760ms">
+        <g class="si_ryanair_replay">
+          <path d="M1.9 7.86C1.17 6.91 1.8 5.67 2.97 4.87C5.48 3.14 6.72 1.89 9.48 1.89C13.1 1.89 17.17 4.9 21.75 3.36C22.39 3.14 22.74 3.66 22.23 4.16C19.95 6.35 16.59 6.38 13.4 5.71C9.59 4.91 7.52 4.46 4.79 5.33C3 5.9 2.05 6.73 1.9 7.86Z"/>
+        </g>
+      </g>
+      <g class="si_ryanair_auto" style="--si_ryanair_pivot:9.58px 7.5px;--si_ryanair_motion:si_ryanair_pluck 500ms 75ms">
+        <g class="si_ryanair_replay">
+          <path d="M8.82 7.15C9.23 6.07 10.8 6.66 10.31 7.74C9.79 8.86 8.77 10.51 7.98 10.97C7.7 11.13 7.5 10.95 7.57 10.66C7.81 9.66 8.39 8.28 8.82 7.15Z"/>
+        </g>
+      </g>
+      <g class="si_ryanair_auto" style="--si_ryanair_pivot:12.87px 8px;--si_ryanair_motion:si_ryanair_pluck 500ms 150ms">
+        <g class="si_ryanair_replay">
+          <path d="M12.08 7.67C12.55 6.55 14.15 7.22 13.65 8.34C13 9.8 11.05 12.96 9.85 13.66C9.56 13.83 9.32 13.68 9.4 13.32C9.72 11.95 11.25 9.65 12.08 7.67Z"/>
+        </g>
+      </g>
+      <g class="si_ryanair_auto" style="--si_ryanair_pivot:16.28px 8.45px;--si_ryanair_motion:si_ryanair_pluck 500ms 225ms">
+        <g class="si_ryanair_replay">
+          <path d="M15.43 8.07C15.93 6.91 17.66 7.53 17.1 8.84C16.08 11.19 13.79 14.78 11.96 16.15C11.63 16.4 11.37 16.16 11.47 15.8C12.08 13.69 14.31 10.69 15.43 8.07Z"/>
+        </g>
+      </g>
+      <g class="si_ryanair_auto" style="--si_ryanair_pivot:19.82px 7.94px;--si_ryanair_motion:si_ryanair_pluck 500ms 300ms">
+        <g class="si_ryanair_replay">
+          <path d="M18.93 7.62C19.41 6.36 21.23 7.02 20.72 8.36C19.36 11.9 15.97 16.93 14.17 19C13.89 19.32 13.48 19.22 13.57 18.72C14.06 15.98 17.47 11.48 18.93 7.62Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

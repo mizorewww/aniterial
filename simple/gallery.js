@@ -2650,5 +2650,6 @@ const simpleIcons = {
 "si_runrundotit":{"title":"Runrun.it","slug":"runrundotit","hex":"DB3729","source":"https://runrun.it/en-US/project-management-logos-icons","guidelines":"https://runrun.it/en-US/project-management-logos-icons","group":1,"jelly":"Retry"},
 "si_rustdesk":{"title":"RustDesk","slug":"rustdesk","hex":"024EFF","source":"https://github.com/rustdesk/rustdesk/blob/80857c22c9ee1578b4329aec3250c3e6f285a7d2/res/logo.svg","group":5,"jelly":"Monitor"},
 "si_rustfs":{"title":"RustFS","slug":"rustfs","hex":"0196D0","source":"https://github.com/rustfs/console/blob/3b632beee404cf195e55f558e94f343326e564f9/public/logo.svg","guidelines":"https://docs.rustfs.com/trademark/","license":{"type":"custom","url":"https://docs.rustfs.com/trademark/#trademark-usage-policy-document"},"group":5,"jelly":"Folder"},
-"si_rxdb":{"title":"RxDB","slug":"rxdb","hex":"8D1F89","source":"https://github.com/pubkey/rxdb/blob/0c554dbcf7a4e6c48cd581ec1e3b130a4b5ab7d6/docs/files/logo/logo.svg","group":7,"jelly":"Database"}
+"si_rxdb":{"title":"RxDB","slug":"rxdb","hex":"8D1F89","source":"https://github.com/pubkey/rxdb/blob/0c554dbcf7a4e6c48cd581ec1e3b130a4b5ab7d6/docs/files/logo/logo.svg","group":7,"jelly":"Database"},
+"si_ryanair":{"title":"Ryanair","slug":"ryanair","hex":"073590","source":"https://corporate.ryanair.com/media-centre/stock-images-gallery/#album-container-3","group":5,"jelly":"Share"}
 }
