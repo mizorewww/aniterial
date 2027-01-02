@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rarible" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rarible_base { transform-origin: 12px 22px }
+      .si_rarible_face { transform-origin: 12px 20px }
+      .si_rarible_letter { transform-origin: 12px 11px }
+      .si_rarible_base.si_rarible_load, svg.si_rarible:hover .si_rarible_base.si_rarible_hover {
+        animation: si_rarible_bounce 800ms ease-in-out;
+      }
+      .si_rarible_face.si_rarible_load, svg.si_rarible:hover .si_rarible_face.si_rarible_hover {
+        animation: si_rarible_press 800ms ease-in-out;
+      }
+      .si_rarible_letter.si_rarible_load, svg.si_rarible:hover .si_rarible_letter.si_rarible_hover {
+        animation: si_rarible_stamp 800ms ease-in-out;
+      }
+      svg.si_rarible:hover .si_rarible_load { transform: none !important }
+      @keyframes si_rarible_stamp {
+        0%, 100% { transform: translateY(0) rotate(0deg) scale(1) }
+        16% { transform: translateY(-1.95px) rotate(-5deg) scale(1.26,1.22); animation-timing-function: ease-in }
+        32% { transform: translateY(1.55px) rotate(0deg) scale(1.09,.84) }
+        49% { transform: translateY(-.85px) rotate(2.5deg) scale(.95,1.1) }
+        66% { transform: translateY(.36px) rotate(-1deg) scale(1.035,.95) }
+        83% { transform: translateY(-.15px) rotate(.4deg) scale(.985,1.02) }
+      }
+      @keyframes si_rarible_press {
+        0%, 28%, 94%, 100% { transform: translateY(0) scaleY(1) }
+        36% { transform: translateY(1.25px) scaleY(.96) }
+        54% { transform: translateY(-.42px) scaleY(1.01) }
+        71% { transform: translateY(.32px) scaleY(.992) }
+        84% { transform: translateY(-.1px) scaleY(1) }
+      }
+      @keyframes si_rarible_bounce {
+        0%, 31%, 93%, 100% { transform: scale(1) }
+        40% { transform: scale(1.085,.925) }
+        58% { transform: scale(.967,1.025) }
+        74% { transform: scale(1.022,.98) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rarible_base si_rarible_load">
+    <g class="si_rarible_base si_rarible_hover">
+      <path fill="#FFA51A" d="M2 11H22V17.75Q22 22 17.75 22H6.25Q2 22 2 17.75Z"/>
+      <g class="si_rarible_face si_rarible_load">
+        <g class="si_rarible_face si_rarible_hover">
+          <path fill="#FFD522" d="M6.25 2H17.75Q22 2 22 6.25V15.75Q22 20 17.75 20H6.25Q2 20 2 15.75V6.25Q2 2 6.25 2Z"/>
+        </g>
+      </g>
+      <g class="si_rarible_letter si_rarible_load">
+        <g class="si_rarible_letter si_rarible_hover">
+          <path fill="#291033" fill-rule="evenodd" d="M6 7.55Q6 6.85 6.7 6.85H14.3C16.76 6.85 17.9 7.65 17.9 9.27Q17.9 10.67 16.47 11.14L17.12 11.52Q18 12.04 18 13.31V14.78Q18 15.25 17.53 15.25H15Q14.55 15.25 14.55 14.8V13.38Q14.55 12.73 13.67 12.73H9.45V14.8Q9.45 15.25 9 15.25H6.48Q6 15.25 6 14.77ZM9.45 9.1V10.95H13.5Q14.47 10.95 14.47 10.02Q14.47 9.1 13.5 9.1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
