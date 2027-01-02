@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_porkbun" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_porkbun_dough, svg.si_porkbun:hover .si_porkbun_dough > g {
+        transform-origin: 12px 18.35px;
+        animation: si_porkbun_rise .75s cubic-bezier(.4,0,.25,1);
+      }
+      .si_porkbun_spiral, svg.si_porkbun:hover .si_porkbun_spiral > g {
+        transform-origin: 13.7px 13.85px;
+        animation: si_porkbun_curl .8s ease-in-out;
+      }
+      .si_porkbun_left, svg.si_porkbun:hover .si_porkbun_left > g {
+        transform-origin: 10.45px 7px;
+        animation: si_porkbun_steam .76s ease-in-out;
+      }
+      .si_porkbun_right, svg.si_porkbun:hover .si_porkbun_right > g {
+        transform-origin: 13.5px 7.35px;
+        animation: si_porkbun_wisp .8s ease-in-out;
+      }
+      svg.si_porkbun:hover .si_porkbun_auto { transform: none !important }
+      @keyframes si_porkbun_rise {
+        0%   { transform: translateY(0) scale(.88,.73) }
+        15%  { transform: translateY(.1px) scale(1.05,.63) }
+        48%  { transform: translateY(-.48px) scale(.97,1.08) }
+        69%  { transform: translateY(.08px) scale(1.04,.94) }
+        86%  { transform: translateY(-.07px) scale(.99,1.02) }
+        100% { transform: translateY(0) scale(1) }
+      }
+      @keyframes si_porkbun_curl {
+        0%,14% { transform: rotate(-125deg) scale(.34) }
+        51%    { transform: rotate(25deg) scale(1.04) }
+        71%    { transform: rotate(-13deg) scale(.93) }
+        87%    { transform: rotate(6deg) scale(1.02) }
+        100%   { transform: rotate(0) scale(1) }
+      }
+      @keyframes si_porkbun_steam {
+        0%   { transform: translate(.45px,2.4px) scale(.55,.43) }
+        13%  { transform: translate(.3px,2.85px) scale(.72,.53) }
+        43%  { transform: translate(-.48px,-1.65px) scale(.9,.72) }
+        70%  { transform: translate(.12px,.4px) scale(1,1.12) }
+        85%  { transform: translate(-.08px,-.28px) scale(1,.98) }
+        100% { transform: translate(0,0) scale(1) }
+      }
+      @keyframes si_porkbun_wisp {
+        0%,16% { transform: translate(-.4px,2px) scale(.55,.45) }
+        46%    { transform: translate(.52px,-1.7px) scale(.93,.88) }
+        67%    { transform: translate(-.06px,.35px) scale(1,1.1) }
+        83%    { transform: translate(.14px,-.32px) scale(1,.95) }
+        100%   { transform: translate(0,0) scale(1) }
+      }
+    }
+  </style>
+  <circle cx="12" cy="12" r="10.5" fill="#fc5376"/>
+  <path fill="#dc3262" d="M1.5 12C2.1 15.9 6.91 20.06 12 20.06S21.9 15.9 22.5 12a10.5 10.5 0 0 1-21 0Z"/>
+  <g fill="#fff">
+    <g class="si_porkbun_auto si_porkbun_dough">
+      <g>
+        <path d="M4.78 14.76C4.78 12.67 6.98 10.15 9.29 8.95Q10.11 8.53 10.91 8.75C9.96 9.25 8.93 10.36 8.74 11.36Q8.64 11.94 9.06 11.57C10.56 10.27 11.13 8.03 13.1 8.8C11.87 9.42 11.04 10.66 10.97 11.75Q10.94 12.31 11.31 11.91C12.42 10.65 13.12 8.92 14.27 9.28C17.03 10.13 19.22 12.66 19.22 14.84C19.22 17.53 16.44 18.35 12 18.35C7.53 18.35 4.78 17.47 4.78 14.76Z"/>
+        <g class="si_porkbun_auto si_porkbun_spiral">
+          <g>
+            <path d="M13.85 13.16C12.94 13.38 13.23 14.47 14.35 14.47C16.45 14.47 16.38 11.35 13.91 11.35C12.31 11.35 11.25 12.58 11.25 14.03C11.25 16.6 14.75 17.14 16.56 15.02" fill="none" stroke="#f0446a" stroke-width="1.1" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_porkbun_auto si_porkbun_left">
+      <g>
+        <path d="M10.06 6.91C8.56 5.44 11.01 4.83 10.39 3.87C10.15 3.41 10.77 3.14 11.16 3.58C12.5 5.08 10.25 5.65 10.73 6.51C10.98 6.99 10.43 7.27 10.06 6.91Z"/>
+      </g>
+    </g>
+    <g class="si_porkbun_auto si_porkbun_right">
+      <g>
+        <path d="M13.1 7.27C11.79 5.99 13.84 5.31 13.39 4.52C13.13 4.07 13.77 3.84 14.12 4.23C15.34 5.56 13.39 6.17 13.78 6.89C14.03 7.36 13.49 7.65 13.1 7.27Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
