@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_purescript" width="128" height="128" viewBox="0 0 24 24">
+  <title>PureScript</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_purescript_open {
+        0%   { transform: translate(var(--si_purescript_in)) scale(.74,.82) }
+        24%  { transform: translate(var(--si_purescript_out)) scale(1.04,.91) }
+        43%  { transform: translate(0,0) scale(.94,1.06) }
+        64%  { transform: translate(var(--si_purescript_tap)) scale(1.03,.97) }
+        82%  { transform: translate(0,0) scale(.985,1.015) }
+        100% { transform: translate(0,0) scale(1,1) }
+      }
+      @keyframes si_purescript_type {
+        0%   { transform: scale(.16,.72); opacity: 0 }
+        10%  { opacity: 1 }
+        38%  { transform: scale(1.04,.92) }
+        59%  { transform: scale(.91,1.12) }
+        80%  { transform: scale(1.015,.97) }
+        100% { transform: scale(1,1) }
+      }
+      .si_purescript_left {
+        --si_purescript_in: 2.4px,-2px;
+        --si_purescript_out: -.55px,.5px;
+        --si_purescript_tap: -.32px,.18px;
+        transform-origin: 4.2px 14px;
+      }
+      .si_purescript_right {
+        --si_purescript_in: -2.4px,2px;
+        --si_purescript_out: .55px,-.5px;
+        --si_purescript_tap: .32px,-.18px;
+        transform-origin: 19.8px 10px;
+      }
+      .si_purescript_top { transform-origin: 8.5px 8px; --si_purescript_delay: 170ms }
+      .si_purescript_mid { transform-origin: 15.5px 12px; --si_purescript_delay: 255ms }
+      .si_purescript_bottom { transform-origin: 8.5px 16px; --si_purescript_delay: 340ms }
+      .si_purescript_bracket > g, .si_purescript_row > g { transform-origin: inherit }
+      .si_purescript_bracket, svg.si_purescript:hover .si_purescript_bracket > g {
+        animation: si_purescript_open 740ms cubic-bezier(.33,0,.27,1);
+      }
+      .si_purescript_row, svg.si_purescript:hover .si_purescript_row > g {
+        animation: si_purescript_type 460ms cubic-bezier(.26,0,.28,1) var(--si_purescript_delay) backwards;
+      }
+      svg.si_purescript:hover .si_purescript_bracket, svg.si_purescript:hover .si_purescript_row {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#9475FC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <g class="si_purescript_bracket si_purescript_left">
+      <g><path d="M5.9 10.6 2.5 14l3.4 3.4"/></g>
+    </g>
+    <g class="si_purescript_bracket si_purescript_right">
+      <g><path d="M18.1 6.6 21.5 10l-3.4 3.4"/></g>
+    </g>
+  </g>
+  <g fill="#4561F9">
+    <g class="si_purescript_row si_purescript_top">
+      <g><path d="M7.97 7H14.48Q14.85 7 15.12 7.27L16.27 8.42A.34.34 0 0 1 16.03 9H9.52Q9.15 9 8.88 8.73L7.73 7.58A.34.34 0 0 1 7.97 7Z"/></g>
+    </g>
+    <g class="si_purescript_row si_purescript_mid">
+      <g><path d="M9.52 11H16.03A.34.34 0 0 1 16.27 11.58L15.12 12.73Q14.85 13 14.48 13H7.97A.34.34 0 0 1 7.73 12.42L8.88 11.27Q9.15 11 9.52 11Z"/></g>
+    </g>
+    <g class="si_purescript_row si_purescript_bottom">
+      <g><path d="M7.97 15H14.48Q14.85 15 15.12 15.27L16.27 16.42A.34.34 0 0 1 16.03 17H9.52Q9.15 17 8.88 16.73L7.73 15.58A.34.34 0 0 1 7.97 15Z"/></g>
+    </g>
+  </g>
+</svg>

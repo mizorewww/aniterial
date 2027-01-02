@@ -2433,5 +2433,6 @@ const simpleIcons = {
 "si_pulumi":{"title":"Pulumi","slug":"pulumi","hex":"8A3391","source":"https://www.pulumi.com","guidelines":"https://www.pulumi.com/brand/","group":7,"jelly":"Model"},
 "si_puma":{"title":"Puma","slug":"puma","hex":"242B2F","source":"https://us.puma.com","group":5,"jelly":"Activity"},
 "si_puppet":{"title":"Puppet","slug":"puppet","hex":"FFAE1A","source":"https://puppet.com/company/press-room/","group":2,"jelly":"Branch"},
-"si_puppeteer":{"title":"Puppeteer","slug":"puppeteer","hex":"40B5A4","source":"https://pptr.dev","group":5,"jelly":"Workflow"}
+"si_puppeteer":{"title":"Puppeteer","slug":"puppeteer","hex":"40B5A4","source":"https://pptr.dev","group":5,"jelly":"Workflow"},
+"si_purescript":{"title":"PureScript","slug":"purescript","hex":"14161A","source":"https://github.com/purescript/logo/tree/1e7a57affdaeaf88ff594c08bd2b5a78fe2ed13c","license":{"type":"CC-BY-4.0"},"group":8,"jelly":"Code"}
 }
