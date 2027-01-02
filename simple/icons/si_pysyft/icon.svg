@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pysyft" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @property --si_pysyft_a { syntax: "&lt;angle&gt;"; inherits: false; initial-value: 0deg }
+    @property --si_pysyft_x { syntax: "&lt;number&gt;"; inherits: false; initial-value: 1 }
+    @property --si_pysyft_y { syntax: "&lt;number&gt;"; inherits: false; initial-value: 1 }
+    @property --si_pysyft_once { syntax: "&lt;number&gt;"; inherits: false; initial-value: 1 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pysyft_rim { --si_pysyft_turn: si_pysyft_weave 720ms }
+      .si_pysyft_fold { --si_pysyft_turn: si_pysyft_under 700ms 45ms }
+      .si_pysyft_inset { --si_pysyft_turn: si_pysyft_over 700ms 75ms }
+      .si_pysyft_tip { --si_pysyft_turn: si_pysyft_tuck 685ms 115ms }
+      .si_pysyft_play, svg.si_pysyft:hover .si_pysyft_play > g {
+        transform-origin: 12px 13px;
+        transform: rotate(var(--si_pysyft_a)) scale(var(--si_pysyft_x), var(--si_pysyft_y));
+        animation: var(--si_pysyft_turn) cubic-bezier(.32,0,.4,1) var(--si_pysyft_once);
+      }
+      svg.si_pysyft:hover .si_pysyft_play { transform: none !important }
+      @keyframes si_pysyft_weave {
+        0% { --si_pysyft_a: 72deg; --si_pysyft_x: 1; --si_pysyft_y: 1 }
+        20% { --si_pysyft_a: 87deg; --si_pysyft_x: .89; --si_pysyft_y: .79; animation-timing-function: ease-in }
+        39% { --si_pysyft_a: 46deg; --si_pysyft_x: .86; --si_pysyft_y: .83; animation-timing-function: ease-out }
+        66% { --si_pysyft_a: -4deg; --si_pysyft_x: 1.014; --si_pysyft_y: .995 }
+        83% { --si_pysyft_a: 1.65deg; --si_pysyft_x: .984; --si_pysyft_y: 1.007 }
+        100% { --si_pysyft_a: 0deg; --si_pysyft_x: 1; --si_pysyft_y: 1 }
+      }
+      @keyframes si_pysyft_under {
+        0% { --si_pysyft_a: 72deg; --si_pysyft_x: 1; --si_pysyft_y: 1 }
+        19% { --si_pysyft_a: 83deg; --si_pysyft_x: .83; --si_pysyft_y: .76; animation-timing-function: ease-in }
+        37% { --si_pysyft_a: 51deg; --si_pysyft_x: .87; --si_pysyft_y: .92; animation-timing-function: ease-out }
+        64% { --si_pysyft_a: -8deg; --si_pysyft_x: 1.04; --si_pysyft_y: 1.06 }
+        82% { --si_pysyft_a: 2deg; --si_pysyft_x: .98; --si_pysyft_y: .98 }
+        100% { --si_pysyft_a: 0deg; --si_pysyft_x: 1; --si_pysyft_y: 1 }
+      }
+      @keyframes si_pysyft_over {
+        0% { --si_pysyft_a: -72deg; --si_pysyft_x: 1; --si_pysyft_y: 1 }
+        21% { --si_pysyft_a: -91deg; --si_pysyft_x: .7; --si_pysyft_y: .81; animation-timing-function: ease-in-out }
+        61% { --si_pysyft_a: 9deg; --si_pysyft_x: 1.09; --si_pysyft_y: 1.04 }
+        80% { --si_pysyft_a: -3deg; --si_pysyft_x: .96; --si_pysyft_y: .96 }
+        100% { --si_pysyft_a: 0deg; --si_pysyft_x: 1; --si_pysyft_y: 1 }
+      }
+      @keyframes si_pysyft_tuck {
+        0% { --si_pysyft_a: 72deg; --si_pysyft_x: 1; --si_pysyft_y: 1 }
+        18% { --si_pysyft_a: 92deg; --si_pysyft_x: .7; --si_pysyft_y: .63; animation-timing-function: ease-in-out }
+        62% { --si_pysyft_a: -12deg; --si_pysyft_x: 1.1; --si_pysyft_y: 1.04 }
+        81% { --si_pysyft_a: 4deg; --si_pysyft_x: .94; --si_pysyft_y: 1.01 }
+        100% { --si_pysyft_a: 0deg; --si_pysyft_x: 1; --si_pysyft_y: 1 }
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_pysyft_leaf">
+      <path fill="#F5991E" d="M5.24 6.02 11.27 1.9Q12 1.36 12.73 1.9L14.04 2.86Q14.56 3.24 13.92 3.47L5.52 6.58C5.09 6.74 4.88 6.27 5.24 6.02Z"/>
+      <path fill="#FFBC20" d="M5.24 6.02 11.27 1.9Q12 1.36 12.73 1.9L13.47 2.44Q13.8 2.7 13.4 2.87L5.37 6.4Q4.99 6.56 5.1 6.19Q5.13 6.1 5.24 6.02Z"/>
+    </g>
+    <path id="si_pysyft_reed" fill="#FFB120" d="M9.47 5.64 14.39 4.01Q14.9 3.84 15.23 4.28L16.02 5.37Q16.43 5.96 15.69 5.96H9.54C9.3 5.96 9.24 5.72 9.47 5.64Z"/>
+    <path id="si_pysyft_thread" fill="#1EC696" d="M12.3 7.04H16.12Q16.63 7.04 16.79 7.52L17.03 8.29Q17.21 8.87 16.62 8.68L12.24 7.4C12 7.33 12.04 7.04 12.3 7.04Z"/>
+    <path id="si_pysyft_end" fill="#FFBD25" d="M14.1 8.98 16.83 9.82Q17.19 9.93 17.19 10.32V11.04Q17.19 11.5 16.78 11.23L13.94 9.32C13.72 9.17 13.84 8.9 14.1 8.98Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pysyft_play si_pysyft_fold">
+    <g>
+      <use href="#si_pysyft_reed"/>
+      <use href="#si_pysyft_reed" transform="rotate(72 12 13)"/>
+      <use href="#si_pysyft_reed" transform="rotate(144 12 13)"/>
+      <use href="#si_pysyft_reed" transform="rotate(216 12 13)"/>
+      <use href="#si_pysyft_reed" transform="rotate(288 12 13)"/>
+    </g>
+  </g>
+  <g class="si_pysyft_play si_pysyft_tip">
+    <g>
+      <use href="#si_pysyft_end"/>
+      <use href="#si_pysyft_end" transform="rotate(72 12 13)"/>
+      <use href="#si_pysyft_end" transform="rotate(144 12 13)"/>
+      <use href="#si_pysyft_end" transform="rotate(216 12 13)"/>
+      <use href="#si_pysyft_end" transform="rotate(288 12 13)"/>
+    </g>
+  </g>
+  <g class="si_pysyft_play si_pysyft_inset">
+    <g>
+      <use href="#si_pysyft_thread"/>
+      <use href="#si_pysyft_thread" transform="rotate(72 12 13)"/>
+      <use href="#si_pysyft_thread" transform="rotate(144 12 13)"/>
+      <use href="#si_pysyft_thread" transform="rotate(216 12 13)"/>
+      <use href="#si_pysyft_thread" transform="rotate(288 12 13)"/>
+    </g>
+  </g>
+  <g class="si_pysyft_play si_pysyft_rim">
+    <g>
+      <use href="#si_pysyft_leaf"/>
+      <use href="#si_pysyft_leaf" transform="rotate(72 12 13)"/>
+      <use href="#si_pysyft_leaf" transform="rotate(144 12 13)"/>
+      <use href="#si_pysyft_leaf" transform="rotate(216 12 13)"/>
+      <use href="#si_pysyft_leaf" transform="rotate(288 12 13)"/>
+    </g>
+  </g>
+</svg>

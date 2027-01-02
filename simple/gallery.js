@@ -2446,5 +2446,6 @@ const simpleIcons = {
 "si_pyg":{"title":"PyG","slug":"pyg","hex":"3C2179","source":"https://github.com/pyg-team/pyg_sphinx_theme/blob/4f696513b4b4adf2ba3874574a10a8e8718672fe/pyg_sphinx_theme/static/img/pyg_logo.svg","aliases":{"aka":["PyTorch Geometric"]},"group":6,"jelly":"Connect"},
 "si_pypi":{"title":"PyPI","slug":"pypi","hex":"3775A9","source":"https://pypi.org","group":5,"jelly":"Model"},
 "si_pypy":{"title":"PyPy","slug":"pypy","hex":"193440","source":"https://www.pypy.org","group":5,"jelly":"Repost"},
-"si_pyscaffold":{"title":"PyScaffold","slug":"pyscaffold","hex":"005CA0","source":"https://github.com/pyscaffold/pyscaffold/blob/3f72bf7894fc73b34af06a90bb5d43aae410ce5d/docs/gfx/logo.svg","group":5,"jelly":"Link"}
+"si_pyscaffold":{"title":"PyScaffold","slug":"pyscaffold","hex":"005CA0","source":"https://github.com/pyscaffold/pyscaffold/blob/3f72bf7894fc73b34af06a90bb5d43aae410ce5d/docs/gfx/logo.svg","group":5,"jelly":"Link"},
+"si_pysyft":{"title":"PySyft","slug":"pysyft","hex":"F1BF7A","source":"https://github.com/OpenMined/openmined-website/blob/db5c223657c8c49ab1ee8db2841fe802f73af31c/src/containers/app/components/repo-icon/assets/syft.svg","group":2,"jelly":"Context"}
 }
