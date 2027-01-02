@@ -2555,5 +2555,6 @@ const simpleIcons = {
 "si_reflex":{"title":"Reflex","slug":"reflex","hex":"6E56CF","source":"https://reflex.dev/logos/light/reflex.svg","group":5,"jelly":"Workspace"},
 "si_rekaui":{"title":"Reka UI","slug":"rekaui","hex":"16A353","source":"https://reka-ui.com","group":4,"jelly":"Sprout"},
 "si_relay":{"title":"Relay","slug":"relay","hex":"F26B00","source":"https://relay.dev","group":2,"jelly":"Link"},
-"si_relianceindustrieslimited":{"title":"Reliance Industries Limited","slug":"relianceindustrieslimited","hex":"D1AB66","source":"https://www.ril.com/news-media/resource-center/media-kit/reliance-industries-limited","guidelines":"https://www.ril.com/legal-notice","group":2,"jelly":"Flame"}
+"si_relianceindustrieslimited":{"title":"Reliance Industries Limited","slug":"relianceindustrieslimited","hex":"D1AB66","source":"https://www.ril.com/news-media/resource-center/media-kit/reliance-industries-limited","guidelines":"https://www.ril.com/legal-notice","group":2,"jelly":"Flame"},
+"si_remark":{"title":"remark","slug":"remark","hex":"000000","source":"https://github.com/remarkjs/remark/blob/26dc58a675ac7267c105f0fdb76a82db77f8402a/logo.svg","group":8,"jelly":"Edit"}
 }

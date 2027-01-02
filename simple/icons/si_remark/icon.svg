@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_remark" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="remark">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_remark_letter, svg.si_remark:hover .si_remark_letter > g {
+        transform-origin: var(--pivot);
+        animation: var(--bounce) 800ms ease-in-out;
+      }
+      .si_remark_pen, svg.si_remark:hover .si_remark_pen > g {
+        animation: si_remark_write var(--time) cubic-bezier(.32,.05,.55,.98) var(--delay) backwards;
+      }
+      svg.si_remark:hover .si_remark_letter { transform: none !important }
+      svg.si_remark:hover .si_remark_pen { stroke-dashoffset: 0 !important; opacity: 1 !important }
+      @keyframes si_remark_write {
+        0% { opacity: 0; stroke-dashoffset: 103 }
+        5% { opacity: 1 }
+        100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_remark_r {
+        0%, 12%, 51%, 100% { transform: scale(1) }
+        21% { transform: scale(1.07,.86) }
+        34% { transform: scale(.95,1.095) }
+        44% { transform: scale(1.025,.97) }
+      }
+      @keyframes si_remark_e {
+        0%, 52%, 100% { transform: scale(1) }
+        68% { transform: scale(.95,1.08) }
+        82% { transform: scale(1.075,.89) }
+        92% { transform: scale(.97,1.045) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_remark_shoulder">
+      <path d="M7.2 10C7.92 8.86 7.85 7.35 9.8 6H12V10Z"/>
+    </clipPath>
+    <clipPath id="si_remark_tail">
+      <path d="M16.1 18C18.35 17.47 18.88 16.24 19.38 13.7H23V18Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#F2970D" stroke-width="2.08" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="102 210">
+    <g class="si_remark_letter" style="--pivot:5px 16.5px;--bounce:si_remark_r">
+      <g>
+        <g class="si_remark_pen" style="--time:160ms;--delay:0ms">
+          <g>
+            <path pathLength="100" d="M2.54 7.5H5V16.5"/>
+          </g>
+        </g>
+        <g class="si_remark_pen" style="--time:95ms;--delay:129ms">
+          <g>
+            <path pathLength="100" d="M2.8 16.5H8.56"/>
+          </g>
+        </g>
+        <g class="si_remark_pen" style="--time:151ms;--delay:181ms">
+          <g>
+            <path id="si_remark_arch" pathLength="100" d="M5 12.86C5 9.02 7.26 6.53 10.29 7.63"/>
+            <use href="#si_remark_arch" clip-path="url(#si_remark_shoulder)" stroke="#DF6415"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_remark_letter" style="--pivot:17.8px 16.6px;--bounce:si_remark_e">
+      <g>
+        <g class="si_remark_pen" style="--time:303ms;--delay:408ms">
+          <g>
+            <path id="si_remark_loop" pathLength="100" d="M14.15 11.54H21.46C21.46 8.85 20.08 7.26 17.85 7.26C15.49 7.26 14.09 9.04 14.09 11.82V12.31C14.09 15.18 15.53 16.74 17.98 16.74C19.56 16.74 20.57 16.08 21.06 15.19"/>
+            <use href="#si_remark_loop" clip-path="url(#si_remark_tail)" stroke="#DF6415"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
