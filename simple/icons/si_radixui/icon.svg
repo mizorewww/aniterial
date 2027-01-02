@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_radixui" width="128" height="128" viewBox="0 0 24 24" fill="#FFC436">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_radixui_press {
+        0%, 60%, 100% { transform: scale(1) }
+        15% { transform: scale(1.07,.69) }
+        29% { transform: scale(.93,1.10) }
+        43% { transform: scale(1.03,.96) }
+      }
+      @keyframes si_radixui_toggle {
+        0%, 12%, 84%, 100% { transform: translateX(0) scale(1) rotate(0deg) }
+        30% { transform: translateX(3.55px) scale(.87,1.13) rotate(66deg) }
+        42% { transform: translateX(3px) scale(1.04,.96) rotate(55deg) }
+        61% { transform: translateX(-.18px) scale(.94,1.06) rotate(-8deg) }
+        73% { transform: translateX(.23px) scale(1.02,.98) rotate(5deg) }
+      }
+      @keyframes si_radixui_expand {
+        0%, 17%, 100% { transform: scale(1) }
+        37% { transform: scale(1.13,.52) }
+        58% { transform: scale(.94,1.06) }
+        73% { transform: scale(1.04,.95) }
+        87% { transform: scale(.99,1.016) }
+      }
+      .si_radixui_button, .si_radixui_button > g { transform-origin: 8px 8px }
+      .si_radixui_switch, .si_radixui_switch > g { transform-origin: 16px 4.8px }
+      .si_radixui_panel, .si_radixui_panel > g { transform-origin: 11.2px 9.6px }
+      .si_radixui_button, svg.si_radixui:hover .si_radixui_button > g {
+        animation: si_radixui_press .8s ease-in-out;
+      }
+      .si_radixui_switch, svg.si_radixui:hover .si_radixui_switch > g {
+        animation: si_radixui_toggle .8s cubic-bezier(.42,0,.24,1);
+      }
+      .si_radixui_panel, svg.si_radixui:hover .si_radixui_panel > g {
+        animation: si_radixui_expand .8s cubic-bezier(.38,0,.2,1);
+      }
+      svg.si_radixui:hover > g { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_radixui_button">
+    <g>
+      <rect x="4.8" y="1.6" width="6.4" height="6.4" rx="1.35"/>
+      <path fill="#F8900C" d="M4.8 3.9C6.18 7.36 8.7 6.59 9.85 8H6.15A1.35 1.35 0 0 1 4.8 6.65Z"/>
+    </g>
+  </g>
+  <g class="si_radixui_switch">
+    <g>
+      <circle cx="16" cy="4.8" r="3.2"/>
+      <path fill="#F8900C" d="M19.2 4.8A3.2 3.2 0 0 1 16 8C16.44 6.37 17.77 5.08 19.2 4.8Z"/>
+    </g>
+  </g>
+  <g class="si_radixui_panel">
+    <g>
+      <path d="M4.8 16C4.8 12.68 7.34 9.95 10.59 9.63Q11.2 9.57 11.2 10.21V21.79Q11.2 22.43 10.59 22.37C7.34 22.05 4.8 19.32 4.8 16Z"/>
+      <path fill="#F8900C" d="M4.8 16C6 18.59 8.36 20.06 11.2 20.06V21.79Q11.2 22.43 10.59 22.37C7.34 22.05 4.8 19.32 4.8 16Z"/>
+    </g>
+  </g>
+</svg>
