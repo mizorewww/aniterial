@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_shadcnui" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-width="3.1">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_shadcnui_long, .si_shadcnui_long > g { transform-origin: 11.25px 11.25px }
+      .si_shadcnui_short, .si_shadcnui_short > g { transform-origin: 16.55px 16.55px }
+      .si_shadcnui_long, svg.si_shadcnui:hover .si_shadcnui_long > g {
+        animation: si_shadcnui_sweep 800ms ease-in-out;
+      }
+      .si_shadcnui_short, svg.si_shadcnui:hover .si_shadcnui_short > g {
+        animation: si_shadcnui_flick 800ms ease-in-out;
+      }
+      svg.si_shadcnui:hover > g {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+        stroke-width: 3.1px !important;
+      }
+      @keyframes si_shadcnui_sweep {
+        0% { opacity: 0; stroke-dashoffset: 22.7px; stroke-width: .4px; transform: translate(.5px,-.5px) scale(1) }
+        3% { opacity: 1 }
+        10% { stroke-dashoffset: 21.8px; stroke-width: 3.85px; transform: translate(-.23px,.23px) scale(1); animation-timing-function: cubic-bezier(.38,0,.13,1) }
+        35% { stroke-dashoffset: 0; stroke-width: 2.5px; transform: translate(.37px,-.37px) scale(1.065) }
+        48% { stroke-width: 3.85px; transform: translate(-.2px,.2px) scale(.91) }
+        62% { stroke-width: 2.94px; transform: translate(-.25px,-.25px) scale(1.025) }
+        74% { stroke-width: 3.21px; transform: translate(.1px,.1px) scale(.987) }
+        87%, 100% { opacity: 1; stroke-dashoffset: 0; stroke-width: 3.1px; transform: translate(0,0) scale(1) }
+      }
+      @keyframes si_shadcnui_flick {
+        0%, 36% { opacity: 0; stroke-dashoffset: 12px; stroke-width: .4px; transform: translate(.75px,-.75px) scale(1) }
+        39% { opacity: 1 }
+        45% { stroke-dashoffset: 11.4px; stroke-width: 3.7px; transform: translate(-.24px,.24px) scale(1); animation-timing-function: cubic-bezier(.42,0,.18,1) }
+        62% { stroke-dashoffset: 0; stroke-width: 2.44px; transform: translate(.3px,-.3px) scale(1.12) }
+        73% { stroke-width: 4.15px; transform: translate(-.23px,.23px) scale(.83) }
+        84% { stroke-width: 2.85px; transform: translate(.15px,-.15px) scale(1.048) }
+        92% { stroke-width: 3.24px; transform: translate(-.05px,.05px) scale(.981) }
+        100% { opacity: 1; stroke-dashoffset: 0; stroke-width: 3.1px; transform: translate(0,0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_shadcnui_long" stroke="#774BFA" stroke-dasharray="22.7 48">
+    <g><path d="M3.25 19.25 19.25 3.25"/></g>
+  </g>
+  <g class="si_shadcnui_short" stroke="#A17AFF" stroke-dasharray="12 48">
+    <g><path d="M12.35 20.75 20.75 12.35"/></g>
+  </g>
+</svg>
