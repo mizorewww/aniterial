@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qnap" width="128" height="128" viewBox="0 0 24 24" fill="#215BED" fill-rule="evenodd">
+  <style>
+    .si_qnap_light { fill: #49B9FF }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_qnap_key, .si_qnap_key > g { transform-origin: var(--si_qnap_x) 14.46px }
+      .si_qnap_key, svg.si_qnap:hover .si_qnap_key > g {
+        animation: si_qnap_read 465ms var(--si_qnap_lag) cubic-bezier(.35,0,.32,1)
+      }
+      .si_qnap_tail, .si_qnap_tail > g { transform-origin: 3.52px 12.71px }
+      .si_qnap_tail, svg.si_qnap:hover .si_qnap_tail > g {
+        animation: si_qnap_flick 475ms ease-in-out
+      }
+      .si_qnap_cap, svg.si_qnap:hover .si_qnap_cap > g {
+        animation: si_qnap_flash 335ms calc(var(--si_qnap_lag) + 180ms) ease-out
+      }
+      svg.si_qnap:hover .si_qnap_key { transform: none !important; fill: #215BED !important }
+      svg.si_qnap:hover .si_qnap_tail { transform: none !important }
+      svg.si_qnap:hover .si_qnap_cap { fill: #49B9FF !important }
+      @keyframes si_qnap_read {
+        0%, 100% { transform: translateY(0) scale(1); fill: #215BED }
+        15% { transform: translateY(0) scale(1.035,.81) }
+        42% { transform: translateY(-2.35px) scale(.94,1.13); fill: #148CFA }
+        66% { transform: translateY(.12px) scale(1.04,.86); fill: #215BED }
+        83% { transform: translateY(-.3px) scale(.99,1.04) }
+      }
+      @keyframes si_qnap_flick {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        18% { transform: rotate(-21deg) scale(.7) }
+        44% { transform: rotate(16deg) scale(1.15) }
+        71% { transform: rotate(-8deg) scale(.96) }
+        88% { transform: rotate(3deg) scale(1.03) }
+      }
+      @keyframes si_qnap_flash {
+        0%, 100% { fill: #49B9FF }
+        30% { fill: #A6F5FF }
+        68% { fill: #299FFF }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_qnap_key" style="--si_qnap_x:3.4px;--si_qnap_lag:0ms">
+    <g>
+      <path d="M2.27 9.65H4.56Q5.73 9.65 5.73 10.84V13.27Q5.73 14.46 4.56 14.46H2.27Q1.08 14.46 1.08 13.27V10.84Q1.08 9.65 2.27 9.65ZM2.69 10.81Q2.38 10.81 2.38 11.13V12.91Q2.38 13.29 2.75 13.29H4.1Q4.44 13.29 4.44 12.94V11.13Q4.44 10.81 4.12 10.81Z"/>
+      <g class="si_qnap_light si_qnap_tail">
+        <g>
+          <path d="M3.03 12.34C4.31 12.34 5.46 12.99 5.97 14.17Q6.12 14.5 5.78 14.5H5.06C4.7 14.5 4.62 14.34 4.45 14.07C4.19 13.68 3.86 13.41 3.4 13.22C3.03 13.07 2.87 12.83 2.84 12.55Q2.82 12.34 3.03 12.34Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_qnap_key" style="--si_qnap_x:9.12px;--si_qnap_lag:95ms">
+    <g>
+      <path d="M7.03 14.07V10.15Q7.03 9.65 7.52 9.65H7.9Q8.23 9.65 8.42 9.93L10.05 12.29V10.04Q10.05 9.65 10.44 9.65H10.84Q11.23 9.65 11.23 10.04V14.01Q11.23 14.46 10.78 14.46H10.35Q10.04 14.46 9.86 14.19L8.21 11.84V14.07Q8.21 14.46 7.82 14.46H7.42Q7.03 14.46 7.03 14.07Z"/>
+    </g>
+  </g>
+  <g class="si_qnap_key" style="--si_qnap_x:14.73px;--si_qnap_lag:190ms">
+    <g>
+      <path d="M12.49 14.07V10.81Q12.49 9.65 13.67 9.65H15.85Q16.98 9.65 16.98 10.8V14.07Q16.98 14.46 16.59 14.46H16.12Q15.73 14.46 15.73 14.07V13.19H13.74V14.07Q13.74 14.46 13.35 14.46H12.88Q12.49 14.46 12.49 14.07ZM13.74 12.14H15.73V11.11Q15.73 10.81 15.44 10.81H14.04Q13.74 10.81 13.74 11.11Z"/>
+      <g class="si_qnap_light si_qnap_cap">
+        <g><path d="M14.59 9.65H15.85Q16.98 9.65 16.98 10.8Q16.85 10.6 16.59 10.6H15.23C14.69 10.6 14.39 10.17 14.59 9.65Z"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_qnap_key" style="--si_qnap_x:20.54px;--si_qnap_lag:285ms">
+    <g>
+      <path d="M18.24 14.07V10.4Q18.24 9.65 18.99 9.65H21.75Q22.88 9.65 22.88 10.81V12.01Q22.88 13.19 21.72 13.19H19.52V14.07Q19.52 14.46 19.13 14.46H18.63Q18.24 14.46 18.24 14.07ZM19.52 12.1H21.28Q21.62 12.1 21.62 11.78V11.12Q21.62 10.81 21.28 10.81H19.81Q19.52 10.81 19.52 11.11Z"/>
+      <g class="si_qnap_light si_qnap_cap">
+        <g><path d="M18.24 10.4Q18.24 9.65 18.99 9.65H20.14Q19.99 10.6 19.12 10.6H18.24Z"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
