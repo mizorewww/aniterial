@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_polymerproject" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_polymerproject_frame { transform-origin: 12px 12px; --si_polymerproject_motion: si_polymerproject_spring 750ms; }
+      .si_polymerproject_hinge { transform-origin: 7.8px 15.65px; --si_polymerproject_motion: si_polymerproject_open 590ms; }
+      .si_polymerproject_tip { transform-origin: 5.7px 12px; --si_polymerproject_motion: si_polymerproject_flip 560ms 150ms; }
+      .si_polymerproject_right .si_polymerproject_hinge { --si_polymerproject_motion: si_polymerproject_open 590ms 75ms; }
+      .si_polymerproject_right .si_polymerproject_tip { --si_polymerproject_motion: si_polymerproject_flip 560ms 240ms; }
+      .si_polymerproject_play, svg.si_polymerproject:hover .si_polymerproject_play > g {
+        animation: var(--si_polymerproject_motion) cubic-bezier(.34,0,.21,1) backwards;
+      }
+      svg.si_polymerproject:hover .si_polymerproject_play { transform: none !important; }
+      .si_polymerproject_play > g { transform-origin: inherit; }
+      @keyframes si_polymerproject_spring {
+        0% { transform: scale(.91,.95); }
+        19% { transform: scale(.99,.79); }
+        44% { transform: scale(.97,1.09); }
+        65% { transform: scale(1.018,.96); }
+        83% { transform: scale(.993,1.012); }
+        100% { transform: scale(1); }
+      }
+      @keyframes si_polymerproject_open {
+        0% { transform: rotate(30deg) scaleX(.77) rotate(-30deg); }
+        20% { transform: rotate(30deg) scaleX(.69) rotate(-30deg); }
+        53% { transform: rotate(30deg) scaleX(1.068) rotate(-30deg); }
+        76% { transform: rotate(30deg) scaleX(.972) rotate(-30deg); }
+        100% { transform: rotate(30deg) scaleX(1) rotate(-30deg); }
+      }
+      @keyframes si_polymerproject_flip {
+        0% { transform: rotate(-30deg) scaleY(.61) rotate(30deg); }
+        48% { transform: rotate(-30deg) scaleY(1.15) rotate(30deg); }
+        69% { transform: rotate(-30deg) scaleY(.945) rotate(30deg); }
+        86% { transform: rotate(-30deg) scaleY(1.018) rotate(30deg); }
+        100% { transform: rotate(-30deg) scaleY(1) rotate(30deg); }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_polymerproject_frame si_polymerproject_play"><g>
+    <g class="si_polymerproject_hinge si_polymerproject_play"><g>
+      <path fill="#5068ed" d="M2.25 13.27 5.41 18.75Q5.72 19.29 6.35 19.29L7.6 19.1 8.58 17 5.7 12 4.5 11.47Z"/>
+      <path fill="#a180ff" d="M2.25 13.27 2.65 13.97 7.8 15.65 5.7 12 4.5 11.47Z"/>
+      <g class="si_polymerproject_tip si_polymerproject_play"><g>
+        <path fill="#ff4374" d="M2.65 13.97 1.81 12.51Q1.52 12 1.81 11.49L5.41 5.25Q5.72 4.71 6.35 4.71H9.04Q9.84 4.71 9.44 5.51L5.7 12Z"/>
+      </g></g>
+    </g></g>
+    <g class="si_polymerproject_right" transform="rotate(180 12 12)">
+      <g class="si_polymerproject_hinge si_polymerproject_play"><g>
+        <path fill="#ff4374" d="M2.25 13.27 5.41 18.75Q5.72 19.29 6.35 19.29L7.6 19.1 8.58 17 5.7 12 4.5 11.47Z"/>
+        <path fill="#956eff" d="M3.62 15.65H7.8L8.58 17 7.6 19.1 6.35 19.29Q5.72 19.29 5.41 18.75Z"/>
+        <g class="si_polymerproject_tip si_polymerproject_play"><g>
+          <path fill="#537bff" d="M2.65 13.97 1.81 12.51Q1.52 12 1.81 11.49L5.41 5.25Q5.72 4.71 6.35 4.71H9.04Q9.84 4.71 9.44 5.51L5.7 12Z"/>
+          <path fill="#a180ff" d="M2.62 10.09 7.8 8.35 5.7 12 2.65 13.97 1.81 12.51Q1.52 12 1.81 11.49Z"/>
+        </g></g>
+      </g></g>
+    </g>
+    <path fill="#537bff" d="M5.86 19.18 13.8 5.25Q14.11 4.71 14.74 4.71H17.65Q17.94 4.71 18.14 4.82L10.2 18.75Q9.89 19.29 9.26 19.29H6.35Q6.06 19.29 5.86 19.18Z"/>
+  </g></g>
+</svg>
