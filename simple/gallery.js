@@ -2718,5 +2718,6 @@ const simpleIcons = {
 "si_sencha":{"title":"Sencha","slug":"sencha","hex":"86BC40","source":"https://design.sencha.com","guidelines":"https://design.sencha.com/productlogo.html","group":4,"jelly":"Sprout"},
 "si_sennheiser":{"title":"Sennheiser","slug":"sennheiser","hex":"000000","source":"https://sennheiser.com","group":8,"jelly":"Voice"},
 "si_sensu":{"title":"Sensu","slug":"sensu","hex":"89C967","source":"https://github.com/sensu/web/blob/c823738c11e576d6b2e5d4ca2d216dbd472c0b11/src/assets/logo/graphic/green.svg","group":4,"jelly":"Volume"},
-"si_sentry":{"title":"Sentry","slug":"sentry","hex":"362D59","source":"https://sentry.io/branding/","group":5,"jelly":"Warning"}
+"si_sentry":{"title":"Sentry","slug":"sentry","hex":"362D59","source":"https://sentry.io/branding/","group":5,"jelly":"Warning"},
+"si_sepa":{"title":"SEPA","slug":"sepa","hex":"2350A9","source":"https://www.europeanpaymentscouncil.eu/document-library/other/sepa-logo-vector-format","guidelines":"https://www.europeanpaymentscouncil.eu/document-library/other/sepa-logo-visual-identity-guidelines","group":5,"jelly":"Wallet"}
 }
