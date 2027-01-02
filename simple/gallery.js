@@ -2599,5 +2599,6 @@ const simpleIcons = {
 "si_ritzcarlton":{"title":"Ritz Carlton","slug":"ritzcarlton","hex":"000000","source":"https://www.ritzcarlton.com/en/about-the-ritz-carlton","group":8,"jelly":"Trophy"},
 "si_rive":{"title":"Rive","slug":"rive","hex":"1D1D1D","source":"https://rive.app","group":8,"jelly":"Workflow"},
 "si_roadmapdotsh":{"title":"roadmap.sh","slug":"roadmapdotsh","hex":"000000","source":"https://roadmap.sh","group":8,"jelly":"RunLog"},
-"si_roamresearch":{"title":"Roam Research","slug":"roamresearch","hex":"343A40","source":"https://roamresearch.com/#/app/help/page/Vu1MmjinS","group":5,"jelly":"Globe"}
+"si_roamresearch":{"title":"Roam Research","slug":"roamresearch","hex":"343A40","source":"https://roamresearch.com/#/app/help/page/Vu1MmjinS","group":5,"jelly":"Globe"},
+"si_robinhood":{"title":"Robinhood","slug":"robinhood","hex":"CCFF00","source":"https://press.robinhood.com","group":4,"jelly":"Sprout"}
 }
