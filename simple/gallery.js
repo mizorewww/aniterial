@@ -2694,5 +2694,6 @@ const simpleIcons = {
 "si_screencastify":{"title":"Screencastify","slug":"screencastify","hex":"FF8282","source":"https://www.screencastify.com","group":1,"jelly":"Play"},
 "si_scrimba":{"title":"Scrimba","slug":"scrimba","hex":"2B283A","source":"https://scrimba.com","group":5,"jelly":"Sort"},
 "si_scrollreveal":{"title":"ScrollReveal","slug":"scrollreveal","hex":"FFCB36","source":"https://scrollrevealjs.org","group":3,"jelly":"Views"},
-"si_scrumalliance":{"title":"Scrum Alliance","slug":"scrumalliance","hex":"009FDA","source":"https://www.scrumalliance.org/ScrumRedesignDEVSite/media/ScrumAllianceMedia/Files%20and%20PDFs/Infographics/S_BrandGuidelines_2018_rev.pdf","guidelines":"https://www.scrumalliance.org/ScrumRedesignDEVSite/media/ScrumAllianceMedia/Files%20and%20PDFs/Infographics/S_BrandGuidelines_2018_rev.pdf","group":5,"jelly":"Repost"}
+"si_scrumalliance":{"title":"Scrum Alliance","slug":"scrumalliance","hex":"009FDA","source":"https://www.scrumalliance.org/ScrumRedesignDEVSite/media/ScrumAllianceMedia/Files%20and%20PDFs/Infographics/S_BrandGuidelines_2018_rev.pdf","guidelines":"https://www.scrumalliance.org/ScrumRedesignDEVSite/media/ScrumAllianceMedia/Files%20and%20PDFs/Infographics/S_BrandGuidelines_2018_rev.pdf","group":5,"jelly":"Repost"},
+"si_scrutinizerci":{"title":"Scrutinizer CI","slug":"scrutinizerci","hex":"8A9296","source":"https://scrutinizer-ci.com","group":8,"jelly":"Workflow"}
 }

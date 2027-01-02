@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_scrutinizerci" width="128" height="128" viewBox="0 0 24 24" fill="#9674fa">
+  <style>
+    .si_scrutinizerci_cap { --si_scrutinizerci_motion:si_scrutinizerci_press; transform-origin:12px 8px }
+    .si_scrutinizerci_hook { --si_scrutinizerci_motion:si_scrutinizerci_bounce; transform-origin:12px 9.55px }
+    .si_scrutinizerci_light { opacity:0; fill:none; stroke:#f6f3ff; stroke-width:1.35; stroke-linecap:round; stroke-linejoin:round }
+    .si_scrutinizerci_replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_scrutinizerci_load, svg.si_scrutinizerci:hover .si_scrutinizerci_replay {
+        animation:var(--si_scrutinizerci_motion) .8s ease-in-out
+      }
+      svg.si_scrutinizerci:hover .si_scrutinizerci_load { transform:none!important; opacity:1!important }
+      svg.si_scrutinizerci:hover .si_scrutinizerci_light > .si_scrutinizerci_replay { opacity:0 }
+    }
+    @keyframes si_scrutinizerci_press {
+      0%,62%,100% { transform:translateX(0) scale(1,1) }
+      13% { transform:translateX(.85px) scale(.92,1.075) }
+      28% { transform:translateX(-.74px) scale(1.075,.83) }
+      42% { transform:translateX(.23px) scale(.978,1.05) }
+      53% { transform:translateX(-.08px) scale(1.01,.98) }
+    }
+    @keyframes si_scrutinizerci_bounce {
+      0%,21%,94%,100% { transform:translateX(0) scale(1,1) }
+      34% { transform:translateX(-.78px) scale(.946,1.043) }
+      50% { transform:translateX(.92px) scale(1.067,.895) }
+      66% { transform:translateX(-.39px) scale(.965,1.048) }
+      79% { transform:translateX(.12px) scale(1.014,.981) }
+    }
+    @keyframes si_scrutinizerci_read {
+      0% { opacity:0; stroke-dashoffset:5 }
+      6% { opacity:1 }
+      22% { opacity:1 }
+      29%,100% { opacity:0; stroke-dashoffset:-15 }
+    }
+    @keyframes si_scrutinizerci_run {
+      0%,23% { opacity:0; stroke-dashoffset:6 }
+      29% { opacity:1 }
+      52% { opacity:1 }
+      61%,100% { opacity:0; stroke-dashoffset:-26 }
+    }
+    @keyframes si_scrutinizerci_pass {
+      0%,55% { opacity:0; stroke-dashoffset:6; transform:scale(.75) }
+      60% { opacity:1 }
+      73% { opacity:1; stroke-dashoffset:0; transform:scale(1.14) }
+      83% { opacity:1; stroke-dashoffset:0; transform:scale(1) }
+      100% { opacity:0; stroke-dashoffset:0; transform:scale(.76) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_scrutinizerci_load si_scrutinizerci_cap">
+    <g class="si_scrutinizerci_replay">
+      <path fill="#703fdb" d="M12.5 6.48c1.93 0 3.24.44 4.22 1.09.2.13.44.14.65.01 1.26-.77 2.42-2.06 3.08-3.57L14 4.7Z"/>
+      <path d="M2.85 7.4C2.85 4.08 5.02 1.5 8.28 1.5h12.25c.38 0 .67.31.61.71-.39 2.55-2.65 4.27-5.59 4.27H8.71c-.78 0-1.16.39-1.25 1.02-.04.31-.27.5-.59.5H3.45a.6.6 0 0 1-.6-.6Z"/>
+      <g class="si_scrutinizerci_load si_scrutinizerci_light" style="--si_scrutinizerci_motion:si_scrutinizerci_read" stroke-dasharray="4.8 40">
+        <g class="si_scrutinizerci_replay">
+          <path d="M18 3.84H8.6c-1.73 0-2.94.96-3.41 2.49"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_scrutinizerci_load si_scrutinizerci_hook">
+    <g class="si_scrutinizerci_replay">
+      <path d="M3.46 9.55H15.4c3.39 0 5.76 2.94 5.76 6.49 0 3.56-2.39 6.46-5.8 6.46H3.45c-.38 0-.67-.32-.6-.73.42-2.63 2.77-4.32 5.7-4.32h6.59c.95 0 1.45-.5 1.45-1.41 0-.94-.5-1.44-1.45-1.44H8.55c-2.9 0-5.27-1.68-5.69-4.33-.06-.4.2-.72.6-.72Z"/>
+      <path fill="#703fdb" d="M16.59 16.04c0 3.21-2.36 5.93-5.45 6.46h2.59c.47 0 .86-.17 1.17-.52 1.35-1.51 2.06-3.67 1.69-5.94Z"/>
+      <g class="si_scrutinizerci_load si_scrutinizerci_light" style="--si_scrutinizerci_motion:si_scrutinizerci_run" stroke-dasharray="5.8 45">
+        <g class="si_scrutinizerci_replay">
+          <path d="M5.37 11.48Q6.66 12.06 8.55 12.06h6.58c2.29 0 3.72 1.66 3.72 3.98 0 2.34-1.54 3.91-3.84 3.91h-2.86"/>
+        </g>
+      </g>
+      <g class="si_scrutinizerci_load si_scrutinizerci_light" style="--si_scrutinizerci_motion:si_scrutinizerci_pass;transform-origin:9.75px 19.96px" stroke-dasharray="6 14">
+        <g class="si_scrutinizerci_replay">
+          <path d="m7.66 19.85 1.37 1.32 2.83-2.49"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
