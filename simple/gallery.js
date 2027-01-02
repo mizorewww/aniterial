@@ -2394,5 +2394,6 @@ const simpleIcons = {
 "si_prevention":{"title":"Prevention","slug":"prevention","hex":"44C1C5","source":"https://prevention.com","group":5,"jelly":"Columns"},
 "si_prezi":{"title":"Prezi","slug":"prezi","hex":"3181FF","source":"https://prezi.com/press/kit/","group":5,"jelly":"Context"},
 "si_primefaces":{"title":"PrimeFaces","slug":"primefaces","hex":"263238","source":"https://www.primefaces.org/press-kit","guidelines":"https://www.primefaces.org/press-kit","group":5,"jelly":"Approval"},
-"si_primeng":{"title":"PrimeNG","slug":"primeng","hex":"DD0031","source":"https://www.primefaces.org/press-kit","guidelines":"https://www.primefaces.org/press-kit","group":1,"jelly":"Gem"}
+"si_primeng":{"title":"PrimeNG","slug":"primeng","hex":"DD0031","source":"https://www.primefaces.org/press-kit","guidelines":"https://www.primefaces.org/press-kit","group":1,"jelly":"Gem"},
+"si_primereact":{"title":"PrimeReact","slug":"primereact","hex":"03C4E8","source":"https://www.primefaces.org/press-kit","guidelines":"https://www.primefaces.org/press-kit","group":5,"jelly":"Connect"}
 }

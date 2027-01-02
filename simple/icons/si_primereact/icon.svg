@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_primereact" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_primereact_turn, .si_primereact_prism, .si_primereact_folds {
+        transform-origin: 12px 12px;
+      }
+      .si_primereact_auto.si_primereact_turn, svg.si_primereact:hover .si_primereact_replay.si_primereact_turn {
+        animation: si_primereact_orbit 740ms cubic-bezier(.32,0,.22,1);
+      }
+      .si_primereact_auto.si_primereact_prism, svg.si_primereact:hover .si_primereact_replay.si_primereact_prism {
+        animation: si_primereact_lock 760ms ease-in-out;
+      }
+      .si_primereact_auto.si_primereact_folds, svg.si_primereact:hover .si_primereact_replay.si_primereact_folds {
+        animation: si_primereact_glint 800ms ease-in-out;
+      }
+      svg.si_primereact:hover .si_primereact_auto { transform: none !important }
+      @keyframes si_primereact_orbit {
+        0% { transform: rotate(-90deg) scale(.9,.9) }
+        14% { transform: rotate(-104deg) scale(.97,.76) }
+        58% { transform: rotate(9deg) scale(.99,1.045) }
+        79% { transform: rotate(-3deg) scale(1.02,.98) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_primereact_lock {
+        0%, 14% { transform: rotate(90deg) scale(.6,.6) }
+        37% { transform: rotate(38deg) scale(.76,.76) }
+        59% { transform: rotate(-2deg) scale(1.025,1.035) }
+        78% { transform: rotate(1deg) scale(.97,.98) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_primereact_glint {
+        0%, 30% { transform: rotate(-32deg) }
+        60% { transform: rotate(20deg) }
+        80% { transform: rotate(-7deg) }
+        100% { transform: rotate(0deg) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_primereact_loop" d="M10.398 3.075a1.85 1.85 0 0 1 3.204 0l6.928 12a1.85 1.85 0 0 1-1.602 2.775H5.072a1.85 1.85 0 0 1-1.602-2.775Z"/>
+    <clipPath id="si_primereact_hex">
+      <path d="M5.88 12l3.06-5.3h6.12l3.06 5.3-3.06 5.3H8.94Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_primereact_auto si_primereact_turn">
+    <g class="si_primereact_replay si_primereact_turn">
+      <g fill="none" stroke="#169DF9" stroke-width="1.6" stroke-linejoin="round">
+        <use href="#si_primereact_loop"/>
+        <use href="#si_primereact_loop" transform="rotate(180 12 12)" stroke="#03C7E4"/>
+        <path d="M9.55 4.545l-1.85 3.205M17.831 10.4l1.848 3.2M6.78 17.85h3.68"/>
+      </g>
+      <g class="si_primereact_auto si_primereact_prism">
+        <g class="si_primereact_replay si_primereact_prism">
+          <g clip-path="url(#si_primereact_hex)">
+            <path fill="#1A70F6" d="M5 6h14v12H5z"/>
+            <g class="si_primereact_auto si_primereact_folds">
+              <g class="si_primereact_replay si_primereact_folds">
+                <path fill="#409FFE" d="M3 1h18v5.8L12 12 3 6.8Z"/>
+                <path fill="#084DE1" d="M3 23h18v-5.8L12 12l-9 5.2Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
