@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_redbull" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_redbull_charge { --si_redbull_action: si_redbull_charge; transform-origin: 10.5px 15.5px }
+      .si_redbull_kick { --si_redbull_action: si_redbull_kick; transform-origin: 6.3px 13.2px }
+      .si_redbull_tuck { --si_redbull_action: si_redbull_tuck; transform-origin: 11.9px 13.5px }
+      .si_redbull_nod { --si_redbull_action: si_redbull_nod; transform-origin: 14.3px 12.3px }
+      .si_redbull_flick { --si_redbull_action: si_redbull_flick; transform-origin: 5.2px 12.1px }
+      .si_redbull_sun { --si_redbull_action: si_redbull_sun; transform-origin: 16.5px 12px }
+      .si_redbull_sweep { --si_redbull_action: si_redbull_sweep; transform-origin: 16.5px 12px }
+      .si_redbull_once > g { transform-origin: inherit }
+      .si_redbull_once, svg.si_redbull:hover .si_redbull_once > g {
+        animation: var(--si_redbull_action) .8s cubic-bezier(.36,0,.26,1)
+      }
+      svg.si_redbull:hover .si_redbull_once { transform: none !important }
+      @keyframes si_redbull_charge {
+        25% { transform: translate(-1.4px,.45px) scale(.85,.84) rotate(3deg) }
+        49% { transform: translate(1.36px,-.95px) scale(1.045,1.06) rotate(-3deg) }
+        69% { transform: translate(-.32px,.28px) scale(.97,.93) rotate(1deg) }
+        83% { transform: translate(.15px,-.1px) scale(1.01,1.025) }
+        94%,100% { transform: none }
+      }
+      @keyframes si_redbull_kick {
+        26% { transform: rotate(-30deg) }
+        52% { transform: rotate(17deg) }
+        71% { transform: rotate(-9deg) }
+        84% { transform: rotate(3deg) }
+        94%,100% { transform: none }
+      }
+      @keyframes si_redbull_tuck {
+        22% { transform: rotate(18deg) }
+        45% { transform: rotate(-24deg) }
+        68% { transform: rotate(10deg) }
+        84% { transform: rotate(-3deg) }
+        94%,100% { transform: none }
+      }
+      @keyframes si_redbull_nod {
+        24% { transform: rotate(12deg) }
+        51% { transform: rotate(-8deg) }
+        72% { transform: rotate(5deg) }
+        86% { transform: rotate(-1.5deg) }
+        94%,100% { transform: none }
+      }
+      @keyframes si_redbull_flick {
+        28% { transform: rotate(16deg) }
+        56% { transform: rotate(-21deg) }
+        74% { transform: rotate(9deg) }
+        88% { transform: rotate(-4deg) }
+      }
+      @keyframes si_redbull_sun {
+        30% { transform: scale(.87) }
+        57% { transform: scale(1.08) }
+        77% { transform: scale(.97) }
+        94%,100% { transform: none }
+      }
+      @keyframes si_redbull_sweep {
+        29% { transform: rotate(-15deg) }
+        60% { transform: rotate(32deg) }
+        81% { transform: rotate(-7deg) }
+      }
+    }
+  </style>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="si_redbull_once si_redbull_sun">
+    <g>
+      <circle cx="16.5" cy="12" r="5.84" fill="#ffc545"/>
+      <path fill="#ffa22c" d="M12.58 16.32C16.9 18 21.04 15.18 22.3 11.28A5.84 5.84 0 0 1 12.58 16.32Z"/>
+    </g>
+  </g>
+  <g class="si_redbull_once si_redbull_sweep">
+    <g fill="#ffc545">
+      <path d="M9.04 8.9C10.56 5.54 14.8 3.14 18.72 4.63C19.48 4.92 19.24 5.86 18.44 5.72C14.97 5.09 11.55 6.34 9.04 8.9Z"/>
+      <path d="M22.45 15.15C20.98 18.64 16.89 20.89 12.91 19.38C12.17 19.1 12.39 18.14 13.21 18.29C16.86 18.99 20.22 17.74 22.45 15.15Z"/>
+    </g>
+  </g>
+  <g class="si_redbull_once si_redbull_charge">
+    <g fill="#fa2636">
+      <g class="si_redbull_once si_redbull_flick">
+        <g>
+          <path d="M5.29 11.62C3.89 11.8 3.16 11.24 3.16 10.45C3.16 9.75 3.71 9.4 4.66 9.3C5.81 9.19 6.29 8.51 6.01 7.65C5.76 6.86 4.76 6.43 3.87 6.64C3.54 6.72 3.48 7 3.69 7.26C3.99 7.62 4.05 7.93 4.59 8.24C3.05 8.27 2.02 9.12 2.02 10.46C2.02 11.96 3.39 13.09 5.44 12.79Z"/>
+        </g>
+      </g>
+      <g class="si_redbull_once si_redbull_kick">
+        <g>
+          <path fill="#bb1745" d="M6.44 12.1C4.82 12.28 4.87 13.57 3.58 13.94C2.63 14.21 2.22 14.77 1.62 15.65C1.05 16.49 2.12 17.34 2.8 16.64L3.64 15.76C3.91 15.47 4.4 15.43 5.11 15.31C6.13 15.13 7.04 14.54 7.58 13.55Z"/>
+          <path fill="#dc103c" d="M5.11 12.91C5.06 14.39 5.07 14.92 4.43 15.71L3 17.41C2.3 18.26 3.47 19.3 4.26 18.48L5.27 17.44C5.62 17.09 6.05 16.99 6.63 16.89C7.98 16.68 8.45 15.45 9.69 15L8.28 12.45Z"/>
+        </g>
+      </g>
+      <g class="si_redbull_once si_redbull_tuck">
+        <g>
+          <path fill="#bb1745" d="M9.17 14.34Q9.13 15.47 9.91 16.02L8.56 16.64C7.62 17.14 8.19 18.52 9.2 18.16L11.02 17.46C12.02 17.07 12.33 16.33 11.75 15.36L10.44 13.79Z"/>
+          <path d="M10.66 14.69L11.83 15.97L10.62 17.21C9.82 18.03 10.86 19.13 11.76 18.47L13.25 17.36C14.1 16.74 14.11 15.84 13.5 15.09L12.44 13.62Z"/>
+        </g>
+      </g>
+      <path d="M4.46 15.62C4.95 14.64 4.28 13.66 4.77 12.45C5.37 10.98 6.65 11.03 7.96 10.7C9.45 10.33 10.64 8.32 12.75 8.3C15.03 8.28 15.61 10.76 17.32 12.13L15.36 16.07C13.89 15.59 13.3 14.29 13.07 13.67C12.66 14.75 12.38 15.78 11.3 15.78C9.7 15.78 8.67 15.42 8.07 14.35C6.83 15.86 5.53 15.12 4.46 15.62Z"/>
+      <path fill="#ff6932" d="M8.99 12.04C10.27 9.67 13.12 7.95 14.69 10.52C14.92 10.9 14.69 11.17 14.34 10.99C12.52 10.02 10.78 10.86 8.99 12.04Z"/>
+      <g class="si_redbull_once si_redbull_nod">
+        <g>
+          <path fill="#be1540" d="M13.86 11.91C13.48 13.17 14.03 13.67 14.92 13.85L17.52 13.63C18.64 14.05 19.41 14.06 20.19 13.76C20.54 13.63 20.79 13.92 20.58 14.27C20.03 15.19 18.89 15.59 17.61 15.37L16.31 17.39C15.16 17.26 14.98 16.59 14.16 16.05C12.95 15.27 12.32 14.68 12.82 13.77Z"/>
+          <path d="M14.45 10.85C15.92 10.8 16.32 11.89 17.48 12.34C18.62 12.78 18.52 13.94 17.9 14.87C17.42 15.6 17.31 15.94 17.32 16.49C17.34 17.13 16.95 17.48 16.24 17.48C15.63 17.48 15.32 17.17 15.16 16.53C14.95 15.7 14.1 15.56 14.18 14.35L14.27 13.7Q13.4 13.24 13.69 12.03Z"/>
+          <path fill="#fff" d="M15.36 14.04C15.91 14.19 16.42 14.57 16.73 15.08C15.86 15.36 15.2 14.98 15.36 14.04Z"/>
+          <path fill="#df173c" d="M14.47 12.64C14.08 12 14.77 11.23 15.52 11.54C17.45 12.32 18.71 12.38 19.81 11.4C20.13 11.11 20.53 11.37 20.38 11.87C19.67 14.09 16.32 14.84 14.47 12.64Z"/>
+          <path fill="#fff6d3" d="M14.55 12.09C14.25 11.39 14.92 10.87 15.61 11.21C17.09 11.96 18.43 12.28 19.87 11.15C20.15 10.93 20.45 11.15 20.28 11.53C19.39 13.59 16.51 13.97 14.85 12.54Q14.65 12.37 14.55 12.09Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

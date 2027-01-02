@@ -2534,5 +2534,6 @@ const simpleIcons = {
 "si_reason":{"title":"Reason","slug":"reason","hex":"DD4B39","source":"https://github.com/reasonml/reasonml.github.io/blob/18dc62ad841f0def6551a65e41083c9d5784da93/website/static/img/reason.svg","group":1,"jelly":"Code"},
 "si_reasonstudios":{"title":"Reason Studios","slug":"reasonstudios","hex":"FFFFFF","source":"https://www.reasonstudios.com/press","guidelines":"https://www.reasonstudios.com/press","group":8,"jelly":"Model"},
 "si_recoil":{"title":"Recoil","slug":"recoil","hex":"3578E5","source":"https://recoiljs.org","group":5,"jelly":"Activity"},
-"si_red":{"title":"Red","slug":"red","hex":"B32629","source":"https://www.red-lang.org","group":1,"jelly":"Priority"}
+"si_red":{"title":"Red","slug":"red","hex":"B32629","source":"https://www.red-lang.org","group":1,"jelly":"Priority"},
+"si_redbull":{"title":"Red Bull","slug":"redbull","hex":"DB0A40","source":"https://www.redbull.com","group":1,"jelly":"Sun"}
 }
