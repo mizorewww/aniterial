@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_roots" width="128" height="128" viewBox="0 0 24 24" fill="#525DDC">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_roots_spread {
+        0%   { transform: rotate(-9deg) scale(.29,.19) }
+        40%  { transform: rotate(1deg) scale(.93,1.06) }
+        61%  { transform: rotate(-1deg) scale(1.055,.955) }
+        81%  { transform: rotate(.45deg) scale(.987,1.015) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_roots_branch {
+        0%   { opacity: 0; transform: rotate(-24deg) scale(.27,.19) }
+        16%  { opacity: 1 }
+        44%  { transform: rotate(2.7deg) scale(1.05,1.035) }
+        65%  { transform: rotate(-2deg) scale(.955,.965) }
+        84%  { transform: rotate(.8deg) scale(1.015,1.01) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_roots_left {
+        0%   { opacity: 0; transform: rotate(31deg) scale(.18,.13) }
+        16%  { opacity: 1 }
+        47%  { transform: rotate(-3deg) scale(1.06,1.105) }
+        69%  { transform: rotate(2deg) scale(1.02,.949) }
+        85%  { transform: rotate(-.8deg) scale(.988,1.018) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_roots_right {
+        0%   { opacity: 0; transform: rotate(-24deg) scale(.19,.14) }
+        16%  { opacity: 1 }
+        46%  { transform: rotate(4deg) scale(1.08,1.04) }
+        67%  { transform: rotate(-2deg) scale(.956,1.018) }
+        84%  { transform: rotate(.75deg) scale(1.013,.987) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      .si_roots_trunk { --si_roots_pivot: 13.55px 9px; --si_roots_motion: si_roots_spread 710ms 0ms }
+      .si_roots_stem  { --si_roots_pivot: 10.2px 8px; --si_roots_motion: si_roots_branch 730ms 70ms }
+      .si_roots_west  { --si_roots_pivot: 7px 7.8px; --si_roots_motion: si_roots_left 570ms 175ms }
+      .si_roots_east  { --si_roots_pivot: 16.9px 10px; --si_roots_motion: si_roots_right 620ms 115ms }
+      svg.si_roots > g, svg.si_roots > g > g { transform-origin: var(--si_roots_pivot) }
+      svg.si_roots > g, svg.si_roots:hover > g > g {
+        animation: var(--si_roots_motion) cubic-bezier(.35,0,.25,1) backwards;
+      }
+      svg.si_roots:hover > g { transform: none !important; opacity: 1 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_roots_trunk">
+    <g>
+      <path d="M13 8.94a.55.55 0 0 1 1.1 0v3.26c0 2.4.92 4.26 2.56 5.9l1.31 1.31c.25.25.21.65-.09.85a10.5 10.5 0 0 1-11.76 0c-.3-.2-.34-.6-.09-.85l4.54-4.54C12.19 13.25 13 11.28 13 8.94Z"/>
+    </g>
+  </g>
+  <g class="si_roots_stem" fill="#8693FB">
+    <g>
+      <path d="M9.63 5.62a.57.57 0 0 1 1.14 0v3.14c0 1.64-.65 3.12-1.83 4.3l-4.58 4.58c-.29.29-.71.28-.94-.05a10.5 10.5 0 0 1-.65-1.06.62.62 0 0 1 .11-.73l4.24-4.24c1.64-1.64 2.51-3.73 2.51-5.94Z"/>
+    </g>
+  </g>
+  <g class="si_roots_west">
+    <g>
+      <path d="M6.24 2.78c.38-.25.88.02.88.48v2.18c0 1.64-.64 3.02-1.8 4.18l-2.93 2.93c-.3.3-.84.11-.87-.32a10.5 10.5 0 0 1 4.72-9.45Z"/>
+    </g>
+  </g>
+  <g class="si_roots_east" fill="#8693FB">
+    <g>
+      <path d="M16.88 3.26c0-.46.5-.73.88-.48a10.5 10.5 0 0 1 2.82 14.81c-.23.33-.65.34-.94.05l-1.03-1.03c-1.16-1.16-1.73-2.56-1.73-4.18Z"/>
+    </g>
+  </g>
+</svg>

@@ -2620,5 +2620,6 @@ const simpleIcons = {
 "si_rook":{"title":"Rook","slug":"rook","hex":"2AC6EA","source":"https://github.com/rook/artwork/blob/d252db9f43753e6abf64db0ce12d38916a5de464/logo/Rook_Icon.svg","guidelines":"https://www.linuxfoundation.org/legal/trademark-usage","license":{"type":"Apache-2.0"},"group":5,"jelly":"Home"},
 "si_roon":{"title":"Roon","slug":"roon","hex":"2039F3","source":"https://help.roonlabs.com/portal/en/home","group":5,"jelly":"Voice"},
 "si_root":{"title":"ROOT","slug":"root","hex":"1ED3E4","source":"https://root.cern/assets/images/logos/svg/ROOT.svg","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Activity"},
-"si_rootme":{"title":"Root Me","slug":"rootme","hex":"000000","source":"https://www.root-me.org","group":8,"jelly":"Memory"}
+"si_rootme":{"title":"Root Me","slug":"rootme","hex":"000000","source":"https://www.root-me.org","group":8,"jelly":"Memory"},
+"si_roots":{"title":"Roots","slug":"roots","hex":"525DDC","source":"https://roots.io/about/brand/","guidelines":"https://roots.io/about/brand/","group":5,"jelly":"Branch"}
 }
