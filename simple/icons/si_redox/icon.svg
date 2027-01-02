@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_redox" viewBox="0 0 24 24" width="128" height="128" color="#008d77" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>Redox</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_redox .si_redox_load, svg.si_redox:hover .si_redox_replay {
+        transform-origin: var(--si_redox_pivot, 6px 12px);
+        animation: var(--si_redox_motion, si_redox_wave) var(--si_redox_time, 360ms) ease-in-out var(--si_redox_wait, 0ms);
+      }
+      svg.si_redox:hover .si_redox_load {
+        transform: none !important;
+        color: #008d77 !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_redox_shell {
+        0%, 100% {transform: scale(1) rotate(0deg)}
+        28% {transform: scale(.98,1.19) rotate(5deg)}
+        55% {transform: scale(1.02,1.125) rotate(-4deg)}
+        77% {transform: scale(.99,1.07) rotate(1deg)}
+      }
+      @keyframes si_redox_charge {
+        from {stroke-dashoffset: 0}
+        to {stroke-dashoffset: -125}
+      }
+      @keyframes si_redox_wave {
+        0%, 100% {transform: translateY(0) scale(1); color: #008d77}
+        16% {transform: translateY(.13px) scale(1.035,.88)}
+        40% {transform: translateY(var(--si_redox_lift,-.98px)) scale(.94,var(--si_redox_stretch,1.075)); color: #16c591}
+        68% {transform: translateY(.13px) scale(1.045,.92)}
+        84% {transform: translateY(var(--si_redox_return,-.1px)) scale(.99,1.025)}
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g style="--si_redox_motion:si_redox_shell;--si_redox_time:600ms">
+    <g class="si_redox_load">
+      <g class="si_redox_replay">
+        <path d="M9.84 8.8A5 5 0 1 0 9.52 15.55" stroke="#18c894" stroke-width=".54"/>
+        <g style="--si_redox_motion:si_redox_charge;--si_redox_time:285ms">
+          <g class="si_redox_load"><g class="si_redox_replay">
+            <path d="M9.84 8.8A5 5 0 1 0 9.52 15.55" pathLength="100" stroke="#008d77" stroke-width=".61" stroke-dasharray="0 103 17 5" stroke-linecap="butt"/>
+          </g></g>
+        </g>
+        <g fill="currentColor">
+          <circle cx="9.84" cy="8.8" r=".51"/>
+          <circle cx="6" cy="7" r=".5"/>
+          <circle cx="1.67" cy="9.5" r=".5"/>
+          <circle cx="1.67" cy="14.5" r=".5"/>
+          <circle cx="6" cy="17" r=".5"/>
+          <circle cx="9.52" cy="15.55" r=".51"/>
+        </g>
+        <path d="M8.33 9.19A3.65 3.65 0 1 0 7.75 15.2" stroke="#18c894" stroke-width=".48"/>
+        <g style="--si_redox_motion:si_redox_charge;--si_redox_time:230ms;--si_redox_wait:65ms">
+          <g class="si_redox_load"><g class="si_redox_replay">
+            <path d="M8.33 9.19A3.65 3.65 0 1 0 7.75 15.2" pathLength="100" stroke="#008d77" stroke-width=".54" stroke-dasharray="0 103 17 5" stroke-linecap="butt"/>
+          </g></g>
+        </g>
+        <g fill="currentColor">
+          <circle cx="6" cy="8.35" r=".44"/>
+          <circle cx="6" cy="15.65" r=".44"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g stroke="currentColor" stroke-width=".89">
+    <g style="--si_redox_pivot:5.75px 12px;--si_redox_wait:160ms;--si_redox_lift:-.11px;--si_redox_stretch:1.025;--si_redox_return:0px">
+      <g class="si_redox_load"><g class="si_redox_replay">
+        <path d="M4.5 14.1V9.8H5.73C6.56 9.8 7 10.27 7 11.07S6.5 12.35 5.7 12.35H4.5M5.64 12.35L7 14.1" stroke-width=".96"/>
+      </g></g>
+    </g>
+    <g style="--si_redox_pivot:9.75px 12.5px;--si_redox_wait:230ms;--si_redox_lift:-.39px">
+      <g class="si_redox_load"><g class="si_redox_replay">
+        <path d="M8.51 12.48H11.08C11.08 11.49 10.54 10.88 9.76 10.88C8.94 10.88 8.42 11.58 8.42 12.51S8.96 14.16 9.82 14.16Q10.43 14.16 10.87 13.78" stroke-width=".79"/>
+      </g></g>
+    </g>
+    <g style="--si_redox_pivot:13.85px 12px;--si_redox_wait:300ms">
+      <g class="si_redox_load"><g class="si_redox_replay">
+        <path d="M15.25 9.8V14.1M15.25 12.53A1.39 1.61 0 1 1 12.47 12.53A1.39 1.61 0 1 1 15.25 12.53Z"/>
+      </g></g>
+    </g>
+    <g style="--si_redox_pivot:18.02px 12.53px;--si_redox_wait:370ms;--si_redox_lift:-1.13px">
+      <g class="si_redox_load"><g class="si_redox_replay">
+        <path d="M19.34 12.53A1.32 1.61 0 1 1 16.7 12.53A1.32 1.61 0 1 1 19.34 12.53Z"/>
+      </g></g>
+    </g>
+    <g style="--si_redox_pivot:21.65px 12.53px;--si_redox_wait:440ms;--si_redox_lift:-1.23px">
+      <g class="si_redox_load"><g class="si_redox_replay">
+        <path d="M20.66 10.98L22.64 14.1M22.64 10.98L20.66 14.1" stroke-width=".94"/>
+      </g></g>
+    </g>
+  </g>
+</svg>
