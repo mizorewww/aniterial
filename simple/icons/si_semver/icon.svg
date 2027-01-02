@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_semver" fill="none">
+  <style>
+    .si_semver_press { --si_semver_motion: si_semver_press; transform-origin: 12px 12px }
+    .si_semver_pen { --si_semver_motion: si_semver_pen }
+    .si_semver_loop { --si_semver_motion: si_semver_loop }
+    .si_semver_fold { --si_semver_motion: si_semver_fold; transform-origin: 12px 17.55px }
+    .si_semver_again { transform-origin: inherit }
+    @keyframes si_semver_pen {
+      0% { stroke-dashoffset: 26; opacity: 0 }
+      3% { opacity: 1 }
+      16% { stroke-dashoffset: 15.7 }
+      19% { stroke-dashoffset: 15.3 }
+      38%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_semver_loop {
+      0%, 36% { stroke-dashoffset: 56; opacity: 0 }
+      38% { opacity: 1 }
+      79% { stroke-dashoffset: 2.3 }
+      85%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_semver_press {
+      0% { transform: rotate(-6deg) scale(.8) }
+      15% { transform: rotate(1deg) scale(.94,1.08) }
+      21% { transform: rotate(2deg) scale(1.09,.88) }
+      38% { transform: rotate(-3deg) scale(.95,1.055) }
+      51% { transform: rotate(1deg) scale(1.024,.98) }
+      67% { transform: rotate(-1deg) scale(.985,1.01) }
+      81% { transform: rotate(1deg) scale(1.035,.971) }
+      90% { transform: rotate(-.5deg) scale(.985,1.018) }
+      100% { transform: rotate(0deg) scale(1) }
+    }
+    @keyframes si_semver_fold {
+      0%, 21% { transform: translate(1.4px,2px) scale(.86) }
+      46% { transform: translate(-.36px,-.4px) scale(1.09) }
+      63% { transform: translate(.2px,.25px) scale(.97) }
+      84% { transform: translate(-.22px,-.15px) scale(1.03) }
+      100% { transform: translate(0,0) scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_semver_start, svg.si_semver:hover .si_semver_again {
+        animation: var(--si_semver_motion) .8s ease-in-out
+      }
+      .si_semver_pen, .si_semver_loop,
+      svg.si_semver:hover .si_semver_pen > .si_semver_again,
+      svg.si_semver:hover .si_semver_loop > .si_semver_again {
+        animation-timing-function: linear
+      }
+      svg.si_semver:hover .si_semver_start {
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+        transform: none !important
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_semver_ink" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_semver_start si_semver_pen">
+        <g class="si_semver_again">
+          <path d="M8.25 7.95 12.05 17.55 17.4 4.65" stroke="white" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="26 54"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_semver_start si_semver_press">
+    <g class="si_semver_again">
+      <g class="si_semver_start si_semver_loop">
+        <g class="si_semver_again">
+          <path d="M17.7 4.275A9.6 9.6 0 1 0 20.79 8.14" stroke="#008F82" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="56 112"/>
+        </g>
+      </g>
+      <g mask="url(#si_semver_ink)">
+        <path fill="#1EC99A" d="M5 2h15v18H5z"/>
+        <path fill="#00AE83" d="M6.3 8C9.65 9.65 10.04 12.16 9.8 16.4L5 16V8Z"/>
+        <g class="si_semver_start si_semver_fold">
+          <g class="si_semver_again">
+            <path fill="#00AE83" d="M9.9 19.3C13.73 18.76 13.9 11.05 18.4 6.9L20 21H10Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

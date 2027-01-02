@@ -2713,5 +2713,6 @@ const simpleIcons = {
 "si_semanticweb":{"title":"Semantic Web","slug":"semanticweb","hex":"005A9C","source":"https://www.w3.org/2007/10/sw-logos.html","group":5,"jelly":"Model"},
 "si_semanticrelease":{"title":"semantic-release","slug":"semanticrelease","hex":"494949","source":"https://github.com/semantic-release/semantic-release/blob/85bc213f04445a9bb8f19e5d45d6ecd7acccf841/media/semantic-release-logo.svg","group":8,"jelly":"Settings"},
 "si_semaphoreci":{"title":"Semaphore CI","slug":"semaphoreci","hex":"19A974","source":"https://semaphoreci.com","group":4,"jelly":"Link"},
-"si_semrush":{"title":"Semrush","slug":"semrush","hex":"FF642D","source":"https://www.semrush.com","group":2,"jelly":"Flame"}
+"si_semrush":{"title":"Semrush","slug":"semrush","hex":"FF642D","source":"https://www.semrush.com","group":2,"jelly":"Flame"},
+"si_semver":{"title":"SemVer","slug":"semver","hex":"3F4551","source":"https://github.com/semver/semver.org/blob/b6983849e38911195a24357809187c2f50af0d40/assets/500x500(light).jpg","group":5,"jelly":"Approval"}
 }
