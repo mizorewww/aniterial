@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_protractor" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_protractor_rock {
+        0%,100% { transform: rotate(0deg) scale(1) }
+        14% { transform: rotate(-8deg) scale(1.052,.89) }
+        34% { transform: rotate(-3deg) scale(.96,1.054) }
+        63% { transform: rotate(6deg) scale(1.035,.951) }
+        81% { transform: rotate(-1.7deg) scale(.986,1.018) }
+      }
+      @keyframes si_protractor_slide {
+        0% { transform: scale(.14,.72) }
+        54% { transform: scale(1.044,1.1) }
+        77% { transform: scale(.978,.96) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_protractor_sweep {
+        0%,12% { stroke-dashoffset: 23 }
+        100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_protractor_mark {
+        0% { transform: translateY(-1.8px) }
+        44% { transform: translateY(.24px) }
+        70% { transform: translateY(-.16px) }
+        100% { transform: translateY(0) }
+      }
+      .si_protractor_disc, svg.si_protractor:hover .si_protractor_disc > g {
+        transform-origin: 12px 12px;
+        animation: si_protractor_rock .76s ease-in-out;
+      }
+      .si_protractor_base, svg.si_protractor:hover .si_protractor_base > g {
+        transform-origin: 3.95px 14.45px;
+        animation: si_protractor_slide .45s ease-out;
+      }
+      .si_protractor_arc, svg.si_protractor:hover .si_protractor_arc > g {
+        animation: si_protractor_sweep .53s linear;
+      }
+      .si_protractor_tick, svg.si_protractor:hover .si_protractor_tick > g {
+        animation: si_protractor_mark .3s ease-in-out var(--si_protractor_delay) backwards;
+      }
+      svg.si_protractor:hover :is(.si_protractor_disc,.si_protractor_base,.si_protractor_tick) {
+        transform: none !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_protractor_disc">
+    <g>
+      <circle cx="12" cy="12" r="10.5" fill="#fa264a"/>
+      <path d="M4.5 19.35Q12 16.35 19.5 19.35A10.5 10.5 0 0 1 4.5 19.35Z" fill="#d60c37"/>
+      <g class="si_protractor_base">
+        <g>
+          <rect x="3.95" y="13.5" width="16.1" height="1.95" rx=".85" fill="#fff"/>
+        </g>
+      </g>
+      <g class="si_protractor_arc">
+        <g>
+          <path d="M5.5 14.4V13.5a6.5 6.5 0 0 1 13 0v.9" fill="none" stroke="#fff" stroke-width="3.1" stroke-dasharray="23 32"/>
+        </g>
+      </g>
+      <g fill="none" stroke="#fa264a" stroke-width="1.1" stroke-linecap="round">
+        <g transform="rotate(-90 12 13.5)">
+          <g class="si_protractor_tick" style="--si_protractor_delay:.1s">
+            <g><path d="M12 5.62V6.62"/></g>
+          </g>
+        </g>
+        <g transform="rotate(-45 12 13.5)">
+          <g class="si_protractor_tick" style="--si_protractor_delay:.2s">
+            <g><path d="M12 5.62V6.62"/></g>
+          </g>
+        </g>
+        <g class="si_protractor_tick" style="--si_protractor_delay:.3s">
+          <g><path d="M12 5.62V6.62"/></g>
+        </g>
+        <g transform="rotate(45 12 13.5)">
+          <g class="si_protractor_tick" style="--si_protractor_delay:.4s">
+            <g><path d="M12 5.62V6.62"/></g>
+          </g>
+        </g>
+        <g transform="rotate(90 12 13.5)">
+          <g class="si_protractor_tick" style="--si_protractor_delay:.5s">
+            <g><path d="M12 5.62V6.62"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -2422,5 +2422,6 @@ const simpleIcons = {
 "si_protondrive":{"title":"Proton Drive","slug":"protondrive","hex":"EB508D","source":"https://proton.me/media/kit","group":7,"jelly":"Folder"},
 "si_protonmail":{"title":"Proton Mail","slug":"protonmail","hex":"6D4AFF","source":"https://proton.me/media/kit","group":5,"jelly":"Mail"},
 "si_protonvpn":{"title":"Proton VPN","slug":"protonvpn","hex":"66DEB1","source":"https://proton.me/media/kit","group":4,"jelly":"Approval"},
-"si_protondb":{"title":"ProtonDB","slug":"protondb","hex":"F50057","source":"https://www.protondb.com","group":7,"jelly":"Database"}
+"si_protondb":{"title":"ProtonDB","slug":"protondb","hex":"F50057","source":"https://www.protondb.com","group":7,"jelly":"Database"},
+"si_protractor":{"title":"Protractor","slug":"protractor","hex":"ED163A","source":"https://github.com/angular/protractor/blob/4bc80d1a459542d883ea9200e4e1f48d265d0fda/logo.svg","group":1,"jelly":"Target"}
 }
