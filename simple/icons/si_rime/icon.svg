@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rime" width="128" height="128" viewBox="0 0 24 24">
+  <title>Rime</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rime_cap { --si_rime_motion: si_rime_press; transform-origin: 12px 20.5px }
+      .si_rime_type { --si_rime_motion: si_rime_pop; transform-origin: 12px 13px }
+      .si_rime_arms { --si_rime_motion: si_rime_flex; transform-origin: 12px 13px }
+      .si_rime_foot { --si_rime_motion: si_rime_land; transform-origin: 12px 17.25px }
+      .si_rime_auto > g { transform-origin: inherit }
+      .si_rime_auto, svg.si_rime:hover .si_rime_auto > g {
+        animation: var(--si_rime_motion) 800ms cubic-bezier(.35,0,.22,1);
+      }
+      svg.si_rime:hover .si_rime_auto { transform: none !important }
+      @keyframes si_rime_press {
+        0%, 91%, 100% { transform: none }
+        20%, 25% { transform: translateY(1.6px) scale(1.035,.9) }
+        43% { transform: translateY(-.55px) scale(1,1.01) }
+        62% { transform: translateY(.32px) scale(1.008,.982) }
+        77% { transform: translateY(-.1px) }
+      }
+      @keyframes si_rime_pop {
+        0%, 8%, 94%, 100% { transform: none }
+        27% { transform: translateY(.96px) scale(1.035,.84) }
+        48% { transform: translateY(-.72px) scale(.94,1.05) }
+        66% { transform: translateY(.49px) scale(1.035,.94) }
+        81% { transform: translateY(-.21px) scale(.99,1.02) }
+      }
+      @keyframes si_rime_flex {
+        0%, 14%, 100% { transform: none }
+        32% { transform: scale(1.055,.87) }
+        54% { transform: scale(.93,1.1) }
+        72% { transform: scale(1.035,.95) }
+        86% { transform: scale(.99,1.02) }
+      }
+      @keyframes si_rime_land {
+        0%, 12%, 96%, 100% { transform: none }
+        24% { transform: scaleX(1.08) }
+        46% { transform: scaleX(.8) }
+        64% { transform: scaleX(1.12) }
+        80% { transform: scaleX(.96) }
+      }
+    }
+  </style>
+  <rect x="1.9" y="9" width="20.2" height="13.25" rx="3.5" fill="#ffc545"/>
+  <g class="si_rime_auto si_rime_cap">
+    <g>
+      <rect x="1.75" y="1.75" width="20.5" height="18.75" rx="3.5" fill="#503be0"/>
+      <g class="si_rime_auto si_rime_type" fill="none" stroke="#fff" stroke-width="2.25" stroke-linecap="round">
+        <g>
+          <path d="M12 5.3V17.25"/>
+          <g class="si_rime_auto si_rime_arms">
+            <g>
+              <path d="M5.55 6.35V8.1C5.55 11.6 7.25 13 12 13S18.45 11.6 18.45 8.1V6.35"/>
+            </g>
+          </g>
+          <g class="si_rime_auto si_rime_foot">
+            <g>
+              <path d="M6.1 17.25H17.9"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

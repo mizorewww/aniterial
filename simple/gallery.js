@@ -2589,5 +2589,6 @@ const simpleIcons = {
 "si_rhinoceros":{"title":"Rhinoceros","slug":"rhinoceros","hex":"801010","source":"https://github.com/mcneel/compute.rhino3d/blob/2204d998ff0397a1c6a18dd2312a96508ad48bdb/README.md","group":1,"jelly":"Model"},
 "si_rich":{"title":"Rich","slug":"rich","hex":"FAE742","source":"https://github.com/Textualize/rich/blob/fd981823644ccf50d685ac9c0cfe8e1e56c9dd35/imgs/logo.svg","group":3,"jelly":"Terminal"},
 "si_rider":{"title":"Rider","slug":"rider","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Code"},
-"si_rimacautomobili":{"title":"Rimac Automobili","slug":"rimacautomobili","hex":"0A222E","source":"https://www.rimac-automobili.com/media/","guidelines":"https://www.rimac-automobili.com/media/","group":5,"jelly":"Approval"}
+"si_rimacautomobili":{"title":"Rimac Automobili","slug":"rimacautomobili","hex":"0A222E","source":"https://www.rimac-automobili.com/media/","guidelines":"https://www.rimac-automobili.com/media/","group":5,"jelly":"Approval"},
+"si_rime":{"title":"Rime","slug":"rime","hex":"000000","source":"https://github.com/rime/home/blob/65738f446c7e6c56a560fdaa0c0f02937b8e51d0/blog/source/images/logo.svg","group":8,"jelly":"Edit"}
 }
