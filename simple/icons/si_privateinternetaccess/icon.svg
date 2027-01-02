@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_privateinternetaccess" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_privateinternetaccess_bow, .si_privateinternetaccess_bow > g {
+        transform-origin: 6.75px 10px;
+      }
+      .si_privateinternetaccess_case, .si_privateinternetaccess_case > g {
+        transform-origin: 12px 22.4px;
+      }
+      .si_privateinternetaccess_slot, .si_privateinternetaccess_slot > g {
+        transform-origin: 12px 15.15px;
+      }
+      .si_privateinternetaccess_bow, svg.si_privateinternetaccess:hover .si_privateinternetaccess_bow > g {
+        animation: si_privateinternetaccess_unlock 800ms ease-in-out;
+      }
+      .si_privateinternetaccess_case, svg.si_privateinternetaccess:hover .si_privateinternetaccess_case > g {
+        animation: si_privateinternetaccess_press 800ms ease-in-out;
+      }
+      .si_privateinternetaccess_slot, svg.si_privateinternetaccess:hover .si_privateinternetaccess_slot > g {
+        animation: si_privateinternetaccess_turn 800ms ease-in-out;
+      }
+      svg.si_privateinternetaccess:hover .si_privateinternetaccess_bow,
+      svg.si_privateinternetaccess:hover .si_privateinternetaccess_case,
+      svg.si_privateinternetaccess:hover .si_privateinternetaccess_slot {
+        transform: none !important;
+      }
+      @keyframes si_privateinternetaccess_unlock {
+        0%, 9%, 88%, 100% { transform: translateY(0) rotate(0deg) scaleY(1) }
+        15% { transform: translateY(.48px) rotate(0deg) scaleY(.98) }
+        32% { transform: translateY(2.1px) rotate(-28deg) scaleY(.94) }
+        43% { transform: translateY(1.74px) rotate(-24deg) scaleY(.96) }
+        49% { transform: translateY(1.94px) rotate(-26deg) scaleY(.96) }
+        62% { transform: translateY(1.65px) rotate(0deg) scaleY(.96) }
+        72% { transform: translateY(-.4px) rotate(0deg) scaleY(1.018) }
+        80% { transform: translateY(.2px) rotate(0deg) scaleY(.992) }
+      }
+      @keyframes si_privateinternetaccess_press {
+        0%, 91%, 100% { transform: scale(1) }
+        14% { transform: scale(1.05,.94) }
+        32% { transform: scale(1.085,.895) }
+        47% { transform: scale(1.064,.922) }
+        58% { transform: scale(.966,1.04) }
+        65% { transform: scale(1.096,.883) }
+        74% { transform: scale(.964,1.042) }
+        83% { transform: scale(1.017,.98) }
+      }
+      @keyframes si_privateinternetaccess_turn {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        16% { transform: rotate(-85deg) scale(.87) }
+        31% { transform: rotate(-66deg) scale(1.05) }
+        48% { transform: rotate(-71deg) scale(1) }
+        65% { transform: rotate(13deg) scale(.85) }
+        76% { transform: rotate(-8deg) scale(1.1) }
+        87% { transform: rotate(4deg) scale(.97) }
+        94% { transform: rotate(-1deg) scale(1.01) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_privateinternetaccess_bow">
+    <g>
+      <path fill="#198731" d="M5.4 12.5V8.22C5.4 4.39 8.2 1.6 12 1.6S18.6 4.39 18.6 8.22V9.35Q18.6 10.1 17.85 10.1H16.65Q15.9 10.1 15.9 9.35V8.22C15.9 5.88 14.28 4.26 12 4.26S8.1 5.88 8.1 8.22V12.5Z"/>
+    </g>
+  </g>
+  <g class="si_privateinternetaccess_case">
+    <g>
+      <path fill="#198731" d="M3.34 18.15H20.66C20.29 21.18 18.77 22.4 16.28 22.4C14.97 22.4 13.7 21.94 12 21.94S9.03 22.4 7.72 22.4C5.23 22.4 3.71 21.18 3.34 18.15Z"/>
+      <path fill="#35C638" d="M8.35 8.84H15.65C19.71 8.84 20.95 11.03 20.95 15.35C20.95 19.69 19.8 21.55 16.28 21.55C14.89 21.55 13.55 21.07 12 21.07S9.11 21.55 7.72 21.55C4.2 21.55 3.05 19.69 3.05 15.35C3.05 11.03 4.29 8.84 8.35 8.84Z"/>
+      <g class="si_privateinternetaccess_slot">
+        <g>
+          <path fill="#fff" d="M12 11.62A2.36 2.36 0 0 1 13.33 15.93Q13.15 16.06 13.18 16.29L13.4 17.77C13.49 18.37 13.14 18.75 12.55 18.75H11.45C10.86 18.75 10.51 18.37 10.6 17.77L10.82 16.29Q10.85 16.06 10.67 15.93A2.36 2.36 0 0 1 12 11.62Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

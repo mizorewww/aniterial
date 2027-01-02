@@ -2400,5 +2400,6 @@ const simpleIcons = {
 "si_printables":{"title":"Printables","slug":"printables","hex":"FA6831","source":"https://printables.com","group":2,"jelly":"Model"},
 "si_prisma":{"title":"Prisma","slug":"prisma","hex":"2D3748","source":"https://github.com/prisma/presskit/tree/4bcb64181f266723439d955d60afa1c55fefa715","group":5,"jelly":"Gem"},
 "si_prismic":{"title":"Prismic","slug":"prismic","hex":"5163BA","source":"https://prismic.io","group":5,"jelly":"Link"},
-"si_privatedivision":{"title":"Private Division","slug":"privatedivision","hex":"000000","source":"https://account.privatedivision.com","group":8,"jelly":"Gem"}
+"si_privatedivision":{"title":"Private Division","slug":"privatedivision","hex":"000000","source":"https://account.privatedivision.com","group":8,"jelly":"Gem"},
+"si_privateinternetaccess":{"title":"Private Internet Access","slug":"privateinternetaccess","hex":"1E811F","source":"https://www.privateinternetaccess.com","aliases":{"aka":["PIA"]},"group":4,"jelly":"Lock"}
 }
