@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pulumi" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_pulumi_turn {
+        0%   { transform: translateY(0) scale(1) rotate(0deg) }
+        15%  { transform: translateY(-1.24px) scale(.83,1.01) rotate(-9deg) }
+        76%  { transform: translateY(-1.24px) scale(.83,1.01) rotate(188deg) }
+        90%  { transform: translateY(0) scale(1.01,.965) rotate(177deg) }
+        100% { transform: translateY(0) scale(1) rotate(180deg) }
+      }
+      svg.si_pulumi .si_pulumi_spin,
+      svg.si_pulumi:hover .si_pulumi_replay {
+        transform-origin: 0 0;
+        animation: si_pulumi_turn 680ms cubic-bezier(.42,0,.26,1) var(--si_pulumi_delay,0ms);
+      }
+      svg.si_pulumi:hover .si_pulumi_spin { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(12 12.23)">
+    <g transform="rotate(-120) translate(0 -6.15) scale(1 .57735)" fill="#ef408d">
+      <g class="si_pulumi_spin">
+        <g class="si_pulumi_replay">
+          <circle cx="-5.34" r="2.58"/>
+          <circle cx="5.34" r="2.58"/>
+          <circle cy="-5.34" r="2.58" fill="#d41677"/>
+          <circle cy="5.34" r="2.58" fill="#d41677"/>
+        </g>
+      </g>
+    </g>
+    <g transform="rotate(120) translate(0 -6.15) scale(1 .57735)" fill="#803ef0" style="--si_pulumi_delay:60ms">
+      <g class="si_pulumi_spin">
+        <g class="si_pulumi_replay">
+          <circle cx="-5.34" r="2.58"/>
+          <circle cx="5.34" r="2.58"/>
+          <circle cy="-5.34" r="2.58" fill="#9b73ff"/>
+          <circle cy="5.34" r="2.58" fill="#9b73ff"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(0 -6.15) scale(1 .57735)" fill="#ffb609" style="--si_pulumi_delay:120ms">
+      <g class="si_pulumi_spin">
+        <g class="si_pulumi_replay">
+          <circle cx="-5.34" r="2.58"/>
+          <circle cx="5.34" r="2.58"/>
+          <circle cy="-5.34" r="2.58" fill="#ffcd28"/>
+          <circle cy="5.34" r="2.58" fill="#ffcd28"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
