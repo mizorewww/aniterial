@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_removedotbg" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_removedotbg_lift {
+        0%, 100% { transform: translateY(0) rotate(0deg) scale(1) }
+        12% { transform: translateY(.17px) rotate(0deg) scale(1.025,.88) }
+        37% { transform: translateY(-2.95px) rotate(-4deg) scale(.965,1.09) }
+        49% { transform: translateY(-2.48px) rotate(-1deg) scale(.99,1.02) }
+        66% { transform: translateY(.56px) rotate(1deg) scale(1.04,.91) }
+        83% { transform: translateY(-.5px) rotate(-.6deg) scale(.99,1.03) }
+      }
+      @keyframes si_removedotbg_rebound {
+        0%, 100% { transform: translateY(0) scale(1) }
+        23% { transform: translateY(1.72px) scale(1.045,.84) }
+        44% { transform: translateY(-.78px) scale(.96,1.08) }
+        64% { transform: translateY(1.08px) scale(1.035,.91) }
+        82% { transform: translateY(-.19px) scale(.99,1.025) }
+        92% { transform: translateY(.12px) scale(1.006,.985) }
+      }
+      g.si_removedotbg_plane, svg.si_removedotbg:hover .si_removedotbg_plane > g {
+        transform-origin: 12px 10.07px;
+        animation: si_removedotbg_lift 750ms cubic-bezier(.36,0,.3,1)
+      }
+      g.si_removedotbg_base, svg.si_removedotbg:hover .si_removedotbg_base > g {
+        transform-origin: 12px 16px;
+        animation: si_removedotbg_rebound 800ms cubic-bezier(.36,0,.3,1)
+      }
+      svg.si_removedotbg:hover > g { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_removedotbg_base">
+    <g>
+      <path fill="none" stroke="#9181EF" stroke-width="1.92" stroke-linecap="round" d="M2.56 13.85 10.94 18.12Q12 18.66 13.06 18.12L21.44 13.85"/>
+    </g>
+  </g>
+  <g class="si_removedotbg_plane">
+    <g>
+      <path fill="#5B6BAE" d="M11.04 4.71Q12 4.21 12.96 4.71L21.86 9.24C22.58 9.61 22.58 10.53 21.86 10.9L12.96 15.43Q12 15.93 11.04 15.43L2.14 10.9C1.42 10.53 1.42 9.61 2.14 9.24Z"/>
+    </g>
+  </g>
+</svg>
