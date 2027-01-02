@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_quarto" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_quarto_turn {
+        0%   { transform: rotate(-180deg) }
+        10%  { transform: rotate(-186deg) }
+        71%  { transform: rotate(5deg) }
+        86%  { transform: rotate(-1.5deg) }
+        100% { transform: rotate(0deg) }
+      }
+      @keyframes si_quarto_split {
+        0%, 100% { transform: translate(0,0) scale(1) }
+        14% { transform: translate(.07px,.07px) scale(.93,1.04) }
+        36% { transform: translate(-1.7px,-2.25px) scale(.82,.65) }
+        48% { transform: translate(-2.1px,-1.65px) scale(.67,.83) }
+        66% { transform: translate(.07px,.07px) scale(1.06,.96) }
+        81% { transform: translate(-.34px,-.48px) scale(.95,.97) }
+        92% { transform: translate(0,0) scale(.99,1.02) }
+      }
+      .si_quarto_disk, svg.si_quarto:hover .si_quarto_disk > .si_quarto_replay {
+        transform-origin: 12px 12px;
+        animation: si_quarto_turn 760ms cubic-bezier(.42,0,.25,1);
+      }
+      .si_quarto_tile, svg.si_quarto:hover .si_quarto_tile > .si_quarto_replay {
+        transform-origin: 11.2px 11.2px;
+        animation: si_quarto_split 680ms ease-in-out var(--si_quarto_delay,0ms);
+      }
+      svg.si_quarto:hover .si_quarto_disk, svg.si_quarto:hover .si_quarto_tile {
+        transform: none !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="si_quarto_disk">
+    <g class="si_quarto_replay">
+      <g class="si_quarto_tile">
+        <g class="si_quarto_replay">
+          <path fill="#159ff0" d="M11.2 2.48C11.2 1.93 10.76 1.53 10.22 1.62A10.53 10.53 0 0 0 1.62 10.22C1.53 10.76 1.93 11.2 2.48 11.2H10.25Q11.2 11.2 11.2 10.25Z"/>
+        </g>
+      </g>
+      <g transform="rotate(90 12 12)">
+        <g class="si_quarto_tile" style="--si_quarto_delay:40ms">
+          <g class="si_quarto_replay">
+            <path fill="#1769d6" d="M11.2 2.48C11.2 1.93 10.76 1.53 10.22 1.62A10.53 10.53 0 0 0 1.62 10.22C1.53 10.76 1.93 11.2 2.48 11.2H10.25Q11.2 11.2 11.2 10.25Z"/>
+            <path fill="#1889ed" d="M11.2 4.8C11.2 8.34 8.34 11.2 4.8 11.2H10.25Q11.2 11.2 11.2 10.25Z"/>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(180 12 12)">
+        <g class="si_quarto_tile" style="--si_quarto_delay:80ms">
+          <g class="si_quarto_replay">
+            <path fill="#159ff0" d="M11.2 2.48C11.2 1.93 10.76 1.53 10.22 1.62A10.53 10.53 0 0 0 1.62 10.22C1.53 10.76 1.93 11.2 2.48 11.2H10.25Q11.2 11.2 11.2 10.25Z"/>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(270 12 12)">
+        <g class="si_quarto_tile" style="--si_quarto_delay:120ms">
+          <g class="si_quarto_replay">
+            <path fill="#1769d6" d="M11.2 2.48C11.2 1.93 10.76 1.53 10.22 1.62A10.53 10.53 0 0 0 1.62 10.22C1.53 10.76 1.93 11.2 2.48 11.2H10.25Q11.2 11.2 11.2 10.25Z"/>
+            <path fill="#1889ed" d="M11.2 4.8C11.2 8.34 8.34 11.2 4.8 11.2H10.25Q11.2 11.2 11.2 10.25Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

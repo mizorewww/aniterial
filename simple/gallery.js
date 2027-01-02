@@ -2475,5 +2475,6 @@ const simpleIcons = {
 "si_qualys":{"title":"Qualys","slug":"qualys","hex":"ED2E26","source":"https://www.qualys.com","guidelines":"https://www.qualys.com/company/newsroom/media-contacts","group":1,"jelly":"Approval"},
 "si_quantcast":{"title":"Quantcast","slug":"quantcast","hex":"000000","source":"https://www.quantcast.com","group":8,"jelly":"Views"},
 "si_quantconnect":{"title":"QuantConnect","slug":"quantconnect","hex":"F98309","source":"https://www.quantconnect.com","guidelines":"https://www.quantconnect.com/terms","group":2,"jelly":"Target"},
-"si_quarkus":{"title":"Quarkus","slug":"quarkus","hex":"4695EB","source":"https://design.jboss.org/quarkus","group":5,"jelly":"Gem"}
+"si_quarkus":{"title":"Quarkus","slug":"quarkus","hex":"4695EB","source":"https://design.jboss.org/quarkus","group":5,"jelly":"Gem"},
+"si_quarto":{"title":"Quarto","slug":"quarto","hex":"39729E","source":"https://github.com/quarto-dev/quarto-web/blob/fd2a993e3274b3433a0088d5daf85080bdf68d71/quarto-icon.svg","guidelines":"https://quarto.org/trademark.html","group":5,"jelly":"Board"}
 }
