@@ -2700,5 +2700,6 @@ const simpleIcons = {
 "si_seafile":{"title":"Seafile","slug":"seafile","hex":"FF9800","source":"https://de.seafile.com","group":2,"jelly":"Cloud"},
 "si_seagate":{"title":"Seagate","slug":"seagate","hex":"6EBE49","source":"https://branding.seagate.com/productpage/3fc51aba-c35a-4eff-a833-a258b0440bd2","group":4,"jelly":"Status"},
 "si_searxng":{"title":"SearXNG","slug":"searxng","hex":"3050FF","source":"https://docs.searxng.org","group":5,"jelly":"Search"},
-"si_seat":{"title":"SEAT","slug":"seat","hex":"33302E","source":"https://www.seat.es","group":8,"jelly":"Sort"}
+"si_seat":{"title":"SEAT","slug":"seat","hex":"33302E","source":"https://www.seat.es","group":8,"jelly":"Sort"},
+"si_seatgeek":{"title":"SeatGeek","slug":"seatgeek","hex":"FF5B49","source":"https://seatgeek.com/press","guidelines":"https://seatgeek.com/press","group":1,"jelly":"Bookmark"}
 }

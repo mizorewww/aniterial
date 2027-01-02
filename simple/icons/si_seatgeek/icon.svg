@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_seatgeek" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="SeatGeek">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_seatgeek_seat { --si_seatgeek_action: si_seatgeek_rise; --si_seatgeek_base: 11px }
+      .si_seatgeek_geek { --si_seatgeek_action: si_seatgeek_follow; --si_seatgeek_base: 13px }
+      .si_seatgeek_wave, .si_seatgeek_wave > g { transform-origin: 12px var(--si_seatgeek_base) }
+      .si_seatgeek_wave, svg.si_seatgeek:hover .si_seatgeek_wave > g {
+        animation: var(--si_seatgeek_action) 490ms ease-in-out var(--si_seatgeek_delay);
+      }
+      svg.si_seatgeek:hover .si_seatgeek_wave { transform: none !important }
+      @keyframes si_seatgeek_rise {
+        0%,100% { transform: translateY(0) scaleY(1) }
+        14% { transform: translateY(.13px) scaleY(.86) }
+        39% { transform: translateY(-1.83px) scaleY(1.1) }
+        64% { transform: translateY(.08px) scaleY(.91) }
+        81% { transform: translateY(-.34px) scaleY(1.03) }
+      }
+      @keyframes si_seatgeek_follow {
+        0%,100% { transform: translateY(0) scaleY(1) }
+        14% { transform: translateY(.97px) scaleY(.89) }
+        39% { transform: translateY(-1.03px) scaleY(1.07) }
+        64% { transform: translateY(.68px) scaleY(.92) }
+        81% { transform: translateY(-.21px) scaleY(1.03) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_seatgeek_seat" fill="#ff5938">
+    <g class="si_seatgeek_wave" style="--si_seatgeek_delay:0ms">
+      <g>
+        <path d="M5.97 5.31C5.97 5.86 5.64 6.1 5.1 5.89C4.73 5.74 4.43 5.66 4.07 5.66C3.6 5.66 3.32 5.87 3.32 6.22C3.32 7.18 6.06 7 6.06 9.11C6.06 10.42 5.14 11.11 3.73 11.11C2.68 11.11 1.71 10.75 1.71 9.97C1.71 9.32 2.11 9.04 2.66 9.31C3.03 9.5 3.36 9.65 3.79 9.65C4.22 9.65 4.52 9.49 4.52 9.12C4.52 8.11 1.8 8.34 1.8 6.19C1.8 4.94 2.7 4.16 4.04 4.16C4.98 4.16 5.97 4.44 5.97 5.31Z"/>
+      </g>
+    </g>
+    <g class="si_seatgeek_wave" style="--si_seatgeek_delay:90ms">
+      <g>
+        <path d="M7 5.22Q7 4.44 7.8 4.48L10.13 4.56Q10.86 4.58 10.86 5.26Q10.86 5.95 10.13 5.95L8.57 5.92V7.07H9.83Q10.49 7.07 10.49 7.73Q10.49 8.39 9.83 8.39H8.57V9.59H10.17Q10.88 9.59 10.88 10.3Q10.88 11 10.17 11H7.8Q7 11 7 10.21Z"/>
+      </g>
+    </g>
+    <g class="si_seatgeek_wave" style="--si_seatgeek_delay:180ms">
+      <g>
+        <path fill-rule="evenodd" d="M11.85 10.06L13.31 5.42C13.52 4.76 13.78 4.54 14.55 4.52C15.32 4.5 15.62 4.69 15.84 5.39L17.38 10.02C17.57 10.63 17.28 11 16.67 11C16.2 11 15.98 10.81 15.86 10.38L15.69 9.8H13.52L13.36 10.38C13.24 10.81 13 11 12.57 11C11.96 11 11.66 10.67 11.85 10.06ZM13.87 8.46H15.32L14.72 6.27Q14.58 5.84 14.45 6.28Z"/>
+      </g>
+    </g>
+    <g class="si_seatgeek_wave" style="--si_seatgeek_delay:270ms">
+      <g>
+        <path d="M18.12 4.36Q19.83 4.25 21.58 4.04C22.1 3.98 22.39 4.24 22.39 4.75Q22.39 5.44 21.68 5.52L20.68 5.61V10.16Q20.68 11 19.86 11Q19.03 11 19.03 10.16V5.74L18.13 5.8Q17.39 5.84 17.39 5.13Q17.39 4.41 18.12 4.36Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_seatgeek_geek" fill="#ff941c">
+    <g class="si_seatgeek_wave" style="--si_seatgeek_delay:40ms">
+      <g>
+        <path d="M5.95 14.04C5.95 14.58 5.59 14.81 5.12 14.61C4.83 14.49 4.61 14.43 4.31 14.43C3.25 14.43 2.81 15.21 2.81 16.49C2.81 17.76 3.27 18.37 4.13 18.37Q4.39 18.37 4.57 18.31V17.11H4.27Q3.6 17.11 3.6 16.45Q3.6 15.79 4.27 15.79H5.28Q6 15.79 6 16.52V18.66C6 19.47 5.26 19.82 4.06 19.85C2.22 19.89 1.19 18.69 1.19 16.52C1.19 14.27 2.32 12.93 4.31 12.93C5.27 12.93 5.95 13.29 5.95 14.04Z"/>
+      </g>
+    </g>
+    <g class="si_seatgeek_wave" style="--si_seatgeek_delay:130ms">
+      <g>
+        <path d="M7 13.8Q7 13 7.8 13H10.2Q10.93 13 10.93 13.71Q10.93 14.41 10.2 14.41H8.57V15.6H9.91Q10.57 15.6 10.57 16.26Q10.57 16.92 9.91 16.92H8.57V18.15L10.28 18.1Q11 18.08 11 18.8Q11 19.48 10.28 19.5L7.8 19.6Q7 19.64 7 18.84Z"/>
+      </g>
+    </g>
+    <g class="si_seatgeek_wave" style="--si_seatgeek_delay:220ms">
+      <g>
+        <path d="M12.1 13.8Q12.1 13 12.9 13H15.3Q16.03 13 16.03 13.71Q16.03 14.41 15.3 14.41H13.67V15.6H15.01Q15.67 15.6 15.67 16.26Q15.67 16.92 15.01 16.92H13.67V18.11L15.38 18.17Q16.1 18.2 16.1 18.89Q16.1 19.62 15.38 19.58L12.9 19.48Q12.1 19.46 12.1 18.68Z"/>
+      </g>
+    </g>
+    <g class="si_seatgeek_wave" style="--si_seatgeek_delay:310ms">
+      <g>
+        <path d="M17.23 13.84Q17.23 13 18.05 13Q18.87 13 18.87 13.84V15.6L20.71 13.36C20.92 13.1 21.12 13 21.48 13C22.24 13 22.52 13.68 22.02 14.27L20.25 16.31L22.41 18.85C22.93 19.47 22.53 20.1 21.86 20.04C21.43 20 21.25 19.9 20.99 19.55L18.87 16.94V18.99Q18.87 19.84 18.05 19.76Q17.23 19.69 17.23 18.89Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
