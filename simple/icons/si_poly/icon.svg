@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_poly" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Poly">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_poly_breathe, .si_poly_relay { transform-origin: 9.15px 12px }
+      .si_poly_line { transform-origin: 4.28px 12px }
+      .si_poly_breathe.si_poly_load, svg.si_poly:hover .si_poly_breathe.si_poly_replay {
+        animation: si_poly_bounce 730ms ease-in-out
+      }
+      .si_poly_line.si_poly_load, svg.si_poly:hover .si_poly_line.si_poly_replay {
+        animation: si_poly_connect 490ms cubic-bezier(.4,0,.24,1) var(--si_poly_wait)
+      }
+      .si_poly_relay.si_poly_load, svg.si_poly:hover .si_poly_relay.si_poly_replay {
+        animation: si_poly_pass 800ms cubic-bezier(.39,0,.25,1)
+      }
+      svg.si_poly:hover .si_poly_load { transform: none !important }
+      svg.si_poly:hover .si_poly_line.si_poly_load { fill: #ef4108 !important }
+      @keyframes si_poly_bounce {
+        0%, 100% { transform: scale(1,1) }
+        18% { transform: scale(1.07,.88) }
+        38% { transform: scale(.94,1.035) }
+        57% { transform: scale(1.03,.96) }
+        77% { transform: scale(.985,1.015) }
+      }
+      @keyframes si_poly_connect {
+        0%, 100% { transform: scaleY(1); fill: #ef4108 }
+        30% { transform: scaleY(.39); fill: #ff8a32 }
+        59% { transform: scaleY(1.055); fill: #ff5b0c }
+        79% { transform: scaleY(.93); fill: #ef4108 }
+      }
+      @keyframes si_poly_pass {
+        0% { transform: rotate(0deg) }
+        15% { transform: rotate(-13deg) }
+        65% { transform: rotate(132deg) }
+        83% { transform: rotate(117deg) }
+        100% { transform: rotate(120deg) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_poly_arm" d="M2.95 12v9.8c0 .56 .44 .82 .93 .54l1.18-.68q.55-.32 .55-.96V12Z"/>
+    <path id="si_poly_fold" d="M2.95 12A6.2 6.2 0 0 1 6.51 6.39C8.13 6.22 9.96 7.55 10.79 8.86A3.54 3.54 0 0 0 7.25 9.01C5.27 9.38 3.54 10.46 2.95 12Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_poly_breathe si_poly_load">
+    <g class="si_poly_breathe si_poly_replay" fill="#ef4108">
+      <g transform="rotate(120 9.15 12)" style="--si_poly_wait:0ms">
+        <g class="si_poly_line si_poly_load">
+          <g class="si_poly_line si_poly_replay"><use href="#si_poly_arm"/></g>
+        </g>
+      </g>
+      <g transform="rotate(240 9.15 12)" style="--si_poly_wait:120ms">
+        <g class="si_poly_line si_poly_load">
+          <g class="si_poly_line si_poly_replay"><use href="#si_poly_arm"/></g>
+        </g>
+      </g>
+      <g style="--si_poly_wait:240ms">
+        <g class="si_poly_line si_poly_load">
+          <g class="si_poly_line si_poly_replay"><use href="#si_poly_arm"/></g>
+        </g>
+      </g>
+      <circle cx="9.15" cy="12" r="4.87" fill="none" stroke="#ef4108" stroke-width="2.66"/>
+      <g class="si_poly_relay si_poly_load" fill="#ff8a32">
+        <g class="si_poly_relay si_poly_replay">
+          <use href="#si_poly_fold"/>
+          <use href="#si_poly_fold" transform="rotate(120 9.15 12)"/>
+          <use href="#si_poly_fold" transform="rotate(240 9.15 12)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

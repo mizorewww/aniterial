@@ -2360,5 +2360,6 @@ const simpleIcons = {
 "si_poetry":{"title":"Poetry","slug":"poetry","hex":"60A5FA","source":"https://python-poetry.org","group":5,"jelly":"File"},
 "si_polars":{"title":"Polars","slug":"polars","hex":"0075FF","source":"https://pola.rs","group":5,"jelly":"Board"},
 "si_polestar":{"title":"Polestar","slug":"polestar","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:Polestar_logo_2020.svg","group":8,"jelly":"Sparkles"},
-"si_polkadot":{"title":"Polkadot","slug":"polkadot","hex":"E6007A","source":"https://polkadot.network/brand-assets/","guidelines":"https://polkadot.network/brand-assets/","group":7,"jelly":"Group"}
+"si_polkadot":{"title":"Polkadot","slug":"polkadot","hex":"E6007A","source":"https://polkadot.network/brand-assets/","guidelines":"https://polkadot.network/brand-assets/","group":7,"jelly":"Group"},
+"si_poly":{"title":"Poly","slug":"poly","hex":"EB3C00","source":"https://www.poly.com","group":2,"jelly":"Connect"}
 }
