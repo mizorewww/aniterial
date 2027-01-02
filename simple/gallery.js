@@ -2415,5 +2415,6 @@ const simpleIcons = {
 "si_prosemirror":{"title":"ProseMirror","slug":"prosemirror","hex":"000000","source":"https://github.com/ProseMirror/prosemirror/blob/e30c5109570a6c05abab853c29920eb614dd8e35/assets/prosemirror_light.svg","group":8,"jelly":"Edit"},
 "si_prosieben":{"title":"ProSieben","slug":"prosieben","hex":"E6000F","source":"https://www.prosieben.de","group":1,"jelly":"Stop"},
 "si_proteus":{"title":"Proteus","slug":"proteus","hex":"1C79B3","source":"https://www.labcenter.com","group":5,"jelly":"Connect"},
-"si_protodotio":{"title":"Proto.io","slug":"protodotio","hex":"34A7C1","source":"https://proto.io/en/presskit","group":5,"jelly":"Rocket"}
+"si_protodotio":{"title":"Proto.io","slug":"protodotio","hex":"34A7C1","source":"https://proto.io/en/presskit","group":5,"jelly":"Rocket"},
+"si_protocolsdotio":{"title":"protocols.io","slug":"protocolsdotio","hex":"4D9FE7","source":"https://www.protocols.io/brand","guidelines":"https://www.protocols.io/brand","group":5,"jelly":"Knowledge"}
 }
