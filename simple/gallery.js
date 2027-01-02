@@ -2714,5 +2714,6 @@ const simpleIcons = {
 "si_semanticrelease":{"title":"semantic-release","slug":"semanticrelease","hex":"494949","source":"https://github.com/semantic-release/semantic-release/blob/85bc213f04445a9bb8f19e5d45d6ecd7acccf841/media/semantic-release-logo.svg","group":8,"jelly":"Settings"},
 "si_semaphoreci":{"title":"Semaphore CI","slug":"semaphoreci","hex":"19A974","source":"https://semaphoreci.com","group":4,"jelly":"Link"},
 "si_semrush":{"title":"Semrush","slug":"semrush","hex":"FF642D","source":"https://www.semrush.com","group":2,"jelly":"Flame"},
-"si_semver":{"title":"SemVer","slug":"semver","hex":"3F4551","source":"https://github.com/semver/semver.org/blob/b6983849e38911195a24357809187c2f50af0d40/assets/500x500(light).jpg","group":5,"jelly":"Approval"}
+"si_semver":{"title":"SemVer","slug":"semver","hex":"3F4551","source":"https://github.com/semver/semver.org/blob/b6983849e38911195a24357809187c2f50af0d40/assets/500x500(light).jpg","group":5,"jelly":"Approval"},
+"si_sencha":{"title":"Sencha","slug":"sencha","hex":"86BC40","source":"https://design.sencha.com","guidelines":"https://design.sencha.com/productlogo.html","group":4,"jelly":"Sprout"}
 }
