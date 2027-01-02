@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rootme" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_rootme_head, svg.si_rootme:hover .si_rootme_head > g {
+        transform-origin:12px 12px;
+        animation:si_rootme_jolt 740ms ease-in-out;
+      }
+      .si_rootme_wire, svg.si_rootme:hover .si_rootme_wire > g {
+        animation:si_rootme_connect 165ms ease-in-out var(--si_rootme_start) backwards;
+      }
+      .si_rootme_pin, svg.si_rootme:hover .si_rootme_pin > g {
+        transform-origin:var(--si_rootme_point);
+        animation:si_rootme_ping 235ms ease-out calc(var(--si_rootme_start) + 130ms) backwards;
+      }
+      .si_rootme_band, svg.si_rootme:hover .si_rootme_band > g {
+        transform-origin:3px 13px;
+        animation:si_rootme_sweep 455ms ease-in-out 305ms;
+      }
+      .si_rootme_socket, svg.si_rootme:hover .si_rootme_socket > g {
+        transform-origin:8px 14.8px;
+        animation:si_rootme_blink 295ms ease-in-out 505ms;
+      }
+      svg.si_rootme:hover .si_rootme_auto { transform:none!important }
+      svg.si_rootme:hover .si_rootme_wire { stroke-dashoffset:0!important }
+      svg.si_rootme:hover .si_rootme_band { stroke:#c9b6ff!important }
+      @keyframes si_rootme_jolt {
+        0%,100% { transform:none }
+        13% { transform:translateY(.5px) rotate(-2deg) scale(1.055,.91) }
+        31% { transform:translateY(-.14px) rotate(1.6deg) scale(.98,1.025) }
+        48% { transform:translateY(.36px) rotate(-4deg) scale(1.035,.955) }
+        65% { transform:translateY(-.14px) rotate(3deg) scale(.96,1.025) }
+        83% { transform:translateY(.06px) rotate(-.9deg) scale(1.01,.99) }
+      }
+      @keyframes si_rootme_connect {
+        from { stroke-dashoffset:12 }
+        to { stroke-dashoffset:0 }
+      }
+      @keyframes si_rootme_ping {
+        0% { transform:scale(0) }
+        43% { transform:scale(1.32) }
+        72% { transform:scale(.88) }
+        100% { transform:scale(1) }
+      }
+      @keyframes si_rootme_sweep {
+        0%,100% { transform:rotate(0); stroke:#c9b6ff }
+        32% { transform:rotate(-6deg); stroke:#fff }
+        63% { transform:rotate(2.4deg); stroke:#b49aff }
+        83% { transform:rotate(-.85deg); stroke:#d8cbff }
+      }
+      @keyframes si_rootme_blink {
+        0%,100% { transform:scale(1,1) }
+        28% { transform:scale(1.13,.24) }
+        57% { transform:scale(.93,1.16) }
+        79% { transform:scale(1.03,.96) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_rootme_outline">
+      <path d="M12 1.55C6.64 1.55 2.65 5.63 2.65 10.97c0 1.74.4 3.18.99 4.37v1.3c0 .34.12.61.39.83L6.15 19.22v2.44c0 .45.34.79.79.79h.58c.36 0 .63-.27.63-.63V20.6a.65.65 0 0 1 1.3 0v1.22c0 .36.27.63.63.63h.64c.36 0 .63-.27.63-.63v-1.55a.65.65 0 0 1 1.3 0v1.55c0 .36.27.63.63.63h.64c.36 0 .63-.27.63-.63V20.6a.65.65 0 0 1 1.3 0v1.22c0 .36.27.63.63.63h.58c.45 0 .79-.34.79-.79v-2.44l2.12-1.75c.27-.22.39-.49.39-.83v-1.3c.59-1.19.99-2.63.99-4.37C21.35 5.63 17.36 1.55 12 1.55Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rootme_head si_rootme_auto">
+    <g>
+      <g clip-path="url(#si_rootme_outline)">
+        <path fill="#663be4" d="M2 1h20v22H2z"/>
+        <g fill="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.06" stroke-dasharray="10 20">
+          <g style="--si_rootme_start:0ms;--si_rootme_point:5.5px 9.2px">
+            <g class="si_rootme_wire" fill="none" stroke="#fff"><g>
+              <path pathLength="8" d="M2.2 9.2H5.5"/>
+            </g></g>
+            <g class="si_rootme_pin si_rootme_auto"><g>
+              <circle cx="5.5" cy="9.2" r="1.02"/>
+            </g></g>
+          </g>
+          <g style="--si_rootme_start:85ms;--si_rootme_point:10.4px 4.35px">
+            <g class="si_rootme_wire" fill="none" stroke="#fff"><g>
+              <path pathLength="8" d="M3 6.65H6.32L8.62 4.35H10.4"/>
+            </g></g>
+            <g class="si_rootme_pin si_rootme_auto"><g>
+              <circle cx="10.4" cy="4.35" r="1.08"/>
+            </g></g>
+          </g>
+          <g style="--si_rootme_start:170ms;--si_rootme_point:14.96px 5.39px">
+            <g class="si_rootme_wire" fill="none" stroke="#fff"><g>
+              <path pathLength="8" d="M8.15 11.75V8.56L9.82 6.89H13.46L14.96 5.39"/>
+            </g></g>
+            <g class="si_rootme_pin si_rootme_auto"><g>
+              <circle cx="14.96" cy="5.39" r="1.08"/>
+            </g></g>
+          </g>
+        </g>
+        <g class="si_rootme_band si_rootme_auto" stroke="#c9b6ff">
+          <g>
+            <path fill="#8561f2" stroke-width="1.8" d="M0 15.2C5.55 9.18 16.88 12.25 21.3 4.15H25V26H0Z"/>
+          </g>
+        </g>
+        <g fill="#fff">
+          <g class="si_rootme_socket si_rootme_auto"><g>
+            <circle cx="8" cy="14.8" r="1.68"/>
+          </g></g>
+          <path d="M13.58 12.55c.22-.42.54-.65 1.02-.7l3.32-.32c.89-.09 1.42.82.99 1.56l-1.46 2.43c-.26.43-.69.68-1.2.68h-2.66c-.81 0-1.3-.8-.94-1.53Z"/>
+          <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.12" d="m10.96 18.18 1.04-1.1 1.04 1.1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
