@@ -2469,5 +2469,6 @@ const simpleIcons = {
 "si_qnap":{"title":"QNAP","slug":"qnap","hex":"0C2E82","source":"https://marketing.qnap.com/resource/qnap-logo-k100","guidelines":"https://marketing.qnap.com/resource/qnap-brand-logo-guideline","aliases":{"aka":["Quality Network Appliance Provider"]},"group":5,"jelly":"Table"},
 "si_qodo":{"title":"Qodo","slug":"qodo","hex":"7968FA","source":"https://www.qodo.ai/media-kit","group":5,"jelly":"Code"},
 "si_qt":{"title":"Qt","slug":"qt","hex":"41CD52","source":"https://www.qt.io","guidelines":"https://www.qt.io/brand","group":4,"jelly":"Terminal"},
-"si_quad9":{"title":"Quad9","slug":"quad9","hex":"DC205E","source":"https://github.com/Quad9DNS/documentation/blob/185e1289a33781e23ccea6c952f14e9b8c69234e/docs/images/favicon.svg","aliases":{"aka":["9.9.9.9","Quad9 DNS"]},"group":7,"jelly":"Location"}
+"si_quad9":{"title":"Quad9","slug":"quad9","hex":"DC205E","source":"https://github.com/Quad9DNS/documentation/blob/185e1289a33781e23ccea6c952f14e9b8c69234e/docs/images/favicon.svg","aliases":{"aka":["9.9.9.9","Quad9 DNS"]},"group":7,"jelly":"Location"},
+"si_qualcomm":{"title":"Qualcomm","slug":"qualcomm","hex":"3253DC","source":"https://www.qualcomm.com","group":5,"jelly":"Search"}
 }
