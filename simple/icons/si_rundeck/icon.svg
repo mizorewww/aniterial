@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rundeck" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Rundeck">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_rundeck_trigger {
+        0%,100% { transform: translateX(0) scale(1,1) }
+        25% { transform: translateX(-4.9px) scale(.8,1.12); animation-timing-function: cubic-bezier(.52,0,.65,1) }
+        41% { transform: translateX(-1.65px) scale(1.14,.83) }
+        49% { transform: translateX(1.85px) scale(.925,1.1) }
+        63% { transform: translateX(-1px) scale(.98,1.03) }
+        78% { transform: translateX(.38px) scale(.998,.97) }
+        90% { transform: translateX(-.12px) scale(1,1.01) }
+      }
+      @keyframes si_rundeck_gate {
+        0%,100% { transform: translate(0,0) scale(1,1) }
+        27% { transform: translate(1.45px,1.1px) scale(.96,1.04) }
+        46% { transform: translate(-.54px,-.93px) scale(.87,.9) }
+        64% { transform: translate(.55px,.44px) scale(1.04,1.04) }
+        81% { transform: translate(-.18px,-.16px) scale(.99,.98) }
+      }
+      .si_rundeck_rail, .si_rundeck_rail > g { transform-origin: 1.5px 4px }
+      .si_rundeck_arrow, .si_rundeck_arrow > g { transform-origin: 6.2px 12px }
+      .si_rundeck_rail, svg.si_rundeck:hover .si_rundeck_rail > g {
+        animation: si_rundeck_gate 760ms cubic-bezier(.34,0,.24,1) var(--si_rundeck_lag,0ms);
+      }
+      .si_rundeck_arrow, svg.si_rundeck:hover .si_rundeck_arrow > g {
+        animation: si_rundeck_trigger 800ms cubic-bezier(.32,0,.23,1);
+      }
+      svg.si_rundeck:hover .si_rundeck_rail, svg.si_rundeck:hover .si_rundeck_arrow { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rundeck_rail">
+    <g>
+      <path fill="#ff4b40" d="M2.35 1.65H15.02Q15.89 1.65 16.37 2.38L18.12 5.02C18.5 5.61 18.12 6.35 17.42 6.35H4.75Q3.88 6.35 3.4 5.62L1.65 2.98C1.27 2.39 1.65 1.65 2.35 1.65Z"/>
+      <path fill="#ee3438" d="M4.75 6.35C8 4.02 15.4 5.02 16.37 2.38L18.12 5.02C18.5 5.61 18.12 6.35 17.42 6.35Z"/>
+    </g>
+  </g>
+  <g class="si_rundeck_arrow">
+    <g>
+      <path fill="#ff791e" d="M6.76 9.8H19.26Q19.73 9.8 20.12 10.07L22.09 11.47Q22.84 12 22.09 12.53L20.12 13.93Q19.73 14.2 19.26 14.2H6.76C6.23 14.2 6.01 13.57 6.39 13.22L7.38 12.34Q7.77 12 7.38 11.66L6.39 10.78C6.01 10.43 6.23 9.8 6.76 9.8Z"/>
+      <path fill="#ff5719" d="M8.05 14.2C11.47 11.39 17.92 13.26 20.12 10.07L22.09 11.47Q22.84 12 22.09 12.53L20.12 13.93Q19.73 14.2 19.26 14.2Z"/>
+    </g>
+  </g>
+  <g transform="translate(0 24) scale(1 -1)" style="--si_rundeck_lag:40ms">
+    <g class="si_rundeck_rail">
+      <g>
+        <path fill="#ff4b40" d="M2.35 1.65H15.02Q15.89 1.65 16.37 2.38L18.12 5.02C18.5 5.61 18.12 6.35 17.42 6.35H4.75Q3.88 6.35 3.4 5.62L1.65 2.98C1.27 2.39 1.65 1.65 2.35 1.65Z"/>
+        <path fill="#ee3438" d="M3.2 1.65C6.91 3.94 14.09 3.11 17.42 6.35C18.12 6.35 18.5 5.61 18.12 5.02L16.37 2.38Q15.89 1.65 15.02 1.65Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
