@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_prezi" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_prezi g { transform-origin: 12px 12px }
+      .si_prezi_ticks, svg.si_prezi:hover .si_prezi_ticks > g {
+        animation: si_prezi_dial 740ms ease-in-out;
+      }
+      .si_prezi_outer, svg.si_prezi:hover .si_prezi_outer > g {
+        animation: si_prezi_zoom 740ms ease-in-out;
+      }
+      .si_prezi_inner, svg.si_prezi:hover .si_prezi_inner > g {
+        animation: si_prezi_lens 760ms ease-in-out;
+      }
+      .si_prezi_iris, svg.si_prezi:hover .si_prezi_iris > g {
+        animation: si_prezi_focus 800ms ease-in-out;
+      }
+      svg.si_prezi:hover > g { transform: none !important }
+      @keyframes si_prezi_dial {
+        0% { transform: rotate(0deg) scale(1) }
+        24% { transform: rotate(-13deg) scale(.86) }
+        51% { transform: rotate(6deg) scale(1.052) }
+        74% { transform: rotate(-2deg) scale(.975) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_prezi_zoom {
+        0%, 100% { transform: scale(1) }
+        22% { transform: scale(.78,.73) }
+        51% { transform: scale(1.038,1.056) }
+        74% { transform: scale(.963,.95) }
+      }
+      @keyframes si_prezi_lens {
+        0%, 100% { transform: scale(1) }
+        20% { transform: scale(.66,.58) }
+        51% { transform: scale(1.022,1.05) }
+        74% { transform: scale(.948,.91) }
+      }
+      @keyframes si_prezi_focus {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        18% { transform: rotate(26deg) scale(.46,.29) }
+        50% { transform: rotate(-8deg) scale(.99,1.07) }
+        68% { transform: rotate(4deg) scale(.91,.81) }
+        84% { transform: rotate(-1.5deg) scale(1.01,1.036) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_prezi_ticks" stroke="#2379ff" stroke-width="1.34" stroke-linecap="round">
+    <g>
+      <path d="M12 1.93v.93M22.07 12h-.93M12 22.07v-.93M1.93 12h.93"/>
+      <path transform="rotate(22.5 12 12)" d="M12 1.93v.93M22.07 12h-.93M12 22.07v-.93M1.93 12h.93"/>
+      <path transform="rotate(45 12 12)" d="M12 1.93v.93M22.07 12h-.93M12 22.07v-.93M1.93 12h.93"/>
+      <path transform="rotate(67.5 12 12)" d="M12 1.93v.93M22.07 12h-.93M12 22.07v-.93M1.93 12h.93"/>
+    </g>
+  </g>
+  <g class="si_prezi_outer" fill="none" stroke="#10c699" stroke-width="1.14">
+    <g><circle cx="12" cy="12" r="6.82"/></g>
+  </g>
+  <g class="si_prezi_inner" fill="none" stroke="#2379ff" stroke-width="1.12">
+    <g><circle cx="12" cy="12" r="4.58"/></g>
+  </g>
+  <g class="si_prezi_iris" fill="#2379ff">
+    <g>
+      <rect x="11.32" y="9.04" width="1.36" height="5.92" rx=".49"/>
+      <path d="M10.15 10.1Q10.15 9.66 9.82 9.98A2.98 2.98 0 0 0 9.82 14.02Q10.15 14.34 10.15 13.9Z
+               M13.85 10.1Q13.85 9.66 14.18 9.98A2.98 2.98 0 0 1 14.18 14.02Q13.85 14.34 13.85 13.9Z"/>
+    </g>
+  </g>
+</svg>
