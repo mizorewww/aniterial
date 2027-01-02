@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qemu" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_qemu .si_qemu_load, .si_qemu .si_qemu_replay {
+        transform-origin: 11.7px 11.9px;
+      }
+      .si_qemu .si_qemu_foot, .si_qemu .si_qemu_foot > g {
+        transform-origin: 17px 17.5px;
+      }
+      .si_qemu .si_qemu_disc, svg.si_qemu:hover .si_qemu_disc > g {
+        animation: si_qemu_bounce 740ms ease-in-out;
+      }
+      .si_qemu .si_qemu_arc, svg.si_qemu:hover .si_qemu_arc > g {
+        animation: si_qemu_sweep 760ms ease-in-out;
+      }
+      .si_qemu .si_qemu_gold, svg.si_qemu:hover .si_qemu_gold > g {
+        animation: si_qemu_trail 800ms ease-in-out;
+      }
+      .si_qemu .si_qemu_foot, svg.si_qemu:hover .si_qemu_foot > g {
+        animation: si_qemu_kick 800ms ease-in-out;
+      }
+      svg.si_qemu:hover .si_qemu_load { transform: none !important }
+      @keyframes si_qemu_bounce {
+        0%, 100% { transform: translateY(0) scale(1) }
+        19% { transform: translateY(1.25px) scale(1.05,.87) }
+        41% { transform: translateY(-.52px) scale(.94,1.04) }
+        65% { transform: translateY(.43px) scale(1.022,.954) }
+        84% { transform: translateY(-.14px) scale(.99,1.013) }
+      }
+      @keyframes si_qemu_sweep {
+        0%, 100% { transform: rotate(0deg) }
+        18% { transform: rotate(-16deg) }
+        44% { transform: rotate(34deg) }
+        67% { transform: rotate(-8deg) }
+        85% { transform: rotate(3deg) }
+      }
+      @keyframes si_qemu_trail {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        19% { transform: rotate(7deg) scale(.92) }
+        39% { transform: rotate(-21deg) scale(.84) }
+        63% { transform: rotate(12deg) scale(1.03) }
+        81% { transform: rotate(-5deg) scale(.98) }
+      }
+      @keyframes si_qemu_kick {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        25% { transform: rotate(14deg) scale(.53) }
+        49% { transform: rotate(-6deg) scale(1.07) }
+        68% { transform: rotate(5deg) scale(.87) }
+        85% { transform: rotate(-2deg) scale(1.03) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_qemu_counter">
+      <path clip-rule="evenodd" d="M11.7 1.7a10.2 10.2 0 1 1 0 20.4 10.2 10.2 0 1 1 0-20.4Z
+        M11.94 20.13C10.14 17.5 4.45 15.68 4.45 11.03
+        C4.45 7.17 7.44 4.62 11.15 4.62
+        C13.98 4.62 16.88 6.13 18.56 7.98
+        Q18.96 8.45 18.31 8.35
+        C13.83 7.61 8.11 8.64 8.11 12.02
+        C8.11 14.65 11.83 16.39 12.33 19.99
+        Q12.4 20.73 11.94 20.13Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_qemu_load si_qemu_disc" fill="#ff5d20">
+    <g class="si_qemu_replay">
+      <g class="si_qemu_load si_qemu_foot">
+        <g class="si_qemu_replay">
+          <path d="M14.1 17.3 18.47 14.44 22.17 20.77Q22.94 22.1 21.4 22.1H18.61Q17.68 22.1 17.19 21.37Z"/>
+        </g>
+      </g>
+      <g class="si_qemu_load si_qemu_arc">
+        <g class="si_qemu_replay">
+          <g clip-path="url(#si_qemu_counter)">
+            <rect width="24" height="24"/>
+            <g class="si_qemu_load si_qemu_gold">
+              <g class="si_qemu_replay">
+                <path fill="#ffca41" d="M16.85 7.78
+                  Q17.71 8.14 16.84 8.21
+                  C13.82 8.47 10.86 9.95 10.86 12.4
+                  C10.86 14.56 12.58 16.82 12.35 19.74
+                  Q12.3 20.31 12.03 19.73
+                  C10.22 16.34 7.1 14.57 7.1 11.6
+                  C7.1 8.56 12.39 6.07 16.85 7.78Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
