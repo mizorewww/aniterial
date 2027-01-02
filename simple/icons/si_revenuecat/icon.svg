@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_revenuecat" width="128" height="128" viewBox="0 0 24 24" fill="#F65359">
+  <style>
+    .si_revenuecat_tail { stroke-dasharray: 108 125; stroke-dashoffset: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_revenuecat_tail, .si_revenuecat_tail > g,
+      .si_revenuecat_c, .si_revenuecat_c > g { transform-origin: 20.9px 11.9px }
+      .si_revenuecat_r, .si_revenuecat_r > g { transform-origin: 6.2px 14px }
+      .si_revenuecat_tail, svg.si_revenuecat:hover .si_revenuecat_tail > g { animation: si_revenuecat_swish .8s ease-in-out }
+      .si_revenuecat_c, svg.si_revenuecat:hover .si_revenuecat_c > g { animation: si_revenuecat_tug .8s ease-in-out }
+      .si_revenuecat_r, svg.si_revenuecat:hover .si_revenuecat_r > g { animation: si_revenuecat_hop .8s ease-in-out }
+      svg.si_revenuecat:hover .si_revenuecat_auto { transform: none !important }
+      svg.si_revenuecat:hover .si_revenuecat_tail { stroke-dashoffset: 0 !important }
+      @keyframes si_revenuecat_swish {
+        0%, 10% { stroke-dashoffset: 109; transform: skewX(0deg) scale(.89,.8) }
+        64% { stroke-dashoffset: 0; transform: skewX(7deg) scale(.975,1.057) }
+        78% { stroke-dashoffset: 14; transform: skewX(-2.4deg) scale(1.013,.973) }
+        90% { stroke-dashoffset: 0; transform: skewX(1.7deg) scale(.995,1.015) }
+        100% { stroke-dashoffset: 0; transform: skewX(0deg) scale(1) }
+      }
+      @keyframes si_revenuecat_tug {
+        0%, 68%, 100% { transform: scale(1) }
+        13% { transform: scale(1.035,.84) }
+        30% { transform: scale(.94,1.087) }
+        45% { transform: scale(1.017,.953) }
+        56% { transform: scale(.99,1.022) }
+      }
+      @keyframes si_revenuecat_hop {
+        0%, 25%, 90%, 100% { transform: translateY(0) scale(1) }
+        37% { transform: translateY(0) scale(1.05,.88) }
+        51% { transform: translateY(-.53px) scale(.94,1.033) }
+        64% { transform: translateY(0) scale(1.035,.929) }
+        77% { transform: translateY(-.1px) scale(.985,1.025) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_revenuecat_tail si_revenuecat_auto" fill="none" stroke="#DF2254" stroke-width="2.15" stroke-linecap="round">
+    <g>
+      <path pathLength="100" d="M20.9 11.9C22.2 15.76 20.65 18.04 16.77 18.04C13.42 18.04 9.07 16.93 5.7 16.93C3.71 16.93 2.64 17.76 2.64 19.12C2.64 20.56 3.87 21.23 5.55 21.23C6.22 21.23 6.87 21.13 7.55 20.98"/>
+    </g>
+  </g>
+  <g class="si_revenuecat_r si_revenuecat_auto">
+    <g>
+      <path fill-rule="evenodd" d="M1.65 12.53V4.01C1.65 2.55 2.37 1.87 3.85 1.87H6.27C9.33 1.87 10.9 3.49 10.9 6.06C10.9 7.83 10.14 9.13 8.5 9.86L10.49 11.59C11.17 12.23 11.16 13.1 10.59 13.69C9.96 14.32 9 14.24 8.39 13.53L5.81 10.6C5.67 10.44 5.52 10.37 5.3 10.37H4.62V12.53C4.62 13.45 4.05 14.04 3.14 14.04C2.23 14.04 1.65 13.45 1.65 12.53ZM4.62 5.02V7.45Q4.62 7.88 5.08 7.88H6.19C7.45 7.88 8 7.21 8 6.18C8 5.15 7.4 4.53 6.19 4.53H5.12Q4.62 4.53 4.62 5.02Z"/>
+    </g>
+  </g>
+  <g class="si_revenuecat_c si_revenuecat_auto">
+    <g>
+      <path d="M21.84 3.06C22.52 3.67 22.48 4.68 21.9 5.27C21.32 5.86 20.46 5.84 19.76 5.27C19.25 4.86 18.77 4.66 18.11 4.66C16.58 4.66 15.72 6.13 15.72 7.99C15.72 9.88 16.66 11.27 18.19 11.27C18.91 11.27 19.4 11 19.93 10.56C20.65 9.96 21.53 10.03 22.06 10.68C22.6 11.32 22.48 12.26 21.84 12.89C20.98 13.75 19.63 14.16 18.1 14.16C14.79 14.16 12.66 11.71 12.66 7.99C12.66 4.24 14.83 1.77 18.12 1.77C19.58 1.77 20.92 2.22 21.84 3.06Z"/>
+    </g>
+  </g>
+</svg>
