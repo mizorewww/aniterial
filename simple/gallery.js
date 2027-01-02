@@ -2445,5 +2445,6 @@ const simpleIcons = {
 "si_pydantic":{"title":"Pydantic","slug":"pydantic","hex":"E92063","source":"https://github.com/pydantic/pydantic/blob/94c748001a32992a587694b999fb1f3d2f1fc1fe/docs/logo-white.svg","group":7,"jelly":"Gem"},
 "si_pyg":{"title":"PyG","slug":"pyg","hex":"3C2179","source":"https://github.com/pyg-team/pyg_sphinx_theme/blob/4f696513b4b4adf2ba3874574a10a8e8718672fe/pyg_sphinx_theme/static/img/pyg_logo.svg","aliases":{"aka":["PyTorch Geometric"]},"group":6,"jelly":"Connect"},
 "si_pypi":{"title":"PyPI","slug":"pypi","hex":"3775A9","source":"https://pypi.org","group":5,"jelly":"Model"},
-"si_pypy":{"title":"PyPy","slug":"pypy","hex":"193440","source":"https://www.pypy.org","group":5,"jelly":"Repost"}
+"si_pypy":{"title":"PyPy","slug":"pypy","hex":"193440","source":"https://www.pypy.org","group":5,"jelly":"Repost"},
+"si_pyscaffold":{"title":"PyScaffold","slug":"pyscaffold","hex":"005CA0","source":"https://github.com/pyscaffold/pyscaffold/blob/3f72bf7894fc73b34af06a90bb5d43aae410ce5d/docs/gfx/logo.svg","group":5,"jelly":"Link"}
 }

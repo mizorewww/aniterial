@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pyscaffold" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_pyscaffold_flex {
+        0% { transform: scale(.84,.93) }
+        20% { transform: scale(1.018,.78) }
+        45% { transform: scale(.955,1.105) }
+        69% { transform: scale(1.024,.952) }
+        86% { transform: scale(.992,1.016) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_pyscaffold_feed {
+        0% { transform: scaleX(.62) }
+        14% { transform: scaleX(.55) }
+        47% { transform: scaleX(1.061) }
+        69% { transform: scaleX(.961) }
+        87% { transform: scaleX(1.014) }
+        100% { transform: scaleX(1) }
+      }
+      @keyframes si_pyscaffold_measure {
+        0%,20% { transform: scaleY(.42) }
+        58% { transform: scaleY(1.5) }
+        82% { transform: scaleY(.88) }
+        100% { transform: scaleY(1) }
+      }
+      @keyframes si_pyscaffold_snap {
+        0%,43% { transform: scale(.8,1) }
+        62% { transform: scale(1.38,.97) }
+        78% { transform: scale(.87,1.025) }
+        90% { transform: scale(1.06,.99) }
+        100% { transform: scale(1) }
+      }
+      .si_pyscaffold_folds { --si_pyscaffold_motion: si_pyscaffold_flex 740ms; transform-origin: 12px 12px }
+      .si_pyscaffold_start { --si_pyscaffold_motion: si_pyscaffold_feed 620ms; transform-origin: 16px 5px }
+      .si_pyscaffold_marks { --si_pyscaffold_motion: si_pyscaffold_measure 560ms 70ms; transform-origin: 12px 10px }
+      .si_pyscaffold_end { --si_pyscaffold_motion: si_pyscaffold_feed 620ms 125ms; transform-origin: 8px 19px }
+      .si_pyscaffold_tip { --si_pyscaffold_motion: si_pyscaffold_snap 800ms; transform-origin: 18.65px 19px }
+      .si_pyscaffold_load, svg.si_pyscaffold:hover .si_pyscaffold_replay {
+        animation: var(--si_pyscaffold_motion) ease-in-out backwards;
+      }
+      .si_pyscaffold_replay { transform-origin: inherit }
+      svg.si_pyscaffold:hover .si_pyscaffold_load { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pyscaffold_folds si_pyscaffold_load">
+    <g class="si_pyscaffold_replay" fill="#36AEFA">
+      <path fill="#A8E1FF" d="M14 3H17a5.5 5.5 0 0 1 0 11H7a1.5 1.5 0 0 0 0 3h3v4H7a5.5 5.5 0 0 1 0-11h10a1.5 1.5 0 0 0 0-3h-3Z"/>
+      <path d="M14 3H17a5.5 5.5 0 0 1 5.08 7.61C22.18 8.3 19.92 7 17 7h-3Z"/>
+      <path fill="#1765DF" d="M18 7.38c1.56.6 2.72 1.72 2.72 3.14C20.72 12.51 19.1 14 17 14H7c-2.92 0-5.18 1.3-5.08 3.61A5.5 5.5 0 0 1 7 10h10a1.5 1.5 0 0 0 1-2.62Z"/>
+      <path d="M6 14.38A1.5 1.5 0 0 0 7 17h3v4H7c-2.1 0-3.72-1.49-3.72-3.48 0-1.42 1.16-2.54 2.72-3.14Z"/>
+      <g class="si_pyscaffold_start si_pyscaffold_load">
+        <g class="si_pyscaffold_replay">
+          <path d="M16 3H3.25a1.5 1.5 0 0 0-1.5 1.5v1A1.5 1.5 0 0 0 3.25 7H16Z"/>
+          <path fill="#D1F1FF" d="M5 3h1.1v1.68a.55.55 0 0 1-1.1 0Zm3.5 0h1.1v1.03a.55.55 0 0 1-1.1 0ZM12 3h1.1v1.68a.55.55 0 0 1-1.1 0Z"/>
+        </g>
+      </g>
+      <g class="si_pyscaffold_marks si_pyscaffold_load">
+        <g class="si_pyscaffold_replay">
+          <path fill="#A8E1FF" d="M10 10h1.1v1.1a.55.55 0 0 1-1.1 0Zm3.5 0h1.1v1.72a.55.55 0 0 1-1.1 0Z"/>
+        </g>
+      </g>
+      <g class="si_pyscaffold_end si_pyscaffold_load">
+        <g class="si_pyscaffold_replay">
+          <path d="M8 17h11.3v4H8Z"/>
+          <path fill="#D1F1FF" d="M8.85 17h1.1v1.68a.55.55 0 0 1-1.1 0Zm3.5 0h1.1v1.03a.55.55 0 0 1-1.1 0Zm3.5 0h1.1v1.68a.55.55 0 0 1-1.1 0Z"/>
+          <g class="si_pyscaffold_tip si_pyscaffold_load">
+            <g class="si_pyscaffold_replay">
+              <path fill="#FFBF28" d="M18.65 17h.62a1.58 1.58 0 0 1 1.58 1.58v.84A1.58 1.58 0 0 1 19.27 21h-.62Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
