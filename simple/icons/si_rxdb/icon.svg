@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rxdb" width="128" height="128" viewBox="0 0 24 24" fill="#B136CB">
+  <style>
+    .si_rxdb_wave{fill:#5169EF}
+    @media (prefers-reduced-motion:no-preference){
+      .si_rxdb_row{--pulse:si_rxdb_relay;--span:350ms;--pin:12px 6.5px;--ink:#B136CB}
+      .si_rxdb_wave{--pulse:si_rxdb_receive;--span:300ms;--pin:9px 4.5px;--ink:#5169EF}
+      .si_rxdb_out .si_rxdb_wave{--pulse:si_rxdb_send;--span:330ms}
+      .si_rxdb_part,.si_rxdb_part>g{transform-origin:var(--pin)}
+      .si_rxdb_part,svg.si_rxdb:hover .si_rxdb_part>g{animation:var(--pulse) var(--span) ease-in-out var(--lag)}
+      svg.si_rxdb:hover .si_rxdb_part{transform:none!important;fill:var(--ink)!important}
+      @keyframes si_rxdb_receive{
+        0%,100%{transform:scaleY(1)}
+        23%{transform:scaleY(1.2)}
+        52%{transform:scaleY(.39)}
+        78%{transform:scaleY(1.08)}
+      }
+      @keyframes si_rxdb_relay{
+        0%,100%{transform:scale(1);fill:#B136CB}
+        29%{transform:scale(1.14,.73);fill:#5169EF}
+        56%{transform:scale(.947,1.065);fill:#923FDE}
+        78%{transform:scale(1.025,.966);fill:#B136CB}
+      }
+      @keyframes si_rxdb_send{
+        0%,100%{transform:scaleY(1)}
+        21%{transform:scaleY(.42)}
+        51%{transform:scaleY(1.22)}
+        74%{transform:scaleY(.86)}
+        89%{transform:scaleY(1.035)}
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rxdb_part si_rxdb_row" style="--lag:100ms">
+    <g>
+      <g class="si_rxdb_part si_rxdb_wave" style="--lag:0ms">
+        <g>
+          <path d="M5 6.9V2.86Q5 2.5 5.36 2.5H5.64Q6 2.5 6 2.86V3.24Q6 3.5 6.26 3.5H6.74Q7 3.5 7 3.24V1.86Q7 1.5 7.36 1.5H7.64Q8 1.5 8 1.86V2.24Q8 2.5 8.26 2.5H8.64Q9 2.5 9 2.86V6.9Z"/>
+        </g>
+      </g>
+      <g class="si_rxdb_part si_rxdb_wave" style="--lag:35ms">
+        <g><rect x="10" y="2.5" width="1" height="3.6" rx=".36"/></g>
+      </g>
+      <g class="si_rxdb_part si_rxdb_wave" style="--lag:70ms">
+        <g><rect x="12" y="3.5" width="1" height="2.6" rx=".36"/></g>
+      </g>
+      <rect x="5" y="4.5" width="14" height="4" rx=".93"/>
+    </g>
+  </g>
+  <g class="si_rxdb_part si_rxdb_row" style="--lag:220ms;--pin:12px 12px">
+    <g><rect x="5" y="10" width="14" height="4" rx="1.05"/></g>
+  </g>
+  <g class="si_rxdb_out" transform="rotate(180 12 12)">
+    <g class="si_rxdb_part si_rxdb_row" style="--lag:340ms">
+      <g>
+        <g class="si_rxdb_part si_rxdb_wave" style="--lag:380ms">
+          <g><rect x="12" y="3.5" width="1" height="2.6" rx=".36"/></g>
+        </g>
+        <g class="si_rxdb_part si_rxdb_wave" style="--lag:425ms">
+          <g><rect x="10" y="2.5" width="1" height="3.6" rx=".36"/></g>
+        </g>
+        <g class="si_rxdb_part si_rxdb_wave" style="--lag:470ms">
+          <g>
+            <path d="M5 6.9V2.86Q5 2.5 5.36 2.5H5.64Q6 2.5 6 2.86V3.24Q6 3.5 6.26 3.5H6.74Q7 3.5 7 3.24V1.86Q7 1.5 7.36 1.5H7.64Q8 1.5 8 1.86V2.24Q8 2.5 8.26 2.5H8.64Q9 2.5 9 2.86V6.9Z"/>
+          </g>
+        </g>
+        <rect x="5" y="4.5" width="14" height="4" rx=".93"/>
+      </g>
+    </g>
+  </g>
+</svg>
