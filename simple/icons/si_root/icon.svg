@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_root" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_root_bounce {
+        0% { transform: scale(.92) }
+        17% { transform: translateY(-.3px) scale(.98,1.025) }
+        32% { transform: translateY(1.25px) scale(1.07,.855) }
+        49% { transform: translateY(-.2px) scale(.935,1.055) }
+        65% { transform: translateY(.28px) scale(1.026,.969) }
+        81% { transform: translateY(-.08px) scale(.992,1.01) }
+        100% { transform: none }
+      }
+      @keyframes si_root_swing {
+        0%,24% { transform: rotate(-2deg) }
+        39% { transform: rotate(4.5deg) }
+        60% { transform: rotate(-3deg) }
+        78% { transform: rotate(1.25deg) }
+        92% { transform: rotate(-.3deg) }
+        100% { transform: none }
+      }
+      @keyframes si_root_draw {
+        0% { stroke-dashoffset: 104 }
+        15% { stroke-dashoffset: 79 }
+        28% { stroke-dashoffset: 63; stroke-width: 1.55 }
+        34% { stroke-dashoffset: 58; stroke-width: 1.92 }
+        52% { stroke-dashoffset: 26; stroke-width: 1.45 }
+        70% { stroke-dashoffset: 0; stroke-width: 1.74 }
+        85% { stroke-dashoffset: 0; stroke-width: 1.5 }
+        100% { stroke-dashoffset: 0; stroke-width: 1.55 }
+      }
+      .si_root_disc, svg.si_root:hover .si_root_disc > g {
+        transform-origin: 12px 12px;
+        animation: si_root_bounce 740ms ease-in-out;
+      }
+      .si_root_split, svg.si_root:hover .si_root_split > g {
+        transform-origin: 10.45px 18.95px;
+        animation: si_root_swing 800ms ease-in-out;
+      }
+      .si_root_ink, svg.si_root:hover .si_root_ink > g {
+        animation: si_root_draw 800ms linear;
+      }
+      svg.si_root:hover .si_root_disc, svg.si_root:hover .si_root_split {
+        transform: none !important;
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_root_rim" maskUnits="userSpaceOnUse" x="-24" y="-24" width="72" height="72">
+      <circle cx="12" cy="12" r="10.4" fill="white"/>
+    </mask>
+  </defs>
+  <g class="si_root_disc">
+    <g>
+      <g mask="url(#si_root_rim)">
+        <circle cx="12" cy="12" r="11" fill="#00BDCC"/>
+        <g class="si_root_split">
+          <g>
+            <path fill="#20DDB9" d="M0 17.55 7.95 13.45 10.45 18.95 12.72 5.5H24V-1H0Z"/>
+            <g class="si_root_ink" fill="none" stroke="white" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round">
+              <g>
+                <path pathLength="100" stroke-dasharray="102 130" d="M0 17.55 7.95 13.45 10.45 18.95 12.72 5.5H24"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
