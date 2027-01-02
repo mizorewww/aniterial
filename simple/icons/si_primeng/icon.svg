@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_primeng">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_primeng_shield { transform-origin: 12px 12px; --si_primeng_move: si_primeng_spring 750ms }
+      .si_primeng_left { transform-origin: 11.18px 10.9px; --si_primeng_move: si_primeng_unfold 600ms 40ms }
+      .si_primeng_right { transform-origin: 12.82px 10.9px; --si_primeng_move: si_primeng_unfold 600ms 90ms }
+      .si_primeng_jewel { transform-origin: 12px 15.5px; --si_primeng_move: si_primeng_set 630ms 120ms }
+      .si_primeng_facet { transform-origin: 12px 15.5px; --si_primeng_move: si_primeng_turn 580ms 220ms }
+      svg.si_primeng .si_primeng_auto, svg.si_primeng:hover .si_primeng_replay {
+        animation: var(--si_primeng_move) cubic-bezier(.36,0,.22,1);
+      }
+      svg.si_primeng:hover .si_primeng_auto { transform: none !important }
+      @keyframes si_primeng_spring {
+        0%, 100% { transform: translateY(0) scale(1) }
+        21% { transform: translateY(1.3px) scale(1.09,.84) }
+        45% { transform: translateY(-.35px) scale(.96,1.04) }
+        65% { transform: translateY(.35px) scale(1.035,.95) }
+        83% { transform: translateY(-.12px) scale(.99,1.014) }
+      }
+      @keyframes si_primeng_unfold {
+        0%, 100% { transform: scale(1) }
+        26% { transform: scale(.28,.72) }
+        55% { transform: scale(1.1,1.04) }
+        75% { transform: scale(.94,.97) }
+        90% { transform: scale(1.015,1.01) }
+      }
+      @keyframes si_primeng_set {
+        0%, 100% { transform: translateY(0) scale(1) }
+        24% { transform: translateY(2.75px) scale(.4,.5) }
+        52% { transform: translateY(.22px) scale(1.1,.94) }
+        72% { transform: translateY(.45px) scale(.94,1.07) }
+        87% { transform: translateY(.03px) scale(1.02,.98) }
+      }
+      @keyframes si_primeng_turn {
+        0%, 100% { transform: scaleX(1) }
+        27% { transform: scaleX(.06) }
+        60% { transform: scaleX(1.32) }
+        81% { transform: scaleX(.87) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_primeng_shield si_primeng_auto">
+    <g class="si_primeng_shield si_primeng_replay">
+      <path fill="#d8073c" d="M12 1.55Q12.37 1.55 12.78 1.7L20.65 4.5Q21.84 4.92 21.69 6.23L20.48 16.54Q20.38 17.47 19.57 17.93L12.8 22.21Q12.4 22.45 12 22.45T11.2 22.21L4.43 17.93Q3.62 17.47 3.52 16.54L2.31 6.23Q2.16 4.92 3.35 4.5L11.22 1.7Q11.63 1.55 12 1.55Z"/>
+      <path fill="#fa2350" d="M12 1.55Q12.37 1.55 12.78 1.7L20.65 4.5Q21.84 4.92 21.69 6.23L20.48 16.54Q20.38 17.47 19.57 17.93L12.8 22.21Q12.4 22.45 12 22.45Z"/>
+      <g fill="white">
+        <g class="si_primeng_left si_primeng_auto">
+          <g class="si_primeng_left si_primeng_replay">
+            <path d="M11.18 5.08Q11.18 4.41 10.73 4.94L8.42 8.12Q8.15 8.48 7.86 8.15L5.82 5.99Q5.12 5.34 5.21 6.32L5.99 12.69Q6.05 13.23 6.57 13L10.89 11.09Q11.18 10.96 11.18 10.63Z"/>
+          </g>
+        </g>
+        <g class="si_primeng_right si_primeng_auto">
+          <g class="si_primeng_right si_primeng_replay">
+            <path d="M12.82 5.08Q12.82 4.41 13.27 4.94L15.58 8.12Q15.85 8.48 16.14 8.15L18.18 5.99Q18.88 5.34 18.79 6.32L18.01 12.69Q17.95 13.23 17.43 13L13.11 11.09Q12.82 10.96 12.82 10.63Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_primeng_jewel si_primeng_auto">
+        <g class="si_primeng_jewel si_primeng_replay">
+          <path fill="#81dfff" d="M11.7 12.47Q12 12.33 12.3 12.47L16.73 14.55Q17.26 14.8 16.85 15.21L12.44 19.55Q12 19.97 11.56 19.55L7.15 15.21Q6.74 14.8 7.27 14.55Z"/>
+          <g class="si_primeng_facet si_primeng_auto">
+            <g class="si_primeng_facet si_primeng_replay">
+              <path fill="#d4f7ff" d="M12 12.4L14.38 15.1Q14.62 15.37 14.43 15.67L12 19.76L9.57 15.67Q9.38 15.37 9.62 15.1Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
