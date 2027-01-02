@@ -10,7 +10,8 @@
         100% { transform: translateY(0) scale(1) }
       }
       @keyframes si_qiita_mark {
-        0% { transform: scaleY(.2) }
+        0% { transform: scaleY(.2); opacity: 0 }
+        12% { opacity: 1 }
         52% { transform: scaleY(1.12) }
         74% { transform: scaleY(.93) }
         90% { transform: scaleY(1.025) }
