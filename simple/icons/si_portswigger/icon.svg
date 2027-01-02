@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="128" height="128" class="si_portswigger">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_portswigger_snap {
+        0%, 100% { transform: translate(0,0) rotate(0deg) scale(1,1) }
+        19% { transform: translate(-1.46px,-.81px) rotate(-4deg) scale(.66,.9) }
+        40% { transform: translate(.04px,.11px) rotate(0deg) scale(1.038,1.045) }
+        57% { transform: translate(-.58px,-.19px) rotate(1.6deg) scale(.89,.965) }
+        73% { transform: translate(.035px,0) rotate(0deg) scale(1.018,1.014) }
+        87% { transform: translate(-.1px,0) rotate(-.32deg) scale(.982,.994) }
+      }
+      @keyframes si_portswigger_flash {
+        0%, 36% { stroke-dashoffset: 3.5px }
+        100% { stroke-dashoffset: -31px }
+      }
+      .si_portswigger_load, svg.si_portswigger:hover .si_portswigger_replay {
+        transform-origin: 6.2px 12px;
+        animation: si_portswigger_snap .73s cubic-bezier(.33,0,.36,1) var(--si_portswigger_lag, 0s);
+      }
+      .si_portswigger_pulse, svg.si_portswigger:hover .si_portswigger_glint {
+        animation: si_portswigger_flash .8s linear;
+      }
+      svg.si_portswigger:hover .si_portswigger_load { transform: none !important }
+      svg.si_portswigger:hover .si_portswigger_pulse { stroke-dashoffset: 3.5px !important }
+    }
+  </style>
+  <defs>
+    <g id="si_portswigger_half">
+      <path fill="#ff6331" d="M10.9 2.48V4.02Q10.9 4.43 10.64 4.75L6.4 9.98Q5.65 10.9 6.84 10.9H10.27Q10.9 10.9 10.9 11.53V14.87Q10.9 15.3 11.33 15.3H13.1Q13.86 15.3 13.38 15.89L11.16 18.63Q10.9 18.95 10.9 19.36V21.52H5.9C3.44 21.52 2.1 20.06 2.1 17.9V6.1C2.1 3.94 3.44 2.48 5.9 2.48Z"/>
+      <path fill="#ffbd3d" d="M10.9 2.72H6.1C3.93 2.72 2.72 3.93 2.72 6.1V17.9C2.72 20.07 3.93 21.28 6.1 21.28H10.9V21.62Q10.9 22.35 10.17 22.35H6.1C3.29 22.35 1.65 20.71 1.65 17.9V6.1C1.65 3.29 3.29 1.65 6.1 1.65H10.17Q10.9 1.65 10.9 2.38Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_portswigger_load">
+    <g class="si_portswigger_replay"><use href="#si_portswigger_half"/></g>
+  </g>
+  <g transform="rotate(180 12 12)" style="--si_portswigger_lag:.045s">
+    <g class="si_portswigger_load">
+      <g class="si_portswigger_replay"><use href="#si_portswigger_half"/></g>
+    </g>
+  </g>
+  <g class="si_portswigger_pulse" stroke-dasharray="2.7 60" stroke-dashoffset="3.5">
+    <g class="si_portswigger_glint">
+      <path d="M12 2.45V4.82L7.98 9.8H12V14.2H16.02L12 19.18V21.55" fill="none" stroke="#ffb323" stroke-width="1.36" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
