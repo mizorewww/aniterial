@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sagemath" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_sagemath_frame, .si_sagemath_frame > g { transform-origin:12px 12px }
+      .si_sagemath_core, .si_sagemath_core > circle { transform-origin:13.1px 14px }
+      .si_sagemath_node, .si_sagemath_node > circle { transform-origin:var(--si_sagemath_p) }
+      .si_sagemath_frame, svg.si_sagemath:hover .si_sagemath_frame > g {
+        animation:si_sagemath_fold .74s ease-in-out
+      }
+      .si_sagemath_core, svg.si_sagemath:hover .si_sagemath_core > circle {
+        animation:si_sagemath_fire .57s ease-in-out
+      }
+      .si_sagemath_node, svg.si_sagemath:hover .si_sagemath_node > circle {
+        animation:si_sagemath_bounce .34s ease-in-out var(--si_sagemath_t)
+      }
+      .si_sagemath_spokes, svg.si_sagemath:hover .si_sagemath_spokes > path {
+        animation:si_sagemath_signal .435s linear .096s
+      }
+      .si_sagemath_echo, svg.si_sagemath:hover .si_sagemath_echo > path {
+        animation:si_sagemath_signal .33s linear .345s
+      }
+      svg.si_sagemath:hover .si_sagemath_frame { transform:none!important }
+      svg.si_sagemath:hover .si_sagemath_node { transform:none!important; fill:#1977fa!important }
+      svg.si_sagemath:hover .si_sagemath_core { transform:none!important; fill:#275aec!important }
+      svg.si_sagemath:hover .si_sagemath_spokes,
+      svg.si_sagemath:hover .si_sagemath_echo { stroke-dashoffset:6!important }
+      @keyframes si_sagemath_fold {
+        0%,100% { transform:rotate(0deg) scale(1) }
+        16% { transform:rotate(-5deg) scale(.96,.83) }
+        42% { transform:rotate(3deg) scale(.97,1.045) }
+        65% { transform:rotate(-1.5deg) scale(1.018,.968) }
+        83% { transform:rotate(.6deg) scale(.996,1.012) }
+      }
+      @keyframes si_sagemath_fire {
+        0%,100% { transform:scale(1); fill:#275aec }
+        16% { transform:scale(.77,.69); fill:#275aec }
+        32% { transform:scale(1.45,1.36); fill:#16d4ff }
+        55% { transform:scale(.9,.92); fill:#228cfc }
+        76% { transform:scale(1.08); fill:#275aec }
+      }
+      @keyframes si_sagemath_signal {
+        from { stroke-dashoffset:6 }
+        to { stroke-dashoffset:-13 }
+      }
+      @keyframes si_sagemath_bounce {
+        0%,100% { transform:scale(1); fill:#1977fa }
+        13% { transform:scale(.86); fill:#1977fa }
+        36% { transform:scale(1.34); fill:#16cfff }
+        63% { transform:scale(.94); fill:#1a8ffc }
+        81% { transform:scale(1.045); fill:#1977fa }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_sagemath_frame" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <g fill="#8492ff">
+        <g stroke="#8492ff" fill="none">
+          <path stroke-width=".83" d="M4.7 15.1 2.25 14.55 2.65 7.9 5.95 6.1 8.55 2.45 16.1 2.8 20.35 8 21.25 12.15M15.1 5.35 16.1 2.8M2.25 14.55 6.65 19.85 10.55 21.35"/>
+          <path stroke-width=".63" d="M2.65 7.9 10.7 7.55 15.1 5.35M8.55 2.45 7.35 10.55 4.7 15.1M20.35 8 17.65 15.05 17.9 19.05 13.85 17.95 6.65 19.85"/>
+        </g>
+        <circle cx="2.25" cy="14.55" r=".79"/>
+        <circle cx="2.65" cy="7.9" r=".88"/>
+        <circle cx="8.55" cy="2.45" r=".92"/>
+        <circle cx="16.1" cy="2.8" r=".8"/>
+        <circle cx="20.35" cy="8" r=".8"/>
+        <circle cx="6.65" cy="19.85" r=".78"/>
+        <circle cx="10.7" cy="7.55" r=".78"/>
+        <circle cx="7.35" cy="10.55" r=".78"/>
+        <circle cx="17.65" cy="15.05" r=".75"/>
+        <circle cx="13.85" cy="17.95" r=".77"/>
+      </g>
+      <g fill="none">
+        <path stroke="#2587fc" stroke-width="1.19" d="M5.95 6.1 15.1 5.35 21.25 12.15 17.9 19.05 10.55 21.35 4.7 15.1Z"/>
+        <path stroke="#2074f9" stroke-width="1.25" d="M4.7 15.1 13.1 14 21.25 12.15M13.1 14 10.55 21.35"/>
+        <path stroke="#275aec" stroke-width="1.56" d="M5.95 6.1 13.1 14 15.1 5.35"/>
+        <g stroke="#16cfff" stroke-dasharray="4.25 24" stroke-dashoffset="6">
+          <g class="si_sagemath_spokes" stroke-width="1.64">
+            <path d="M13.1 14 5.95 6.1M13.1 14 15.1 5.35M13.1 14 21.25 12.15M13.1 14 10.55 21.35M13.1 14 4.7 15.1"/>
+          </g>
+          <g class="si_sagemath_echo" stroke-width="1.36">
+            <path d="M21.25 12.15 17.9 19.05M10.55 21.35 17.9 19.05"/>
+          </g>
+        </g>
+      </g>
+      <g fill="#1977fa">
+        <g class="si_sagemath_node" style="--si_sagemath_p:5.95px 6.1px;--si_sagemath_t:.28s">
+          <circle cx="5.95" cy="6.1" r="1.22"/>
+        </g>
+        <g class="si_sagemath_node" style="--si_sagemath_p:15.1px 5.35px;--si_sagemath_t:.245s">
+          <circle cx="15.1" cy="5.35" r="1.23"/>
+        </g>
+        <g class="si_sagemath_node" style="--si_sagemath_p:21.25px 12.15px;--si_sagemath_t:.23s">
+          <circle cx="21.25" cy="12.15" r="1.12"/>
+        </g>
+        <g class="si_sagemath_node" style="--si_sagemath_p:17.9px 19.05px;--si_sagemath_t:.46s">
+          <circle cx="17.9" cy="19.05" r="1.08"/>
+        </g>
+        <g class="si_sagemath_node" style="--si_sagemath_p:10.55px 21.35px;--si_sagemath_t:.22s">
+          <circle cx="10.55" cy="21.35" r="1.09"/>
+        </g>
+        <g class="si_sagemath_node" style="--si_sagemath_p:4.7px 15.1px;--si_sagemath_t:.235s">
+          <circle cx="4.7" cy="15.1" r="1.07"/>
+        </g>
+      </g>
+      <g class="si_sagemath_core" fill="#275aec">
+        <circle cx="13.1" cy="14" r="1.61"/>
+      </g>
+    </g>
+  </g>
+</svg>
