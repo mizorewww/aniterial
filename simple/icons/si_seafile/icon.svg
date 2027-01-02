@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_seafile" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_seafile_far {
+        transform-origin: 7px 10px;
+        --si_seafile_motion: si_seafile_drift 734ms ease-in-out;
+      }
+      .si_seafile_near {
+        transform-origin: 13px 18.9px;
+        --si_seafile_motion: si_seafile_swell 755ms ease-in-out;
+      }
+      .si_seafile_left {
+        transform-origin: 8.8px 14.4px;
+        --si_seafile_motion: si_seafile_roll 647ms ease-in-out;
+      }
+      .si_seafile_right {
+        transform-origin: 15px 12.4px;
+        --si_seafile_motion: si_seafile_puff 699ms ease-in-out;
+      }
+      .si_seafile_tip {
+        transform-origin: 17.75px 18.9px;
+        --si_seafile_motion: si_seafile_break 800ms ease-in-out;
+      }
+      .si_seafile_auto > g { transform-origin: inherit }
+      .si_seafile_auto, svg.si_seafile:hover .si_seafile_auto > g {
+        animation: var(--si_seafile_motion);
+      }
+      svg.si_seafile:hover .si_seafile_auto { transform: none !important }
+      @keyframes si_seafile_drift {
+        0%,100% { transform: none }
+        14% { transform: translate(-.62px,-.4px) scale(1.025,.86) }
+        39% { transform: translate(1.18px,-1.86px) scale(.91,1.08) }
+        61% { transform: translate(.38px,-1.48px) scale(1.02,.98) }
+        82% { transform: translate(-.32px,-.18px) }
+      }
+      @keyframes si_seafile_roll {
+        0%,7%,100% { transform: none }
+        23% { transform: translate(-.66px,.12px) scale(1.02,.9) }
+        44% { transform: translate(.56px,-.26px) scale(.96,1.11) }
+        72% { transform: translate(-.21px,.11px) scale(1.02,.98) }
+      }
+      @keyframes si_seafile_puff {
+        0%,17%,100% { transform: none }
+        32% { transform: skewX(7deg) scale(1.025,.9) }
+        56% { transform: skewX(-8deg) scale(.97,1.17) }
+        79% { transform: skewX(2deg) scale(1.01,.96) }
+      }
+      @keyframes si_seafile_swell {
+        0%,23%,100% { transform: none }
+        36% { transform: skewX(4deg) scale(1.025,.915) }
+        55% { transform: skewX(-7deg) scale(.98,1.09) }
+        75% { transform: skewX(2deg) scale(1.013,.966) }
+        89% { transform: skewX(-.8deg) scale(1,1.012) }
+      }
+      @keyframes si_seafile_break {
+        0%,37%,100% { transform: none }
+        54% { transform: scale(.71,.82) }
+        69% { transform: scale(1.19,1.055) }
+        83% { transform: scale(.94,.96) }
+        94% { transform: scale(1.025,1.01) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_seafile_auto si_seafile_far">
+    <g>
+      <path fill="#ff9d00" d="M2.21 11.48a.71.71 0 1 1 .34-1.33c0-1.57 1.48-2.68 2.9-2.09C5.54 6.32 6.85 5 8.53 5c1.53 0 2.85 1.11 3.03 2.62q.03.25-.17.4c-.53.45-.99.98-1.32 1.58-1.89-.74-4.03-.05-5 1.66q-.14.22-.4.22Z"/>
+    </g>
+  </g>
+  <g class="si_seafile_auto si_seafile_near" fill="#ff8905">
+    <g>
+      <g class="si_seafile_auto si_seafile_left">
+        <g>
+          <path d="M6.3 15.92c-.51-.62-.77-1.34-.77-2.11 0-1.75 1.36-3.1 3.06-3.1 1.45 0 2.7.98 3.04 2.37L7.3 16.34Z"/>
+        </g>
+      </g>
+      <g class="si_seafile_auto si_seafile_right">
+        <g>
+          <path d="M10.67 13.4c0-3.11 1.91-5.52 4.61-5.52a4.38 4.38 0 0 1 4.38 4.38c0 .99-.26 1.8-.8 2.49l-2.63-2.38c-1.35-.61-2.98-.21-4.64.99Z"/>
+        </g>
+      </g>
+      <g fill="#ff690c">
+        <g class="si_seafile_auto si_seafile_tip">
+          <g>
+            <path d="M17.75 15.72c0 .83-.58 1.48-1.43 1.48-.72 0-1.3-.54-1.3-1.23 0-.5.27-.89.76-1.12.17-.08.15-.27-.06-.28-1.27-.08-2.3.94-2.3 2.15 0 1.22.99 2.18 2.24 2.18h3.65v-3.18Z"/>
+          </g>
+        </g>
+        <path d="M6.37 18.9C5 18.9 4 18.02 4 16.82c0-1.12.83-1.9 1.98-2.12 3.21-.61 5.11-3.93 8.73-3.93 2.22 0 3.79 1.27 4.2 3.52.33-.17.51-.45.75-.69q.16-.17.4-.14a2.73 2.73 0 0 1-.29 5.44h-2.02v-3.18c0-1.78-1.35-3.12-3.05-3.12-.9 0-1.6.33-2.23.95l-4.52 4.66c-.43.45-.98.69-1.58.69Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
