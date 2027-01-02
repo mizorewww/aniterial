@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_reddit" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_reddit_post, .si_reddit_reply { transform-origin: 19px 19px }
+      .si_reddit_vote { transform-origin: 11.2px 11px }
+
+      .si_reddit_auto.si_reddit_post, svg.si_reddit:hover .si_reddit_replay.si_reddit_post {
+        animation: si_reddit_post 740ms ease-in-out;
+      }
+      .si_reddit_auto.si_reddit_vote, svg.si_reddit:hover .si_reddit_replay.si_reddit_vote {
+        animation: si_reddit_vote 740ms cubic-bezier(.35,0,.25,1);
+      }
+      .si_reddit_auto.si_reddit_reply, svg.si_reddit:hover .si_reddit_replay.si_reddit_reply {
+        animation: si_reddit_reply 800ms ease-in-out;
+      }
+      svg.si_reddit:hover .si_reddit_auto { transform: none !important }
+
+      @keyframes si_reddit_post {
+        0%, 100% { transform: scale(1) }
+        19% { transform: scale(1.04,.89) }
+        43% { transform: scale(.965,1.043) }
+        65% { transform: scale(1.023,.966) }
+        83% { transform: scale(.994,1.01) }
+      }
+      @keyframes si_reddit_vote {
+        0%, 100% { transform: translateY(0) scale(1) }
+        17% { transform: translateY(.95px) scale(1.075,.84) }
+        37% { transform: translateY(-1.8px) scale(.91,1.1) }
+        59% { transform: translateY(.65px) scale(1.065,.91) }
+        78% { transform: translateY(-.36px) scale(.985,1.02) }
+      }
+      @keyframes si_reddit_reply {
+        0%, 33%, 100% { transform: translate(0,0) rotate(0) scale(1) }
+        47% { transform: translate(-.38px,-.38px) rotate(-13deg) scale(.76) }
+        63% { transform: translate(.36px,.36px) rotate(0) scale(1.12) }
+        76% { transform: translate(-.1px,-.1px) rotate(6deg) scale(.94) }
+        88% { transform: translate(.1px,.1px) rotate(-2deg) scale(1.03) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_reddit_auto si_reddit_post">
+    <g class="si_reddit_replay si_reddit_post">
+      <path fill="#ff4d0a" d="M11.75 1.6A10.15 10.15 0 0 1 21.45 14.76A4.9 4.9 0 0 0 14.76 21.45A10.15 10.15 0 0 1 11.75 21.9H3.36C2.68 21.9 2.37 21.09 2.85 20.61L4.57 18.93A10.15 10.15 0 0 1 11.75 1.6Z"/>
+      <g class="si_reddit_auto si_reddit_vote">
+        <g class="si_reddit_replay si_reddit_vote">
+          <path fill="#fff" d="M10.16 6.05Q11.2 4.96 12.24 6.05L16.1 10.11C16.83 10.88 16.31 12.13 15.25 12.13H13.2V15.23Q13.2 16.6 11.83 16.6H10.57Q9.2 16.6 9.2 15.23V12.13H7.15C6.09 12.13 5.57 10.88 6.3 10.11Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_reddit_auto si_reddit_reply">
+    <g class="si_reddit_replay si_reddit_reply">
+      <path fill="#2babfa" d="M19 15.65A3.35 3.35 0 0 1 21.89 20.7L22.44 21.93Q22.68 22.68 21.93 22.44L20.7 21.89A3.35 3.35 0 1 1 19 15.65Z"/>
+    </g>
+  </g>
+</svg>
