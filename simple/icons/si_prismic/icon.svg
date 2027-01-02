@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_prismic">
+  <title>Prismic</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_prismic_open {
+        0%, 100% { transform: translate(0,0) scale(1); }
+        16% { transform: translate(-.16px,-.45px) scale(.98,.89); }
+        36% { transform: translate(-.68px,-.66px) scale(.83,.91); }
+        52% { transform: translate(-.45px,-.4px) scale(.96,.95); }
+        70% { transform: translate(0,-.08px) scale(1.004,1.012); }
+        84% { transform: translate(-.07px,-.03px) scale(.996,.99); }
+      }
+      @keyframes si_prismic_turn {
+        0%, 6% { transform: rotate(0deg) scale(1); }
+        22% { transform: rotate(-7deg) scale(.91,.82); animation-timing-function: ease-in; }
+        43% { transform: rotate(43deg) scale(.812,.84); animation-timing-function: ease-out; }
+        64% { transform: rotate(95deg) scale(.925,.95); }
+        77% { transform: rotate(91deg) scale(1.006,.984); }
+        89% { transform: rotate(89deg) scale(.987,.996); }
+        100% { transform: rotate(90deg) scale(1); }
+      }
+      .si_prismic_corner, svg.si_prismic:hover .si_prismic_corner > g {
+        transform-origin: 1.5px 1.5px;
+        animation: si_prismic_open 740ms ease-in-out;
+      }
+      .si_prismic_iris, svg.si_prismic:hover .si_prismic_iris > g {
+        transform-origin: 12px 12px;
+        animation: si_prismic_turn 800ms ease-in-out;
+      }
+      svg.si_prismic:hover .si_prismic_corner, svg.si_prismic:hover .si_prismic_iris {
+        transform: none !important;
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_prismic_frame" d="M8.35 1.5H11.86Q12.43 1.5 12.03 1.91L10.56 3.38Q10.34 3.6 10.02 3.6H8.35C4.98 3.6 3.6 4.98 3.6 8.35V11.05Q3.6 11.62 3.19 11.22L1.72 9.75Q1.5 9.53 1.5 9.21V8.35C1.5 3.8 3.8 1.5 8.35 1.5Z"/>
+    <path id="si_prismic_blade" d="M7.88 5.05H8.42Q9.03 5.05 8.6 5.48L7.46 6.62Q7.03 7.05 7.03 7.68V14.02Q7.03 14.63 6.6 14.2L5.29 12.89Q5.05 12.65 5.05 12.3V7.88A2.83 2.83 0 0 1 7.88 5.05Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#5163C1">
+    <g class="si_prismic_corner"><g><use href="#si_prismic_frame"/></g></g>
+    <g transform="rotate(90 12 12)"><g class="si_prismic_corner"><g><use href="#si_prismic_frame"/></g></g></g>
+    <g transform="rotate(180 12 12)"><g class="si_prismic_corner"><g><use href="#si_prismic_frame"/></g></g></g>
+    <g transform="rotate(270 12 12)"><g class="si_prismic_corner"><g><use href="#si_prismic_frame"/></g></g></g>
+  </g>
+  <g class="si_prismic_iris" fill="#36AAF5">
+    <g>
+      <use href="#si_prismic_blade"/>
+      <use href="#si_prismic_blade" transform="rotate(90 12 12)"/>
+      <use href="#si_prismic_blade" transform="rotate(180 12 12)"/>
+      <use href="#si_prismic_blade" transform="rotate(270 12 12)"/>
+    </g>
+  </g>
+</svg>

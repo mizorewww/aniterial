@@ -2398,5 +2398,6 @@ const simpleIcons = {
 "si_primereact":{"title":"PrimeReact","slug":"primereact","hex":"03C4E8","source":"https://www.primefaces.org/press-kit","guidelines":"https://www.primefaces.org/press-kit","group":5,"jelly":"Connect"},
 "si_primevue":{"title":"PrimeVue","slug":"primevue","hex":"41B883","source":"https://www.primefaces.org/press-kit","guidelines":"https://www.primefaces.org/press-kit","group":4,"jelly":"Model"},
 "si_printables":{"title":"Printables","slug":"printables","hex":"FA6831","source":"https://printables.com","group":2,"jelly":"Model"},
-"si_prisma":{"title":"Prisma","slug":"prisma","hex":"2D3748","source":"https://github.com/prisma/presskit/tree/4bcb64181f266723439d955d60afa1c55fefa715","group":5,"jelly":"Gem"}
+"si_prisma":{"title":"Prisma","slug":"prisma","hex":"2D3748","source":"https://github.com/prisma/presskit/tree/4bcb64181f266723439d955d60afa1c55fefa715","group":5,"jelly":"Gem"},
+"si_prismic":{"title":"Prismic","slug":"prismic","hex":"5163BA","source":"https://prismic.io","group":5,"jelly":"Link"}
 }
