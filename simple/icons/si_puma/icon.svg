@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_puma" fill="#1DC797">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_puma .si_puma_body { --si_puma_motion: si_puma_leap; transform-origin: 12px 12px }
+      .si_puma .si_puma_arm { --si_puma_motion: si_puma_reach; transform-origin: 6.4px 8.7px }
+      .si_puma .si_puma_leg { --si_puma_motion: si_puma_kick; transform-origin: 15.15px 11.46px }
+      .si_puma .si_puma_tail { --si_puma_motion: si_puma_flick; --si_puma_time: 800ms; transform-origin: 15.5px 10.65px }
+      .si_puma .si_puma_auto, .si_puma:hover .si_puma_replay {
+        animation: var(--si_puma_motion) var(--si_puma_time, 740ms) cubic-bezier(.34,0,.33,1);
+      }
+      .si_puma:hover .si_puma_auto { transform: none !important }
+      @keyframes si_puma_leap {
+        0%, 100% { transform: none }
+        18% { transform: translate(1.4px,2.1px) rotate(-5deg) scale(.82,.73) }
+        44% { transform: translate(-.31px,-1.33px) rotate(1deg) scale(1.01,1.07) }
+        69% { transform: translate(.18px,.55px) rotate(-1.5deg) scale(.97,.91) }
+        86% { transform: translate(-.06px,-.17px) rotate(.4deg) scale(1,1.03) }
+      }
+      @keyframes si_puma_reach {
+        0%, 100% { transform: none }
+        19% { transform: rotate(-26deg) scaleX(.84) }
+        40% { transform: rotate(2deg) scaleX(1.025) }
+        67% { transform: rotate(-9deg) scaleX(.97) }
+        84% { transform: rotate(1deg) scaleX(1.01) }
+      }
+      @keyframes si_puma_kick {
+        0%, 100% { transform: none }
+        22% { transform: rotate(27deg) scale(.92,.85) }
+        52% { transform: rotate(-13deg) scale(1,1.05) }
+        74% { transform: rotate(7deg) scale(1,.95) }
+        89% { transform: rotate(-2deg) scale(1,1.01) }
+      }
+      @keyframes si_puma_flick {
+        0%, 100% { transform: none }
+        23% { transform: rotate(-22deg) scale(.86,.93) }
+        47% { transform: rotate(8deg) scale(.97,.93) }
+        69% { transform: rotate(-12deg) scale(1,1.04) }
+        86% { transform: rotate(3deg) scale(1,.98) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_puma_body si_puma_auto">
+    <g class="si_puma_body si_puma_replay">
+      <g class="si_puma_tail si_puma_auto">
+        <g class="si_puma_tail si_puma_replay">
+          <path d="M14.78 10.15C16.77 10.55 17.86 8.9 18.51 7.29C19.08 5.88 19.92 4.48 21.21 4.02C21.9 3.77 22.53 4.18 22.53 4.84C22.53 5.53 22.06 5.84 21.45 6.1C20.41 6.54 20.09 7.12 19.4 8.72C18.72 10.28 17.95 11.3 15.78 11.69Z"/>
+        </g>
+      </g>
+      <g class="si_puma_leg si_puma_auto">
+        <g class="si_puma_leg si_puma_replay">
+          <path fill="#008B77" d="M13.23 11.16C13.68 12.06 14.04 12.4 14.57 13.68C15.2 15.21 16.13 16.14 17.09 16.95C17.64 17.42 17.62 17.58 17.69 18.42C17.78 19.53 18.3 20.08 19.15 20.08C19.57 20.08 19.84 19.82 19.79 19.4C19 18.16 19.05 17.17 18.26 16.48C17.2 15.56 16.7 15.49 16.3 14.08L15.67 11.06Z"/>
+          <path d="M13.33 10.95C14.12 10.01 15.41 9.9 16.38 10.91C17.6 12.18 17.46 13.6 17.63 14.83C17.77 15.84 18.3 15.9 18.75 16.39C19.32 17 18.95 17.54 19.48 18.22C19.88 18.72 19.92 19.04 19.79 19.4C18.77 19.4 18.57 18.65 18.38 17.91C18.18 17.09 17.93 16.55 16.91 15.89C15.57 15.02 15.41 14.52 14.87 13.28C14.52 12.46 13.99 11.97 13.33 11.71Z"/>
+        </g>
+      </g>
+      <path fill="#008B77" d="M3.13 5.56C3.19 4.46 3.42 3.94 3.73 3.94C4.07 3.94 4.37 4.37 4.69 4.88L4.34 5.68ZM3.39 6.65C4.34 6.7 4.51 7.14 4.59 8.18C4.66 9.13 5.93 8.63 6.52 9.23C8.26 11.01 9.74 11.68 12.21 11.73C13.24 11.76 13.81 12.02 14.2 12.58C14.75 13.36 15.59 12.81 15.64 11.03L5.01 5.69Z"/>
+      <path d="M1.95 5.92C2.61 5.45 2.35 4.86 4.32 4.75C4.65 4.33 4.96 3.91 5.3 3.91C5.65 3.91 5.85 4.44 5.91 4.9C8.91 5.53 10.31 7.99 12.74 9.25C13.63 9.71 14.51 10.06 15.56 10.18C16.26 10.26 16.77 11.02 16.7 11.64C16.61 12.46 15.71 12.78 15.18 12.21C14.37 11.34 13.77 11 12.28 10.76C10.28 10.44 8.56 9.96 7.65 8.46L5.61 8.81C6.29 7.3 5.23 6.41 3.4 6.88C2.81 7.03 2.63 6.96 2.29 6.76C1.82 6.48 1.57 6.2 1.95 5.92Z"/>
+      <g class="si_puma_arm si_puma_auto">
+        <g class="si_puma_arm si_puma_replay">
+          <path fill="#008B77" d="M1.69 9.64C1.92 10.13 2.56 10.39 3 9.97C3.31 9.67 3.47 9.63 3.93 9.78C5.59 10.33 6.99 10.71 7.82 9.04L6.78 8.11L2.5 8.84Z"/>
+          <path d="M1.47 9.36C1.47 8.4 2.56 8.17 4.19 8.32C5.05 8.4 5.33 8.37 5.61 7.9C6.16 6.99 7.77 7.24 7.8 8.38C7.85 9.65 6.6 10.05 5.36 9.69C3.73 9.21 3.1 9.15 2.66 9.72C2.21 10.29 1.47 9.97 1.47 9.36Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
