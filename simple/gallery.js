@@ -2734,5 +2734,6 @@ const simpleIcons = {
 "si_shanghaimetro":{"title":"Shanghai Metro","slug":"shanghaimetro","hex":"EC1C24","source":"https://en.wikipedia.org/wiki/File:Shanghai_Metro_Full_Logo.svg","group":1,"jelly":"Repost"},
 "si_sharex":{"title":"ShareX","slug":"sharex","hex":"2885F1","source":"https://getsharex.com/brand-assets","group":5,"jelly":"Share"},
 "si_sharp":{"title":"sharp","slug":"sharp","hex":"99CC00","source":"https://github.com/lovell/sharp/blob/315f519e1dd9adca0678e94a5ed0492cb5e0aae4/docs/image/sharp-logo-mono.svg","group":4,"jelly":"Code"},
-"si_shazam":{"title":"Shazam","slug":"shazam","hex":"0088FF","source":"https://shazam.com","group":5,"jelly":"Voice"}
+"si_shazam":{"title":"Shazam","slug":"shazam","hex":"0088FF","source":"https://shazam.com","group":5,"jelly":"Voice"},
+"si_shell":{"title":"Shell","slug":"shell","hex":"FFD500","source":"https://en.wikipedia.org/wiki/File:Shell_logo.svg","group":3,"jelly":"Sun"}
 }
