@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_premierleague">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_premierleague_spring {
+        0%,100% { transform: scale(1) }
+        19% { transform: scale(1.065,.91) }
+        39% { transform: scale(.965,1.027) }
+        63% { transform: scale(1.026,.964) }
+        83% { transform: scale(.991,1.009) }
+      }
+      @keyframes si_premierleague_kick {
+        0% { transform: translateY(0) scale(1) rotate(-144deg) }
+        15% { transform: translateY(.55px) scale(1.06,.87) rotate(-163deg) }
+        39% { transform: translateY(-.37px) scale(.95,1.055) rotate(-74deg) }
+        64% { transform: translateY(.36px) scale(1.055,.94) rotate(12deg) }
+        83% { transform: translateY(-.12px) scale(.986,1.017) rotate(-4deg) }
+        100% { transform: translateY(0) scale(1) rotate(0deg) }
+      }
+      @keyframes si_premierleague_coronation {
+        0%,100% { transform: translateY(0) rotate(0deg) scale(1) }
+        17% { transform: translateY(.85px) rotate(5deg) scale(1.04,.87) }
+        39% { transform: translateY(-.64px) rotate(-9deg) scale(.98,1.015) }
+        59% { transform: translateY(.29px) rotate(5deg) scale(1.045,.92) }
+        77% { transform: translateY(-.21px) rotate(-2.8deg) scale(.99,1.02) }
+        91% { transform: translateY(.05px) rotate(1deg) scale(1.01,.99) }
+      }
+      .si_premierleague_base, .si_premierleague_base > g { transform-origin: 12px 22.5px }
+      .si_premierleague_ball, .si_premierleague_ball > g { transform-origin: 12px 14.4px }
+      .si_premierleague_crown, .si_premierleague_crown > g { transform-origin: 12px 5.6px }
+      .si_premierleague_base, svg.si_premierleague:hover .si_premierleague_base > g {
+        animation: si_premierleague_spring 740ms ease-in-out
+      }
+      .si_premierleague_ball, svg.si_premierleague:hover .si_premierleague_ball > g {
+        animation: si_premierleague_kick 740ms ease-in-out
+      }
+      .si_premierleague_crown, svg.si_premierleague:hover .si_premierleague_crown > g {
+        animation: si_premierleague_coronation 800ms ease-in-out
+      }
+      svg.si_premierleague:hover .si_premierleague_auto { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_premierleague_auto si_premierleague_base">
+    <g>
+      <path fill="#9526AD" d="M12 7
+        C8.14 7 5.21 9.02 3.98 11.73
+        Q3.72 12.31 4.37 12.12 L5.7 11.72
+        Q3.41 14.14 3.58 16.92 Q3.62 17.52 4.1 17.12 L5.52 16
+        C4.94 18.18 5.85 19.81 6.96 20.72
+        Q7.43 21.1 7.51 20.52 L7.77 19.21
+        Q9.12 21.47 11.59 22.42 Q12 22.58 12.41 22.42
+        Q14.88 21.47 16.23 19.21 L16.49 20.52
+        Q16.57 21.1 17.04 20.72 C18.15 19.81 19.06 18.18 18.48 16
+        L19.9 17.12 Q20.38 17.52 20.42 16.92
+        Q20.59 14.14 18.3 11.72 L19.63 12.12 Q20.28 12.31 20.02 11.73
+        C18.79 9.02 15.86 7 12 7Z"/>
+      <g class="si_premierleague_auto si_premierleague_ball">
+        <g fill="#81219C">
+          <circle cx="12" cy="14.4" r="5.65" fill="#FFFAE9"/>
+          <path d="M11.69 12.44 Q12 12.21 12.31 12.44 L13.87 13.57
+            Q14.17 13.79 14.06 14.16 L13.46 16 Q13.35 16.36 12.96 16.36
+            H11.04 Q10.65 16.36 10.54 16 L9.94 14.16 Q9.83 13.79 10.13 13.57Z"/>
+          <path id="si_premierleague_panel" d="M10.47 9.91 Q12 9.4 13.53 9.91
+            Q13.83 10.02 13.66 10.27 L13.22 10.91 Q13.1 11.08 12.85 11.08
+            H11.15 Q10.9 11.08 10.78 10.91 L10.34 10.27 Q10.17 10.02 10.47 9.91Z"/>
+          <use href="#si_premierleague_panel" transform="rotate(72 12 14.4)"/>
+          <use href="#si_premierleague_panel" transform="rotate(144 12 14.4)"/>
+          <use href="#si_premierleague_panel" transform="rotate(216 12 14.4)"/>
+          <use href="#si_premierleague_panel" transform="rotate(288 12 14.4)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_premierleague_auto si_premierleague_crown">
+    <g>
+      <path fill="#FFC43A" d="M6.73 6.06 L5.73 3.9
+        C5.52 3.42 5.91 3.05 6.37 3.28 L7.69 3.96
+        Q8.05 4.15 8.09 3.75 L8.24 2.63
+        C8.3 2.15 8.72 2.03 9.06 2.37 L10.38 3.55
+        Q10.66 3.8 10.83 3.44 L11.57 1.85
+        Q12 1.1 12.43 1.85 L13.17 3.44
+        Q13.34 3.8 13.62 3.55 L14.94 2.37
+        C15.28 2.03 15.7 2.15 15.76 2.63 L15.91 3.75
+        Q15.95 4.15 16.31 3.96 L17.63 3.28
+        C18.09 3.05 18.48 3.42 18.27 3.9 L17.27 6.06
+        Q12 4.1 6.73 6.06Z"/>
+      <path fill="#FF9021" d="M6.66 5.89 Q6.77 5.57 7.16 5.43
+        Q12 3.64 16.84 5.43 Q17.23 5.57 17.34 5.89
+        L17.22 6.18 Q17.01 6.68 16.48 6.48 Q12 4.78 7.52 6.48
+        Q6.99 6.68 6.78 6.18Z"/>
+    </g>
+  </g>
+</svg>

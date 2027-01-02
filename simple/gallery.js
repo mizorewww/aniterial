@@ -2384,5 +2384,6 @@ const simpleIcons = {
 "si_preact":{"title":"Preact","slug":"preact","hex":"673AB8","source":"https://preactjs.com","group":6,"jelly":"Connect"},
 "si_prefect":{"title":"Prefect","slug":"prefect","hex":"070E10","source":"https://www.prefect.io","group":8,"jelly":"Model"},
 "si_prek":{"title":"prek","slug":"prek","hex":"F54327","source":"https://github.com/j178/prek/blob/414d0cc088431f0ec268b82c51458ca39b538cd7/docs/assets/badge-v0.json","group":1,"jelly":"Check"},
-"si_premid":{"title":"PreMiD","slug":"premid","hex":"7289DA","source":"https://cdn.rcd.gg/PreMiD-icon.svg","group":5,"jelly":"Play"}
+"si_premid":{"title":"PreMiD","slug":"premid","hex":"7289DA","source":"https://cdn.rcd.gg/PreMiD-icon.svg","group":5,"jelly":"Play"},
+"si_premierleague":{"title":"Premier League","slug":"premierleague","hex":"360D3A","source":"https://www.premierleague.com","group":7,"jelly":"Trophy"}
 }
