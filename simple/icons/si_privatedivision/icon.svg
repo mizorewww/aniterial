@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_privatedivision" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_privatedivision_width {
+        0%, 100% { transform: scaleX(1) }
+        18% { transform: scaleX(.92) }
+        36% { transform: scaleX(1.24) }
+        51% { transform: scaleX(.91) }
+        69% { transform: scaleX(1.045) }
+        85% { transform: scaleX(.99) }
+      }
+      @keyframes si_privatedivision_cut {
+        0%, 100% { transform: translateY(0) scaleY(1) }
+        18% { transform: translateY(-2.25px) scaleY(.78) }
+        36% { transform: translateY(0) scaleY(.68) }
+        51% { transform: translateY(0) scaleY(1.057) }
+        69% { transform: translateY(0) scaleY(.956) }
+        85% { transform: translateY(0) scaleY(1.012) }
+      }
+      @keyframes si_privatedivision_base {
+        0%, 5%, 100% { transform: translateY(0) scaleY(1) }
+        22% { transform: translateY(1.95px) scaleY(.79) }
+        36% { transform: translateY(0) scaleY(.76) }
+        55% { transform: translateY(0) scaleY(1.057) }
+        72% { transform: translateY(0) scaleY(.968) }
+        88% { transform: translateY(0) scaleY(1.01) }
+      }
+      @keyframes si_privatedivision_shine {
+        0%, 100% { transform: translate(0,0) scale(1); opacity: 1 }
+        17% { transform: translate(.94px,-2px) scale(.55); opacity: 0 }
+        36% { transform: translate(-1.42px,3px) scale(.4); opacity: 0 }
+        59% { transform: translate(.49px,-1.04px) scale(1.18); opacity: 1 }
+        78% { transform: translate(-.16px,.34px) scale(.92) }
+      }
+      .si_privatedivision_width { --si_privatedivision_action: si_privatedivision_width }
+      .si_privatedivision_cut { --si_privatedivision_action: si_privatedivision_cut }
+      .si_privatedivision_base { --si_privatedivision_action: si_privatedivision_base }
+      .si_privatedivision_shine { --si_privatedivision_action: si_privatedivision_shine }
+      .si_privatedivision_auto, .si_privatedivision_auto > g {
+        transform-origin: 12px 12px;
+      }
+      .si_privatedivision_shine, .si_privatedivision_shine > g {
+        transform-origin: 10.16px 6.88px;
+      }
+      .si_privatedivision_auto, svg.si_privatedivision:hover .si_privatedivision_auto > g {
+        animation: var(--si_privatedivision_action) 800ms cubic-bezier(.37,0,.27,1);
+      }
+      svg.si_privatedivision:hover .si_privatedivision_auto {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_privatedivision_auto si_privatedivision_width">
+    <g>
+      <g class="si_privatedivision_auto si_privatedivision_base">
+        <g>
+          <path fill="#0B82F6" d="M6.72 11.92H9.2L11.83 17.47Q12 17.82 12.17 17.47L14.8 11.92H17.28Q17.28 12.29 17.12 12.63L12.67 22.06C12.39 22.65 11.61 22.65 11.33 22.06L6.88 12.63Q6.72 12.29 6.72 11.92Z"/>
+        </g>
+      </g>
+      <g class="si_privatedivision_auto si_privatedivision_cut">
+        <g>
+          <path fill="#37ADFF" d="M6.72 12.08Q6.72 11.71 6.88 11.37L11.33 1.94C11.61 1.35 12.39 1.35 12.67 1.94L17.12 11.37Q17.28 11.71 17.28 12.08H14.8L12.17 6.53Q12 6.18 11.83 6.53L9.2 12.08Z"/>
+          <path fill="#88E1FF" d="M12 1.5Q12.46 1.5 12.67 1.94L17.12 11.37Q17.28 11.71 17.28 12.08H16.44L12 5.96Z"/>
+          <g class="si_privatedivision_auto si_privatedivision_shine">
+            <g>
+              <path d="M9.76 7.73 10.56 6.03" fill="none" stroke="#FFF" stroke-width="1" stroke-linecap="round"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
