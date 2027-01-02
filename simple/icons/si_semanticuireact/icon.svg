@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_semanticuireact" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_semanticuireact_turn, .si_semanticuireact_turn > g,
+      .si_semanticuireact_letter, .si_semanticuireact_letter > g {
+        transform-origin: 12px 12px;
+      }
+      .si_semanticuireact_turn,
+      svg.si_semanticuireact:hover .si_semanticuireact_turn > g {
+        animation: si_semanticuireact_orbit 750ms cubic-bezier(.34,0,.26,1);
+      }
+      .si_semanticuireact_letter,
+      svg.si_semanticuireact:hover .si_semanticuireact_letter > g {
+        animation: si_semanticuireact_spring 800ms ease-in-out;
+      }
+      svg.si_semanticuireact:hover .si_semanticuireact_turn,
+      svg.si_semanticuireact:hover .si_semanticuireact_letter {
+        transform: none !important;
+      }
+      @keyframes si_semanticuireact_orbit {
+        0%   { transform: rotate(0deg) scale(1); }
+        16%  { transform: rotate(-10deg) scale(.99); }
+        69%  { transform: rotate(129deg) scale(1.035); }
+        86%  { transform: rotate(117.5deg) scale(1.01); }
+        100% { transform: rotate(120deg) scale(1); }
+      }
+      @keyframes si_semanticuireact_spring {
+        0%, 9%, 100% { transform: rotate(0deg) scale(1); }
+        27% { transform: rotate(-12deg) scale(1.11,.84); }
+        51% { transform: rotate(8deg) scale(.92,1.05); }
+        69% { transform: rotate(-5deg) scale(1.06,.94); }
+        85% { transform: rotate(2deg) scale(.98,1.015); }
+      }
+    }
+  </style>
+  <circle cx="12" cy="12" r="10.5" fill="#06BAAC"/>
+  <path d="M1.5 12a10.5 10.5 0 0 0 21 0c-.48 5.34-5.07 9.43-10.5 9.43S1.98 17.34 1.5 12Z" fill="#009FAB"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round">
+    <g class="si_semanticuireact_turn" stroke-width=".88">
+      <g>
+        <path d="M16.4 8.35a8.74 4.22 0 0 1 0 7.3M7.6 15.65a8.74 4.22 0 0 1 0-7.3"/>
+        <path transform="rotate(60 12 12)" d="M16.4 8.35a8.74 4.22 0 0 1 0 7.3M7.6 15.65a8.74 4.22 0 0 1 0-7.3"/>
+        <path transform="rotate(120 12 12)" d="M16.4 8.35a8.74 4.22 0 0 1 0 7.3M7.6 15.65a8.74 4.22 0 0 1 0-7.3"/>
+      </g>
+    </g>
+    <g class="si_semanticuireact_letter" stroke-width="1.82">
+      <g>
+        <path d="M13.88 9.48C13.32 9.11 12.71 8.95 12 8.95c-1.23 0-2.02.62-2.02 1.5 0 1.97 4.1 1.12 4.1 3.09 0 .92-.87 1.51-2.1 1.51-.82 0-1.48-.24-2.11-.69"/>
+      </g>
+    </g>
+  </g>
+</svg>
