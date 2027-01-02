@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_runkeeper" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Runkeeper">
+  <style>
+    .si_runkeeper_race { opacity:0 }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_runkeeper_spring,.si_runkeeper_spring2 { transform-origin:2.8px 13.65px }
+      .si_runkeeper_tip,.si_runkeeper_tip2 { transform-origin:4.1px 11.45px }
+      .si_runkeeper_spring,svg.si_runkeeper:hover .si_runkeeper_spring2 { animation:si_runkeeper_launch .52s ease-in-out }
+      .si_runkeeper_tip,svg.si_runkeeper:hover .si_runkeeper_tip2 { animation:si_runkeeper_flick .6s .035s ease-out }
+      svg.si_runkeeper:hover :is(.si_runkeeper_spring,.si_runkeeper_tip) { transform:none!important }
+      svg.si_runkeeper:hover .si_runkeeper_race { opacity:1!important }
+      svg.si_runkeeper:hover .si_runkeeper_replay { opacity:0 }
+      .si_runkeeper_runner,svg.si_runkeeper:hover .si_runkeeper_runner2 { animation:si_runkeeper_stride .8s linear }
+      .si_runkeeper_trail,svg.si_runkeeper:hover .si_runkeeper_trail2 { animation:si_runkeeper_wake .8s linear }
+      @keyframes si_runkeeper_launch {
+        0%,100% { transform:scale(1) }
+        18% { transform:scale(1.14,.72) }
+        39% { transform:scale(.88,1.25) }
+        62% { transform:scale(1.07,.91) }
+        81% { transform:scale(.98,1.03) }
+      }
+      @keyframes si_runkeeper_flick {
+        0%,100% { transform:rotate(0deg) }
+        17% { transform:rotate(-9deg) }
+        38% { transform:rotate(19deg) }
+        60% { transform:rotate(-7deg) }
+        79% { transform:rotate(3deg) }
+      }
+      @keyframes si_runkeeper_stride {
+        0%,9% { opacity:0; stroke-dashoffset:0; stroke-width:.2 }
+        16% { opacity:1; stroke-dashoffset:-5; stroke-width:1.35 }
+        35% { stroke-dashoffset:-31; stroke-width:1.07 }
+        43% { stroke-width:1.37 }
+        50% { stroke-dashoffset:-48; stroke-width:1.05 }
+        59% { stroke-width:1.38 }
+        68% { stroke-dashoffset:-69; stroke-width:1.04 }
+        76% { stroke-width:1.35 }
+        84% { stroke-dashoffset:-88; stroke-width:1.05 }
+        90% { stroke-width:1.21 }
+        96% { opacity:1; stroke-dashoffset:-100; stroke-width:.77 }
+        100% { opacity:0; stroke-dashoffset:-100; stroke-width:.48 }
+      }
+      @keyframes si_runkeeper_wake {
+        0%,10% { opacity:0; stroke-dashoffset:11; stroke-width:.2 }
+        17% { opacity:1; stroke-dashoffset:6; stroke-width:.64 }
+        35% { stroke-dashoffset:-19 }
+        50% { stroke-dashoffset:-36 }
+        68% { stroke-dashoffset:-57 }
+        84% { stroke-dashoffset:-76 }
+        96% { opacity:1; stroke-dashoffset:-88; stroke-width:.46 }
+        100% { opacity:0; stroke-dashoffset:-100; stroke-width:.16 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_runkeeper_spring">
+    <g class="si_runkeeper_spring2">
+      <path fill="#2465F5" fill-rule="evenodd" d="M1.85 11.16C2.29 10.63 3.2 10.15 3.82 10.2C4.78 10.28 4.75 11.35 4.09 12.3C3.46 13.21 2.5 13.84 1.79 13.84C1.39 13.84 1.14 13.62 1.14 13.22C1.14 12.36 2.28 11.26 3.05 11.26C3.36 11.26 3.57 11.38 3.65 11.63C3.98 11.03 3.78 10.73 3.37 10.73C2.89 10.73 2.4 10.97 1.98 11.29C1.88 11.37 1.78 11.25 1.85 11.16ZM2.18 13.01C2.55 13.01 3.31 12.36 3.31 11.98C3.31 11.84 3.22 11.78 3.06 11.78C2.68 11.78 1.96 12.42 1.96 12.79C1.96 12.92 2.04 13.01 2.18 13.01Z"/>
+      <g class="si_runkeeper_tip">
+        <g class="si_runkeeper_tip2">
+          <path fill="#20C79B" d="M1.69 11.17C2.35 10.45 3.25 9.99 3.9 10.07C4.61 10.15 4.8 10.87 4.35 11.82C4.45 10.89 4.05 10.54 3.44 10.56C2.94 10.57 2.31 10.92 1.84 11.32C1.73 11.42 1.59 11.28 1.69 11.17Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#2465F5" stroke-width=".52" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.35 13.1V10.66H6.08C6.54 10.66 6.77 10.95 6.77 11.36S6.5 12.03 6.08 12.03H5.35M5.89 12.03L6.82 13.1"/>
+    <path d="M7.62 11.24V12.43C7.62 12.87 7.82 13.11 8.19 13.11S8.76 12.87 8.76 12.43V11.24"/>
+    <path d="M9.59 13.1V11.9C9.59 11.47 9.8 11.22 10.16 11.22S10.73 11.47 10.73 11.9V13.1"/>
+    <path d="M11.56 10.58V13.1M11.56 12.31L12.67 11.24M11.93 11.96L12.71 13.1"/>
+    <g stroke-width=".455">
+      <path d="M13.52 12.12H14.76C14.76 11.57 14.55 11.21 14.18 11.21C13.75 11.21 13.51 11.62 13.51 12.16C13.51 12.79 13.83 13.12 14.23 13.12C14.43 13.12 14.57 13.07 14.7 12.96"/>
+      <path d="M15.53 12.12H16.77C16.77 11.57 16.56 11.21 16.19 11.21C15.76 11.21 15.52 11.62 15.52 12.16C15.52 12.79 15.84 13.12 16.24 13.12C16.44 13.12 16.58 13.07 16.71 12.96"/>
+      <path d="M19.57 12.12H20.81C20.81 11.57 20.6 11.21 20.23 11.21C19.8 11.21 19.56 11.62 19.56 12.16C19.56 12.79 19.88 13.12 20.28 13.12C20.48 13.12 20.62 13.07 20.75 12.96"/>
+    </g>
+    <path d="M17.56 13.83V12.16C17.56 11.58 17.79 11.22 18.18 11.22S18.81 11.58 18.81 12.16S18.56 13.1 18.18 13.1S17.56 12.73 17.56 12.16"/>
+    <path d="M21.59 11.24V13.1M21.59 12.11C21.59 11.53 22.01 11.14 22.59 11.24"/>
+  </g>
+  <defs>
+    <path id="si_runkeeper_track" pathLength="100" d="M1.77 11.22C3.36 9.71 5.59 7.05 8.19 10.31Q9.96 6.78 11.63 9.69Q14.03 6.21 16.15 10.32Q18.25 6.25 20.19 10.32Q21.56 8.1 22.59 11.24"/>
+  </defs>
+  <g fill="none" stroke-linecap="round">
+    <g class="si_runkeeper_race si_runkeeper_trail" stroke="#20C79B" stroke-dasharray="11 120">
+      <g class="si_runkeeper_replay si_runkeeper_trail2"><use href="#si_runkeeper_track"/></g>
+    </g>
+    <g class="si_runkeeper_race si_runkeeper_runner" stroke="#148BFF" stroke-dasharray=".05 120">
+      <g class="si_runkeeper_replay si_runkeeper_runner2"><use href="#si_runkeeper_track"/></g>
+    </g>
+  </g>
+</svg>
