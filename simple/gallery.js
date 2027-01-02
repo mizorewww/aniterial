@@ -2729,5 +2729,6 @@ const simpleIcons = {
 "si_setapp":{"title":"Setapp","slug":"setapp","hex":"E6C3A5","source":"https://setapp.com","group":2,"jelly":"Workspace"},
 "si_setuptools":{"title":"Setuptools","slug":"setuptools","hex":"336790","source":"https://github.com/pypa/setuptools/blob/c3f486f0f7ebf8fa141dfd7314cbcaba7370db0b/docs/images/logo.svg","guidelines":"https://setuptools.pypa.io/en/latest/artwork.html","license":{"type":"MIT"},"group":5,"jelly":"Tools"},
 "si_sfml":{"title":"SFML","slug":"sfml","hex":"8CC445","source":"https://www.sfml-dev.org/download/goodies/","group":4,"jelly":"Gem"},
-"si_shadcnui":{"title":"shadcn/ui","slug":"shadcnui","hex":"000000","source":"https://ui.shadcn.com","group":8,"jelly":"Code"}
+"si_shadcnui":{"title":"shadcn/ui","slug":"shadcnui","hex":"000000","source":"https://ui.shadcn.com","group":8,"jelly":"Code"},
+"si_shadow":{"title":"Shadow","slug":"shadow","hex":"0A0C0D","source":"https://shadow.tech","group":8,"jelly":"Moon"}
 }
