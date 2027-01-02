@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rootssage" width="128" height="128" viewBox="0 0 24 24" fill="#525DDC">
+  <title>Roots Sage</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rootssage_auto, svg.si_rootssage:hover .si_rootssage_replay {
+        transform-origin: 12px 5.58px;
+        animation: si_rootssage_bloom 560ms cubic-bezier(.32,0,.24,1) var(--si_rootssage_delay,0ms) backwards;
+      }
+      svg.si_rootssage:hover .si_rootssage_auto { transform: none !important }
+      @keyframes si_rootssage_bloom {
+        0%   { transform: translateY(3.5px) rotate(-23deg) scale(.3,.4) }
+        16%  { transform: translateY(3.65px) rotate(-16deg) scale(.39,.28) }
+        49%  { transform: translateY(-.32px) rotate(5deg) scale(.91,1.12) }
+        69%  { transform: translateY(.1px) rotate(-2.5deg) scale(1.025,.94) }
+        85%  { transform: translateY(-.04px) rotate(.8deg) scale(.99,1.02) }
+        100% { transform: translateY(0) rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_rootssage_petal" d="M11.42 2.13Q12 1.71 12.58 2.13L15.08 3.95Q15.66 4.37 15.44 5.05L14.49 7.98Q14.27 8.66 13.55 8.66H10.45Q9.73 8.66 9.51 7.98L8.56 5.05Q8.34 4.37 8.92 3.95Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rootssage_auto">
+    <g class="si_rootssage_replay"><use href="#si_rootssage_petal"/></g>
+  </g>
+  <g transform="rotate(72 12 12.94)" fill="#92A2FF" style="--si_rootssage_delay:60ms">
+    <g class="si_rootssage_auto">
+      <g class="si_rootssage_replay"><use href="#si_rootssage_petal"/></g>
+    </g>
+  </g>
+  <g transform="rotate(144 12 12.94)" style="--si_rootssage_delay:120ms">
+    <g class="si_rootssage_auto">
+      <g class="si_rootssage_replay"><use href="#si_rootssage_petal"/></g>
+    </g>
+  </g>
+  <g transform="rotate(216 12 12.94)" style="--si_rootssage_delay:180ms">
+    <g class="si_rootssage_auto">
+      <g class="si_rootssage_replay"><use href="#si_rootssage_petal"/></g>
+    </g>
+  </g>
+  <g transform="rotate(288 12 12.94)" fill="#92A2FF" style="--si_rootssage_delay:240ms">
+    <g class="si_rootssage_auto">
+      <g class="si_rootssage_replay"><use href="#si_rootssage_petal"/></g>
+    </g>
+  </g>
+</svg>

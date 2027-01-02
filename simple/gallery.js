@@ -2622,5 +2622,6 @@ const simpleIcons = {
 "si_root":{"title":"ROOT","slug":"root","hex":"1ED3E4","source":"https://root.cern/assets/images/logos/svg/ROOT.svg","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Activity"},
 "si_rootme":{"title":"Root Me","slug":"rootme","hex":"000000","source":"https://www.root-me.org","group":8,"jelly":"Memory"},
 "si_roots":{"title":"Roots","slug":"roots","hex":"525DDC","source":"https://roots.io/about/brand/","guidelines":"https://roots.io/about/brand/","group":5,"jelly":"Branch"},
-"si_rootsbedrock":{"title":"Roots Bedrock","slug":"rootsbedrock","hex":"525DDC","source":"https://roots.io/about/brand/","group":5,"jelly":"Board"}
+"si_rootsbedrock":{"title":"Roots Bedrock","slug":"rootsbedrock","hex":"525DDC","source":"https://roots.io/about/brand/","group":5,"jelly":"Board"},
+"si_rootssage":{"title":"Roots Sage","slug":"rootssage","hex":"525DDC","source":"https://roots.io/about/brand/","group":5,"jelly":"Sprout"}
 }
