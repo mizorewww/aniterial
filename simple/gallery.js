@@ -2639,5 +2639,6 @@ const simpleIcons = {
 "si_rubocop":{"title":"RuboCop","slug":"rubocop","hex":"000000","source":"https://github.com/rubocop-semver/rubocop-ruby2_0/blob/5302f93058f7b739a73a7a6c11c566a2b196b96e/docs/images/logo/rubocop-light.svg","license":{"type":"CC-BY-NC-4.0"},"group":8,"jelly":"Approval"},
 "si_rubyonrails":{"title":"Ruby on Rails","slug":"rubyonrails","hex":"D30001","source":"https://github.com/simple-icons/simple-icons/issues/9619#issuecomment-1735150580","guidelines":"https://rubyonrails.org/trademarks/","group":1,"jelly":"Workflow"},
 "si_rubysinatra":{"title":"Ruby Sinatra","slug":"rubysinatra","hex":"000000","source":"https://github.com/sinatra/resources/tree/64c22f9b4bf2e52b5c0c875ba16671f295689efb/logo","group":8,"jelly":"Tag"},
-"si_rubygems":{"title":"RubyGems","slug":"rubygems","hex":"E9573F","source":"https://rubygems.org/pages/about","group":1,"jelly":"Gem"}
+"si_rubygems":{"title":"RubyGems","slug":"rubygems","hex":"E9573F","source":"https://rubygems.org/pages/about","group":1,"jelly":"Gem"},
+"si_rubymine":{"title":"RubyMine","slug":"rubymine","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos","guidelines":"https://www.jetbrains.com/company/brand","group":8,"jelly":"Code"}
 }

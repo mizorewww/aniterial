@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rubymine" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_rubymine_cursor { stroke-dasharray: 20 26; stroke-dashoffset: 14.8 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rubymine_tile { --motion: si_rubymine_press; transform-origin: 12px 12px }
+      .si_rubymine_lower { --motion: si_rubymine_rise; transform-origin: 22.5px 22.5px }
+      .si_rubymine_upper { --motion: si_rubymine_drop; transform-origin: 22.5px 1.5px }
+      .si_rubymine_r { --motion: si_rubymine_typeR; transform-origin: 7.5px 14.5px }
+      .si_rubymine_m { --motion: si_rubymine_typeM; transform-origin: 16.4px 14.5px }
+      .si_rubymine_cursor { --motion: si_rubymine_draw; transform-origin: 5px 18px }
+      .si_rubymine_auto > g { transform-origin: inherit }
+      .si_rubymine_auto, svg.si_rubymine:hover .si_rubymine_auto > g {
+        animation: var(--motion) .8s cubic-bezier(.35,0,.28,1)
+      }
+      svg.si_rubymine:hover .si_rubymine_auto { transform: none !important }
+      svg.si_rubymine:hover .si_rubymine_cursor { stroke-dashoffset: 14.8 !important }
+      @keyframes si_rubymine_draw {
+        0% { stroke-dashoffset: 19.97; transform: translateY(0) }
+        9% { stroke-dashoffset: 19.6; transform: translateY(.55px) }
+        36% { stroke-dashoffset: 8; transform: translateY(-.4px) }
+        44% { stroke-dashoffset: 8.5; transform: translateY(0) }
+        63% { stroke-dashoffset: 15.85; transform: translateY(.28px) }
+        79% { stroke-dashoffset: 14.3; transform: translateY(-.12px) }
+        91% { stroke-dashoffset: 14.95; transform: translateY(0) }
+        100% { stroke-dashoffset: 14.8; transform: translateY(0) }
+      }
+      @keyframes si_rubymine_press {
+        0%, 8%, 84%, 100% { transform: scale(1) }
+        20% { transform: scale(1.04,.93) }
+        36% { transform: scale(.965,1.045) }
+        53% { transform: scale(1.02,.976) }
+        69% { transform: scale(.993,1.009) }
+      }
+      @keyframes si_rubymine_typeR {
+        0%, 9%, 61%, 100% { transform: scale(1) }
+        19% { transform: scale(1.035,.82) }
+        32% { transform: scale(.965,1.115) }
+        46% { transform: scale(1.01,.962) }
+      }
+      @keyframes si_rubymine_typeM {
+        0%, 23%, 78%, 100% { transform: scale(1) }
+        34% { transform: scale(1.03,.81) }
+        47% { transform: scale(.97,1.1) }
+        61% { transform: scale(1.01,.955) }
+      }
+      @keyframes si_rubymine_rise {
+        0%, 27% { transform: translate(2.4px,2.4px) }
+        46% { transform: translate(-1.45px,-1.15px) }
+        62% { transform: translate(.55px,.4px) }
+        76% { transform: translate(-.2px,-.15px) }
+        90%, 100% { transform: translate(0,0) }
+      }
+      @keyframes si_rubymine_drop {
+        0%, 39% { transform: translate(1.8px,-1.8px) }
+        59% { transform: translate(-.85px,.75px) }
+        73% { transform: translate(.55px,-.45px) }
+        86% { transform: translate(-.16px,.15px) }
+        98%, 100% { transform: translate(0,0) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_rubymine_frame" maskUnits="userSpaceOnUse" x="-8" y="-8" width="40" height="40">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="4.25" fill="white"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rubymine_auto si_rubymine_tile">
+    <g>
+      <g mask="url(#si_rubymine_frame)">
+        <rect width="24" height="24" fill="#ad104e"/>
+        <g class="si_rubymine_auto si_rubymine_lower">
+          <g><path fill="#f32560" d="M8 25.5 25.5 11V25.5Z"/></g>
+        </g>
+        <g class="si_rubymine_auto si_rubymine_upper">
+          <g><path fill="#ff5953" d="M13.5-1 25 8.3V-1Z"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_rubymine_auto si_rubymine_r">
+      <g><path d="M5 14V6H7.65C11 6 11 10.35 7.65 10.35H5M7.25 10.35 9.9 14"/></g>
+    </g>
+    <g class="si_rubymine_auto si_rubymine_m">
+      <g><path d="M13.5 14V6L16.35 10.9 19.2 6V14"/></g>
+    </g>
+    <g class="si_rubymine_auto si_rubymine_cursor">
+      <g><path d="M5 18H18"/></g>
+    </g>
+  </g>
+</svg>
