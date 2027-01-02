@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_quantcast" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Quantcast">
+  <style>
+    @media (max-width:32px) {
+      .si_quantcast_word { transform-origin:12px 12px; transform:scale(1.02,1.36) }
+      .si_quantcast_cast { stroke:#9162f4 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_quantcast_letter,.si_quantcast_letter>g { transform-origin:var(--x) 13.7px }
+      .si_quantcast_tail,.si_quantcast_tail>g { transform-origin:3.06px 12.44px }
+      .si_quantcast_letter,svg.si_quantcast:hover .si_quantcast_letter>g {
+        animation:si_quantcast_read 352ms ease-in-out var(--delay)
+      }
+      .si_quantcast_tail,svg.si_quantcast:hover .si_quantcast_tail>g {
+        animation:si_quantcast_flick 374ms ease-in-out 46ms
+      }
+      svg.si_quantcast:hover .si_quantcast_letter,svg.si_quantcast:hover .si_quantcast_tail { transform:none!important }
+      @keyframes si_quantcast_read {
+        0%,100% { transform:translateY(0) scale(1) }
+        15% { transform:translateY(.06px) scale(1.04,.83) }
+        43% { transform:translateY(-1.1px) scale(.94,1.16) }
+        68% { transform:translateY(.1px) scale(1.05,.88) }
+        85% { transform:translateY(-.13px) scale(.99,1.04) }
+      }
+      @keyframes si_quantcast_flick {
+        0%,100% { transform:rotate(0) scale(1) }
+        22% { transform:rotate(24deg) scale(.78) }
+        52% { transform:rotate(-6deg) scale(1.1) }
+        74% { transform:rotate(10deg) scale(.95) }
+        89% { transform:rotate(-2deg) scale(1.02) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_quantcast_word" stroke="#8155f5" stroke-width=".69" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_quantcast_letter" style="--x:2.75px;--delay:0ms">
+      <g>
+        <path stroke-width=".84" d="M4.12 11.8C4.12 10.9 3.56 10.27 2.75 10.27S1.38 10.9 1.38 11.8 1.94 13.34 2.75 13.34 4.12 12.7 4.12 11.8Z"/>
+        <g class="si_quantcast_tail" stroke="#5e27df" stroke-width=".82">
+          <g><path d="M3.06 12.44 4.05 13.92"/></g>
+        </g>
+      </g>
+    </g>
+    <g class="si_quantcast_letter" style="--x:5.91px;--delay:56ms">
+      <g><path d="M5.17 11.29V12.65C5.17 13.13 5.41 13.39 5.83 13.39 6.32 13.39 6.66 13.02 6.66 12.46M6.66 11.29V13.35"/></g>
+    </g>
+    <g class="si_quantcast_letter" style="--x:8.42px;--delay:112ms">
+      <g><path stroke-width=".63" d="M7.78 11.45C7.97 11.29 8.2 11.22 8.52 11.22 8.97 11.22 9.2 11.47 9.2 11.93V13.37M9.2 12.23Q8.9 12.16 8.55 12.16C7.95 12.16 7.63 12.38 7.63 12.8 7.63 13.17 7.88 13.41 8.31 13.41 8.83 13.41 9.2 13.06 9.2 12.67"/></g>
+    </g>
+    <g class="si_quantcast_letter" style="--x:10.94px;--delay:168ms">
+      <g><path d="M10.19 13.35V11.29M10.19 12.17C10.19 11.61 10.53 11.25 11.02 11.25 11.44 11.25 11.68 11.52 11.68 11.99V13.35"/></g>
+    </g>
+    <g class="si_quantcast_letter" style="--x:13.04px;--delay:224ms">
+      <g><path d="M13.02 10.54V12.83Q13.02 13.48 13.59 13.33M12.6 11.29H13.56"/></g>
+    </g>
+    <g class="si_quantcast_cast" stroke="#9a75fa">
+      <g class="si_quantcast_letter" style="--x:15.13px;--delay:280ms">
+        <g><path d="M15.84 11.57Q15.62 11.25 15.21 11.25C14.68 11.25 14.4 11.7 14.4 12.32S14.69 13.39 15.21 13.39Q15.65 13.39 15.87 13.04"/></g>
+      </g>
+      <g class="si_quantcast_letter" style="--x:17.49px;--delay:336ms">
+        <g><path stroke-width=".63" d="M16.85 11.45C17.04 11.29 17.27 11.22 17.59 11.22 18.04 11.22 18.27 11.47 18.27 11.93V13.37M18.27 12.23Q17.97 12.16 17.62 12.16C17.02 12.16 16.7 12.38 16.7 12.8 16.7 13.17 16.95 13.41 17.38 13.41 17.9 13.41 18.27 13.06 18.27 12.67"/></g>
+      </g>
+      <g class="si_quantcast_letter" style="--x:19.94px;--delay:392ms">
+        <g><path stroke-width=".61" d="M20.58 11.46Q20.34 11.21 19.92 11.21C19.49 11.21 19.23 11.41 19.23 11.73 19.23 12.47 20.68 12.08 20.68 12.85 20.68 13.2 20.39 13.42 19.94 13.42Q19.48 13.42 19.19 13.14"/></g>
+      </g>
+      <g class="si_quantcast_letter" style="--x:22.05px;--delay:448ms">
+        <g><path d="M22.03 10.54V12.83Q22.03 13.48 22.6 13.33M21.61 11.29H22.57"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
