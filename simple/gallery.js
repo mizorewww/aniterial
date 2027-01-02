@@ -2410,5 +2410,6 @@ const simpleIcons = {
 "si_producthunt":{"title":"Product Hunt","slug":"producthunt","hex":"DA552F","source":"https://www.producthunt.com/branding","guidelines":"https://www.producthunt.com/branding","group":1,"jelly":"Location"},
 "si_progate":{"title":"Progate","slug":"progate","hex":"380953","source":"https://progate.com","group":6,"jelly":"Knowledge"},
 "si_progress":{"title":"Progress","slug":"progress","hex":"5CE500","source":"https://www.progress.com","guidelines":"https://www.progress.com/legal/trademarks/trademarks-use-policy","group":4,"jelly":"Priority"},
-"si_prometheus":{"title":"Prometheus","slug":"prometheus","hex":"E6522C","source":"https://prometheus.io","group":1,"jelly":"Flame"}
+"si_prometheus":{"title":"Prometheus","slug":"prometheus","hex":"E6522C","source":"https://prometheus.io","group":1,"jelly":"Flame"},
+"si_pronounsdotpage":{"title":"Pronouns.page","slug":"pronounsdotpage","hex":"C71585","source":"https://pronouns.page/design","group":7,"jelly":"Link"}
 }

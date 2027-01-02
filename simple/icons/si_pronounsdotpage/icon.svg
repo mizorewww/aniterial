@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pronounsdotpage" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_pronounsdotpage_link {
+        0%, 100% { transform: none }
+        21% { transform: rotate(-60deg) translateX(-3px) scale(.83,.935) rotate(60deg) }
+        46% { transform: rotate(-60deg) translateX(1.55px) scale(1.12,.955) rotate(60deg) }
+        66% { transform: rotate(-60deg) translateX(-.86px) scale(.94,1.04) rotate(60deg) }
+        84% { transform: rotate(-60deg) translateX(.32px) scale(1.024,.987) rotate(60deg) }
+      }
+      .si_pronounsdotpage_answer { --si_pronounsdotpage_lag: 80ms }
+      .si_pronounsdotpage_auto,
+      svg.si_pronounsdotpage:hover .si_pronounsdotpage_replay {
+        transform-origin: 12px 12px;
+        animation: si_pronounsdotpage_link 720ms cubic-bezier(.42,0,.29,1) var(--si_pronounsdotpage_lag, 0ms);
+      }
+      svg.si_pronounsdotpage:hover .si_pronounsdotpage_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <path id="si_pronounsdotpage_hook" d="M6.12 7.42H9.24Q9.77 7.42 9.51 7.88L8.76 9.18Q8.58 9.48 8.19 9.48H6.12C4.68 9.48 3.6 10.59 3.6 12C3.6 13.53 4.57 14.52 6.1 14.52C7.06 14.52 7.64 14.07 8.12 13.25L12.13 6.26Q12.36 5.87 12.84 5.87H14.13Q14.65 5.87 14.39 6.32L9.58 14.7C8.84 16 7.69 16.58 6.1 16.58C3.41 16.58 1.54 14.76 1.54 12C1.54 9.43 3.57 7.42 6.12 7.42Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pronounsdotpage_auto" fill="#D70D80">
+    <g class="si_pronounsdotpage_replay">
+      <use href="#si_pronounsdotpage_hook"/>
+    </g>
+  </g>
+  <g class="si_pronounsdotpage_answer" transform="rotate(180 12 12)" fill="#FA458E">
+    <g class="si_pronounsdotpage_auto">
+      <g class="si_pronounsdotpage_replay">
+        <use href="#si_pronounsdotpage_hook"/>
+      </g>
+    </g>
+  </g>
+</svg>
