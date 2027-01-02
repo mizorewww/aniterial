@@ -2660,5 +2660,6 @@ const simpleIcons = {
 "si_sahibinden":{"title":"Sahibinden","slug":"sahibinden","hex":"FFE800","source":"https://www.sahibinden.com/favicon.ico","group":3,"jelly":"Archive"},
 "si_sailfishos":{"title":"Sailfish OS","slug":"sailfishos","hex":"053766","source":"https://sailfishos.org","group":5,"jelly":"Share"},
 "si_sailsdotjs":{"title":"Sails.js","slug":"sailsdotjs","hex":"14ACC2","source":"https://sailsjs.com/logos","guidelines":"https://sailsjs.com/logos","group":5,"jelly":"Send"},
-"si_salla":{"title":"Salla","slug":"salla","hex":"BAF3E6","source":"https://brand.salla.com","guidelines":"https://brand.salla.com","group":4,"jelly":"Cart"}
+"si_salla":{"title":"Salla","slug":"salla","hex":"BAF3E6","source":"https://brand.salla.com","guidelines":"https://brand.salla.com","group":4,"jelly":"Cart"},
+"si_saltproject":{"title":"Salt Project","slug":"saltproject","hex":"57BCAD","source":"https://saltproject.io","guidelines":"https://gitlab.com/saltstack/open/salt-branding-guide/-/blob/37bbc3a8577be2f44895310c092439472491a8f4/README.md","license":{"type":"Apache-2.0"},"group":5,"jelly":"Link"}
 }
