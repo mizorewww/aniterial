@@ -2504,5 +2504,6 @@ const simpleIcons = {
 "si_railway":{"title":"Railway","slug":"railway","hex":"0B0D0E","source":"https://railway.app","group":8,"jelly":"Workflow"},
 "si_rainmeter":{"title":"Rainmeter","slug":"rainmeter","hex":"19519B","source":"https://github.com/rainmeter/rainmeter-www/blob/867fd905fda8d1b1083730adcb7f49f1775cb5b0/source/img/logo_blue.ai","group":5,"jelly":"Status"},
 "si_rainyun":{"title":"RainYun","slug":"rainyun","hex":"DAD9D9","source":"https://www.rainyun.com","group":8,"jelly":"Cloud"},
-"si_rakuten":{"title":"Rakuten","slug":"rakuten","hex":"BF0000","source":"https://global.rakuten.com/corp/news/media","guidelines":"https://global.rakuten.com/corp/news/media","group":1,"jelly":"Cart"}
+"si_rakuten":{"title":"Rakuten","slug":"rakuten","hex":"BF0000","source":"https://global.rakuten.com/corp/news/media","guidelines":"https://global.rakuten.com/corp/news/media","group":1,"jelly":"Cart"},
+"si_rakutenkobo":{"title":"Rakuten Kobo","slug":"rakutenkobo","hex":"BF0000","source":"https://www.kobo.com","group":1,"jelly":"Knowledge"}
 }
