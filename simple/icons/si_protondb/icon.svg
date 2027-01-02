@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_protondb" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_protondb_play, .si_protondb_play > g { transform-origin: 12px 12px }
+      .si_protondb_play, svg.si_protondb:hover .si_protondb_play > g {
+        animation: var(--si_protondb_move) ease-in-out;
+      }
+      svg.si_protondb:hover .si_protondb_play { transform: none !important }
+      @keyframes si_protondb_bounce {
+        0%, 100% { transform: scale(1) }
+        16% { transform: scale(1.045,.922) }
+        38% { transform: scale(.96,1.043) }
+        67% { transform: scale(1.015,.98) }
+      }
+      @keyframes si_protondb_spin {
+        0% { transform: rotate(-120deg) }
+        15% { transform: rotate(-128deg) }
+        65% { transform: rotate(10deg) }
+        85% { transform: rotate(-2.5deg) }
+        100% { transform: rotate(0) }
+      }
+      @keyframes si_protondb_orbit {
+        0%, 100% { transform: scale(1) }
+        29% { transform: scale(.79,1.07) }
+        63% { transform: scale(1.03,.99) }
+        82% { transform: scale(.967,1.01) }
+      }
+      @keyframes si_protondb_pulse {
+        0%, 15%, 100% { transform: scale(1) }
+        35% { transform: scale(.67,.71) }
+        59% { transform: scale(1.1,1.04) }
+        73% { transform: scale(.9,.95) }
+        88% { transform: scale(1.035) }
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_protondb_ring" fill="none" stroke-width="1.06">
+      <ellipse cx="12" cy="12" rx="8.94" ry="3.5" stroke="#fff"/>
+      <ellipse cx="12" cy="12" rx="8.94" ry="3.5" pathLength="100" stroke="#c4e5ff" stroke-dasharray="6 44" stroke-dashoffset="-30"/>
+    </g>
+  </defs>
+  <g class="si_protondb_play" style="--si_protondb_move:si_protondb_bounce .74s">
+    <g>
+      <rect x="1.5" y="1.5" width="21" height="21" rx="3.8" fill="#f50057"/>
+      <g class="si_protondb_play" style="--si_protondb_move:si_protondb_spin .76s">
+        <g>
+          <g class="si_protondb_play" style="--si_protondb_move:si_protondb_orbit .56s .04s">
+            <g><use href="#si_protondb_ring"/></g>
+          </g>
+          <g transform="rotate(60 12 12)">
+            <g class="si_protondb_play" style="--si_protondb_move:si_protondb_orbit .56s .11s">
+              <g><use href="#si_protondb_ring"/></g>
+            </g>
+          </g>
+          <g transform="rotate(-60 12 12)">
+            <g class="si_protondb_play" style="--si_protondb_move:si_protondb_orbit .56s .18s">
+              <g><use href="#si_protondb_ring"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="si_protondb_play" style="--si_protondb_move:si_protondb_pulse .8s">
+        <g><circle cx="12" cy="12" r="1.5" fill="white"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
