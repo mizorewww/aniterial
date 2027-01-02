@@ -2592,5 +2592,6 @@ const simpleIcons = {
 "si_rimacautomobili":{"title":"Rimac Automobili","slug":"rimacautomobili","hex":"0A222E","source":"https://www.rimac-automobili.com/media/","guidelines":"https://www.rimac-automobili.com/media/","group":5,"jelly":"Approval"},
 "si_rime":{"title":"Rime","slug":"rime","hex":"000000","source":"https://github.com/rime/home/blob/65738f446c7e6c56a560fdaa0c0f02937b8e51d0/blog/source/images/logo.svg","group":8,"jelly":"Edit"},
 "si_ring":{"title":"Ring","slug":"ring","hex":"1C9AD6","source":"https://store.ring.com/press","group":5,"jelly":"Bell"},
-"si_riotgames":{"title":"Riot Games","slug":"riotgames","hex":"EB0029","source":"https://www.riotgames.com/en/press","group":1,"jelly":"Priority"}
+"si_riotgames":{"title":"Riot Games","slug":"riotgames","hex":"EB0029","source":"https://www.riotgames.com/en/press","group":1,"jelly":"Priority"},
+"si_ripple":{"title":"Ripple","slug":"ripple","hex":"0085C0","source":"https://www.ripple.com/media-kit/","guidelines":"https://brand.ripple.com/document/44#/foundations/logo","group":5,"jelly":"Connect"}
 }

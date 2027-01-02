@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_ripple" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_ripple_swell,.si_ripple_swell_again {transform-origin:12.2px 12px}
+    .si_ripple_wave,.si_ripple_wave_again {transform-origin:6.35px 12px}
+    .si_ripple_wave {opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+      @keyframes si_ripple_surge {
+        0%,100% {transform:scaleX(1)}
+        16% {transform:scaleX(.81)}
+        38% {transform:scaleX(1.076)}
+        61% {transform:scaleX(.945)}
+        81% {transform:scaleX(1.022)}
+      }
+      @keyframes si_ripple_crest {
+        0%,18% {transform:scale(.13);opacity:0}
+        37% {transform:scale(.47);opacity:1}
+        67% {transform:scale(.96);opacity:.62}
+        100% {transform:scale(1.16);opacity:0}
+      }
+      .si_ripple_swell,svg.si_ripple:hover .si_ripple_swell_again {
+        animation:si_ripple_surge 440ms ease-in-out var(--si_ripple_delay)
+      }
+      .si_ripple_wave,svg.si_ripple:hover .si_ripple_wave_again {
+        animation:si_ripple_crest 480ms ease-out var(--si_ripple_delay)
+      }
+      svg.si_ripple:hover .si_ripple_swell,svg.si_ripple:hover .si_ripple_wave {transform:none!important}
+      svg.si_ripple:hover .si_ripple_wave {opacity:1!important}
+      svg.si_ripple:hover .si_ripple_wave_again {opacity:0}
+    }
+  </style>
+  <defs>
+    <g id="si_ripple_lobe">
+      <path fill="#0872d8" d="M8.61 8.08Q9.8 8.65 10.49 9.83C10.92 10.57 11.43 10.92 12.2 10.92L13.72 12 12.2 13.08C11.43 13.08 10.92 13.43 10.49 14.17Q9.8 15.35 8.61 15.92L7.1 12Z"/>
+      <path fill="#1b9ffa" d="M8.61 8.08A4.35 4.35 0 1 0 8.61 15.92C10.43 13.9 10.43 10.1 8.61 8.08Z"/>
+    </g>
+    <circle id="si_ripple_ring" cx="6.35" cy="12" r="2.68" fill="none" stroke="#9debff" stroke-width=".96"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <path fill="#0872d8" d="M12.2 10.92C12.82 10.92 13.3 10.64 13.61 10.1L15.47 11.19C15.16 11.72 15.16 12.28 15.47 12.81L13.61 13.9C13.3 13.36 12.82 13.08 12.2 13.08Z"/>
+  <g style="--si_ripple_delay:0ms">
+    <g class="si_ripple_swell"><g class="si_ripple_swell_again">
+      <use xlink:href="#si_ripple_lobe"/>
+      <g class="si_ripple_wave"><g class="si_ripple_wave_again"><use xlink:href="#si_ripple_ring"/></g></g>
+    </g></g>
+  </g>
+  <g transform="rotate(120 13.76 12)" style="--si_ripple_delay:160ms">
+    <g class="si_ripple_swell"><g class="si_ripple_swell_again">
+      <use xlink:href="#si_ripple_lobe"/>
+      <g class="si_ripple_wave"><g class="si_ripple_wave_again"><use xlink:href="#si_ripple_ring"/></g></g>
+    </g></g>
+  </g>
+  <g transform="rotate(240 13.76 12)" style="--si_ripple_delay:320ms">
+    <g class="si_ripple_swell"><g class="si_ripple_swell_again">
+      <use xlink:href="#si_ripple_lobe"/>
+      <g class="si_ripple_wave"><g class="si_ripple_wave_again"><use xlink:href="#si_ripple_ring"/></g></g>
+    </g></g>
+  </g>
+</svg>
