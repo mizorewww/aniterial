@@ -2379,5 +2379,6 @@ const simpleIcons = {
 "si_postiz":{"title":"Postiz","slug":"postiz","hex":"612BD3","source":"https://postiz.com","group":6,"jelly":"Copy"},
 "si_postmates":{"title":"Postmates","slug":"postmates","hex":"FFDF18","source":"https://postmates.com/press-and-media","group":3,"jelly":"Star"},
 "si_powers":{"title":"POWERS","slug":"powers","hex":"E74536","source":"https://www.powerswhiskey.com","group":1,"jelly":"Gem"},
-"si_prdotco":{"title":"pr.co","slug":"prdotco","hex":"0080FF","source":"https://news.pr.co/media_kits","group":5,"jelly":"Link"}
+"si_prdotco":{"title":"pr.co","slug":"prdotco","hex":"0080FF","source":"https://news.pr.co/media_kits","group":5,"jelly":"Link"},
+"si_precommit":{"title":"pre-commit","slug":"precommit","hex":"FAB040","source":"https://github.com/pre-commit/pre-commit.com/blob/f263cdbcf46f97e1bd6229f2ab6d27bf8290ca88/logo.svg","group":2,"jelly":"Warning"}
 }

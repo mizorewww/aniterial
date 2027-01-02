@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_precommit" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="pre-commit">
+  <style>
+    .si_precommit_pass { stroke-dashoffset: 16 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_precommit_sign, svg.si_precommit:hover .si_precommit_sign > g {
+        transform-origin: 12px 12px;
+        animation: si_precommit_press 750ms ease-in-out;
+      }
+      .si_precommit_p, svg.si_precommit:hover .si_precommit_p > g {
+        transform-origin: 12px 12px;
+        animation: si_precommit_flip 800ms ease-in-out;
+      }
+      .si_precommit_pass, svg.si_precommit:hover .si_precommit_pass > g {
+        stroke-dashoffset: 16;
+        animation: si_precommit_test 800ms ease-in-out;
+      }
+      svg.si_precommit:hover .si_precommit_sign, svg.si_precommit:hover .si_precommit_p {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_precommit_press {
+        0%, 100% { transform: translateY(0) rotate(0deg) scale(1) }
+        19% { transform: translateY(1px) rotate(-8deg) scale(1.055,.81) }
+        40% { transform: translateY(-.18px) rotate(4deg) scale(.95,1.05) }
+        54% { transform: translateY(0) rotate(-1deg) scale(1.01,.98) }
+        66% { transform: translateY(.6px) rotate(3deg) scale(1.045,.89) }
+        82% { transform: translateY(-.14px) rotate(-2deg) scale(.98,1.035) }
+      }
+      @keyframes si_precommit_flip {
+        0%, 100% { transform: scale(1); opacity: 1 }
+        6% { transform: scale(.98,1.04) }
+        13% { opacity: 1 }
+        18%, 57% { transform: scale(.85,.06); opacity: 0 }
+        63% { opacity: 1 }
+        75% { transform: scale(.97,1.08); opacity: 1 }
+        88% { transform: scale(1.03,.96) }
+      }
+      @keyframes si_precommit_test {
+        0%, 14% { stroke-dashoffset: 16 }
+        39%, 47% { stroke-dashoffset: 0 }
+        61%, 100% { stroke-dashoffset: -16 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_precommit_sign">
+    <g>
+      <path fill="#FF9816" d="M10.1 2.28C11.15 1.24 12.85 1.24 13.9 2.28L21.72 10.1C22.76 11.15 22.76 12.85 21.72 13.9L13.9 21.72C12.85 22.76 11.15 22.76 10.1 21.72L2.28 13.9C1.24 12.85 1.24 11.15 2.28 10.1Z"/>
+      <path fill="#FFCD3E" stroke="#783908" stroke-width=".78" d="M10.91 3.52C11.51 2.92 12.49 2.92 13.09 3.52L20.48 10.91C21.08 11.51 21.08 12.49 20.48 13.09L13.09 20.48C12.49 21.08 11.51 21.08 10.91 20.48L3.52 13.09C2.92 12.49 2.92 11.51 3.52 10.91Z"/>
+      <g class="si_precommit_p">
+        <g>
+          <path fill="#52200A" fill-rule="evenodd" d="M9 8.95C9 8.36 9.46 7.9 10.05 7.9H12.82C14.61 7.9 15.9 9.08 15.9 10.82S14.61 13.75 12.82 13.75H11.05V15.18C11.05 15.78 10.61 16.22 10.02 16.22C9.44 16.22 9 15.78 9 15.18ZM11.05 9.7V11.95H12.62C13.38 11.95 13.84 11.52 13.84 10.82C13.84 10.12 13.38 9.7 12.62 9.7Z"/>
+        </g>
+      </g>
+      <g class="si_precommit_pass">
+        <g>
+          <path fill="none" stroke="#52200A" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" stroke-dasharray="14 32" d="M8.3 12.05 10.84 14.59 15.7 9.73"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
