@@ -2550,5 +2550,6 @@ const simpleIcons = {
 "si_reduxsaga":{"title":"Redux-Saga","slug":"reduxsaga","hex":"999999","source":"https://github.com/redux-saga/redux-saga/blob/9d2164946f402e594a0dfe453c6d20fb6f14858f/logo/3840/Redux-Saga-Logo.png","group":8,"jelly":"Connect"},
 "si_redwoodjs":{"title":"RedwoodJS","slug":"redwoodjs","hex":"BF4722","source":"https://redwoodjs.com/brand","guidelines":"https://redwoodjs.com/brand","group":2,"jelly":"Sprout"},
 "si_reebok":{"title":"Reebok","slug":"reebok","hex":"E41D1B","source":"https://www.reebok.com/us","group":1,"jelly":"Share"},
-"si_refine":{"title":"Refine","slug":"refine","hex":"14141F","source":"https://s.refine.dev/refine-brand-assets","guidelines":"https://s.refine.dev/refine-brand-assets","group":8,"jelly":"Status"}
+"si_refine":{"title":"Refine","slug":"refine","hex":"14141F","source":"https://s.refine.dev/refine-brand-assets","guidelines":"https://s.refine.dev/refine-brand-assets","group":8,"jelly":"Status"},
+"si_refinedgithub":{"title":"Refined GitHub","slug":"refinedgithub","hex":"9E95B7","source":"https://github.com/refined-github/refined-github/blob/f30ca4a22528e9720e23b85d4cd38f074d64b179/media/icon.svg","group":6,"jelly":"Code"}
 }
