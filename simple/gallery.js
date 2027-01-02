@@ -2474,5 +2474,6 @@ const simpleIcons = {
 "si_qualtrics":{"title":"Qualtrics","slug":"qualtrics","hex":"00B4EF","source":"https://www.qualtrics.com/brand-book","guidelines":"https://www.qualtrics.com/brand-book","group":5,"jelly":"Expand"},
 "si_qualys":{"title":"Qualys","slug":"qualys","hex":"ED2E26","source":"https://www.qualys.com","guidelines":"https://www.qualys.com/company/newsroom/media-contacts","group":1,"jelly":"Approval"},
 "si_quantcast":{"title":"Quantcast","slug":"quantcast","hex":"000000","source":"https://www.quantcast.com","group":8,"jelly":"Views"},
-"si_quantconnect":{"title":"QuantConnect","slug":"quantconnect","hex":"F98309","source":"https://www.quantconnect.com","guidelines":"https://www.quantconnect.com/terms","group":2,"jelly":"Target"}
+"si_quantconnect":{"title":"QuantConnect","slug":"quantconnect","hex":"F98309","source":"https://www.quantconnect.com","guidelines":"https://www.quantconnect.com/terms","group":2,"jelly":"Target"},
+"si_quarkus":{"title":"Quarkus","slug":"quarkus","hex":"4695EB","source":"https://design.jboss.org/quarkus","group":5,"jelly":"Gem"}
 }
