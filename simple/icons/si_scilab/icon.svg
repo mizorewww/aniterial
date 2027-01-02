@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_scilab" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_scilab_frame {
+        0%   { transform: translateY(1px) scale(.88,.84) }
+        18%  { transform: translateY(.85px) scale(1.035,.89) }
+        44%  { transform: translateY(-.24px) scale(.972,1.036) }
+        69%  { transform: translateY(.1px) scale(1.012,.984) }
+        87%  { transform: translateY(-.03px) scale(.997,1.004) }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+      @keyframes si_scilab_plot {
+        0%   { opacity: 0; transform: translateY(var(--si_scilab_rise)) scale(.32,.18) }
+        16%  { opacity: 1 }
+        28%  { transform: translateY(.64px) scale(.81,1.08) }
+        46%  { transform: translateY(-.35px) scale(.98,1.035) }
+        65%  { transform: translateY(.15px) scale(1.052,.904) }
+        83%  { transform: translateY(-.06px) scale(.98,1.024) }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+      .si_scilab_frame, svg.si_scilab:hover .si_scilab_plate {
+        transform-origin: 12px 12px;
+        animation: si_scilab_frame 550ms ease-in-out;
+      }
+      .si_scilab_point, svg.si_scilab:hover .si_scilab_point > circle {
+        transform-origin: 0 0;
+        animation: si_scilab_plot 440ms var(--si_scilab_delay) cubic-bezier(.32,0,.46,1) backwards;
+      }
+      svg.si_scilab:hover .si_scilab_frame,
+      svg.si_scilab:hover .si_scilab_point {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <g class="si_scilab_frame">
+    <g class="si_scilab_plate">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="4.5" fill="#df083b"/>
+      <rect x="2.68" y="2.68" width="18.64" height="18.64" rx="3.32" fill="#fa3b53" stroke="#fff5f4" stroke-width=".64"/>
+      <g fill="#fff">
+        <g transform="translate(5.6 14.31)" style="--si_scilab_delay:0ms;--si_scilab_rise:3.6px">
+          <g class="si_scilab_point"><circle r="1.2"/></g>
+        </g>
+        <g transform="translate(8.65 8.98)" style="--si_scilab_delay:45ms;--si_scilab_rise:5px">
+          <g class="si_scilab_point"><circle r="1.2"/></g>
+        </g>
+        <g transform="translate(12.28 5.91)" style="--si_scilab_delay:90ms;--si_scilab_rise:5.7px">
+          <g class="si_scilab_point"><circle r="1.2"/></g>
+        </g>
+        <g transform="translate(15.33 8.57)" style="--si_scilab_delay:145ms;--si_scilab_rise:4.8px">
+          <g class="si_scilab_point"><circle r="1.2"/></g>
+        </g>
+        <g transform="translate(18.25 11.21)" style="--si_scilab_delay:200ms;--si_scilab_rise:4px">
+          <g class="si_scilab_point"><circle r="1.2"/></g>
+        </g>
+        <g transform="translate(8.65 16.85)" style="--si_scilab_delay:180ms;--si_scilab_rise:2.6px">
+          <g class="si_scilab_point"><circle r="1.2"/></g>
+        </g>
+        <g transform="translate(11.96 11.29)" style="--si_scilab_delay:250ms;--si_scilab_rise:4.6px">
+          <g class="si_scilab_point"><circle r="1.2"/></g>
+        </g>
+        <g transform="translate(15.04 13.72)" style="--si_scilab_delay:305ms;--si_scilab_rise:3.5px">
+          <g class="si_scilab_point"><circle r="1.2"/></g>
+        </g>
+        <g transform="translate(18.4 15.94)" style="--si_scilab_delay:360ms;--si_scilab_rise:2.8px">
+          <g class="si_scilab_point"><circle r="1.2"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
