@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sailsdotjs" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_sailsdotjs_main {
+        transform-origin: 12px 22.5px;
+        --si_sailsdotjs_motion: si_sailsdotjs_gust 750ms;
+      }
+      .si_sailsdotjs_panel {
+        transform-origin: 12px 22.5px;
+        --si_sailsdotjs_motion: si_sailsdotjs_ripple 800ms;
+      }
+      .si_sailsdotjs_jib {
+        transform-origin: 14.45px 22.5px;
+        --si_sailsdotjs_motion: si_sailsdotjs_follow 800ms;
+      }
+      .si_sailsdotjs_auto > g { transform-origin: inherit }
+      .si_sailsdotjs_auto, svg.si_sailsdotjs:hover .si_sailsdotjs_auto > g {
+        animation: var(--si_sailsdotjs_motion) cubic-bezier(.36,0,.24,1);
+      }
+      svg.si_sailsdotjs:hover .si_sailsdotjs_auto { transform: none !important }
+      @keyframes si_sailsdotjs_gust {
+        0%, 100% { transform: skewX(0deg) scale(1) }
+        15% { transform: skewX(-3deg) scale(.76,1.023) }
+        38% { transform: skewX(1.45deg) scale(1.045,.946) }
+        58% { transform: skewX(-1.65deg) scale(.93,1.025) }
+        78% { transform: skewX(.65deg) scale(1.021,.987) }
+      }
+      @keyframes si_sailsdotjs_ripple {
+        0%, 8%, 100% { transform: scaleY(1) }
+        23% { transform: scaleY(.65) }
+        45% { transform: scaleY(1.33) }
+        64% { transform: scaleY(.88) }
+        82% { transform: scaleY(1.047) }
+      }
+      @keyframes si_sailsdotjs_follow {
+        0%, 16%, 100% { transform: skewX(0deg) scale(1) }
+        31% { transform: skewX(2.7deg) scale(.72,1.05) }
+        51% { transform: skewX(-4.6deg) scale(1.083,.91) }
+        69% { transform: skewX(1.3deg) scale(.927,1.048) }
+        84% { transform: skewX(-.6deg) scale(1.024,.983) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_sailsdotjs_canvas">
+      <path d="M12 2.18C12 1.62 11.44 1.3 10.95 1.58C5.06 4.9 1.5 9.53 1.5 15.32C1.5 17.72 2.06 19.98 3.1 21.91Q3.42 22.5 4.09 22.5H11.12Q12 22.5 12 21.62Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_sailsdotjs_auto si_sailsdotjs_main">
+    <g>
+      <g clip-path="url(#si_sailsdotjs_canvas)">
+        <path fill="#08BAC1" d="M0 0H14V24H0Z"/>
+        <g class="si_sailsdotjs_auto si_sailsdotjs_panel">
+          <g>
+            <path fill="#1795F2" d="M1 23C3.8 18.98 9.12 20.14 13 12V24H1Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_sailsdotjs_auto si_sailsdotjs_jib">
+    <g>
+      <path fill="#1795F2" d="M14.45 9.93C14.45 9.25 15.34 9 15.7 9.59L22.39 21.27C22.72 21.85 22.31 22.5 21.65 22.5H15.33Q14.45 22.5 14.45 21.62Z"/>
+    </g>
+  </g>
+</svg>
