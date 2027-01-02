@@ -2530,5 +2530,6 @@ const simpleIcons = {
 "si_reactos":{"title":"ReactOS","slug":"reactos","hex":"0088CC","source":"https://github.com/reactos/press-media/tree/48089e09e0c7e828f1eb81e5ea0d8da85ec41dc3","group":5,"jelly":"Globe"},
 "si_readthedocs":{"title":"Read the Docs","slug":"readthedocs","hex":"000000","source":"https://github.com/readthedocs/readthedocs.org/blob/d8f71fff113d8f63e7eeed1fc1f5456a132b2d3e/docs/img/logo.svg","group":8,"jelly":"Knowledge"},
 "si_readdotcv":{"title":"Read.cv","slug":"readdotcv","hex":"111111","source":"https://read.cv/support/faq","group":8,"jelly":"File"},
-"si_readme":{"title":"ReadMe","slug":"readme","hex":"018EF5","source":"https://readme.com","group":5,"jelly":"Knowledge"}
+"si_readme":{"title":"ReadMe","slug":"readme","hex":"018EF5","source":"https://readme.com","group":5,"jelly":"Knowledge"},
+"si_reason":{"title":"Reason","slug":"reason","hex":"DD4B39","source":"https://github.com/reasonml/reasonml.github.io/blob/18dc62ad841f0def6551a65e41083c9d5784da93/website/static/img/reason.svg","group":1,"jelly":"Code"}
 }
