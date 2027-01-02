@@ -2582,5 +2582,6 @@ const simpleIcons = {
 "si_revealdotjs":{"title":"reveal.js","slug":"revealdotjs","hex":"F2E142","source":"https://revealjs.com","group":3,"jelly":"Sidebar"},
 "si_revenuecat":{"title":"RevenueCat","slug":"revenuecat","hex":"F2545B","source":"https://www.revenuecat.com/integrations","group":1,"jelly":"Wallet"},
 "si_reverbnation":{"title":"ReverbNation","slug":"reverbnation","hex":"E43526","source":"https://www.reverbnation.com","group":1,"jelly":"Star"},
-"si_revoltdotchat":{"title":"Revolt.chat","slug":"revoltdotchat","hex":"FF4655","source":"https://app.revolt.chat/assets/badges/revolt_r.svg","aliases":{"aka":["revolt"]},"group":1,"jelly":"Reply"}
+"si_revoltdotchat":{"title":"Revolt.chat","slug":"revoltdotchat","hex":"FF4655","source":"https://app.revolt.chat/assets/badges/revolt_r.svg","aliases":{"aka":["revolt"]},"group":1,"jelly":"Reply"},
+"si_revolut":{"title":"Revolut","slug":"revolut","hex":"191C1F","source":"https://developer.revolut.com/docs/resources/marketing-assets-guidelines/marketing-guidelines","group":8,"jelly":"Wallet"}
 }

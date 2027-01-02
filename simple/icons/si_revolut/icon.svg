@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_revolut" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_revolut_stem, .si_revolut_stem > g { transform-origin: 5.6px 7px }
+    .si_revolut_leg, .si_revolut_leg > g { transform-origin: 9.45px 12.6px }
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_revolut_drop {
+        0%   { transform: translateY(0) scale(1.14,.21) }
+        23%  { transform: translateY(0) scale(.9,1.043) }
+        34%  { transform: translateY(1.52px) scale(1.15,.9) }
+        46%  { transform: translateY(-.33px) scale(.96,1.022) }
+        57%  { transform: translateY(.26px) scale(1.025,.983) }
+        68%,100% { transform: translateY(0) scale(1,1) }
+      }
+      @keyframes si_revolut_sweep {
+        0%,12% { stroke-dashoffset: 36 }
+        59%,100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_revolut_kick {
+        0%,52% { transform: rotate(9deg) scale(.08,.08); opacity: 0 }
+        54% { transform: rotate(9deg) scale(.08,.08); opacity: 1 }
+        73% { transform: rotate(-5deg) scale(1.075,1.06) }
+        84% { transform: rotate(2.5deg) scale(.966,.97) }
+        93% { transform: rotate(-1deg) scale(1.018,1.01) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      .si_revolut_stem, svg.si_revolut:hover .si_revolut_stem > g {
+        animation: si_revolut_drop .8s cubic-bezier(.36,0,.27,1)
+      }
+      .si_revolut_bowl, svg.si_revolut:hover .si_revolut_bowl > g {
+        animation: si_revolut_sweep .8s cubic-bezier(.42,0,.48,1)
+      }
+      .si_revolut_leg, svg.si_revolut:hover .si_revolut_leg > g {
+        animation: si_revolut_kick .8s cubic-bezier(.3,0,.24,1)
+      }
+      svg.si_revolut:hover .si_revolut_stem, svg.si_revolut:hover .si_revolut_leg {
+        transform: none !important
+      }
+      svg.si_revolut:hover .si_revolut_leg { opacity: 1 !important }
+      svg.si_revolut:hover .si_revolut_bowl { stroke-dashoffset: 0 !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_revolut_ink" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_revolut_bowl">
+        <g>
+          <path d="M0 3.3H13.45C19.46 3.3 19.46 12 13.45 12H7.6"
+                fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-dasharray="36 48"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_revolut_stem">
+    <g>
+      <path fill="#14C292" d="M4.58 7H6.62Q7.54 7 7.54 7.92V21.36Q7.54 22.4 6.5 22.4H4.7Q3.66 22.4 3.66 21.36V7.92Q3.66 7 4.58 7Z"/>
+    </g>
+  </g>
+  <g class="si_revolut_leg">
+    <g>
+      <path fill="#8159F4" d="M9.45 12.6H13.33L20.08 21.31C20.47 21.81 20.13 22.4 19.54 22.4H16.67Q15.9 22.4 15.43 21.74L9.76 13.94Q9.45 13.51 9.45 13Z"/>
+    </g>
+  </g>
+  <path fill="#946FFF" mask="url(#si_revolut_ink)" d="M5.3 1.6H13.56C17.14 1.6 19.9 4.21 19.9 7.64C19.9 11.06 17.12 13.7 13.56 13.7H10.18Q9.45 13.7 9.45 12.97V11.11Q9.45 10.28 10.28 10.28H13.22C14.87 10.28 16.08 9.2 16.08 7.64C16.08 6.09 14.87 5 13.22 5H4.57Q3.66 5 3.66 4.09V3.24Q3.66 1.6 5.3 1.6Z"/>
+</svg>
