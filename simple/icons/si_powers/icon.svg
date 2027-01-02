@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_powers">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_powers_frame, .si_powers_stamp, .si_powers_frame > g, .si_powers_stamp > g {
+        transform-origin: 12px 12px;
+      }
+      .si_powers_glint, .si_powers_glint > g { transform-origin: 6.2px 9.32px }
+      .si_powers_frame, svg.si_powers:hover .si_powers_frame > g {
+        animation: si_powers_open 760ms cubic-bezier(.34,0,.32,1);
+      }
+      .si_powers_stamp, svg.si_powers:hover .si_powers_stamp > g {
+        animation: si_powers_strike 800ms cubic-bezier(.35,0,.3,1);
+      }
+      .si_powers_glint, svg.si_powers:hover .si_powers_glint > g {
+        animation: si_powers_gloss 800ms ease-in-out;
+      }
+      svg.si_powers:hover :is(.si_powers_frame,.si_powers_stamp,.si_powers_glint) {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_powers_open {
+        0%   { transform: rotate(-5deg) scale(.74,.24) }
+        14%  { transform: rotate(-2deg) scale(1.04,.38) }
+        35%  { transform: rotate(1deg) scale(.97,1.23) }
+        58%  { transform: rotate(0deg) scale(1.045,.9) }
+        78%  { transform: rotate(0deg) scale(.987,1.045) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_powers_strike {
+        0%, 14% { opacity: 0; transform: translateY(0) rotate(-12deg) scale(.1,.1) }
+        23%  { opacity: 1; transform: translateY(-.1px) rotate(-5deg) scale(.53,.58) }
+        34%  { transform: translateY(-.24px) rotate(2deg) scale(.99,1.12) }
+        55%  { transform: translateY(.1px) rotate(0deg) scale(.98,.83) }
+        73%  { transform: translateY(-.04px) rotate(0deg) scale(1,1.05) }
+        87%  { transform: translateY(0) rotate(0deg) scale(1,.975) }
+        100% { transform: translateY(0) rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_powers_gloss {
+        0%, 32% { opacity: 0; transform: translate(-2.5px,1.71px) scale(.3) }
+        43%  { opacity: 1; transform: translate(-1.6px,1.1px) scale(.8) }
+        66%  { transform: translate(2.8px,-1.91px) scale(1.22) }
+        88%  { transform: translate(-.32px,.22px) scale(.93) }
+        100% { transform: translate(0,0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_powers_frame" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path stroke="#e73e32" d="M2.3 12 12 5.35 21.7 12 12 18.65Z"/>
+      <path stroke="#ff6956" d="M2.3 12 12 5.35 21.7 12"/>
+      <g class="si_powers_glint">
+        <g>
+          <path stroke="#fff6ef" stroke-width=".74" d="M5.32 9.93 7.08 8.72"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_powers_stamp" fill="#e73e32">
+    <g>
+      <path fill-rule="evenodd" d="M10.08 9.26H12.86C14.19 9.26 14.98 9.85 14.98 10.94S14.19 12.61 12.86 12.61H12V13.58Q12 13.84 12.26 13.84H12.6Q12.92 13.84 12.92 14.16V14.48Q12.92 14.8 12.6 14.8H10.08Q9.76 14.8 9.76 14.48V14.16Q9.76 13.84 10.08 13.84H10.26Q10.55 13.84 10.55 13.55V10.5Q10.55 10.22 10.26 10.22H10.08Q9.76 10.22 9.76 9.9V9.58Q9.76 9.26 10.08 9.26ZM12 10.22V11.66H12.77Q13.56 11.66 13.56 10.94T12.77 10.22Z"/>
+    </g>
+  </g>
+</svg>

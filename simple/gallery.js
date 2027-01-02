@@ -2377,5 +2377,6 @@ const simpleIcons = {
 "si_postcss":{"title":"PostCSS","slug":"postcss","hex":"DD3A0A","source":"https://postcss.org","group":1,"jelly":"Target"},
 "si_posthog":{"title":"PostHog","slug":"posthog","hex":"000000","source":"https://posthog.com/handbook/company/brand-assets","guidelines":"https://posthog.com/handbook/company/brand-assets","group":8,"jelly":"Priority"},
 "si_postiz":{"title":"Postiz","slug":"postiz","hex":"612BD3","source":"https://postiz.com","group":6,"jelly":"Copy"},
-"si_postmates":{"title":"Postmates","slug":"postmates","hex":"FFDF18","source":"https://postmates.com/press-and-media","group":3,"jelly":"Star"}
+"si_postmates":{"title":"Postmates","slug":"postmates","hex":"FFDF18","source":"https://postmates.com/press-and-media","group":3,"jelly":"Star"},
+"si_powers":{"title":"POWERS","slug":"powers","hex":"E74536","source":"https://www.powerswhiskey.com","group":1,"jelly":"Gem"}
 }
