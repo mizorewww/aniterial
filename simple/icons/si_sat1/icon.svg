@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sat1" width="128" height="128" viewBox="0 0 24 24" fill="#3FB5FC">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_sat1 .si_sat1_sphere,
+      svg.si_sat1:hover .si_sat1_bounce {
+        transform-origin: 12px 12px;
+        animation: si_sat1_spring 750ms ease-in-out;
+      }
+      svg.si_sat1 .si_sat1_panel,
+      svg.si_sat1:hover .si_sat1_panel > path {
+        transform-origin: 5.65px 17.2px;
+        animation: si_sat1_fan 520ms ease-in-out var(--si_sat1_delay) backwards;
+      }
+      svg.si_sat1:hover .si_sat1_sphere,
+      svg.si_sat1:hover .si_sat1_panel {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_sat1_spring {
+        0%   { transform: scale(.88,.79); }
+        26%  { transform: scale(1.035,.94); }
+        50%  { transform: scale(.978,1.026); }
+        75%  { transform: scale(1.012,.989); }
+        100% { transform: scale(1); }
+      }
+      @keyframes si_sat1_fan {
+        0%   { opacity: 0; transform: rotate(var(--si_sat1_angle,21deg)) scale(.16); }
+        18%  { opacity: 1; }
+        49%  { transform: rotate(-.85deg) scale(var(--si_sat1_peak,1.019)); }
+        72%  { transform: rotate(.75deg) scale(.965); }
+        88%  { transform: rotate(-.2deg) scale(1.007); }
+        100% { transform: rotate(0deg) scale(1); }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_sat1_sphere">
+    <g class="si_sat1_bounce">
+      <g class="si_sat1_panel" style="--si_sat1_delay:0ms" fill="#0788EE">
+        <path d="M4.57 16.08C2.87 14.59 1.53 12.51 1.62 10.84C1.75 8.48 3.19 5.84 5.02 4.26Q5.3 4.04 5.13 4.37C3.28 7.69 3.28 11.62 4.87 15.87Q5.03 16.47 4.57 16.08Z"/>
+      </g>
+      <g class="si_sat1_panel" style="--si_sat1_delay:40ms">
+        <path d="M5.52 15.31C4.49 11 4.67 4.74 7.69 2.64C9.35 1.49 12.29 1.21 14.58 1.84Q15.28 2.04 14.74 2.49C10.58 5.71 7.78 10.77 6.01 15.37Q5.72 16.07 5.52 15.31Z"/>
+      </g>
+      <g class="si_sat1_panel" style="--si_sat1_delay:80ms" fill="#0788EE">
+        <path d="M6.79 15.73C9.08 10.96 12.98 5.39 16.4 3.08Q16.89 2.74 17.4 3.06C19.25 4.18 20.8 5.92 21.56 7.94Q21.77 8.49 21.32 8.93C17.98 12.17 11.99 14.84 7.12 16.13Q6.46 16.3 6.79 15.73Z"/>
+      </g>
+      <g class="si_sat1_panel" style="--si_sat1_delay:120ms">
+        <path d="M7.59 16.99C13.3 15.95 18.39 13.69 21.68 10.53Q22.32 9.92 22.41 10.81C22.72 13.78 21.67 16.92 19.33 18.29C16.93 19.69 11.83 19.2 7.56 17.51Q6.77 17.18 7.59 16.99Z"/>
+      </g>
+      <g class="si_sat1_panel" style="--si_sat1_delay:160ms;--si_sat1_angle:14deg" fill="#0788EE">
+        <path d="M7.21 18.42C11.66 20.48 16.25 20.82 19.15 19.32Q19.67 19.06 19.29 19.47C17.42 21.37 14.15 22.66 11.87 22.45C10.91 22.36 8.12 20.78 6.87 18.83Q6.33 17.99 7.21 18.42Z"/>
+      </g>
+      <g class="si_sat1_panel" style="--si_sat1_delay:200ms;--si_sat1_peak:1.083">
+        <path d="M5.95 18.58C6.62 19.76 7.67 20.9 9.14 21.8Q9.59 22.08 9.04 21.99C8.09 21.8 6.67 21.15 5.99 20.62Q5.5 20.23 5.55 18.69Q5.59 17.96 5.95 18.58Z"/>
+      </g>
+      <g class="si_sat1_panel" style="--si_sat1_delay:240ms;--si_sat1_peak:1.11" fill="#0788EE">
+        <path d="M3.15 17.85Q3.82 17.95 4.62 17.68Q5.02 17.55 4.87 17.97Q4.61 18.59 4.61 19.33Q4.61 19.75 4.25 19.48Q3.51 18.87 2.98 18.15Q2.73 17.78 3.15 17.85Z"/>
+      </g>
+      <g class="si_sat1_panel" style="--si_sat1_delay:280ms;--si_sat1_peak:1.095;--si_sat1_angle:8deg">
+        <path d="M1.68 13.35Q2.51 15.02 4.36 16.63Q4.77 16.99 4.21 17.02C3.26 17.07 2.56 16.78 2.32 16.28Q1.69 14.96 1.49 13.39Q1.42 12.84 1.68 13.35Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

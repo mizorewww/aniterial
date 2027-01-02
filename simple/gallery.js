@@ -2671,5 +2671,6 @@ const simpleIcons = {
 "si_saopaulometro":{"title":"São Paulo Metro","slug":"saopaulometro","hex":"004382","source":"https://commons.wikimedia.org/wiki/File:Sao_Paulo_Metro_Logo.svg","group":5,"jelly":"ArrowRight"},
 "si_sap":{"title":"SAP","slug":"sap","hex":"0FAAFF","source":"https://www.sap.com","group":5,"jelly":"Tag"},
 "si_sartorius":{"title":"Sartorius","slug":"sartorius","hex":"FFED00","source":"https://www.sartorius.com","group":3,"jelly":"Tools"},
-"si_sass":{"title":"Sass","slug":"sass","hex":"CC6699","source":"https://sass-lang.com/styleguide/brand","guidelines":"https://sass-lang.com/styleguide/brand","license":{"type":"CC-BY-NC-SA-3.0"},"group":7,"jelly":"Like"}
+"si_sass":{"title":"Sass","slug":"sass","hex":"CC6699","source":"https://sass-lang.com/styleguide/brand","guidelines":"https://sass-lang.com/styleguide/brand","license":{"type":"CC-BY-NC-SA-3.0"},"group":7,"jelly":"Like"},
+"si_sat1":{"title":"Sat.1","slug":"sat1","hex":"047DA3","source":"https://www.prosiebensat1.com/presse/downloads/logos","group":5,"jelly":"Globe"}
 }
