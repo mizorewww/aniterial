@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rabbitmq" width="128" height="128" viewBox="0 0 24 24" fill="#FF6909">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rabbitmq_first, .si_rabbitmq_next, .si_rabbitmq_body {
+        transform-origin: 12px 9.95px;
+      }
+      .si_rabbitmq_first { --si_rabbitmq_action: si_rabbitmq_receive }
+      .si_rabbitmq_next { --si_rabbitmq_action: si_rabbitmq_relay }
+      .si_rabbitmq_body { --si_rabbitmq_action: si_rabbitmq_land }
+      .si_rabbitmq_auto, svg.si_rabbitmq:hover .si_rabbitmq_replay {
+        animation: var(--si_rabbitmq_action) .8s cubic-bezier(.36,0,.28,1);
+      }
+      svg.si_rabbitmq:hover .si_rabbitmq_auto { transform: none !important }
+      @keyframes si_rabbitmq_receive {
+        0%, 75%, 100% { transform: scaleY(1) }
+        15% { transform: scaleY(.48) }
+        31% { transform: scaleY(1.1) }
+        47% { transform: scaleY(.87) }
+        61% { transform: scaleY(1.035) }
+      }
+      @keyframes si_rabbitmq_relay {
+        0%, 18%, 95%, 100% { transform: scaleY(1) }
+        34% { transform: scaleY(.58) }
+        51% { transform: scaleY(1.12) }
+        67% { transform: scaleY(.88) }
+        82% { transform: scaleY(1.04) }
+      }
+      @keyframes si_rabbitmq_land {
+        0%, 100% { transform: translateY(0) scale(1,1) }
+        15% { transform: translateY(.35px) scale(1.018,.98) }
+        26% { transform: translateY(-.09px) scale(.99,1.01) }
+        34% { transform: translateY(.48px) scale(1.026,.96) }
+        44% { transform: translateY(.05px) scale(1,1) }
+        54% { transform: translateY(.84px) scale(1.054,.914) }
+        69% { transform: translateY(-.2px) scale(.98,1.025) }
+        84% { transform: translateY(.15px) scale(1.012,.99) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rabbitmq_body si_rabbitmq_auto">
+    <g class="si_rabbitmq_body si_rabbitmq_replay">
+      <path fill-rule="evenodd" d="M1.75 9.95H9.35Q9.75 10.2 10.6 10.2H20.15C21.48 10.2 22.25 11.05 22.25 11.95V20.55Q22.25 22.25 20.55 22.25H3.45Q1.75 22.25 1.75 20.55Z
+        M15.2 14H17Q18.2 14 18.2 15.2V17Q18.2 18.2 17 18.2H15.2Q14 18.2 14 17V15.2Q14 14 15.2 14Z"/>
+      <g class="si_rabbitmq_first si_rabbitmq_auto">
+        <g class="si_rabbitmq_first si_rabbitmq_replay">
+          <path d="M1.75 10.6V3.05Q1.75 1.75 3.05 1.75H4.55Q5.85 1.75 5.85 3.05V8.85Q5.85 9.95 6.95 9.95V10.6Z"/>
+        </g>
+      </g>
+      <g class="si_rabbitmq_next si_rabbitmq_auto">
+        <g class="si_rabbitmq_next si_rabbitmq_replay">
+          <path fill="#FF9C38" d="M8.85 9.95Q9.95 9.95 9.95 8.85V3.05Q9.95 1.75 11.25 1.75H12.75Q14.05 1.75 14.05 3.05V8.85Q14.05 9.95 15.15 9.95H20.35C21.47 9.95 22.25 10.7 22.25 11.85V13.75C22.25 12.05 21.52 11.2 20.05 11.2H10.8Q9.45 11.2 8.85 9.95Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

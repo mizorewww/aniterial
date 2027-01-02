@@ -2492,5 +2492,6 @@ const simpleIcons = {
 "si_qwiklabs":{"title":"Qwiklabs","slug":"qwiklabs","hex":"F5CD0E","source":"https://www.cloudskillsboost.google","group":3,"jelly":"Lightbulb"},
 "si_qzone":{"title":"Qzone","slug":"qzone","hex":"FECE00","source":"https://qzone.qq.com","group":3,"jelly":"Star"},
 "si_r":{"title":"R","slug":"r","hex":"276DC3","source":"https://www.r-project.org/logo/","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Context"},
-"si_r3":{"title":"R3","slug":"r3","hex":"EC1D24","source":"https://www.r3.com","guidelines":"https://www.r3.com/contact-press-media/","group":1,"jelly":"More"}
+"si_r3":{"title":"R3","slug":"r3","hex":"EC1D24","source":"https://www.r3.com","guidelines":"https://www.r3.com/contact-press-media/","group":1,"jelly":"More"},
+"si_rabbitmq":{"title":"RabbitMQ","slug":"rabbitmq","hex":"FF6600","source":"https://www.rabbitmq.com","guidelines":"https://www.rabbitmq.com/trademark-guidelines.html","group":2,"jelly":"Memory"}
 }
