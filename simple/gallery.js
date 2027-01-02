@@ -2361,5 +2361,6 @@ const simpleIcons = {
 "si_polars":{"title":"Polars","slug":"polars","hex":"0075FF","source":"https://pola.rs","group":5,"jelly":"Board"},
 "si_polestar":{"title":"Polestar","slug":"polestar","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:Polestar_logo_2020.svg","group":8,"jelly":"Sparkles"},
 "si_polkadot":{"title":"Polkadot","slug":"polkadot","hex":"E6007A","source":"https://polkadot.network/brand-assets/","guidelines":"https://polkadot.network/brand-assets/","group":7,"jelly":"Group"},
-"si_poly":{"title":"Poly","slug":"poly","hex":"EB3C00","source":"https://www.poly.com","group":2,"jelly":"Connect"}
+"si_poly":{"title":"Poly","slug":"poly","hex":"EB3C00","source":"https://www.poly.com","group":2,"jelly":"Connect"},
+"si_polygon":{"title":"Polygon","slug":"polygon","hex":"7B3FE4","source":"https://www.polygon.technology","guidelines":"https://polygon.technology/brandguidelines","aliases":{"aka":["Matic"]},"group":6,"jelly":"Link"}
 }

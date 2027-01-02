@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 24 24" class="si_polygon" fill="#7B3FE4">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_polygon_hook { transform-origin:12px 17.4px }
+      .si_polygon_pin, .si_polygon_inset { transform-origin:12px 12px }
+      .si_polygon_auto.si_polygon_hook, svg.si_polygon:hover .si_polygon_again.si_polygon_hook {
+        animation:si_polygon_join 690ms cubic-bezier(.37,0,.25,1) backwards;
+      }
+      .si_polygon_upper .si_polygon_auto.si_polygon_hook, svg.si_polygon:hover .si_polygon_upper .si_polygon_again.si_polygon_hook {
+        animation-delay:65ms;
+      }
+      .si_polygon_auto.si_polygon_pin, svg.si_polygon:hover .si_polygon_again.si_polygon_pin {
+        animation:si_polygon_extend 690ms ease-in-out;
+      }
+      .si_polygon_auto.si_polygon_inset, svg.si_polygon:hover .si_polygon_again.si_polygon_inset {
+        animation:si_polygon_lock 800ms ease-in-out;
+      }
+      svg.si_polygon:hover .si_polygon_auto { transform:none !important }
+      @keyframes si_polygon_join {
+        0% { transform:translate(-3.4px,.45px) rotate(-18deg) scale(.55,.72) }
+        46% { transform:translate(.08px,0) rotate(-3deg) scale(.91,1.1) }
+        66% { transform:translate(0,.12px) rotate(-1deg) scale(1.045,.94) }
+        84% { transform:translate(0,-.04px) rotate(.4deg) scale(.99,1.015) }
+        100% { transform:translate(0,0) rotate(0deg) scale(1) }
+      }
+      @keyframes si_polygon_extend {
+        0% { transform:scale(.76,.14) }
+        18% { transform:scale(1.14,.21) }
+        54% { transform:scale(.96,1.055) }
+        74% { transform:scale(1.03,.976) }
+        100% { transform:scale(1) }
+      }
+      @keyframes si_polygon_lock {
+        0%,32% { transform:translateY(0) scale(.82,.095) }
+        51% { transform:translateY(1.1px) scale(1.18,.4) }
+        70% { transform:translateY(-.13px) scale(.91,1.06) }
+        85% { transform:translateY(.1px) scale(1.05,.93) }
+        100% { transform:translateY(0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_polygon_auto si_polygon_hook">
+    <g class="si_polygon_again si_polygon_hook">
+      <path id="si_polygon_link" d="M9.42 9.87Q9.42 9.42 9.03 9.19L7.92 8.55Q7.34 8.21 6.76 8.55L2.1 11.25Q1.52 11.59 1.52 12.26V17.4Q1.52 18.07 2.1 18.4L6.76 21.1Q7.34 21.44 7.92 21.1L12.58 18.4A1.16 1.16 0 0 0 11.42 16.4L7.59 18.61Q7.34 18.76 7.09 18.61L4.09 16.88Q3.84 16.74 3.84 16.45V13.21Q3.84 12.92 4.09 12.78L7.09 11.04Q7.34 10.9 7.59 11.04L8.71 11.69Q9.42 12.1 9.42 11.28Z"/>
+    </g>
+  </g>
+  <g class="si_polygon_upper" transform="rotate(180 12 12)">
+    <g class="si_polygon_auto si_polygon_hook">
+      <g class="si_polygon_again si_polygon_hook">
+        <use xlink:href="#si_polygon_link"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_polygon_auto si_polygon_pin">
+    <g class="si_polygon_again si_polygon_pin">
+      <rect x="10.84" y="5.72" width="2.32" height="12.56" rx="1.16"/>
+    </g>
+  </g>
+  <g class="si_polygon_auto si_polygon_inset">
+    <g class="si_polygon_again si_polygon_inset">
+      <rect x="11.44" y="6.75" width="1.12" height="10.5" rx=".56" fill="#4EB6FF"/>
+    </g>
+  </g>
+</svg>
