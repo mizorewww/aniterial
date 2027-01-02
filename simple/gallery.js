@@ -2387,5 +2387,6 @@ const simpleIcons = {
 "si_premid":{"title":"PreMiD","slug":"premid","hex":"7289DA","source":"https://cdn.rcd.gg/PreMiD-icon.svg","group":5,"jelly":"Play"},
 "si_premierleague":{"title":"Premier League","slug":"premierleague","hex":"360D3A","source":"https://www.premierleague.com","group":7,"jelly":"Trophy"},
 "si_prepbytes":{"title":"PrepBytes","slug":"prepbytes","hex":"5A87C6","source":"https://www.prepbytes.com","group":5,"jelly":"Code"},
-"si_prestashop":{"title":"PrestaShop","slug":"prestashop","hex":"DF0067","source":"https://prestashop.com/brand-book","group":7,"jelly":"Cart"}
+"si_prestashop":{"title":"PrestaShop","slug":"prestashop","hex":"DF0067","source":"https://prestashop.com/brand-book","group":7,"jelly":"Cart"},
+"si_presto":{"title":"Presto","slug":"presto","hex":"5890FF","source":"https://github.com/prestodb/presto/blob/414ab2a6bbdcca6479c2615b048920adac34dd20/presto-docs/src/main/resources/logo/web/fb/dark-blue/Presto_FB_Lockups_DARKBLUE_BG-14.svg","group":5,"jelly":"More"}
 }

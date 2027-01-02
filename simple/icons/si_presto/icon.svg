@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_presto" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_presto_auto, .si_presto_auto > g {
+        transform-origin:var(--si_presto_pivot,12px) 12px;
+      }
+      .si_presto_auto, svg.si_presto:hover .si_presto_auto > g {
+        animation:var(--si_presto_action) var(--si_presto_time) ease-in-out var(--si_presto_wait,0ms);
+      }
+      svg.si_presto:hover .si_presto_auto {
+        transform:none!important;
+        fill:white!important;
+        stroke-width:0!important;
+      }
+      .si_presto_tile { --si_presto_action:si_presto_spring; --si_presto_time:730ms }
+      .si_presto_arrow { --si_presto_action:si_presto_push; --si_presto_time:755ms }
+      .si_presto_wave { --si_presto_action:si_presto_ripple; --si_presto_time:500ms }
+      @keyframes si_presto_spring {
+        0%,100% { transform:translateX(0) scale(1,1) }
+        17% { transform:translateX(-.32px) scale(.923,1.048) }
+        42% { transform:translateX(.28px) scale(1.048,.947) }
+        65% { transform:translateX(-.09px) scale(.978,1.017) }
+        83% { transform:translateX(.04px) scale(1.008,.993) }
+      }
+      @keyframes si_presto_push {
+        0%,100% { transform:translateX(0) }
+        18% { transform:translateX(-.74px) }
+        45% { transform:translateX(.81px) }
+        68% { transform:translateX(-.2px) }
+        84% { transform:translateX(.07px) }
+      }
+      @keyframes si_presto_ripple {
+        0%,100% { transform:translateX(0) scale(1,1); fill:white; stroke-width:0 }
+        18% { transform:translateX(-.18px) scale(.975,.96); fill:#a1edff; stroke-width:0 }
+        42% { transform:translateX(.32px) scale(1.015,1.035); fill:white; stroke-width:.18 }
+        66% { transform:translateX(-.1px) scale(.99,.985); stroke-width:0 }
+        84% { transform:translateX(.04px) scale(1,1.006) }
+      }
+    }
+  </style>
+  <g class="si_presto_auto si_presto_tile">
+    <g>
+      <path fill="#49bbff" d="M1.5 5.6A4.1 4.1 0 0 1 5.6 1.5h12.8a4.1 4.1 0 0 1 4.1 4.1L20 9H4Z"/>
+      <path fill="#3075f8" d="M1.5 5.6C6 2.5 17.7 2.5 22.5 5.6v12.8a4.1 4.1 0 0 1-4.1 4.1H5.6a4.1 4.1 0 0 1-4.1-4.1Z"/>
+      <g class="si_presto_auto si_presto_arrow" fill="white" stroke="white" stroke-width="0">
+        <g>
+          <g class="si_presto_auto si_presto_wave" style="--si_presto_pivot:10.5px">
+            <g>
+              <circle cx="4.5" cy="5.35" r=".64"/>
+              <circle cx="6.5" cy="7.55" r=".67"/>
+              <circle cx="8.5" cy="9.75" r=".7"/>
+              <circle cx="10.5" cy="12" r=".74"/>
+              <circle cx="8.5" cy="14.25" r=".7"/>
+              <circle cx="6.5" cy="16.45" r=".67"/>
+              <circle cx="4.5" cy="18.65" r=".64"/>
+            </g>
+          </g>
+          <g class="si_presto_auto si_presto_wave" style="--si_presto_pivot:14.7px;--si_presto_wait:150ms">
+            <g>
+              <circle cx="8.5" cy="5.35" r=".7"/>
+              <circle cx="10.5" cy="7.55" r=".74"/>
+              <circle cx="12.6" cy="9.75" r=".77"/>
+              <circle cx="14.7" cy="12" r=".81"/>
+              <circle cx="12.6" cy="14.25" r=".77"/>
+              <circle cx="10.5" cy="16.45" r=".74"/>
+              <circle cx="8.5" cy="18.65" r=".7"/>
+            </g>
+          </g>
+          <g class="si_presto_auto si_presto_wave" style="--si_presto_pivot:19px;--si_presto_wait:300ms">
+            <g>
+              <circle cx="12.6" cy="5.35" r=".77"/>
+              <circle cx="14.7" cy="7.55" r=".81"/>
+              <circle cx="16.8" cy="9.75" r=".86"/>
+              <circle cx="19" cy="12" r=".96"/>
+              <circle cx="16.8" cy="14.25" r=".86"/>
+              <circle cx="14.7" cy="16.45" r=".81"/>
+              <circle cx="12.6" cy="18.65" r=".77"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
