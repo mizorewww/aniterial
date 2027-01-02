@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_relay">
+  <style>
+    .si_relay_send{transform-origin:3.85px 7.5px}
+    .si_relay_receive{transform-origin:20.15px 16.5px}
+    .si_relay_pulse{opacity:0;stroke-dasharray:11 115}
+    @media (prefers-reduced-motion:no-preference){
+      .si_relay_auto.si_relay_send,svg.si_relay:hover .si_relay_replay.si_relay_send{animation:si_relay_launch .8s ease-in-out}
+      .si_relay_auto.si_relay_receive,svg.si_relay:hover .si_relay_replay.si_relay_receive{animation:si_relay_catch .8s ease-in-out}
+      .si_relay_auto.si_relay_pulse,svg.si_relay:hover .si_relay_replay.si_relay_pulse{animation:si_relay_travel .8s linear}
+      svg.si_relay:hover .si_relay_auto.si_relay_pulse{opacity:0!important}
+      svg.si_relay:hover .si_relay_auto:not(.si_relay_pulse){transform:none!important;fill:#f26800!important}
+      @keyframes si_relay_launch{
+        0%,43%,100%{transform:translateX(0) scale(1);fill:#f26800}
+        10%{transform:translateX(-.5px) scale(.83,1.22);fill:#ff9c12}
+        18%{transform:translateX(.57px) scale(1.23,.83);fill:#ffbe26}
+        26%{transform:translateX(-.21px) scale(.94,1.1);fill:#f26800}
+        34%{transform:translateX(.08px) scale(1.05,.96)}
+      }
+      @keyframes si_relay_travel{
+        0%,12%{stroke-dashoffset:11;opacity:0}
+        14%{stroke-dashoffset:8;opacity:1;animation-timing-function:cubic-bezier(.35,.24,.65,.76)}
+        71%{stroke-dashoffset:-100;opacity:1}
+        73%,100%{stroke-dashoffset:-103;opacity:0}
+      }
+      @keyframes si_relay_catch{
+        0%,62%{transform:translateX(0) scale(1);fill:#f26800}
+        70%{transform:translateX(.32px) scale(1.16,.84);fill:#ffbf29}
+        78%{transform:translateX(-.26px) scale(.93,1.28);fill:#ff9210}
+        86%{transform:translateX(.11px) scale(1.13,.94);fill:#f26800}
+        93%{transform:translateX(-.04px) scale(.98,1.04)}
+        100%{transform:translateX(0) scale(1);fill:#f26800}
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_relay_route" pathLength="100" d="M3.85 7.5H14.5a2.25 2.25 0 0 1 0 4.5h-5a2.25 2.25 0 0 0 0 4.5h10.65"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-linecap="round">
+    <use href="#si_relay_route" stroke="#ff931c" stroke-width="2"/>
+    <path fill="#f26800" d="M3.85 6.5H13c-3.33 0-4.23 1.67-9.15 1.67Zm16.3 11H11c3.33 0 4.23-1.67 9.15-1.67Z"/>
+    <g stroke="#ffdf58" stroke-width="2.22">
+      <use href="#si_relay_route" class="si_relay_pulse si_relay_auto"/>
+      <use href="#si_relay_route" class="si_relay_pulse si_relay_replay"/>
+    </g>
+  </g>
+  <g fill="#f26800">
+    <g class="si_relay_send si_relay_auto">
+      <g class="si_relay_send si_relay_replay"><circle cx="3.85" cy="7.5" r="2.35"/></g>
+    </g>
+    <g class="si_relay_receive si_relay_auto">
+      <g class="si_relay_receive si_relay_replay"><circle cx="20.15" cy="16.5" r="2.35"/></g>
+    </g>
+  </g>
+</svg>
