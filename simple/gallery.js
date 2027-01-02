@@ -2500,5 +2500,6 @@ const simpleIcons = {
 "si_radarr":{"title":"radarr","slug":"radarr","hex":"FFCB3D","source":"https://github.com/Radarr/Radarr/blob/5f624a147bb62d37b731d9a0ae02bfd338793962/Logo/Radarr.svg","group":3,"jelly":"Play"},
 "si_radiantearth":{"title":"Radiant Earth","slug":"radiantearth","hex":"469695","source":"https://radiant.earth","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Globe"},
 "si_radiofrance":{"title":"Radio France","slug":"radiofrance","hex":"2B00E7","source":"https://charte.radiofrance.fr/radiofrance.php","guidelines":"https://charte.radiofrance.fr","aliases":{"dup":[{"title":"Fip","hex":"E2007A"},{"title":"France Culture","hex":"762B84"},{"title":"France Inter","hex":"E20134"},{"title":"France Musique","hex":"A90042"},{"title":"Mouv'","hex":"5DFFA6"}]},"group":5,"jelly":"Voice"},
-"si_radixui":{"title":"Radix UI","slug":"radixui","hex":"161618","source":"https://www.radix-ui.com","group":8,"jelly":"Board"}
+"si_radixui":{"title":"Radix UI","slug":"radixui","hex":"161618","source":"https://www.radix-ui.com","group":8,"jelly":"Board"},
+"si_railway":{"title":"Railway","slug":"railway","hex":"0B0D0E","source":"https://railway.app","group":8,"jelly":"Workflow"}
 }

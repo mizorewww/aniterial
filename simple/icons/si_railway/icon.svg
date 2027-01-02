@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_railway" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_railway_disc, .si_railway_disc > g { transform-origin: 12px 12px }
+    .si_railway_train, .si_railway_train > g { transform-origin: 12px 12px }
+    .si_railway_skid, .si_railway_skid > g { transform-origin: 17px 13px }
+    .si_railway_track, .si_railway_track > g { transform-origin: 12px 22.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_railway_disc, svg.si_railway:hover .si_railway_disc > g {
+        animation: si_railway_spring 740ms ease-in-out;
+      }
+      .si_railway_train, svg.si_railway:hover .si_railway_train > g {
+        animation: si_railway_express 750ms cubic-bezier(.45,0,.3,1);
+      }
+      .si_railway_skid, svg.si_railway:hover .si_railway_skid > g {
+        animation: si_railway_trail 800ms ease-in-out;
+      }
+      .si_railway_track, svg.si_railway:hover .si_railway_track > g {
+        animation: si_railway_bounce 800ms ease-in-out;
+      }
+      svg.si_railway:hover :is(.si_railway_disc,.si_railway_train,.si_railway_skid,.si_railway_track) {
+        transform: none !important;
+      }
+      @keyframes si_railway_spring {
+        0%, 100% { transform: translateX(0) scale(1) }
+        17% { transform: translateX(-.55px) scale(.91,1.052) }
+        45% { transform: translateX(.32px) scale(1.046,.936) }
+        65% { transform: translateX(-.16px) scale(.971,1.03) }
+        84% { transform: translateX(.07px) scale(1.012,.992) }
+      }
+      @keyframes si_railway_express {
+        0% { transform: translateX(-4.6px) }
+        15% { transform: translateX(-6.5px) }
+        46% { transform: translateX(1.3px) }
+        67% { transform: translateX(-.68px) }
+        85% { transform: translateX(.22px) }
+        100% { transform: translateX(0) }
+      }
+      @keyframes si_railway_trail {
+        0% { transform: translateX(-.8px) }
+        15%, 100% { transform: translateX(0) }
+        33% { transform: translateX(-2.85px) }
+        52% { transform: translateX(.13px) }
+        72% { transform: translateX(-.72px) }
+        88% { transform: translateX(.06px) }
+      }
+      @keyframes si_railway_bounce {
+        0%, 21%, 100% { transform: scaleY(1) }
+        47% { transform: scaleY(.76) }
+        65% { transform: scaleY(1.018) }
+        81% { transform: scaleY(.95) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_railway_rim">
+      <circle cx="12" cy="12" r="10.5"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_railway_disc" fill="#5542D3">
+    <g>
+      <g clip-path="url(#si_railway_rim)">
+        <g class="si_railway_train">
+          <g>
+            <path d="M-1 0H30V16.29H-1V15.15H16.24C18.17 15.15 19.37 13.97 19.37 12.33Q19.37 11.29 18.63 10.28C16.03 6.85 14.43 5.85 10.35 5.85H-1Z"/>
+            <path fill="#9175F8" d="M-1 7.17H10.35C13.81 7.17 15.28 7.94 17.52 10.96Q17.78 11.33 17.34 11.33H-1V10.15H9.42A.65.65 0 0 0 9.42 8.85H-1Z"/>
+            <g class="si_railway_skid" fill="#9175F8">
+              <g>
+                <path d="M-1 12.67H17.67Q18.04 12.67 17.87 13C17.58 13.57 17.07 13.85 16.24 13.85H-1Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="si_railway_track">
+          <g>
+            <path d="M0 17.61H24V24H0Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
