@@ -2412,5 +2412,6 @@ const simpleIcons = {
 "si_progress":{"title":"Progress","slug":"progress","hex":"5CE500","source":"https://www.progress.com","guidelines":"https://www.progress.com/legal/trademarks/trademarks-use-policy","group":4,"jelly":"Priority"},
 "si_prometheus":{"title":"Prometheus","slug":"prometheus","hex":"E6522C","source":"https://prometheus.io","group":1,"jelly":"Flame"},
 "si_pronounsdotpage":{"title":"Pronouns.page","slug":"pronounsdotpage","hex":"C71585","source":"https://pronouns.page/design","group":7,"jelly":"Link"},
-"si_prosemirror":{"title":"ProseMirror","slug":"prosemirror","hex":"000000","source":"https://github.com/ProseMirror/prosemirror/blob/e30c5109570a6c05abab853c29920eb614dd8e35/assets/prosemirror_light.svg","group":8,"jelly":"Edit"}
+"si_prosemirror":{"title":"ProseMirror","slug":"prosemirror","hex":"000000","source":"https://github.com/ProseMirror/prosemirror/blob/e30c5109570a6c05abab853c29920eb614dd8e35/assets/prosemirror_light.svg","group":8,"jelly":"Edit"},
+"si_prosieben":{"title":"ProSieben","slug":"prosieben","hex":"E6000F","source":"https://www.prosieben.de","group":1,"jelly":"Stop"}
 }
