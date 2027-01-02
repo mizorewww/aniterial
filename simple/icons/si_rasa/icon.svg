@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rasa" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_rasa_message {
+        0%   { transform: scale(.27,.33); opacity: 0 }
+        9%   { transform: scale(.61,.24); opacity: 1 }
+        26%  { transform: scale(1.025,1.13) }
+        43%  { transform: scale(.992,.966) }
+        59%  { transform: scale(1,1.025) }
+        74%  { transform: scale(1.012,.973) }
+        84%  { transform: scale(.997,1.064) }
+        100% { transform: scale(1,1) }
+      }
+      @keyframes si_rasa_type {
+        0%   { transform: translateY(.85px) scale(.54,.24); opacity: 0; color: #49b6ff }
+        17%  { opacity: 1 }
+        42%  { transform: translateY(-.14px) scale(.97,1.1); color: #6536ec }
+        68%  { transform: translateY(.06px) scale(1.035,.945) }
+        87%  { transform: translateY(-.02px) scale(.994,1.015) }
+        100% { transform: translateY(0) scale(1,1); color: #32165f }
+      }
+      .si_rasa_frame, svg.si_rasa:hover .si_rasa_frame > g {
+        transform-origin: 17px 14px;
+        animation: si_rasa_message 740ms ease-in-out;
+      }
+      .si_rasa_letter, svg.si_rasa:hover .si_rasa_letter > g {
+        transform-origin: var(--si_rasa_x) 10.5px;
+        animation: si_rasa_type 275ms ease-in-out var(--si_rasa_delay) backwards;
+      }
+      svg.si_rasa:hover .si_rasa_frame, svg.si_rasa:hover .si_rasa_letter {
+        opacity: 1 !important;
+        transform: none !important;
+        color: #32165f !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rasa_frame">
+    <g>
+      <path fill="#6935f5" d="M3.07 5.6H20.93Q22.9 5.6 22.9 7.57V13.43Q22.9 15.4 20.93 15.4H20V17.93Q20 18.72 19.28 18.34L14.88 15.4H3.07Q1.1 15.4 1.1 13.43V7.57Q1.1 5.6 3.07 5.6Z"/>
+      <path fill="#4cb7ff" d="M2.25 8.09Q2.25 6.39 3.95 6.39H20.27Q21.57 6.39 21.57 7.85L3.98 14.07Q2.25 14.07 2.25 12.35Z"/>
+      <path fill="#fafaff" d="M4.02 6.93H20.55Q21.57 6.93 21.57 7.95V13.05Q21.57 14.07 20.55 14.07H19.23Q18.67 14.07 18.67 14.63V16.34L15.54 14.24Q15.3 14.07 14.96 14.07H4.02Q3 14.07 3 13.05V7.95Q3 6.93 4.02 6.93Z"/>
+    </g>
+  </g>
+  <g fill="none" color="#32165f" stroke-width="1.06" stroke-linejoin="round" stroke-linecap="round">
+    <g class="si_rasa_letter" style="--si_rasa_x:5.57px;--si_rasa_delay:165ms">
+      <g stroke="currentColor">
+        <path d="M4.5 12.5V8.5H6.68V10.19L4.5 11.06M5.51 10.66L6.73 12.5"/>
+      </g>
+    </g>
+    <g class="si_rasa_letter" style="--si_rasa_x:9.56px;--si_rasa_delay:285ms">
+      <g stroke="currentColor">
+        <path d="M8.5 12.5V8.5H10.64V12.5M8.5 10.62H10.64"/>
+      </g>
+    </g>
+    <g class="si_rasa_letter" style="--si_rasa_x:13.92px;--si_rasa_delay:405ms">
+      <g stroke="currentColor">
+        <path d="M15.17 8.5H12.67V10.5H15.17V12.5H12.67"/>
+      </g>
+    </g>
+    <g class="si_rasa_letter" style="--si_rasa_x:18.44px;--si_rasa_delay:525ms">
+      <g stroke="currentColor">
+        <path d="M17.37 12.5V8.5H19.51V12.5M17.37 10.62H19.51"/>
+      </g>
+    </g>
+  </g>
+</svg>

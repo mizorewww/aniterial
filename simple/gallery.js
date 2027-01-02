@@ -2509,5 +2509,6 @@ const simpleIcons = {
 "si_ram":{"title":"Ram","slug":"ram","hex":"000000","source":"https://www.fcaci.com/x/RAMv15","guidelines":"https://www.fcaci.com/x/RAMv15","group":8,"jelly":"Approval"},
 "si_rancher":{"title":"Rancher","slug":"rancher","hex":"0075A8","source":"https://rancher.com/brand-guidelines/","guidelines":"https://rancher.com/brand-guidelines/","group":5,"jelly":"Database"},
 "si_rapid":{"title":"Rapid","slug":"rapid","hex":"0055DA","source":"https://rapidapi.com","group":5,"jelly":"Rocket"},
-"si_rarible":{"title":"Rarible","slug":"rarible","hex":"FEDA03","source":"https://rarible.com","group":3,"jelly":"Archive"}
+"si_rarible":{"title":"Rarible","slug":"rarible","hex":"FEDA03","source":"https://rarible.com","group":3,"jelly":"Archive"},
+"si_rasa":{"title":"Rasa","slug":"rasa","hex":"5A17EE","source":"https://rasa.com","group":6,"jelly":"Reply"}
 }
