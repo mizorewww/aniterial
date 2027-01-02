@@ -2485,5 +2485,6 @@ const simpleIcons = {
 "si_quicktime":{"title":"QuickTime","slug":"quicktime","hex":"1C69F0","source":"https://support.apple.com/quicktime","group":5,"jelly":"Play"},
 "si_quicktype":{"title":"quicktype","slug":"quicktype","hex":"159588","source":"https://github.com/glideapps/quicktype-xcode/blob/2f9a8d2ef2466358341142c3881d54e065b30a8c/media/logo.svg","group":5,"jelly":"Terminal"},
 "si_quizlet":{"title":"Quizlet","slug":"quizlet","hex":"4255FF","source":"https://quizlet.com","group":5,"jelly":"Knowledge"},
-"si_quora":{"title":"Quora","slug":"quora","hex":"B92B27","source":"https://www.quora.com","group":1,"jelly":"Mention"}
+"si_quora":{"title":"Quora","slug":"quora","hex":"B92B27","source":"https://www.quora.com","group":1,"jelly":"Mention"},
+"si_qwant":{"title":"Qwant","slug":"qwant","hex":"282B2F","source":"https://about.qwant.com","group":5,"jelly":"Sparkles"}
 }
