@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_relianceindustrieslimited" width="128" height="128" viewBox="0 0 24 24" fill="#EC9D0B">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_relianceindustrieslimited_sweep, .si_relianceindustrieslimited_sweep > g {
+        transform-origin: 12px 12px;
+      }
+      .si_relianceindustrieslimited_flame, .si_relianceindustrieslimited_flame > g,
+      .si_relianceindustrieslimited_core, .si_relianceindustrieslimited_core > g {
+        transform-origin: 9.35px 22.3px;
+      }
+      .si_relianceindustrieslimited_sweep, svg.si_relianceindustrieslimited:hover .si_relianceindustrieslimited_sweep > g {
+        animation: si_relianceindustrieslimited_curl 760ms ease-in-out;
+      }
+      .si_relianceindustrieslimited_flame, svg.si_relianceindustrieslimited:hover .si_relianceindustrieslimited_flame > g {
+        animation: si_relianceindustrieslimited_kindle 800ms ease-in-out;
+      }
+      .si_relianceindustrieslimited_core, svg.si_relianceindustrieslimited:hover .si_relianceindustrieslimited_core > g {
+        animation: si_relianceindustrieslimited_glow 800ms ease-in-out;
+      }
+      svg.si_relianceindustrieslimited:hover .si_relianceindustrieslimited_auto {
+        transform: none !important;
+        fill: inherit !important;
+      }
+      @keyframes si_relianceindustrieslimited_curl {
+        0%, 13% { transform: rotate(-15deg) scale(.94,.87); fill: #C37920 }
+        29% { transform: rotate(-8deg) scale(.91,1.02); fill: #E48A0B }
+        48% { transform: rotate(13deg) scale(1.045,1.01); fill: #FFB816 }
+        69% { transform: rotate(-4deg) scale(.98,1.015); fill: #E8970B }
+        86% { transform: rotate(1.3deg) scale(1.008,.99) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_relianceindustrieslimited_kindle {
+        0% { transform: rotate(-6deg) scale(.62,.6) }
+        10% { transform: rotate(-3deg) scale(.79,.7) }
+        26% { transform: rotate(3deg) scale(.8,1.21) }
+        45% { transform: rotate(-4deg) scale(1.04,.86) }
+        61% { transform: rotate(2deg) scale(.93,1.08) }
+        80% { transform: rotate(-1deg) scale(1.02,.96) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_relianceindustrieslimited_glow {
+        0% { transform: scale(.86,.82) translateY(-.34px) }
+        12% { transform: scale(.78,.72) translateY(-.26px) }
+        35% { transform: scale(.91,1.26) }
+        53% { transform: scale(1.1,.76) }
+        71% { transform: scale(.92,1.12) }
+        86% { transform: scale(1.03,.93) }
+        100% { transform: scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_relianceindustrieslimited_sweep si_relianceindustrieslimited_auto">
+    <g>
+      <path d="M7.44 21.98C3.8 20.19 1.55 16.45 1.55 12.14C1.55 6.24 6.19 1.55 12 1.55C17.81 1.55 22.45 6.24 22.45 12.14C22.45 15.84 20.83 19.09 18.14 21C17.26 21.63 16.08 21.58 15.39 20.77L11.94 16.64C11.69 16.34 11.86 15.98 12.25 15.95C14.23 15.8 15.57 14.4 15.57 12.56C15.57 10.51 13.93 9.04 11.72 9.04C8.3 9.04 5.55 12.03 5.55 16.17C5.55 18.34 6.19 20.38 7.44 21.98Z"/>
+      <g class="si_relianceindustrieslimited_flame si_relianceindustrieslimited_auto">
+        <g>
+          <path fill="#FF5C24" d="M9.18 13.49Q9.35 12.9 9.52 13.49C10.04 15.44 11.18 16.93 11.18 18.66C11.18 20.05 10.43 21.31 9.52 22.29Q9.35 22.48 9.18 22.29C8.27 21.31 7.52 20.05 7.52 18.66C7.52 16.93 8.66 15.44 9.18 13.49Z"/>
+          <g class="si_relianceindustrieslimited_core si_relianceindustrieslimited_auto">
+            <g>
+              <path fill="#FFD052" d="M9.35 16.8C9.04 17.8 8.36 18.66 8.36 19.68C8.36 20.56 8.86 21.48 9.35 22.18C9.84 21.48 10.34 20.56 10.34 19.68C10.34 18.66 9.66 17.8 9.35 16.8Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
