@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rubocop" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_rubocop_slit { stroke-dasharray: 14 24 }
+    .si_rubocop_pass { stroke-dasharray: 10 16 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rubocop_case, .si_rubocop_case > g { transform-origin: 12px 12px }
+      .si_rubocop_row, .si_rubocop_row > g { transform-origin: 4.5px 13px }
+      .si_rubocop_pass, .si_rubocop_pass > g { transform-origin: 18.2px 16.4px }
+
+      .si_rubocop_case, svg.si_rubocop:hover .si_rubocop_case > g {
+        animation: si_rubocop_press 750ms ease-in-out;
+      }
+      .si_rubocop_slit, svg.si_rubocop:hover .si_rubocop_slit > g {
+        animation: si_rubocop_scan 800ms ease-in-out;
+      }
+      .si_rubocop_row, svg.si_rubocop:hover .si_rubocop_row > g {
+        animation: si_rubocop_read 400ms 70ms ease-in-out;
+      }
+      .si_rubocop_row + .si_rubocop_row, svg.si_rubocop:hover .si_rubocop_row + .si_rubocop_row > g {
+        animation-delay: 155ms;
+      }
+      .si_rubocop_pass, svg.si_rubocop:hover .si_rubocop_pass > g {
+        animation: si_rubocop_confirm 800ms ease-out;
+      }
+      svg.si_rubocop:hover .si_rubocop_case,
+      svg.si_rubocop:hover .si_rubocop_row,
+      svg.si_rubocop:hover .si_rubocop_pass { transform: none !important }
+      svg.si_rubocop:hover .si_rubocop_pass { opacity: 1 !important; stroke-dashoffset: 0 !important }
+      svg.si_rubocop:hover .si_rubocop_slit { stroke-dasharray: 14 24 !important; stroke-dashoffset: 0 !important }
+
+      @keyframes si_rubocop_press {
+        0%, 100% { transform: translateX(0) scale(1) }
+        13% { transform: translateX(-.18px) scale(1.045,.91) }
+        32% { transform: translateX(-.32px) scale(.965,1.06) }
+        51% { transform: translateX(.34px) scale(1.02,.96) }
+        71% { transform: translateX(-.09px) scale(.985,1.015) }
+      }
+      @keyframes si_rubocop_scan {
+        0%, 10% { stroke-dasharray: 2.8 24; stroke-dashoffset: 0 }
+        46% { stroke-dasharray: 3 24; stroke-dashoffset: -10.6 }
+        69%, 100% { stroke-dasharray: 14 24; stroke-dashoffset: 0 }
+      }
+      @keyframes si_rubocop_read {
+        0%, 100% { transform: scaleX(1) }
+        34% { transform: scaleX(.52) }
+        75% { transform: scaleX(1.055) }
+      }
+      @keyframes si_rubocop_confirm {
+        0%, 45% { opacity: 0; stroke-dashoffset: 10; transform: translateY(.5px) scale(.8,.72) }
+        49% { opacity: 1; stroke-dashoffset: 9; transform: translateY(.48px) scale(.83,.76) }
+        71% { opacity: 1; stroke-dashoffset: 0; transform: translateY(.32px) scale(1.13,1.1) }
+        84% { transform: translateY(.02px) scale(.94,.96) }
+        93% { transform: translateY(.07px) scale(1.025,1.02) }
+        100% { opacity: 1; stroke-dashoffset: 0; transform: translateY(0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rubocop_case">
+    <g>
+      <path fill="#804BFF" d="M5 4.5h14a3.5 3.5 0 0 1 3.5 3.5v2a2 2 0 0 1-2 2h-4.3a3.8 3.8 0 0 0-3.8 3.8v1.7a2 2 0 0 1-2 2H5A3.5 3.5 0 0 1 1.5 16V8A3.5 3.5 0 0 1 5 4.5Z"/>
+      <rect x="3" y="6" width="18" height="4.25" rx="2.125" fill="#431CA8"/>
+      <g class="si_rubocop_slit" stroke="#2BE6B0" stroke-width="1.55" stroke-linecap="round">
+        <g><path d="M5.2 8.125h13.6"/></g>
+      </g>
+      <g fill="none" stroke="#E4D6FF" stroke-width="1.8" stroke-linecap="round">
+        <g class="si_rubocop_row">
+          <g><path d="M4.5 13h6.1"/></g>
+        </g>
+        <g class="si_rubocop_row">
+          <g><path d="M4.5 16.4h4"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_rubocop_pass" fill="none" stroke="#FF2753" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round">
+    <g><path d="M15.4 16.35l1.95 1.95 3.9-3.9"/></g>
+  </g>
+</svg>

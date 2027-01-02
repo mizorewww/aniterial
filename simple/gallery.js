@@ -2635,5 +2635,6 @@ const simpleIcons = {
 "si_rte":{"title":"RTÉ","slug":"rte","hex":"00A7B3","source":"https://www.rte.ie/archives/","group":5,"jelly":"Voice"},
 "si_rtl":{"title":"RTL","slug":"rtl","hex":"FA002E","source":"https://www.rtl.de","group":1,"jelly":"Board"},
 "si_rtlzwei":{"title":"RTLZWEI","slug":"rtlzwei","hex":"00BCF6","source":"https://www.rtl2.de","group":5,"jelly":"Sidebar"},
-"si_rtm":{"title":"RTM","slug":"rtm","hex":"36474F","source":"https://www.rtm.fr","aliases":{"aka":["Régie des Transports Métropolitains"],"old":["Régie des Transports de Marseille"]},"group":5,"jelly":"Monitor"}
+"si_rtm":{"title":"RTM","slug":"rtm","hex":"36474F","source":"https://www.rtm.fr","aliases":{"aka":["Régie des Transports Métropolitains"],"old":["Régie des Transports de Marseille"]},"group":5,"jelly":"Monitor"},
+"si_rubocop":{"title":"RuboCop","slug":"rubocop","hex":"000000","source":"https://github.com/rubocop-semver/rubocop-ruby2_0/blob/5302f93058f7b739a73a7a6c11c566a2b196b96e/docs/images/logo/rubocop-light.svg","license":{"type":"CC-BY-NC-4.0"},"group":8,"jelly":"Approval"}
 }
