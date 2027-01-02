@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_reactiveresume" width="128" height="128" viewBox="0 0 24 24" fill="#238FF8">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_reactiveresume_cap, .si_reactiveresume_cap > g {
+        transform-origin: 6.5px 16px;
+        --si_reactiveresume_motion: si_reactiveresume_cap;
+      }
+      .si_reactiveresume_leg, .si_reactiveresume_leg > g {
+        transform-origin: 8.6px 14.5px;
+        --si_reactiveresume_motion: si_reactiveresume_leg;
+      }
+      .si_reactiveresume_sub, .si_reactiveresume_sub > g {
+        transform-origin: 17.6px 19.6px;
+        --si_reactiveresume_motion: si_reactiveresume_sub;
+      }
+      .si_reactiveresume_arm, .si_reactiveresume_arm > g {
+        transform-origin: 20.45px 12px;
+        --si_reactiveresume_motion: si_reactiveresume_arm;
+      }
+      .si_reactiveresume_auto, svg.si_reactiveresume:hover .si_reactiveresume_auto > g {
+        animation: var(--si_reactiveresume_motion) 800ms cubic-bezier(.36,0,.24,1);
+      }
+      svg.si_reactiveresume:hover .si_reactiveresume_auto { transform: none !important }
+      @keyframes si_reactiveresume_cap {
+        0%, 78%, 100% { transform: translateY(0) scale(1) }
+        8% { transform: translateY(0) scale(1.03,.91) }
+        23% { transform: translateY(-2.5px) scale(.92,1.055) }
+        38% { transform: translateY(.06px) scale(1.055,.85) }
+        51% { transform: translateY(-.57px) scale(.972,1.046) }
+        64% { transform: translateY(0) scale(1.012,.975) }
+      }
+      @keyframes si_reactiveresume_leg {
+        0%, 9%, 83%, 100% { transform: translate(0,0) rotate(0) scale(1) }
+        26% { transform: translate(.88px,1.45px) rotate(-9deg) scale(.83) }
+        42% { transform: translate(.35px,.58px) rotate(5deg) scale(1.04) }
+        52% { transform: translate(0,0) rotate(-2deg) scale(.94) }
+        65% { transform: translate(.16px,.25px) rotate(1deg) scale(1.02) }
+      }
+      @keyframes si_reactiveresume_sub {
+        0%, 26%, 94%, 100% { transform: translateY(0) scale(1) }
+        36% { transform: translateY(0) scale(1.035,.88) }
+        49% { transform: translateY(-2.55px) scale(.9,1.06) }
+        62% { transform: translateY(.06px) scale(1.065,.84) }
+        74% { transform: translateY(-.58px) scale(.968,1.05) }
+        85% { transform: translateY(0) scale(1.015,.975) }
+      }
+      @keyframes si_reactiveresume_arm {
+        0%, 34%, 100% { transform: translate(0,0) rotate(0) scale(1) }
+        55% { transform: translate(.65px,-1.95px) rotate(15deg) scale(.78) }
+        68% { transform: translate(.04px,-.06px) rotate(-3deg) scale(1.04) }
+        80% { transform: translate(.24px,-.48px) rotate(4deg) scale(.96) }
+        91% { transform: translate(.02px,-.04px) rotate(-1deg) scale(1.015) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_reactiveresume_auto si_reactiveresume_cap">
+    <g>
+      <path fill-rule="evenodd" d="M2.47 4.4H6.6C9.64 4.4 11.42 5.84 11.42 8.24C11.42 10.69 9.54 12.05 6.35 12.05H4.64V15.15Q4.64 16 3.79 16H2.34Q1.5 16 1.5 15.15V5.37Q1.5 4.4 2.47 4.4ZM4.64 6.98V9.5Q4.64 9.72 4.86 9.72H6.37C7.62 9.72 8.27 9.21 8.27 8.24C8.27 7.28 7.62 6.76 6.37 6.76H4.86Q4.64 6.76 4.64 6.98Z"/>
+      <g class="si_reactiveresume_auto si_reactiveresume_leg" fill="#70BEFF">
+        <g>
+          <path d="M6.19 13.86Q5.87 13.43 6.4 13.41C7.24 13.38 8 13.27 8.65 13.08Q9.08 12.95 9.36 13.32L10.91 15.26Q11.49 16 10.55 16H8.42Q7.85 16 7.52 15.58Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_reactiveresume_auto si_reactiveresume_sub">
+    <g>
+      <path d="M13.27 10.55H15.14Q15.75 10.55 16.11 11.04L22.33 18.84Q22.88 19.6 21.94 19.6H19.99Q19.43 19.6 19.07 19.13L17.58 17.2L16.09 19.13Q15.73 19.6 15.16 19.6H13.26Q12.32 19.6 12.88 18.84L15.74 15.09L12.88 11.31Q12.32 10.55 13.27 10.55Z"/>
+      <g class="si_reactiveresume_auto si_reactiveresume_arm" fill="#70BEFF">
+        <g>
+          <path d="M18.8 11.79L19.45 10.96Q19.77 10.55 20.3 10.55H21.95Q22.91 10.55 22.32 11.32L20.52 13.8Q20.26 14.16 19.97 13.8L18.8 12.33Q18.58 12.06 18.8 11.79Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
