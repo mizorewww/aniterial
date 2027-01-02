@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_reactbootstrap" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_reactbootstrap_orbit {
+        0% { stroke-dashoffset: 105; stroke-width: 1.1; opacity: 0 }
+        6% { opacity: 1 }
+        70% { stroke-dashoffset: 0; stroke-width: 1.76 }
+        86% { stroke-width: 1.36 }
+        100% { stroke-dashoffset: 0; stroke-width: 1.46; opacity: 1 }
+      }
+      @keyframes si_reactbootstrap_charge {
+        0%, 23% { transform: scale(1); fill: #8036f6 }
+        43% { transform: scale(.81, 1.085); fill: #6340d9 }
+        61% { transform: scale(1.072, .965); fill: #995aff }
+        76% { transform: scale(.959, 1.035); fill: #7630ea }
+        89% { transform: scale(1.018, .99) }
+        100% { transform: scale(1); fill: #8036f6 }
+      }
+      .si_reactbootstrap_draw, svg.si_reactbootstrap:hover .si_reactbootstrap_draw > g {
+        animation: si_reactbootstrap_orbit 560ms cubic-bezier(.33,.08,.44,1) var(--si_reactbootstrap_wait, 0ms) backwards;
+      }
+      .si_reactbootstrap_b, svg.si_reactbootstrap:hover .si_reactbootstrap_b > g {
+        transform-origin: 12.65px 12px;
+        animation: si_reactbootstrap_charge 800ms ease-in-out;
+      }
+      svg.si_reactbootstrap:hover .si_reactbootstrap_draw {
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+        stroke-width: 1.46 !important;
+      }
+      svg.si_reactbootstrap:hover .si_reactbootstrap_b {
+        transform: none !important;
+        fill: #8036f6 !important;
+      }
+    }
+  </style>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g fill="none" stroke-width="1.46" stroke-linecap="round" stroke-dasharray="103 112">
+    <g class="si_reactbootstrap_draw" stroke="#159ff5" style="--si_reactbootstrap_wait:160ms">
+      <g>
+        <path pathLength="100" d="M10.62 7.98C5.97 8.36 2.24 9.97 2.24 12S5.97 15.64 10.62 16.02"/>
+      </g>
+    </g>
+    <g class="si_reactbootstrap_draw" stroke="#09bbf1">
+      <g>
+        <path pathLength="100" d="M13.42 5.95C11.46 3.98 9.57 2.78 8.2 2.78C6.9 2.78 6.36 3.91 6.36 5.59C6.36 9.58 9.52 15.53 13.4 18.67"/>
+      </g>
+    </g>
+    <g class="si_reactbootstrap_draw" stroke="#05d1eb" style="--si_reactbootstrap_wait:75ms">
+      <g>
+        <path pathLength="100" d="M13.42 18.05C11.46 20.02 9.57 21.22 8.2 21.22C6.9 21.22 6.36 20.09 6.36 18.41C6.36 14.42 9.52 8.47 13.4 5.33"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_reactbootstrap_b" fill="#8036f6">
+    <g>
+      <path fill-rule="evenodd" d="M13.65 4.4H18.33C20.72 4.4 22 5.91 22 8.22C22 9.79 21.39 10.94 20.17 11.49C21.73 11.92 22.47 13.33 22.47 15.31C22.47 18.01 20.78 19.6 18.16 19.6H13.65Q12.65 19.6 12.65 18.6V5.4Q12.65 4.4 13.65 4.4ZM15.48 6.6Q14.96 6.6 14.96 7.12V10.24Q14.96 10.76 15.48 10.76H18.06C19.17 10.76 19.73 9.99 19.73 8.69C19.73 7.28 19.17 6.6 18.04 6.6ZM15.48 12.8Q14.96 12.8 14.96 13.32V16.88Q14.96 17.4 15.48 17.4H18.29C19.55 17.4 20.13 16.57 20.13 15.08C20.13 13.65 19.46 12.8 18.21 12.8Z"/>
+    </g>
+  </g>
+</svg>

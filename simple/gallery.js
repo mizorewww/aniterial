@@ -2519,5 +2519,6 @@ const simpleIcons = {
 "si_raylib":{"title":"Raylib","slug":"raylib","hex":"000000","source":"https://github.com/raysan5/raylib/blob/e7a486fa81adac1833253c849ca73c5b3f7ef361/logo/raylib_512x512.png","group":8,"jelly":"Code"},
 "si_razer":{"title":"Razer","slug":"razer","hex":"00FF00","source":"https://press.razer.com","group":4,"jelly":"Repost"},
 "si_razorpay":{"title":"Razorpay","slug":"razorpay","hex":"0C2451","source":"https://razorpay.com/newsroom/brand-assets/","guidelines":"https://razorpay.com/newsroom/brand-assets/","group":5,"jelly":"ArrowRight"},
-"si_rclone":{"title":"Rclone","slug":"rclone","hex":"3F79AD","source":"https://github.com/rclone/rclone/blob/8f1c309c8149a734ccc3a0d2ce185b936dbe783a/graphics/logo/svg/logo_symbol_color.svg","group":5,"jelly":"Link"}
+"si_rclone":{"title":"Rclone","slug":"rclone","hex":"3F79AD","source":"https://github.com/rclone/rclone/blob/8f1c309c8149a734ccc3a0d2ce185b936dbe783a/graphics/logo/svg/logo_symbol_color.svg","group":5,"jelly":"Link"},
+"si_reactbootstrap":{"title":"React Bootstrap","slug":"reactbootstrap","hex":"41E0FD","source":"https://github.com/react-bootstrap/react-bootstrap/blob/be23c304fa40ddb209919b0faac1e5dd8cef53ad/www/static/img/logo.svg","group":5,"jelly":"Connect"}
 }
