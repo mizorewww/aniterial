@@ -2684,5 +2684,6 @@ const simpleIcons = {
 "si_scania":{"title":"Scania","slug":"scania","hex":"041E42","source":"https://digitaldesign.scania.com/resources/brand/logotype","guidelines":"https://digitaldesign.scania.com/resources/brand/logotype","group":5,"jelly":"Approval"},
 "si_schneiderelectric":{"title":"Schneider Electric","slug":"schneiderelectric","hex":"3DCD58","source":"https://www.se.com/us/en/assets/739/media/202250/SE_logo-LIO-white_header.svg","group":4,"jelly":"Connect"},
 "si_scikitlearn":{"title":"scikit-learn","slug":"scikitlearn","hex":"F7931E","source":"https://github.com/scikit-learn/scikit-learn/blob/c5ef2e985c13119001aa697e446ebb3dbcb326e5/doc/logos/scikit-learn-logo.svg","group":2,"jelly":"Knowledge"},
-"si_scilab":{"title":"Scilab","slug":"scilab","hex":"CD1925","source":"https://gitlab.com/scilab/scilab/-/blob/599df2b32347029f4806a7c5fa2fe9d5f1293f0d/scilab/modules/gui/images/icons/scilabicon.svg","group":1,"jelly":"Group"}
+"si_scilab":{"title":"Scilab","slug":"scilab","hex":"CD1925","source":"https://gitlab.com/scilab/scilab/-/blob/599df2b32347029f4806a7c5fa2fe9d5f1293f0d/scilab/modules/gui/images/icons/scilabicon.svg","group":1,"jelly":"Group"},
+"si_scipy":{"title":"SciPy","slug":"scipy","hex":"8CAAE6","source":"https://github.com/scikit-image/skimage-branding/blob/eafb65cbc3a700e3d9c8ba2ba15788fcc8703984/logo/scipy.svg","group":5,"jelly":"Activity"}
 }
