@@ -2646,5 +2646,6 @@ const simpleIcons = {
 "si_rumble":{"title":"Rumble","slug":"rumble","hex":"85C742","source":"https://rumble.com","group":4,"jelly":"Play"},
 "si_rundeck":{"title":"Rundeck","slug":"rundeck","hex":"F73F39","source":"https://github.com/rundeck/docs/blob/a1c98b682eb6e82b60de0daa876133f390630821/docs/.vuepress/public/images/rundeck-logo.svg","group":1,"jelly":"Enter"},
 "si_runkeeper":{"title":"Runkeeper","slug":"runkeeper","hex":"001E62","source":"https://runkeeper.com/cms/press-kit","guidelines":"https://runkeeper.com/cms/press-kit","group":5,"jelly":"Activity"},
-"si_runkit":{"title":"RunKit","slug":"runkit","hex":"491757","source":"https://www.npmjs.com/package/@runkit/brand","group":6,"jelly":"Model"}
+"si_runkit":{"title":"RunKit","slug":"runkit","hex":"491757","source":"https://www.npmjs.com/package/@runkit/brand","group":6,"jelly":"Model"},
+"si_runrundotit":{"title":"Runrun.it","slug":"runrundotit","hex":"DB3729","source":"https://runrun.it/en-US/project-management-logos-icons","guidelines":"https://runrun.it/en-US/project-management-logos-icons","group":1,"jelly":"Retry"}
 }
