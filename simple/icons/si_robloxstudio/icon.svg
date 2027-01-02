@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_robloxstudio" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_robloxstudio_turn, .si_robloxstudio_slide { transform-origin: 12px 12px }
+      .si_robloxstudio_tip { transform-origin: 3.25px 12.5px }
+      .si_robloxstudio_turn.si_robloxstudio_auto,
+      svg.si_robloxstudio:hover .si_robloxstudio_turn.si_robloxstudio_replay {
+        animation: si_robloxstudio_twist 740ms cubic-bezier(.42,0,.35,1)
+      }
+      .si_robloxstudio_slide.si_robloxstudio_auto,
+      svg.si_robloxstudio:hover .si_robloxstudio_slide.si_robloxstudio_replay {
+        animation: si_robloxstudio_lock 700ms cubic-bezier(.42,0,.35,1) var(--si_robloxstudio_lag,0ms)
+      }
+      .si_robloxstudio_tip.si_robloxstudio_auto,
+      svg.si_robloxstudio:hover .si_robloxstudio_tip.si_robloxstudio_replay {
+        animation: si_robloxstudio_press 760ms ease-in-out var(--si_robloxstudio_lag,0ms)
+      }
+      svg.si_robloxstudio:hover .si_robloxstudio_auto { transform: none !important }
+      @keyframes si_robloxstudio_twist {
+        0%,100% { transform: rotate(0deg) }
+        29% { transform: rotate(-16deg) }
+        53% { transform: rotate(4.5deg) }
+        74% { transform: rotate(-1.8deg) }
+        89% { transform: rotate(.55deg) }
+      }
+      @keyframes si_robloxstudio_lock {
+        0%,100% { transform: translate(0,0) scale(1) }
+        28% { transform: translate(-2.6px,-1.6px) scale(.91,1.02) }
+        51% { transform: translate(.38px,.07px) scale(1.045,.92) }
+        71% { transform: translate(-.5px,-.23px) scale(.974,1.02) }
+        87% { transform: translate(.13px,.05px) scale(1.01,.985) }
+      }
+      @keyframes si_robloxstudio_press {
+        0%,12%,100% { transform: scale(1) }
+        37% { transform: scale(.68,.75) }
+        56% { transform: scale(1.3,1.25) }
+        73% { transform: scale(.91,.85) }
+        88% { transform: scale(1.04,1.07) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_robloxstudio_slab" d="M5.1 3.25H18.9Q20.75 3.25 20.75 5.1V8.45Q20.75 9.5 19.7 9.5H10.1Q9.4 9.5 9.4 10.2V11.4Q9.4 12.5 8.3 12.5H4.7Q3.25 12.5 3.25 11.05V5.1Q3.25 3.25 5.1 3.25Z"/>
+    <mask id="si_robloxstudio_edge" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <use href="#si_robloxstudio_slab" fill="white"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="rotate(15 12 12)" fill="#008df8">
+    <g class="si_robloxstudio_turn si_robloxstudio_auto">
+      <g class="si_robloxstudio_turn si_robloxstudio_replay">
+        <g class="si_robloxstudio_slide si_robloxstudio_auto">
+          <g class="si_robloxstudio_slide si_robloxstudio_replay">
+            <use href="#si_robloxstudio_slab"/>
+            <g mask="url(#si_robloxstudio_edge)">
+              <g class="si_robloxstudio_tip si_robloxstudio_auto">
+                <g class="si_robloxstudio_tip si_robloxstudio_replay">
+                  <path fill="#927bff" d="M2 8.35H3.25Q3.25 9.3 4.2 9.3H5.85Q7.1 9.3 7.1 10.55V11.9Q7.1 12.5 6.5 12.5V14H2Z"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="rotate(180 12 12)" style="--si_robloxstudio_lag:40ms">
+          <g class="si_robloxstudio_slide si_robloxstudio_auto">
+            <g class="si_robloxstudio_slide si_robloxstudio_replay">
+              <use href="#si_robloxstudio_slab"/>
+              <g mask="url(#si_robloxstudio_edge)">
+                <g class="si_robloxstudio_tip si_robloxstudio_auto">
+                  <g class="si_robloxstudio_tip si_robloxstudio_replay">
+                    <path fill="#927bff" d="M2 8.35H3.25Q3.25 9.3 4.2 9.3H5.85Q7.1 9.3 7.1 10.55V11.9Q7.1 12.5 6.5 12.5V14H2Z"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
