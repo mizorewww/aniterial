@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_remix" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_remix_hook { transform-origin: 17.3px 13.5px }
+      .si_remix_leg { transform-origin: 17.3px 13.5px }
+      .si_remix_foot { transform-origin: 6.6px 20.75px }
+      .si_remix_auto, svg.si_remix:hover .si_remix_replay {
+        animation: var(--si_remix_beat) .8s cubic-bezier(.42,0,.25,1);
+      }
+      svg.si_remix:hover .si_remix_auto { transform: none !important }
+      .si_remix_hook { --si_remix_beat: si_remix_hookSlide }
+      .si_remix_leg { --si_remix_beat: si_remix_legSlide }
+      .si_remix_foot { --si_remix_beat: si_remix_footSlide }
+      @keyframes si_remix_hookSlide {
+        0%, 67%, 100% { transform: none }
+        15% { transform: translate(.65px,0) scale(.72,1.045) }
+        31% { transform: translate(-.42px,.22px) scale(1.055,.964) }
+        45% { transform: translate(.24px,-.1px) scale(.95,1.02) }
+        57% { transform: scale(1.015,.995) }
+      }
+      @keyframes si_remix_legSlide {
+        0%, 14%, 82%, 100% { transform: none }
+        31% { transform: translate(.58px,-.23px) scale(.755,.86) }
+        47% { transform: translate(-.35px,.1px) scale(1.066,1.054) }
+        60% { transform: translate(.22px,0) scale(.95,.965) }
+        71% { transform: scale(1.018,1.012) }
+      }
+      @keyframes si_remix_footSlide {
+        0%, 32%, 100% { transform: none }
+        49% { transform: translate(3.2px,-.6px) scale(.8,1.2) }
+        65% { transform: translate(-1px,.33px) scale(1.14,.81) }
+        78% { transform: translate(.44px,-.22px) scale(.93,1.1) }
+        89% { transform: translate(-.14px,.07px) scale(1.025,.97) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_remix_auto si_remix_hook">
+    <g class="si_remix_replay si_remix_hook" fill="#17C88B">
+      <path d="M4.45 1.5H12.65C18.12 1.5 21.1 4 21.1 8.15C21.1 10.89 19.73 12.76 17.3 13.5C16.12 13.86 14.6 14.25 12.48 14.25C11.33 14.25 10.77 13.55 10.77 12.63C10.77 11.68 11.35 11 12.2 11C14.49 11 15.57 10.08 15.57 8.38C15.57 6.73 14.48 5.8 12.2 5.8H4.45C3.44 5.8 2.9 5.2 2.9 4.25V3.05C2.9 2.1 3.44 1.5 4.45 1.5Z"/>
+    </g>
+  </g>
+  <g class="si_remix_auto si_remix_leg">
+    <g class="si_remix_replay si_remix_leg">
+      <path fill="#069896" d="M11.65 15.35V12.05C14.11 12.05 15.89 13.07 17.3 13.5C19.84 14.27 20.5 16.14 20.5 19.6V21.05Q20.5 22.5 19.05 22.5H16.38Q14.93 22.5 14.93 21.05V19.8C14.93 16.74 14.36 15.35 11.65 15.35Z"/>
+      <path fill="#00B298" d="M4.45 11H12.2C14.59 11 16.05 11.89 17.3 13.5C15.87 14.82 14.02 15.35 11.65 15.35H4.45C3.44 15.35 2.9 14.75 2.9 13.8V12.55C2.9 11.6 3.44 11 4.45 11Z"/>
+    </g>
+  </g>
+  <g class="si_remix_auto si_remix_foot">
+    <g class="si_remix_replay si_remix_foot">
+      <path fill="#069896" d="M4.24 19H8.7C9.76 19 10.3 19.53 10.3 20.57V21.16Q10.3 22.5 8.96 22.5H4.24Q2.9 22.5 2.9 21.16V20.34Q2.9 19 4.24 19Z"/>
+    </g>
+  </g>
+</svg>
