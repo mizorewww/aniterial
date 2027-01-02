@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ram" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ram_crest, .si_ram_crest > g { transform-origin: 12px 16px }
+      .si_ram_face, .si_ram_face > g { transform-origin: 12px 6.5px }
+      .si_ram_crest, svg.si_ram:hover .si_ram_crest > g { animation: si_ram_land 740ms ease-out }
+      .si_ram_face, svg.si_ram:hover .si_ram_face > g { animation: si_ram_nod 800ms ease-in-out }
+      .si_ram_draw, svg.si_ram:hover .si_ram_draw > g { animation: si_ram_curl 420ms cubic-bezier(.34,.08,.22,1) }
+      svg.si_ram:hover .si_ram_crest, svg.si_ram:hover .si_ram_face { transform: none !important }
+      svg.si_ram:hover .si_ram_draw { stroke-dashoffset: 0 !important }
+      @keyframes si_ram_land {
+        0%   { transform: translateY(-.65px) scale(.84,.81) }
+        23%  { transform: translateY(-1.46px) scale(.94,.945); animation-timing-function: ease-in }
+        43%  { transform: translateY(.12px) scale(1.105,.82) }
+        64%  { transform: translateY(-.22px) scale(.97,1.025) }
+        82%  { transform: translateY(.04px) scale(1.015,.973) }
+        100% { transform: translateY(0) scale(1) }
+      }
+      @keyframes si_ram_nod {
+        0%   { transform: translateY(0) scale(.92,.87) }
+        23%  { transform: translateY(-.37px) scale(1.02,.94) }
+        40%  { transform: translateY(.28px) scale(1.04,1.085) }
+        52%  { transform: translateY(.14px) scale(1.08,.91) }
+        69%  { transform: translateY(-.16px) scale(.98,1.045) }
+        85%  { transform: translateY(.07px) scale(1.02,.98) }
+        100% { transform: translateY(0) scale(1) }
+      }
+      @keyframes si_ram_curl {
+        from { stroke-dashoffset: 18.5 }
+        to   { stroke-dashoffset: 0 }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_ram_horns" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_ram_draw" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-dasharray="21 40">
+        <g>
+          <path d="M11.63 6.64C10.9 5.22 9.86 4.14 8.47 4.14C6.9 4.14 5.85 5.61 5.85 7.49C5.85 9.15 6.51 10.6 7.53 10.6C8.72 10.6 8.72 8.8 7.87 8.52"/>
+          <path d="M12.37 6.64C13.1 5.22 14.14 4.14 15.53 4.14C17.1 4.14 18.15 5.61 18.15 7.49C18.15 9.15 17.49 10.6 16.47 10.6C15.28 10.6 15.28 8.8 16.13 8.52"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_ram_crest">
+    <g>
+      <path fill="#1cc695" d="M3.42 4.15Q3.42 1.9 5.62 1.66C9.5 1.25 14.5 1.25 18.38 1.66Q20.58 1.9 20.58 4.15V7.24C20.58 11.45 19.28 12.68 12.93 15.78Q12 16.24 11.07 15.78C4.72 12.68 3.42 11.45 3.42 7.24Z"/>
+      <path fill="#008971" d="M4.47 4.28Q4.47 2.87 5.91 2.71C9.55 2.32 14.45 2.32 18.09 2.71Q19.53 2.87 19.53 4.28V7.2C19.53 10.91 18.45 11.92 12.62 14.74Q12 15.04 11.38 14.74C5.55 11.92 4.47 10.91 4.47 7.2Z"/>
+      <g fill="white" mask="url(#si_ram_horns)">
+        <path d="M12.16 5.95C11.43 4.16 10.18 3.08 8.59 3.08C6.44 3.08 5.08 5.05 5.08 7.36C5.08 9.72 6.12 11.31 7.53 11.31C8.65 11.31 9.18 10.47 9.18 9.55C9.18 8.65 8.62 8.04 7.98 8.04C7.62 8.04 7.36 8.29 7.42 8.57C7.47 8.87 7.89 9 7.89 9.42C7.89 9.78 7.64 9.94 7.41 9.85C6.85 9.65 6.53 8.73 6.53 7.71C6.53 6.27 7.27 5.34 8.33 5.34C9.21 5.34 10.07 6.07 10.59 7.43L12.16 6.84Z"/>
+        <path d="M11.84 5.95C12.57 4.16 13.82 3.08 15.41 3.08C17.56 3.08 18.92 5.05 18.92 7.36C18.92 9.72 17.88 11.31 16.47 11.31C15.35 11.31 14.82 10.47 14.82 9.55C14.82 8.65 15.38 8.04 16.02 8.04C16.38 8.04 16.64 8.29 16.58 8.57C16.53 8.87 16.11 9 16.11 9.42C16.11 9.78 16.36 9.94 16.59 9.85C17.15 9.65 17.47 8.73 17.47 7.71C17.47 6.27 16.73 5.34 15.67 5.34C14.79 5.34 13.93 6.07 13.41 7.43L11.84 6.84Z"/>
+      </g>
+      <g class="si_ram_face">
+        <g>
+          <path fill="white" d="M12 5.94L13.59 6.62Q14.76 5.9 15.73 6.35Q16.23 6.59 15.9 7.01Q15.47 7.55 14.78 7.64L14.54 8.79Q14.49 9.12 14.2 9.45L13.85 9.87L12.99 12.93Q12.85 13.46 12.32 13.46H11.68Q11.15 13.46 11.01 12.93L10.15 9.87L9.8 9.45Q9.51 9.12 9.46 8.79L9.22 7.64Q8.53 7.55 8.1 7.01Q7.77 6.59 8.27 6.35Q9.24 5.9 10.41 6.62Z"/>
+          <path fill="#006456" d="M9.91 7.65Q9.88 7.34 10.18 7.49L11.34 8.11Q11.7 8.36 11.32 8.63C10.72 9 9.98 8.61 9.91 7.65ZM14.09 7.65Q14.12 7.34 13.82 7.49L12.66 8.11Q12.3 8.36 12.68 8.63C13.28 9 14.02 8.61 14.09 7.65ZM11.46 11.48H12.54Q13.03 11.48 12.86 11.9L12.65 12.35Q12.56 12.58 12.3 12.58H11.7Q11.44 12.58 11.35 12.35L11.14 11.9Q10.97 11.48 11.46 11.48Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="#00a584" fill-rule="evenodd">
+    <path d="M1.45 17.76Q1.45 17.4 1.81 17.4H5.14C6.49 17.4 7.1 18.01 7.1 19.06Q7.1 20.28 5.98 20.69L7.21 22.17Q7.47 22.5 7.05 22.5H5.55Q5.32 22.5 5.17 22.3L4.09 20.95H3.23V22.15Q3.23 22.5 2.88 22.5H1.8Q1.45 22.5 1.45 22.15ZM3.23 18.58V19.83H4.63Q5.32 19.83 5.32 19.19Q5.32 18.58 4.63 18.58Z"/>
+    <path d="M8.18 22.5Q7.83 22.5 7.98 22.15L9.94 17.69Q10.07 17.4 10.4 17.4H12.16Q12.48 17.4 12.61 17.69L14.57 22.15Q14.72 22.5 14.37 22.5H13.09Q12.81 22.5 12.71 22.25L12.45 21.58H10.1L9.84 22.25Q9.74 22.5 9.46 22.5ZM10.49 20.41H12.06L11.4 18.74Q11.28 18.46 11.15 18.74Z"/>
+    <path d="M15.52 22.15V17.75Q15.52 17.4 15.87 17.4H17.17Q17.48 17.4 17.67 17.65L19.04 19.47L20.41 17.65Q20.59 17.4 20.9 17.4H22.2Q22.55 17.4 22.55 17.75V22.15Q22.55 22.5 22.2 22.5H21.14Q20.79 22.5 20.79 22.15V19.85L19.35 21.64Q19.04 22.02 18.73 21.64L17.28 19.85V22.15Q17.28 22.5 16.93 22.5H15.87Q15.52 22.5 15.52 22.15Z"/>
+  </g>
+</svg>
