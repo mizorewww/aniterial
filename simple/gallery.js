@@ -2450,5 +2450,6 @@ const simpleIcons = {
 "si_pysyft":{"title":"PySyft","slug":"pysyft","hex":"F1BF7A","source":"https://github.com/OpenMined/openmined-website/blob/db5c223657c8c49ab1ee8db2841fe802f73af31c/src/containers/app/components/repo-icon/assets/syft.svg","group":2,"jelly":"Context"},
 "si_pytest":{"title":"Pytest","slug":"pytest","hex":"0A9EDC","source":"https://github.com/pytest-dev/design/blob/081f06cd2d6cd742e68f593560a2e8c1802feb7c/pytest_logo/pytest_logo.svg","group":5,"jelly":"RunLog"},
 "si_pythonanywhere":{"title":"PythonAnywhere","slug":"pythonanywhere","hex":"1D9FD7","source":"https://www.pythonanywhere.com","group":5,"jelly":"Globe"},
-"si_pytorch":{"title":"PyTorch","slug":"pytorch","hex":"EE4C2C","source":"https://github.com/pytorch/pytorch.github.io/blob/8f083bd12192ca12d5e1c1f3d236f4831d823d8f/assets/images/logo.svg","guidelines":"https://github.com/pytorch/pytorch.github.io/blob/381117ec296f002b2de475402ef29cca6c55e209/assets/brand-guidelines/PyTorch-Brand-Guidelines.pdf","group":1,"jelly":"Flame"}
+"si_pytorch":{"title":"PyTorch","slug":"pytorch","hex":"EE4C2C","source":"https://github.com/pytorch/pytorch.github.io/blob/8f083bd12192ca12d5e1c1f3d236f4831d823d8f/assets/images/logo.svg","guidelines":"https://github.com/pytorch/pytorch.github.io/blob/381117ec296f002b2de475402ef29cca6c55e209/assets/brand-guidelines/PyTorch-Brand-Guidelines.pdf","group":1,"jelly":"Flame"},
+"si_pyup":{"title":"PyUp","slug":"pyup","hex":"9F55FF","source":"https://pyup.io","group":6,"jelly":"Upload"}
 }
