@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_saopaulometro" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_saopaulometro_sign { --si_saopaulometro_motion: si_saopaulometro_flex 745ms }
+      .si_saopaulometro_face { --si_saopaulometro_motion: si_saopaulometro_inset 740ms }
+      .si_saopaulometro_train { --si_saopaulometro_motion: si_saopaulometro_arrive 740ms }
+      .si_saopaulometro_tip { --si_saopaulometro_motion: si_saopaulometro_brake 740ms }
+      .si_saopaulometro_south { --si_saopaulometro_delay: 60ms }
+      .si_saopaulometro_load, .si_saopaulometro_load > g {
+        transform-origin: 12px 12px;
+      }
+      .si_saopaulometro_tip, .si_saopaulometro_tip > g {
+        transform-origin: 12px 4.85px;
+      }
+      .si_saopaulometro_load, svg.si_saopaulometro:hover .si_saopaulometro_load > g {
+        animation: var(--si_saopaulometro_motion) var(--si_saopaulometro_delay, 0ms) cubic-bezier(.38,0,.25,1) backwards;
+      }
+      svg.si_saopaulometro:hover .si_saopaulometro_load { transform: none !important }
+      @keyframes si_saopaulometro_flex {
+        0% { transform: scale(.96,.96) }
+        14% { transform: scale(1.055,.88) }
+        46% { transform: scale(.94,1.08) }
+        66% { transform: scale(1.04,.956) }
+        84% { transform: scale(.989,1.014) }
+        100% { transform: scale(1,1) }
+      }
+      @keyframes si_saopaulometro_inset {
+        0% { transform: scale(.92,.96) }
+        23% { transform: scale(1.018,.91) }
+        51% { transform: scale(.965,1.025) }
+        71% { transform: scale(1.015,.967) }
+        100% { transform: scale(1,1) }
+      }
+      @keyframes si_saopaulometro_arrive {
+        0% { transform: scaleY(.58) }
+        10% { transform: scaleY(.43) }
+        39% { transform: scaleY(1.055) }
+        58% { transform: scaleY(.918) }
+        77% { transform: scaleY(1.024) }
+        100% { transform: scaleY(1) }
+      }
+      @keyframes si_saopaulometro_brake {
+        0% { transform: scale(.57,.65) }
+        14% { transform: scale(.7,.51) }
+        35% { transform: scale(.86,.95) }
+        49% { transform: scale(1.135,.89) }
+        68% { transform: scale(.94,1.014) }
+        84% { transform: scale(1.022,.982) }
+        100% { transform: scale(1,1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_saopaulometro_load si_saopaulometro_sign">
+    <g>
+      <rect x="1.6" y="1.6" width="20.8" height="20.8" rx="3.5" fill="#329EFF"/>
+      <g class="si_saopaulometro_load si_saopaulometro_face">
+        <g>
+          <rect x="2.25" y="2.25" width="19.5" height="19.5" rx="2.9" fill="#0C45BE"/>
+        </g>
+      </g>
+      <g stroke="#FFF" stroke-width="2.35" fill="none" stroke-linejoin="round">
+        <g class="si_saopaulometro_load si_saopaulometro_train">
+          <g>
+            <path d="M12 5.5V12.25"/>
+            <g class="si_saopaulometro_load si_saopaulometro_tip">
+              <g>
+                <path d="M6.25 9.95 12 4.85 17.75 9.95" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="si_saopaulometro_south" transform="rotate(180 12 12)">
+          <g class="si_saopaulometro_load si_saopaulometro_train">
+            <g>
+              <path d="M12 5.5V12.25"/>
+              <g class="si_saopaulometro_load si_saopaulometro_tip">
+                <g>
+                  <path d="M6.25 9.95 12 4.85 17.75 9.95" stroke-linecap="round"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
