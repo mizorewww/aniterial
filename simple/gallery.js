@@ -2614,5 +2614,6 @@ const simpleIcons = {
 "si_roku":{"title":"Roku","slug":"roku","hex":"662D91","source":"https://www.roku.com","guidelines":"https://docs.roku.com/published/trademarkguidelines/en/ca","group":6,"jelly":"Monitor"},
 "si_roll20":{"title":"Roll20","slug":"roll20","hex":"E10085","source":"https://roll20.net","group":7,"jelly":"Gem"},
 "si_rollbar":{"title":"Rollbar","slug":"rollbar","hex":"3569F3","source":"https://rollbar.com/about","group":5,"jelly":"Model"},
-"si_rolldown":{"title":"Rolldown","slug":"rolldown","hex":"FF4100","source":"https://github.com/voidzero-dev/community-design-resources/blob/55902097229cf01cf2a4ceb376f992f5cf306756/brand-assets/rolldown/rolldown-icon-color-bracketless.svg","group":2,"jelly":"Download"}
+"si_rolldown":{"title":"Rolldown","slug":"rolldown","hex":"FF4100","source":"https://github.com/voidzero-dev/community-design-resources/blob/55902097229cf01cf2a4ceb376f992f5cf306756/brand-assets/rolldown/rolldown-icon-color-bracketless.svg","group":2,"jelly":"Download"},
+"si_rollsroyce":{"title":"Rolls-Royce","slug":"rollsroyce","hex":"281432","source":"https://www.rolls-roycemotorcars.com","group":6,"jelly":"Columns"}
 }

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_rollsroyce" role="img" aria-label="Rolls-Royce">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rollsroyce_front, .si_rollsroyce_front > g { transform-origin: 10px 10.7px }
+      .si_rollsroyce_back, .si_rollsroyce_back > g { transform-origin: 14.3px 13.3px }
+      .si_rollsroyce_front, svg.si_rollsroyce:hover .si_rollsroyce_front > g {
+        animation: si_rollsroyce_lead 800ms cubic-bezier(.32,0,.2,1)
+      }
+      .si_rollsroyce_back, svg.si_rollsroyce:hover .si_rollsroyce_back > g {
+        animation: si_rollsroyce_follow 800ms cubic-bezier(.32,0,.2,1)
+      }
+      svg.si_rollsroyce:hover .si_rollsroyce_front,
+      svg.si_rollsroyce:hover .si_rollsroyce_back { transform: none !important }
+      @keyframes si_rollsroyce_lead {
+        0% { transform: translate(1.8px,1.3px) scale(.94,.89) }
+        42% { transform: translate(-.28px,-.22px) scale(.985,1.029) }
+        66% { transform: translate(.08px,.07px) scale(1.009,.993) }
+        91%,100% { transform: translate(0,0) scale(1) }
+      }
+      @keyframes si_rollsroyce_follow {
+        0%,13% { transform: translate(3.15px,1.62px) scale(.8,.79) }
+        57% { transform: translate(-.22px,-.17px) scale(1.018,1.026) }
+        78% { transform: translate(.09px,.08px) scale(.993,.989) }
+        100% { transform: translate(0,0) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_rollsroyce_r" fill-rule="evenodd" d="
+      M4.2 1.5H10.25
+      C13.86 1.5 15.97 3.47 15.97 6.27
+      C15.97 8.53 14.85 10.13 13.02 11.24
+      C14.26 13.18 15.2 15.69 15.58 17.82
+      C15.7 18.48 15.77 18.65 16.08 18.86
+      C16.55 19.16 16.34 19.9 15.76 19.9
+      H13.02
+      C12.38 19.9 12.21 19.16 12.74 18.84
+      C13.24 18.55 13.38 18.12 13.38 17.53
+      C13.38 15.86 12.56 13.62 11.53 11.96
+      C10.15 12.45 8.49 12.75 6.55 12.87
+      V17.65
+      C6.55 18.41 6.63 18.64 7.05 18.82
+      C7.62 19.07 7.46 19.9 6.83 19.9
+      H4.12
+      C3.49 19.9 3.33 19.07 3.9 18.82
+      C4.31 18.64 4.4 18.41 4.4 17.65
+      V3.7
+      C4.4 3.04 4.32 2.85 3.91 2.65
+      C3.31 2.36 3.52 1.5 4.2 1.5Z
+      M6.55 3.29V11.45
+      C10.8 11.16 13.48 9.44 13.48 6.22
+      C13.48 4.14 12.12 2.83 10.04 2.83
+      H7.05Q6.55 2.83 6.55 3.29Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rollsroyce_back" fill="#9378FA">
+    <g><use href="#si_rollsroyce_r" x="4.3" y="2.6"/></g>
+  </g>
+  <g class="si_rollsroyce_front" fill="#3959EB">
+    <g><use href="#si_rollsroyce_r"/></g>
+  </g>
+</svg>
