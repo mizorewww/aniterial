@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_redhatopenshift" width="128" height="128" viewBox="0 0 24 24" fill="#F10E25">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_redhatopenshift_north { transform-origin: 12.36px 10.65px }
+      .si_redhatopenshift_south { transform-origin: 12.36px 12.25px }
+      .si_redhatopenshift_tabs { transform-origin: 12.36px 11.45px }
+      .si_redhatopenshift_auto, svg.si_redhatopenshift:hover .si_redhatopenshift_replay {
+        animation: var(--si_redhatopenshift_motion) cubic-bezier(.35,0,.24,1);
+      }
+      svg.si_redhatopenshift:hover .si_redhatopenshift_auto { transform: none !important }
+      @keyframes si_redhatopenshift_arch {
+        0%, 100% { transform: scale(1) }
+        20% { transform: scale(1.046,.865) }
+        41% { transform: scale(.966,1.09) }
+        61% { transform: scale(1.022,.955) }
+        78% { transform: scale(.995,1.017) }
+      }
+      @keyframes si_redhatopenshift_basin {
+        0%, 10%, 100% { transform: scale(1) }
+        29% { transform: scale(1.038,.89) }
+        50% { transform: scale(.972,1.087) }
+        68% { transform: scale(1.013,.961) }
+        85% { transform: scale(.994,1.014) }
+      }
+      @keyframes si_redhatopenshift_right {
+        0%, 100% { transform: translateX(0) }
+        22% { transform: translateX(-1.62px) }
+        45% { transform: translateX(.85px) }
+        63% { transform: translateX(-.36px) }
+        82% { transform: translateX(.14px) }
+      }
+      @keyframes si_redhatopenshift_left {
+        0%, 11%, 100% { transform: translateX(0) }
+        32% { transform: translateX(1.68px) }
+        54% { transform: translateX(-.89px) }
+        71% { transform: translateX(.37px) }
+        87% { transform: translateX(-.13px) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="rotate(-20 12 12)">
+    <g class="si_redhatopenshift_north si_redhatopenshift_auto" style="--si_redhatopenshift_motion:si_redhatopenshift_arch 740ms">
+      <g class="si_redhatopenshift_north si_redhatopenshift_replay">
+        <g class="si_redhatopenshift_tabs si_redhatopenshift_auto" fill="#FF514A" style="--si_redhatopenshift_motion:si_redhatopenshift_right 750ms">
+          <g class="si_redhatopenshift_tabs si_redhatopenshift_replay">
+            <path d="M5.32 8.36H8.01Q8.7 8.36 8.46 9.01Q8.24 9.55 8.11 10.14Q8 10.65 7.46 10.65H4.79Q4.09 10.65 4.23 9.96Q4.35 9.34 4.59 8.79Q4.76 8.36 5.32 8.36Z"/>
+            <path d="M19.38 8.36H22.22Q22.89 8.36 23.08 8.99Q23.24 9.46 23.35 9.98Q23.49 10.65 22.79 10.65H20.11Q19.56 10.65 19.45 10.11Q19.33 9.57 19.05 9.01Q18.72 8.36 19.38 8.36Z"/>
+          </g>
+        </g>
+        <path d="M3.4 8.07A9.85 9.85 0 0 1 21.32 8.07Q21.61 8.7 20.92 8.7H17.85Q17.48 8.7 17.25 8.39A6.16 6.16 0 0 0 7.47 8.39Q7.24 8.7 6.87 8.7H3.8Q3.11 8.7 3.4 8.07Z"/>
+      </g>
+    </g>
+    <g class="si_redhatopenshift_south si_redhatopenshift_auto" style="--si_redhatopenshift_motion:si_redhatopenshift_basin 760ms">
+      <g class="si_redhatopenshift_south si_redhatopenshift_replay">
+        <g class="si_redhatopenshift_tabs si_redhatopenshift_auto" fill="#FF514A" style="--si_redhatopenshift_motion:si_redhatopenshift_left 800ms">
+          <g class="si_redhatopenshift_tabs si_redhatopenshift_replay">
+            <path d="M1.67 12.25H4.18Q4.78 12.25 4.85 12.86Q4.95 13.99 5.49 14.91Q5.87 15.59 5.14 15.59H2.23Q1.62 15.59 1.45 14.98Q1.14 14.05 1.07 12.95Q1.02 12.25 1.67 12.25Z"/>
+            <path d="M17.69 12.25H20.2Q20.85 12.25 20.8 12.95Q20.73 14.05 20.42 14.98Q20.25 15.59 19.64 15.59H16.73Q16 15.59 16.38 14.91Q16.92 13.99 17.02 12.86Q17.09 12.25 17.69 12.25Z"/>
+          </g>
+        </g>
+        <path d="M21.48 15.87A9.85 9.85 0 0 1 3.24 15.87Q2.99 15.25 3.66 15.25H6.65Q7.03 15.25 7.25 15.58A6.16 6.16 0 0 0 17.47 15.58Q17.69 15.25 18.07 15.25H21.06Q21.73 15.25 21.48 15.87Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
