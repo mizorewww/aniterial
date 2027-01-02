@@ -2698,5 +2698,6 @@ const simpleIcons = {
 "si_scrutinizerci":{"title":"Scrutinizer CI","slug":"scrutinizerci","hex":"8A9296","source":"https://scrutinizer-ci.com","group":8,"jelly":"Workflow"},
 "si_scylladb":{"title":"ScyllaDB","slug":"scylladb","hex":"6CD5E7","source":"https://www.scylladb.com/media-kit","guidelines":"https://www.scylladb.com/media-kit","group":5,"jelly":"Database"},
 "si_seafile":{"title":"Seafile","slug":"seafile","hex":"FF9800","source":"https://de.seafile.com","group":2,"jelly":"Cloud"},
-"si_seagate":{"title":"Seagate","slug":"seagate","hex":"6EBE49","source":"https://branding.seagate.com/productpage/3fc51aba-c35a-4eff-a833-a258b0440bd2","group":4,"jelly":"Status"}
+"si_seagate":{"title":"Seagate","slug":"seagate","hex":"6EBE49","source":"https://branding.seagate.com/productpage/3fc51aba-c35a-4eff-a833-a258b0440bd2","group":4,"jelly":"Status"},
+"si_searxng":{"title":"SearXNG","slug":"searxng","hex":"3050FF","source":"https://docs.searxng.org","group":5,"jelly":"Search"}
 }
