@@ -2675,5 +2675,6 @@ const simpleIcons = {
 "si_sat1":{"title":"Sat.1","slug":"sat1","hex":"047DA3","source":"https://www.prosiebensat1.com/presse/downloads/logos","group":5,"jelly":"Globe"},
 "si_satellite":{"title":"Satellite","slug":"satellite","hex":"000000","source":"https://www.satellite.me","group":8,"jelly":"Context"},
 "si_saturn":{"title":"Saturn","slug":"saturn","hex":"EB680B","source":"https://www.saturn.de","group":2,"jelly":"Repost"},
-"si_saucelabs":{"title":"Sauce Labs","slug":"saucelabs","hex":"3DDC91","source":"https://saucelabs.com","group":4,"jelly":"Connect"}
+"si_saucelabs":{"title":"Sauce Labs","slug":"saucelabs","hex":"3DDC91","source":"https://saucelabs.com","group":4,"jelly":"Connect"},
+"si_saudia":{"title":"Saudia","slug":"saudia","hex":"026938","source":"https://www.saudiatechnic.com/media-center/press-kit","group":4,"jelly":"Sprout"}
 }
