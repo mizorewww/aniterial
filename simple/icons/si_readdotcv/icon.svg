@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_readdotcv" viewBox="0 0 24 24" width="128" height="128" fill="none" stroke="#1588f6" stroke-linecap="round" stroke-width="1.8">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_readdotcv_page, .si_readdotcv_lift { transform-origin: 12px 12px }
+      .si_readdotcv_page, svg.si_readdotcv:hover .si_readdotcv_lift {
+        animation: si_readdotcv_land 740ms ease-in-out;
+      }
+      svg.si_readdotcv:hover .si_readdotcv_page { transform: none !important }
+      .si_readdotcv_pen, svg.si_readdotcv:hover .si_readdotcv_ink {
+        animation: si_readdotcv_write var(--si_readdotcv_duration, 250ms) cubic-bezier(.38,0,.27,1) var(--si_readdotcv_wait) backwards;
+      }
+      svg.si_readdotcv:hover .si_readdotcv_pen {
+        stroke-dashoffset: 0 !important;
+        stroke-width: 1.8 !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_readdotcv_land {
+        0%   { transform: translate(1.35px,-3.35px) scale(.68,.7) rotate(-26deg); animation-timing-function: ease-in }
+        24%  { transform: translate(-.45px,-1.65px) scale(.9,.95) rotate(-10deg); animation-timing-function: linear }
+        39%  { transform: translate(-.3px,1.22px) scale(1.065,.895) rotate(5deg); animation-timing-function: ease-out }
+        58%  { transform: translate(.16px,-.48px) scale(.975,1.028) rotate(-3.5deg) }
+        76%  { transform: translate(0,.21px) scale(1.015,.985) rotate(1.6deg) }
+        89%  { transform: translate(0,-.05px) scale(.996,1.004) rotate(-.45deg) }
+        100% { transform: translate(0,0) scale(1,1) rotate(0deg) }
+      }
+      @keyframes si_readdotcv_write {
+        0%   { opacity: 0; stroke-dashoffset: 8.1; stroke-width: 1.4 }
+        12%  { opacity: 1 }
+        77%  { stroke-dashoffset: var(--si_readdotcv_end, 0); stroke-width: var(--si_readdotcv_weight, 2.07) }
+        100% { opacity: 1; stroke-dashoffset: var(--si_readdotcv_end, 0); stroke-width: 1.8 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" stroke="none"/>
+  <g class="si_readdotcv_page">
+    <g class="si_readdotcv_lift">
+      <g transform="rotate(15 12 12)">
+        <rect x="4.6" y="3.55" width="14.8" height="16.9" rx="2.15"/>
+        <g stroke-dasharray="8 16">
+          <g class="si_readdotcv_pen" stroke="#87c6ff" style="--si_readdotcv_wait: 45ms; --si_readdotcv_duration: 310ms; --si_readdotcv_weight: 1.8; --si_readdotcv_end: 2.8">
+            <g class="si_readdotcv_ink">
+              <path d="M16.4 3.55h.85a2.15 2.15 0 0 1 2.15 2.15v.85"/>
+            </g>
+          </g>
+          <g class="si_readdotcv_pen" style="--si_readdotcv_wait: 200ms">
+            <g class="si_readdotcv_ink"><path d="M8.15 7.95h7.7"/></g>
+          </g>
+          <g class="si_readdotcv_pen" style="--si_readdotcv_wait: 370ms">
+            <g class="si_readdotcv_ink"><path d="M8.15 11.5h7.7"/></g>
+          </g>
+          <g class="si_readdotcv_pen" style="--si_readdotcv_wait: 550ms; --si_readdotcv_end: 4">
+            <g class="si_readdotcv_ink"><path d="M8.15 15.05h3.9"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
