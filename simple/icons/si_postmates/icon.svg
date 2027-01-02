@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_postmates" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_postmates_bike { --action:si_postmates_hop; --pivot:9.55px 22px; --time:740ms }
+      .si_postmates_wheel { --action:si_postmates_roll; --time:725ms }
+      .si_postmates_crank { --action:si_postmates_roll; --pivot:14.36px 16.4px; --time:700ms }
+      .si_postmates_box { --action:si_postmates_bob; --pivot:14.15px 7.61px; --time:800ms }
+      .si_postmates_spark { --action:si_postmates_sparkle; --pivot:0 0; --time:580ms }
+      .si_postmates_once, svg.si_postmates:hover .si_postmates_once > g {
+        transform-origin:var(--pivot);
+        animation:var(--action) var(--time) cubic-bezier(.38,0,.29,1) var(--lag,0ms)
+      }
+      svg.si_postmates:hover .si_postmates_once { transform:none!important }
+      @keyframes si_postmates_hop {
+        0%,100% { transform:translate(0,0) rotate(0) scale(1) }
+        18% { transform:translate(-.74px,.35px) rotate(8deg) scale(1,.9); animation-timing-function:cubic-bezier(.2,.02,.22,1) }
+        45% { transform:translate(1px,-1.78px) rotate(-5deg) scale(.92); animation-timing-function:cubic-bezier(.53,0,.78,.53) }
+        67% { transform:translate(.03px,.36px) rotate(3.5deg) scale(1,.9) }
+        82% { transform:translate(.17px,-.33px) rotate(-1.6deg) scale(.998,1.007) }
+        93% { transform:translate(0,.07px) rotate(.45deg) scale(1,.99) }
+      }
+      @keyframes si_postmates_roll {
+        0% { transform:rotate(0) }
+        17% { transform:rotate(-15deg); animation-timing-function:cubic-bezier(.3,.04,.23,1) }
+        100% { transform:rotate(360deg) }
+      }
+      @keyframes si_postmates_bob {
+        0%,100% { transform:translateY(0) rotate(0) scale(1) }
+        19% { transform:translateY(.03px) rotate(-1deg) scale(1.06,.86) }
+        39% { transform:translateY(-.14px) rotate(2deg) scale(.98,1.01) }
+        52% { transform:translateY(-1.08px) rotate(8deg) scale(1); animation-timing-function:ease-in }
+        65% { transform:translateY(.08px) rotate(-1deg) scale(1.09,.8) }
+        77% { transform:translateY(-.4px) rotate(-3deg) scale(.97,1.04) }
+        88% { transform:translateY(0) rotate(1deg) scale(1.02,.96) }
+      }
+      @keyframes si_postmates_sparkle {
+        0%,100% { transform:translate(0,0) rotate(0) scale(1) }
+        21% { transform:translate(.9px,-.76px) rotate(-54deg) scale(.15) }
+        52% { transform:translate(-.28px,.21px) rotate(16deg) scale(1.15) }
+        75% { transform:translate(.08px,-.1px) rotate(-6deg) scale(.88) }
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_postmates_star">
+      <path fill="#EDAA31" d="M-.32-1.4Q.02-1.98.36-1.37L.65-.86Q.72-.73.94-.68L1.46-.57Q1.97-.4 1.56.06L1.16.5Q1.05.62 1.11.92L1.18 1.3Q1.22 1.88.62 1.62L.2 1.43Q0 1.33-.28 1.44L-.78 1.6Q-1.4 1.75-1.27 1.1L-1.17.61Q-1.13.46-1.3.27L-1.61-.11Q-1.96-.62-1.34-.68L-.86-.73Q-.63-.76-.56-.93Z"/>
+      <path fill="#FFC746" d="M-.32-1.4Q.02-1.98.36-1.37L.65-.86Q.72-.73.94-.68L1.46-.57Q1.97-.4 1.56.06L1.16.5Q1.05.62 1.11.92C1.12 1.35.67 1.22.22.98C-.34.67-.79 1.1-1.23.9L-1.17.61Q-1.13.46-1.3.27L-1.61-.11Q-1.96-.62-1.34-.68L-.86-.73Q-.63-.76-.56-.93Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(5.35 12.95) rotate(8)">
+    <g class="si_postmates_spark si_postmates_once" style="--lag:65ms">
+      <g><use xlink:href="#si_postmates_star"/></g>
+    </g>
+  </g>
+  <g transform="translate(2.72 16.52) scale(.77) rotate(-9)">
+    <g class="si_postmates_spark si_postmates_once" style="--lag:140ms">
+      <g><use xlink:href="#si_postmates_star"/></g>
+    </g>
+  </g>
+  <g transform="translate(3.6 20.5) scale(.81) rotate(13)">
+    <g class="si_postmates_spark si_postmates_once" style="--lag:220ms">
+      <g><use xlink:href="#si_postmates_star"/></g>
+    </g>
+  </g>
+  <g class="si_postmates_bike si_postmates_once">
+    <g>
+      <g fill="none" stroke="#2855C6" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="9.55" cy="18.4" r="2.98"/>
+        <circle cx="18.95" cy="13.3" r="2.98"/>
+        <g class="si_postmates_wheel si_postmates_once" style="--pivot:9.55px 18.4px">
+          <g><path stroke="#407DEF" d="M8.36 21.13A2.98 2.98 0 0 1 7.46 16.28"/></g>
+        </g>
+        <g class="si_postmates_wheel si_postmates_once" style="--pivot:18.95px 13.3px">
+          <g><path stroke="#407DEF" d="M19.99 10.51A2.98 2.98 0 0 1 21.46 14.91"/></g>
+        </g>
+        <path stroke-width="1.17" d="M10.23 15.5 10.87 12.61 16.2 9.32 14.36 16.4 12.3 17.25M9.58 11.15 14.36 16.4"/>
+        <path d="M8.39 11.73 10.78 10.57M15.22 7.88 18.95 13.3"/>
+        <g class="si_postmates_crank si_postmates_once">
+          <g><path stroke-width="1.12" d="M14.36 16.4 15.77 17.77"/></g>
+        </g>
+        <circle stroke="none" fill="#407DEF" cx="14.36" cy="16.4" r=".99"/>
+      </g>
+      <g transform="rotate(-23 14.15 5.35)">
+        <path fill="none" stroke="#2855C6" stroke-width="1.15" stroke-linecap="round" d="M11.59 8.11H16.71"/>
+        <g class="si_postmates_box si_postmates_once">
+          <g>
+            <rect x="10.8" y="3.09" width="6.7" height="4.52" rx="1" fill="#E6A434"/>
+            <path fill="#FFC746" d="M10.8 6.34V4.09Q10.8 3.09 11.8 3.09H16.5Q17.5 3.09 17.5 4.09V6.34C16.63 6.98 15.8 6.41 14.82 6.62C13.21 6.97 12.78 5.62 10.8 6.34Z"/>
+            <path fill="#FFF0B7" d="M13.38 3.09H14.92V5.02Q14.92 5.53 14.51 5.35Q14.16 5.2 13.87 5.42Q13.38 5.67 13.38 5.12Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
