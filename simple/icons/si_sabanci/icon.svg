@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_sabanci" role="img" aria-label="Sabancı">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_sabanci_left, .si_sabanci_s { transform-origin: 6.9px 12px }
+      .si_sabanci_right, .si_sabanci_a { transform-origin: 17.1px 12px }
+      .si_sabanci_auto > g { transform-origin: inherit }
+      svg.si_sabanci:hover .si_sabanci_auto { transform: none !important }
+      .si_sabanci_left, svg.si_sabanci:hover .si_sabanci_left > g { animation: si_sabanci_meetL 740ms ease-in-out }
+      .si_sabanci_right, svg.si_sabanci:hover .si_sabanci_right > g { animation: si_sabanci_meetR 740ms ease-in-out }
+      .si_sabanci_s, svg.si_sabanci:hover .si_sabanci_s > g { animation: si_sabanci_rollS 800ms ease-in-out }
+      .si_sabanci_a, svg.si_sabanci:hover .si_sabanci_a > g { animation: si_sabanci_rollA 800ms ease-in-out }
+
+      @keyframes si_sabanci_meetL {
+        0% { transform: translate(-1.62px,1.08px) scale(.79); animation-timing-function: ease-in }
+        26% { transform: translate(-.3px,0) scale(1) }
+        36% { transform: translate(.54px,0) scale(.913,1.085) }
+        55% { transform: translate(-1.04px,-.71px) scale(.924,.947) }
+        75% { transform: translate(.19px,0) scale(.971,1.032) }
+        88% { transform: translate(-.1px,.07px) scale(1.009,.99) }
+        100% { transform: none }
+      }
+      @keyframes si_sabanci_meetR {
+        0% { transform: translate(1.58px,-1.42px) scale(.76); animation-timing-function: ease-in }
+        26% { transform: translate(.3px,0) scale(1) }
+        37% { transform: translate(-.54px,0) scale(.913,1.085) }
+        57% { transform: translate(.99px,.47px) scale(.937,.956) }
+        76% { transform: translate(-.19px,0) scale(.971,1.032) }
+        89% { transform: translate(.1px,-.06px) scale(1.009,.99) }
+        100% { transform: none }
+      }
+      @keyframes si_sabanci_rollS {
+        0% { transform: translateX(-.19px) rotate(-16deg) }
+        24% { transform: translateX(-.27px) rotate(-5deg) }
+        37% { transform: translateX(.35px) rotate(9deg) }
+        58% { transform: translateX(-.23px) rotate(-6deg) }
+        75% { transform: translateX(.13px) rotate(3deg) }
+        89% { transform: translateX(-.04px) rotate(-1deg) }
+        100% { transform: none }
+      }
+      @keyframes si_sabanci_rollA {
+        0% { transform: translateX(.16px) rotate(14deg) }
+        25% { transform: translateX(.22px) rotate(6deg) }
+        40% { transform: translateX(-.3px) rotate(-8deg) }
+        61% { transform: translateX(.19px) rotate(5deg) }
+        77% { transform: translateX(-.1px) rotate(-3deg) }
+        90% { transform: translateX(.04px) rotate(1deg) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_sabanci_auto si_sabanci_left">
+    <g>
+      <circle cx="6.9" cy="12" r="5.43" fill="#164DD6"/>
+      <g class="si_sabanci_auto si_sabanci_s">
+        <g>
+          <path fill="#FFF" d="M9.56 10.23H6.02C5.48 10.23 5.26 10.38 5.26 10.8C5.26 11.2 5.49 11.35 6.02 11.35H8.02C9.53 11.35 10.13 11.82 10.13 13.15C10.13 14.57 9.51 15.04 7.93 15.04H4.24Q3.8 15.04 3.8 14.6V14.21Q3.8 13.77 4.24 13.77H7.78C8.32 13.77 8.54 13.62 8.54 13.2C8.54 12.8 8.31 12.65 7.78 12.65H5.78C4.27 12.65 3.67 12.18 3.67 10.85C3.67 9.43 4.29 8.96 5.87 8.96H9.56Q10 8.96 10 9.4V9.79Q10 10.23 9.56 10.23Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_sabanci_auto si_sabanci_right">
+    <g>
+      <circle cx="17.1" cy="12" r="5.43" fill="#158BF0"/>
+      <g class="si_sabanci_auto si_sabanci_a">
+        <g>
+          <path fill="#FFF" fill-rule="evenodd" d="M16.35 9H17.85Q18.24 9 18.42 9.36L20.77 14.49Q20.99 15 20.44 15H19.39Q19.08 15 18.94 14.69L18.57 13.85H15.63L15.26 14.69Q15.12 15 14.81 15H13.76Q13.21 15 13.43 14.49L15.78 9.36Q15.96 9 16.35 9ZM17.1 10.16L15.99 12.53H18.21Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
