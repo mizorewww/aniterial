@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_progress" width="128" height="128" viewBox="0 0 24 24" fill="#60DB08">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_progress_seed, .si_progress_seed > g { transform-origin: 5.2px 18.4px }
+      .si_progress_mid, .si_progress_mid > g { transform-origin: 9.2px 14.8px }
+      .si_progress_top, .si_progress_top > g { transform-origin: 16.4px 10.6px }
+      .si_progress_seed, svg.si_progress:hover .si_progress_seed > g { animation: si_progress_push 800ms ease-in-out }
+      .si_progress_mid, svg.si_progress:hover .si_progress_mid > g { animation: si_progress_rise 800ms ease-in-out }
+      .si_progress_top, svg.si_progress:hover .si_progress_top > g { animation: si_progress_reach 800ms ease-in-out }
+      svg.si_progress:hover > g { transform: none !important }
+      @keyframes si_progress_push {
+        0% { transform: translate(-.6px,.65px) scale(.68,.68) }
+        12% { transform: translate(-.75px,.9px) scale(1.1,.7) }
+        29% { transform: translate(.23px,-.36px) scale(.97,1.12) }
+        43% { transform: translate(-.12px,.18px) scale(1.04,.94) }
+        56% { transform: translate(.04px,-.05px) scale(.99,1.02) }
+        68%,100% { transform: none }
+      }
+      @keyframes si_progress_rise {
+        0% { transform: translate(0,0) scale(.59,.6) }
+        21% { transform: translate(0,.1px) scale(.73,.52) }
+        45% { transform: translate(.29px,-.35px) scale(1.035,1.07) }
+        60% { transform: translate(0,.06px) scale(.985,.94) }
+        73% { transform: translate(.06px,-.05px) scale(1.01,1.015) }
+        85%,100% { transform: none }
+      }
+      @keyframes si_progress_reach {
+        0% { transform: translate(0,0) scale(.46,.66) }
+        30% { transform: translate(.56px,-.98px) scale(.62,.56) }
+        59% { transform: translate(.92px,-.15px) scale(1.045,1.046) }
+        74% { transform: translate(.08px,0) scale(.97,.94) }
+        87% { transform: translate(.16px,-.08px) scale(1.012,1.018) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_progress_seed">
+    <g>
+      <path d="M2.46 17.8 6.05 15.73A.7.7 0 0 1 7.1 16.34v4.14a.7.7 0 0 1-1.05.61l-3.59-2.07a.7.7 0 0 1 0-1.22Z"/>
+    </g>
+  </g>
+  <g class="si_progress_mid">
+    <g>
+      <path fill="#00B34B" d="M8.5 14.38Q9.2 14.78 9.2 15.59v6.05a.7.7 0 0 0 1.05.61l3.27-1.89Q14.3 19.91 14.3 19v-6.85Q14.3 11.63 14.1 11.28L12.4 11 8.5 13.38Z"/>
+      <path d="M2.46 9.68 6.37 7.42Q7.1 7 7.83 7.42L13.52 10.71Q13.9 10.93 14.1 11.28Q14.06 11.57 13.69 11.77L8.5 14.38 2.46 10.9a.7.7 0 0 1 0-1.22Z"/>
+    </g>
+  </g>
+  <g class="si_progress_top">
+    <g>
+      <path fill="#00B34B" d="M15.7 10.24Q16.4 10.64 16.4 11.45v9.19a.7.7 0 0 0 1.05.61l3.75-2.17Q22 18.62 22 17.7V7.99Q22 7.48 21.79 7.11L19.95 6.88 15.7 9.24Z"/>
+      <path d="M7.06 4.04 11.29 1.6Q12 1.19 12.71 1.6L21.23 6.52Q21.59 6.73 21.79 7.11Q21.73 7.45 21.33 7.65L15.7 10.24 7.06 5.26a.7.7 0 0 1 0-1.22Z"/>
+    </g>
+  </g>
+</svg>
