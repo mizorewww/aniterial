@@ -2625,5 +2625,6 @@ const simpleIcons = {
 "si_rootsbedrock":{"title":"Roots Bedrock","slug":"rootsbedrock","hex":"525DDC","source":"https://roots.io/about/brand/","group":5,"jelly":"Board"},
 "si_rootssage":{"title":"Roots Sage","slug":"rootssage","hex":"525DDC","source":"https://roots.io/about/brand/","group":5,"jelly":"Sprout"},
 "si_ros":{"title":"ROS","slug":"ros","hex":"22314E","source":"https://www.ros.org/press-kit/","guidelines":"https://www.ros.org/press-kit/","group":5,"jelly":"Group"},
-"si_rossmann":{"title":"Rossmann","slug":"rossmann","hex":"C3002D","source":"https://www.rossmann.de","group":1,"jelly":"Cart"}
+"si_rossmann":{"title":"Rossmann","slug":"rossmann","hex":"C3002D","source":"https://www.rossmann.de","group":1,"jelly":"Cart"},
+"si_rotaryinternational":{"title":"Rotary International","slug":"rotaryinternational","hex":"F7A81B","source":"https://www.rotary.org/en","guidelines":"https://my.rotary.org/en/rotary-identity-guidelines","group":2,"jelly":"Settings"}
 }

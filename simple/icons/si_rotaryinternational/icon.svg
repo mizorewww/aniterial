@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rotaryinternational" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_rotaryinternational_flex {
+        0%, 100% { transform: scale(1,1) }
+        15% { transform: scale(1.045,.89) }
+        36% { transform: scale(.95,1.045) }
+        65% { transform: scale(1.032,.955) }
+        83% { transform: scale(.988,1.016) }
+      }
+      @keyframes si_rotaryinternational_turn {
+        0% { transform: rotate(-60deg) }
+        14% { transform: rotate(-68deg) }
+        68% { transform: rotate(6deg) }
+        85% { transform: rotate(-1.8deg) }
+        100% { transform: rotate(0deg) }
+      }
+      @keyframes si_rotaryinternational_roll {
+        0% { transform: rotate(-60deg) }
+        19% { transform: rotate(-67deg) }
+        69% { transform: rotate(9deg) }
+        86% { transform: rotate(-3deg) }
+        100% { transform: rotate(0deg) }
+      }
+      @keyframes si_rotaryinternational_lock {
+        0% { transform: rotate(-60deg) scale(1) }
+        24% { transform: rotate(-66deg) scale(.92) }
+        72% { transform: rotate(15deg) scale(1.055) }
+        87% { transform: rotate(-5deg) scale(.97) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      svg.si_rotaryinternational .si_rotaryinternational_drive,
+      svg.si_rotaryinternational:hover .si_rotaryinternational_drive > g {
+        transform-origin: 12px 12px;
+        animation: var(--si_rotaryinternational_motion) ease-in-out;
+      }
+      svg.si_rotaryinternational:hover .si_rotaryinternational_drive { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rotaryinternational_drive" style="--si_rotaryinternational_motion:si_rotaryinternational_flex .73s">
+    <g>
+      <g class="si_rotaryinternational_drive" style="--si_rotaryinternational_motion:si_rotaryinternational_turn .68s" fill="#FFB715">
+        <g>
+          <circle cx="12" cy="12" r="8.53" stroke="#FFB715" stroke-width="1.16" fill="none"/>
+          <g id="si_rotaryinternational_quadrant">
+            <path id="si_rotaryinternational_tooth" d="M10.98 3.32Q11.22 3.13 11.28 2.71L11.39 1.92Q11.46 1.44 11.88 1.44H12.12Q12.54 1.44 12.61 1.92L12.72 2.71Q12.78 3.13 13.02 3.32Z"/>
+            <use href="#si_rotaryinternational_tooth" transform="rotate(15 12 12)"/>
+            <use href="#si_rotaryinternational_tooth" transform="rotate(30 12 12)"/>
+            <use href="#si_rotaryinternational_tooth" transform="rotate(45 12 12)"/>
+            <use href="#si_rotaryinternational_tooth" transform="rotate(60 12 12)"/>
+            <use href="#si_rotaryinternational_tooth" transform="rotate(75 12 12)"/>
+          </g>
+          <use href="#si_rotaryinternational_quadrant" transform="rotate(90 12 12)"/>
+          <use href="#si_rotaryinternational_quadrant" transform="rotate(180 12 12)"/>
+          <use href="#si_rotaryinternational_quadrant" transform="rotate(270 12 12)"/>
+        </g>
+      </g>
+      <g class="si_rotaryinternational_drive" style="--si_rotaryinternational_motion:si_rotaryinternational_roll .75s">
+        <g>
+          <g stroke="#F86A11" fill="none">
+            <circle cx="12" cy="12" r="6.35" stroke-width="1.18"/>
+            <circle cx="12" cy="12" r="2.73" stroke-width=".72"/>
+          </g>
+          <g id="si_rotaryinternational_spoke">
+            <path fill="#F86A11" d="M10.49 10Q11.03 9.34 11.03 8.35L11 6.87Q10.99 6.08 10.31 5.97L12 5.66L13.69 5.97Q13.01 6.08 13 6.87L12.97 8.35Q12.97 9.34 13.51 10Q12 9.17 10.49 10Z"/>
+            <path fill="#FFB715" d="M10.76 9.91C11.3 9.55 11.39 8.95 11.36 8.19L11.29 6.23Q11.27 5.55 12 5.55Q12.73 5.55 12.71 6.23L12.64 8.19C12.61 8.95 12.7 9.55 13.24 9.91Q12 9.23 10.76 9.91Z"/>
+          </g>
+          <use href="#si_rotaryinternational_spoke" transform="rotate(60 12 12)"/>
+          <use href="#si_rotaryinternational_spoke" transform="rotate(120 12 12)"/>
+          <use href="#si_rotaryinternational_spoke" transform="rotate(180 12 12)"/>
+          <use href="#si_rotaryinternational_spoke" transform="rotate(240 12 12)"/>
+          <use href="#si_rotaryinternational_spoke" transform="rotate(300 12 12)"/>
+        </g>
+      </g>
+      <g class="si_rotaryinternational_drive" style="--si_rotaryinternational_motion:si_rotaryinternational_lock .8s">
+        <g>
+          <path fill="#FFB715" fill-rule="evenodd" d="M12 9.22A2.78 2.78 0 1 1 12 14.78A2.78 2.78 0 1 1 12 9.22Z
+            M10.63 10.37A2.13 2.13 0 1 0 13.37 10.37A.54 .54 0 0 0 12.675 11.195A1.05 1.05 0 1 1 11.325 11.195A.54 .54 0 0 0 10.63 10.37Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
