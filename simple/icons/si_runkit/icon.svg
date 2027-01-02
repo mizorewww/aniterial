@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_runkit" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_runkit_base { transform-origin:12px 22px }
+      .si_runkit_cap { transform-origin:12px 7.35px }
+      .si_runkit_run { transform-origin:11.4px 7.4px }
+      .si_runkit_side { transform-origin:17px 9px }
+      .si_runkit_base.si_runkit_load, svg.si_runkit:hover .si_runkit_base.si_runkit_replay { animation:si_runkit_push .8s ease-in-out }
+      .si_runkit_cap.si_runkit_load, svg.si_runkit:hover .si_runkit_cap.si_runkit_replay { animation:si_runkit_light .8s ease-in-out }
+      .si_runkit_run.si_runkit_load, svg.si_runkit:hover .si_runkit_run.si_runkit_replay { animation:si_runkit_start .8s ease-in-out }
+      .si_runkit_side.si_runkit_load, svg.si_runkit:hover .si_runkit_side.si_runkit_replay { animation:si_runkit_echo .8s ease-in-out }
+      svg.si_runkit:hover .si_runkit_load { transform:none!important }
+      svg.si_runkit:hover .si_runkit_cap.si_runkit_load { fill:#997bff!important }
+      svg.si_runkit:hover .si_runkit_side.si_runkit_load { fill:#6639dc!important }
+      @keyframes si_runkit_push {
+        0%,7%,94%,100% { transform:none }
+        23% { transform:scale(1.055,.873) }
+        44% { transform:scale(.955,1.039) }
+        63% { transform:scale(1.026,.957) }
+        80% { transform:scale(.992,1.012) }
+      }
+      @keyframes si_runkit_light {
+        0%,87%,100% { transform:none; fill:#997bff }
+        18% { transform:translateY(1.05px) scale(.98,.9); fill:#885cf3 }
+        35% { transform:translateY(-.16px) scale(1,1.02); fill:#51bcff }
+        51% { transform:translateY(.26px) scale(1,.96); fill:#64afff }
+        69% { transform:translateY(-.11px) scale(1,1.02); fill:#9281ff }
+      }
+      @keyframes si_runkit_start {
+        0%,98%,100% { transform:none }
+        17% { transform:translateX(.43px) scale(.82) }
+        39% { transform:translateX(-.7px) scale(1.09) }
+        60% { transform:translateX(.22px) scale(.95) }
+        79% { transform:translateX(-.1px) scale(1.04) }
+      }
+      @keyframes si_runkit_echo {
+        0%,24%,100% { transform:none; fill:#6639dc }
+        47% { transform:skewX(-9deg); fill:#4e77f8 }
+        67% { transform:skewX(5deg); fill:#6541e5 }
+        83% { transform:skewX(-2deg); fill:#6639dc }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_runkit_shell">
+      <path d="M2.73 8.02Q2.95 6.76 4.08 6.64Q12 5.84 19.92 6.64Q21.05 6.76 21.27 8.02L22.45 14.43C22.67 15.6 22.16 16.65 21.18 17.22L13.3 21.66Q12 22.4 10.7 21.66L2.82 17.22C1.84 16.65 1.33 15.6 1.55 14.43Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_runkit_base si_runkit_load">
+    <g class="si_runkit_base si_runkit_replay">
+      <g clip-path="url(#si_runkit_shell)">
+        <path fill="#8454f6" d="M1 5H23V23H1Z"/>
+        <g class="si_runkit_side si_runkit_load" fill="#6639dc">
+          <g class="si_runkit_side si_runkit_replay">
+            <path d="M18.3 5H26V24H13.62Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_runkit_cap si_runkit_load" fill="#997bff">
+        <g class="si_runkit_cap si_runkit_replay">
+          <path d="M10.7 2.36Q12 1.62 13.3 2.36L20.03 6.24C21.27 6.95 21.24 8.12 19.93 8.78L13.33 12.06Q12 12.72 10.67 12.06L4.07 8.78C2.76 8.12 2.73 6.95 3.97 6.24Z"/>
+          <g class="si_runkit_run si_runkit_load">
+            <g class="si_runkit_run si_runkit_replay">
+              <path fill="#fff" d="M7.36 6.42L14.06 5.03C14.41 4.96 14.69 5.28 14.54 5.62L12.69 9.8C12.59 10.04 12.33 10.13 12.1 10L7.24 7.16C6.91 6.97 6.99 6.5 7.36 6.42Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
