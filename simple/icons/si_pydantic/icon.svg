@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pydantic" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pydantic_frame, .si_pydantic_frame > g { transform-origin: 12px 20px }
+      .si_pydantic_rib, .si_pydantic_rib > g { transform-origin: 12px 19px }
+      .si_pydantic_glint, .si_pydantic_glint > g { transform-origin: 9.55px 7.1px }
+      .si_pydantic_frame, svg.si_pydantic:hover .si_pydantic_frame > g {
+        animation: si_pydantic_unfold 750ms ease-in-out
+      }
+      .si_pydantic_rib, svg.si_pydantic:hover .si_pydantic_rib > g {
+        animation: si_pydantic_lock 760ms ease-in-out
+      }
+      .si_pydantic_glint, svg.si_pydantic:hover .si_pydantic_glint > g {
+        animation: si_pydantic_flash 800ms ease-in-out
+      }
+      svg.si_pydantic:hover :is(.si_pydantic_frame, .si_pydantic_rib, .si_pydantic_glint) {
+        transform: none !important;
+        opacity: 1 !important
+      }
+      @keyframes si_pydantic_unfold {
+        0% { transform: scale(.85,.52) }
+        14% { transform: scale(1.055,.43) }
+        44% { transform: scale(.95,1.092) }
+        65% { transform: scale(1.032,.945) }
+        84% { transform: scale(.994,1.013) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_pydantic_lock {
+        0%, 16% { transform: scale(.24,.1); opacity: 0 }
+        25% { opacity: 1 }
+        49% { transform: scale(.92,1.08) }
+        67% { transform: scale(1.016,.93) }
+        84% { transform: scale(.985,1.025) }
+        100% { transform: scale(1); opacity: 1 }
+      }
+      @keyframes si_pydantic_flash {
+        0%, 41% { transform: translate(-2.1px,3px) scale(.18); opacity: 0 }
+        56% { opacity: 1 }
+        70% { transform: translate(.42px,-.6px) scale(1.24) }
+        84% { transform: translate(-.14px,.2px) scale(.87) }
+        100% { transform: translate(0,0) scale(1); opacity: 1 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pydantic_frame">
+    <g>
+      <path fill="#ED2167" fill-rule="evenodd" d="M11.02 3.4Q12 2.01 12.98 3.4L22.22 16.6C22.7 17.28 22.4 18.04 21.61 18.29L12.52 21.24Q12 21.4 11.48 21.24L2.39 18.29C1.6 18.04 1.3 17.28 1.78 16.6ZM12 5.58 4.44 16.38 12 18.84 19.56 16.38Z"/>
+      <path fill="#CE1356" d="M2.05 18.13Q2.2 18.23 2.39 18.29L11.48 21.24Q12 21.4 12.52 21.24L21.61 18.29Q21.8 18.23 21.95 18.13L19.56 16.38 12 18.84 4.44 16.38Z"/>
+      <path fill="#FF659D" d="M10.61 3.99 11.02 3.4Q12 2.01 12.98 3.4L13.39 3.99 12 5.58Z"/>
+      <g class="si_pydantic_rib">
+        <g>
+          <path fill="#ED2167" d="M10.94 10.48H13.06V18.62L12 19.78 10.94 18.62Z"/>
+          <path fill="#FF629B" d="M5.97 11.39 11.57 9.56Q12 9.42 12.43 9.56L18.03 11.39 18.95 13.87 12 11.61 5.05 13.87Z"/>
+          <path fill="#FF88B6" d="M5.97 11.39 11.57 9.56Q11.79 9.49 12 9.49V11.61L5.05 13.87Z"/>
+        </g>
+      </g>
+      <g class="si_pydantic_glint">
+        <g>
+          <path fill="none" stroke="#FFF" stroke-width=".92" stroke-linecap="round" d="M9.03 7.84 10.07 6.36"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
