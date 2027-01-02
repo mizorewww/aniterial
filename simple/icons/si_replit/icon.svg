@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_replit" width="128" height="128" viewBox="0 0 24 24" fill="#FA610A">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_replit_first { transform-origin:7.5px 4.75px }
+      .si_replit_indent { transform-origin:16.5px 12px }
+      .si_replit_last { transform-origin:7.5px 19.25px }
+      .si_replit_load > g { transform-origin:inherit }
+      .si_replit_first, svg.si_replit:hover .si_replit_first > g {
+        animation:si_replit_return 560ms ease-in-out
+      }
+      .si_replit_indent, svg.si_replit:hover .si_replit_indent > g {
+        animation:si_replit_tab 580ms ease-in-out 115ms backwards
+      }
+      .si_replit_last, svg.si_replit:hover .si_replit_last > g {
+        animation:si_replit_return 560ms ease-in-out 240ms backwards
+      }
+      svg.si_replit:hover .si_replit_load { transform:none !important }
+      @keyframes si_replit_return {
+        0%   { transform:translateX(4.5px) scale(.86,.62) }
+        12%  { transform:translateX(5.1px) scale(.74,.72) }
+        29%  { transform:translateX(1.85px) scale(1.13,.71) }
+        46%  { transform:translateX(-1.25px) scale(.89,1.09) }
+        67%  { transform:translateX(.36px) scale(1.04,.96) }
+        84%  { transform:translateX(-.12px) scale(.99,1.015) }
+        100% { transform:translateX(0) scale(1) }
+      }
+      @keyframes si_replit_tab {
+        0%   { transform:translateX(-4.5px) scale(.86,.62) }
+        10%  { transform:translateX(-5.3px) scale(.68,.71) }
+        28%  { transform:translateX(-1.9px) scale(1.17,.7) }
+        45%  { transform:translateX(1.55px) scale(.88,1.1) }
+        65%  { transform:translateX(-.42px) scale(1.05,.95) }
+        83%  { transform:translateX(.14px) scale(.98,1.02) }
+        100% { transform:translateX(0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_replit_load si_replit_first">
+    <g><rect x="3" y="1.5" width="9" height="6.5" rx="1.9"/></g>
+  </g>
+  <g class="si_replit_load si_replit_indent" fill="#FFAB20">
+    <g><rect x="12" y="8.75" width="9" height="6.5" rx="1.9"/></g>
+  </g>
+  <g class="si_replit_load si_replit_last">
+    <g><rect x="3" y="16" width="9" height="6.5" rx="1.9"/></g>
+  </g>
+</svg>
