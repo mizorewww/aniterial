@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rider" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_rider_press {
+        0%, 100% { transform: scale(1) }
+        12% { transform: scale(1.025,.95) }
+        32% { transform: scale(.98,1.035) }
+        53% { transform: scale(1.02,.97) }
+        73% { transform: scale(.994,1.01) }
+      }
+      @keyframes si_rider_insert {
+        0% { transform: translateY(1.1px) scale(.82,.73); opacity: 0 }
+        17% { opacity: 1 }
+        38% { transform: translateY(-.5px) scale(.97,1.09) }
+        64% { transform: translateY(.18px) scale(1.04,.935) }
+        83% { transform: translateY(-.07px) scale(.99,1.02) }
+        100% { transform: translateY(0) scale(1); opacity: 1 }
+      }
+      @keyframes si_rider_return {
+        0%, 100% { transform: translateX(0) scale(1) }
+        17% { transform: translateX(0) scale(.84,1.1) }
+        34% { transform: translateX(4.4px) scale(1.48,.85) }
+        46% { transform: translateX(8.85px) scale(.92,1.07) }
+        57% { transform: translateX(8.65px) scale(1) }
+        70% { transform: translateX(4px) scale(1.7,.8) }
+        84% { transform: translateX(-.52px) scale(.92,1.12) }
+        93% { transform: translateX(.13px) scale(1.04,.97) }
+      }
+      .si_rider_plate { transform-origin: 12px 12px; --si_rider_move: si_rider_press 650ms ease-in-out }
+      .si_rider_r { transform-origin: 7.5px 14px; --si_rider_move: si_rider_insert 430ms ease-in-out backwards }
+      .si_rider_d { transform-origin: 16.5px 14px; --si_rider_move: si_rider_insert 430ms ease-in-out 155ms backwards }
+      .si_rider_caret { transform-origin: 7.5px 18px; --si_rider_move: si_rider_return 800ms ease-in-out }
+      .si_rider_load > g { transform-origin: inherit }
+      .si_rider_load, svg.si_rider:hover .si_rider_load > g { animation: var(--si_rider_move) }
+      svg.si_rider:hover .si_rider_load { transform: none !important; opacity: 1 !important }
+    }
+  </style>
+  <g class="si_rider_load si_rider_plate">
+    <g><rect x="1.5" y="1.5" width="21" height="21" rx="2.65" fill="#5948D6"/></g>
+  </g>
+  <g fill="#FFFCF9" fill-rule="evenodd">
+    <g class="si_rider_load si_rider_r">
+      <g>
+        <path d="M4 6Q4 5 5 5H7.87C9.9 5 11.1 6.14 11.1 8.02C11.1 9.37 10.39 10.32 9.23 10.75L10.91 12.38A1 1 0 0 1 9.44 13.74L6.94 11H6V13A1 1 0 0 1 4 13ZM6 6.9V9.15H7.8C8.62 9.15 9.05 8.7 9.05 8.02C9.05 7.34 8.62 6.9 7.8 6.9Z"/>
+      </g>
+    </g>
+    <g class="si_rider_load si_rider_d">
+      <g>
+        <path d="M12.9 6Q12.9 5 13.9 5H15.65C18.39 5 20.15 6.88 20.15 9.5C20.15 12.12 18.39 14 15.65 14H13.9Q12.9 14 12.9 13ZM14.95 6.95V12.05H15.65C17.16 12.05 18.07 11.07 18.07 9.5C18.07 7.93 17.16 6.95 15.65 6.95Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_rider_load si_rider_caret">
+    <g><rect x="4" y="17" width="7" height="2" rx="1" fill="#CCB7FF"/></g>
+  </g>
+</svg>
