@@ -2515,5 +2515,6 @@ const simpleIcons = {
 "si_ratatui":{"title":"Ratatui","slug":"ratatui","hex":"000000","source":"https://github.com/ratatui/ratatui/blob/8e3bd11d60472734cfe0b5221cd3472acb435317/assets/logo-simple.svg","group":8,"jelly":"Terminal"},
 "si_ravelry":{"title":"Ravelry","slug":"ravelry","hex":"EE6E62","source":"https://www.ravelry.com/help/logos","guidelines":"https://www.ravelry.com/help/logos","group":1,"jelly":"Like"},
 "si_ray":{"title":"Ray","slug":"ray","hex":"028CF0","source":"https://github.com/ray-project/ray/blob/6522935291caa120e83697c6c9b3a450617c9283/dashboard/client/src/logo.svg","group":5,"jelly":"Branch"},
-"si_raycast":{"title":"Raycast","slug":"raycast","hex":"FF6363","source":"https://www.raycast.com/press","guidelines":"https://www.raycast.com/press","group":1,"jelly":"Priority"}
+"si_raycast":{"title":"Raycast","slug":"raycast","hex":"FF6363","source":"https://www.raycast.com/press","guidelines":"https://www.raycast.com/press","group":1,"jelly":"Priority"},
+"si_raylib":{"title":"Raylib","slug":"raylib","hex":"000000","source":"https://github.com/raysan5/raylib/blob/e7a486fa81adac1833253c849ca73c5b3f7ef361/logo/raylib_512x512.png","group":8,"jelly":"Code"}
 }

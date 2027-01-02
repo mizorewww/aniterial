@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_raylib" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_raylib_frame,.si_raylib_frame > g { transform-origin:12px 12px }
+    .si_raylib_dot,.si_raylib_dot > g { transform-origin:15.58px 12.8px }
+    .si_raylib_draw { stroke-dasharray:102 130 }
+    @keyframes si_raylib_extend {
+      0%   { transform:scale(.69,.49) }
+      40%  { transform:scale(1.035,.95) }
+      68%  { transform:scale(.97,1.047) }
+      87%  { transform:scale(1.015,.984) }
+      100% { transform:scale(1) }
+    }
+    @keyframes si_raylib_write {
+      0%   { stroke-dashoffset:103; opacity:0 }
+      5%   { opacity:1 }
+      100% { stroke-dashoffset:0; opacity:1 }
+    }
+    @keyframes si_raylib_tint {
+      from { opacity:0 }
+      to   { opacity:1 }
+    }
+    @keyframes si_raylib_bounce {
+      0%   { transform:translate(5.1px,-10px) scale(.6,.6); opacity:0 }
+      14%  { transform:translate(3.2px,-8.85px) scale(1.32,1.18); opacity:1 }
+      43%  { transform:translate(.45px,-3.8px) scale(.86,1.48) }
+      59%  { transform:translate(0,.14px) scale(1.42,.7) }
+      76%  { transform:translate(0,-1.15px) scale(.91,1.16) }
+      92%  { transform:translate(0,.05px) scale(1.09,.9) }
+      100% { transform:translate(0,0) scale(1,1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_raylib_frame, svg.si_raylib:hover .si_raylib_frame > g {
+        animation:si_raylib_extend 500ms ease-in-out
+      }
+      .si_raylib_draw, svg.si_raylib:hover .si_raylib_draw > g {
+        animation:si_raylib_write var(--si_raylib_duration) ease-in-out var(--si_raylib_delay) backwards
+      }
+      .si_raylib_corner, svg.si_raylib:hover .si_raylib_corner > g {
+        animation:si_raylib_tint 105ms ease-out 112ms backwards
+      }
+      .si_raylib_dot, svg.si_raylib:hover .si_raylib_dot > g {
+        animation:si_raylib_bounce 360ms linear 440ms backwards
+      }
+      svg.si_raylib:hover :is(.si_raylib_frame,.si_raylib_dot,.si_raylib_draw,.si_raylib_corner) {
+        transform:none !important;
+        stroke-dashoffset:0 !important;
+        opacity:1 !important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_raylib_frame"><g>
+    <g class="si_raylib_draw" style="--si_raylib_duration:365ms;--si_raylib_delay:0ms"><g>
+      <path d="M12 2.1H20.1A1.8 1.8 0 0 1 21.9 3.9V20.1A1.8 1.8 0 0 1 20.1 21.9H3.9A1.8 1.8 0 0 1 2.1 20.1V3.9A1.8 1.8 0 0 1 3.9 2.1Z" pathLength="100" fill="none" stroke="#987BFC" stroke-width="1.8" stroke-linecap="round"/>
+    </g></g>
+    <g class="si_raylib_corner"><g>
+      <path d="M15.9 1.2H20.1A2.7 2.7 0 0 1 22.8 3.9V8.1C22.57 6.87 21.86 5.81 21 4.92V3.9A.9.9 0 0 0 20.1 3H19.08C18.02 2.13 17.25 1.44 15.9 1.2Z" fill="#7852EE"/>
+    </g></g>
+  </g></g>
+  <g fill="none" stroke="#7852EE" stroke-width=".8" stroke-linejoin="round" stroke-linecap="round">
+    <g class="si_raylib_draw" style="--si_raylib_duration:92ms;--si_raylib_delay:345ms"><g>
+      <path pathLength="100" d="M5.46 17.48V14.42H6.6"/>
+    </g></g>
+    <g class="si_raylib_draw" style="--si_raylib_duration:114ms;--si_raylib_delay:395ms"><g>
+      <path pathLength="100" d="M7.87 14.42H9.53V17.48H7.72V15.93H9.53"/>
+    </g></g>
+    <g class="si_raylib_draw" style="--si_raylib_duration:120ms;--si_raylib_delay:465ms"><g>
+      <path pathLength="100" d="M10.85 14.42V17.48H12.54V14.42V19.03H10.85"/>
+    </g></g>
+    <g class="si_raylib_draw" style="--si_raylib_duration:86ms;--si_raylib_delay:537ms"><g>
+      <path pathLength="100" d="M13.92 12.8V17.48H14.31"/>
+    </g></g>
+    <g class="si_raylib_draw" style="--si_raylib_duration:68ms;--si_raylib_delay:580ms"><g>
+      <path pathLength="100" d="M15.58 14.42V17.48"/>
+    </g></g>
+    <g class="si_raylib_draw" style="--si_raylib_duration:128ms;--si_raylib_delay:618ms"><g>
+      <path pathLength="100" d="M17.35 12.8V17.48H19.28V14.42H17.35"/>
+    </g></g>
+  </g>
+  <g class="si_raylib_dot"><g>
+    <path d="M15.36 12.34H15.8Q16.04 12.34 16.04 12.58V13.02Q16.04 13.26 15.8 13.26H15.36Q15.12 13.26 15.12 13.02V12.58Q15.12 12.34 15.36 12.34Z" fill="#7852EE"/>
+  </g></g>
+</svg>
