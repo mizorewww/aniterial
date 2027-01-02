@@ -2370,5 +2370,6 @@ const simpleIcons = {
 "si_popos":{"title":"Pop!_OS","slug":"popos","hex":"48B9C7","source":"https://github.com/system76/brand/blob/7a31740b54f929b62a165baa61dfb0b5164261e8/Pop_OS%20branding/Pop_icon.svg","group":5,"jelly":"Terminal"},
 "si_porkbun":{"title":"Porkbun","slug":"porkbun","hex":"EF7878","source":"https://porkbun.design","guidelines":"https://porkbun.design/guidelines.html","group":1,"jelly":"Like"},
 "si_porsche":{"title":"Porsche","slug":"porsche","hex":"B12B28","source":"https://www.porsche.com","group":1,"jelly":"Medal"},
-"si_portableappsdotcom":{"title":"PortableApps.com","slug":"portableappsdotcom","hex":"818F95","source":"https://github.com/simple-icons/simple-icons/pull/12366#issuecomment-2551561301","group":8,"jelly":"Export"}
+"si_portableappsdotcom":{"title":"PortableApps.com","slug":"portableappsdotcom","hex":"818F95","source":"https://github.com/simple-icons/simple-icons/pull/12366#issuecomment-2551561301","group":8,"jelly":"Export"},
+"si_portainer":{"title":"Portainer","slug":"portainer","hex":"13BEF9","source":"https://www.portainer.io","group":5,"jelly":"Cloud"}
 }
