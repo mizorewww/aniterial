@@ -2403,5 +2403,6 @@ const simpleIcons = {
 "si_privatedivision":{"title":"Private Division","slug":"privatedivision","hex":"000000","source":"https://account.privatedivision.com","group":8,"jelly":"Gem"},
 "si_privateinternetaccess":{"title":"Private Internet Access","slug":"privateinternetaccess","hex":"1E811F","source":"https://www.privateinternetaccess.com","aliases":{"aka":["PIA"]},"group":4,"jelly":"Lock"},
 "si_protools":{"title":"Pro Tools","slug":"protools","hex":"7ACB10","source":"https://cdn-www.avid.com/Content/fonts/avidmoon.ttf","group":4,"jelly":"Voice"},
-"si_probot":{"title":"Probot","slug":"probot","hex":"00B0D8","source":"https://github.com/probot/probot/blob/5d29945dd2116618d63aba9d7a4460b940a85f5d/static/robot.svg","group":5,"jelly":"Memory"}
+"si_probot":{"title":"Probot","slug":"probot","hex":"00B0D8","source":"https://github.com/probot/probot/blob/5d29945dd2116618d63aba9d7a4460b940a85f5d/static/robot.svg","group":5,"jelly":"Memory"},
+"si_processingfoundation":{"title":"Processing Foundation","slug":"processingfoundation","hex":"006699","source":"https://processingfoundation.org","group":5,"jelly":"Edit"}
 }

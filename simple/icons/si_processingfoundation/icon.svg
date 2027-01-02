@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_processingfoundation" width="128" height="128" viewBox="0 0 24 24" fill="#fff">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_processingfoundation_disk {
+        --si_processingfoundation_motion: si_processingfoundation_pop;
+        transform-origin: 12px 12px;
+      }
+      .si_processingfoundation_accent {
+        --si_processingfoundation_motion: si_processingfoundation_orbit;
+        transform-origin: 12px 12px;
+      }
+      .si_processingfoundation_stem {
+        --si_processingfoundation_motion: si_processingfoundation_rise;
+        transform-origin: 10px 17.9px;
+      }
+      .si_processingfoundation_bowl {
+        --si_processingfoundation_motion: si_processingfoundation_unfold;
+        transform-origin: 12.75px 6px;
+      }
+      .si_processingfoundation_play > g { transform-origin: inherit }
+      .si_processingfoundation_play,
+      svg.si_processingfoundation:hover .si_processingfoundation_play > g {
+        animation: var(--si_processingfoundation_motion) .8s cubic-bezier(.35,0,.23,1);
+      }
+      svg.si_processingfoundation:hover .si_processingfoundation_play { transform: none !important }
+      @keyframes si_processingfoundation_pop {
+        0% { transform: scale(.9,.86) }
+        15% { transform: scale(1.06,.9) }
+        33% { transform: scale(.955,1.056) }
+        53% { transform: scale(1.032,.967) }
+        72% { transform: scale(.99,1.012) }
+        92%,100% { transform: scale(1) }
+      }
+      @keyframes si_processingfoundation_orbit {
+        0% { transform: rotate(-212deg) }
+        60% { transform: rotate(17deg) }
+        79% { transform: rotate(-5deg) }
+        100% { transform: rotate(0deg) }
+      }
+      @keyframes si_processingfoundation_rise {
+        0% { transform: scale(1.07,.44) }
+        12% { transform: scale(1.15,.35) }
+        35% { transform: scale(.91,1.11) }
+        53% { transform: scale(1.06,.948) }
+        69% { transform: scale(.982,1.017) }
+        88%,100% { transform: scale(1) }
+      }
+      @keyframes si_processingfoundation_unfold {
+        0%,14% { transform: translate(.45px,2.05px) rotate(-66deg) scale(.42,.37) }
+        35% { transform: translate(.28px,-.7px) rotate(-35deg) scale(.76,.68) }
+        56% { transform: translate(.03px,.24px) rotate(1.65deg) scale(1.045,1.06) }
+        72% { transform: translate(0,-.12px) rotate(-6deg) scale(.976,.967) }
+        87% { transform: translate(0,.05px) rotate(.7deg) scale(1.007,1.012) }
+        100% { transform: translate(0,0) rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <g class="si_processingfoundation_play si_processingfoundation_disk">
+    <g>
+      <circle cx="12" cy="12" r="10.5" fill="#056DA3"/>
+      <g class="si_processingfoundation_play si_processingfoundation_accent">
+        <g>
+          <path fill="#08AAFC" d="M1.5 12A10.5 10.5 0 0 1 12 1.5C7.24 2.94 2.94 7.24 1.5 12Z"/>
+        </g>
+      </g>
+      <g class="si_processingfoundation_play si_processingfoundation_stem">
+        <g>
+          <path d="M7.7 6H10.5Q11.1 6 11.1 6.6V16.2L12.43 16.36C12.94 16.42 13.2 16.74 13.14 17.18L13.08 17.52Q12.99 18 12.45 18H7.58Q6.9 18 6.9 17.32V17.1Q6.9 16.46 7.58 16.36L8.9 16.2V7.83L7.61 7.68Q6.9 7.6 6.9 6.88V6.78Q6.9 6 7.7 6Z"/>
+        </g>
+      </g>
+      <g class="si_processingfoundation_play si_processingfoundation_bowl">
+        <g>
+          <path d="M13.31 6C16.12 6 18 7.49 18 9.82C18 12.21 16.15 13.83 13.28 13.83Q12.75 13.83 12.75 13.28V12.65Q12.75 12.13 13.28 12.1C14.95 12.02 15.77 11.23 15.77 9.86C15.77 8.53 14.89 7.77 13.29 7.72Q12.75 7.7 12.75 7.18V6.55Q12.75 6 13.31 6Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
