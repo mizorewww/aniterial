@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rss" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rss_dot, .si_rss_dot > g { transform-origin: 4.6px 19.4px }
+      .si_rss_waves g { transform-origin: 3.8px 20.2px }
+      .si_rss_dot, svg.si_rss:hover .si_rss_dot > g {
+        animation: si_rss_emit 800ms ease-in-out
+      }
+      .si_rss_near, svg.si_rss:hover .si_rss_near > g {
+        animation: si_rss_first 800ms ease-in-out
+      }
+      .si_rss_far, svg.si_rss:hover .si_rss_far > g {
+        animation: si_rss_second 800ms ease-in-out
+      }
+      svg.si_rss:hover .si_rss_dot, svg.si_rss:hover .si_rss_waves > g {
+        transform: none !important;
+        stroke-width: 4.4 !important
+      }
+      @keyframes si_rss_emit {
+        0%, 74%, 100% { transform: none }
+        12% { transform: translate(-.32px,.32px) rotate(-45deg) scale(.68,1.18) rotate(45deg) }
+        24% { transform: translate(.32px,-.32px) rotate(-45deg) scale(1.2,1.02) rotate(45deg) }
+        38% { transform: translate(-.12px,.12px) rotate(-45deg) scale(.86,1.07) rotate(45deg) }
+        51% { transform: translate(.05px,-.05px) rotate(-45deg) scale(1.07,.97) rotate(45deg) }
+        63% { transform: translate(0,0) rotate(-45deg) scale(.98,1.01) rotate(45deg) }
+      }
+      @keyframes si_rss_first {
+        0%, 24%, 91%, 100% { transform: scale(1); stroke-width: 4.4 }
+        12% { transform: scale(.84); stroke-width: 5.24 }
+        38% { transform: scale(1.12); stroke-width: 3.93 }
+        52% { transform: scale(.946); stroke-width: 4.65 }
+        69% { transform: scale(1.023); stroke-width: 4.3 }
+        81% { transform: scale(.992); stroke-width: 4.44 }
+      }
+      @keyframes si_rss_second {
+        0%, 12%, 100% { transform: scale(1); stroke-width: 4.4 }
+        24% { transform: scale(.95); stroke-width: 4.63; animation-timing-function: cubic-bezier(.18,.62,.32,1) }
+        52% { transform: scale(1.045); stroke-width: 4.21 }
+        69% { transform: scale(.968); stroke-width: 4.55 }
+        85% { transform: scale(1.014); stroke-width: 4.34 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rss_dot">
+    <g><circle cx="4.6" cy="19.4" r="3" fill="#ff622b"/></g>
+  </g>
+  <g class="si_rss_waves" fill="none" stroke-width="4.4" stroke-linecap="round">
+    <g class="si_rss_near">
+      <g><path d="M3.8 11a9.2 9.2 0 0 1 9.2 9.2" stroke="#ff622b"/></g>
+    </g>
+    <g class="si_rss_far">
+      <g><path d="M3.8 4.2a16 16 0 0 1 16 16" stroke="#ff8b22"/></g>
+    </g>
+  </g>
+</svg>

@@ -2629,5 +2629,6 @@ const simpleIcons = {
 "si_rotaryinternational":{"title":"Rotary International","slug":"rotaryinternational","hex":"F7A81B","source":"https://www.rotary.org/en","guidelines":"https://my.rotary.org/en/rotary-identity-guidelines","group":2,"jelly":"Settings"},
 "si_rottentomatoes":{"title":"Rotten Tomatoes","slug":"rottentomatoes","hex":"FA320A","source":"https://commons.wikimedia.org/wiki/File:Rottentomatoesalternativelogo.svg","group":1,"jelly":"Stop"},
 "si_roundcube":{"title":"Roundcube","slug":"roundcube","hex":"37BEFF","source":"https://roundcube.net","group":5,"jelly":"Mail"},
-"si_rsocket":{"title":"RSocket","slug":"rsocket","hex":"EF0092","source":"https://rsocket.io/img/r-socket-pink.svg","group":7,"jelly":"Workflow"}
+"si_rsocket":{"title":"RSocket","slug":"rsocket","hex":"EF0092","source":"https://rsocket.io/img/r-socket-pink.svg","group":7,"jelly":"Workflow"},
+"si_rss":{"title":"RSS","slug":"rss","hex":"FFA500","source":"https://en.wikipedia.org/wiki/Feed_icon","group":2,"jelly":"Volume"}
 }
