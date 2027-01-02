@@ -2392,5 +2392,6 @@ const simpleIcons = {
 "si_prettier":{"title":"Prettier","slug":"prettier","hex":"F7B93E","source":"https://github.com/prettier/prettier-logo/blob/06997b307e0608ebee2044dafa0b9429d6b5a103/images/prettier-icon-clean-centred.svg","group":2,"jelly":"Sort"},
 "si_pretzel":{"title":"Pretzel","slug":"pretzel","hex":"1BB3A4","source":"https://www.pretzel.rocks","group":5,"jelly":"Music"},
 "si_prevention":{"title":"Prevention","slug":"prevention","hex":"44C1C5","source":"https://prevention.com","group":5,"jelly":"Columns"},
-"si_prezi":{"title":"Prezi","slug":"prezi","hex":"3181FF","source":"https://prezi.com/press/kit/","group":5,"jelly":"Context"}
+"si_prezi":{"title":"Prezi","slug":"prezi","hex":"3181FF","source":"https://prezi.com/press/kit/","group":5,"jelly":"Context"},
+"si_primefaces":{"title":"PrimeFaces","slug":"primefaces","hex":"263238","source":"https://www.primefaces.org/press-kit","guidelines":"https://www.primefaces.org/press-kit","group":5,"jelly":"Approval"}
 }
