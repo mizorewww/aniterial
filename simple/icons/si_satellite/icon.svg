@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_satellite" fill="#008B71">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_satellite_receive {
+        0%, 27%, 100% { transform: scale(1) }
+        44% { transform: scale(1.045, .926) }
+        58% { transform: scale(.968, 1.038) }
+        75% { transform: scale(1.014, .984) }
+      }
+      @keyframes si_satellite_signal {
+        0% { stroke-dashoffset: 18; opacity: 0 }
+        4%, 52% { opacity: 1 }
+        58%, 100% { stroke-dashoffset: -101; opacity: 0 }
+      }
+      @keyframes si_satellite_pulse {
+        0%, 46%, 86%, 100% { transform: scale(1); fill: #008B71 }
+        51% { transform: scale(1.15, .77); fill: #008B71 }
+        58% { transform: scale(.98, 1.19); fill: #1BD399 }
+        67% { transform: scale(1.1, .92) }
+        76% { transform: scale(.97, 1.04); fill: #008B71 }
+      }
+      @keyframes si_satellite_turn {
+        0%, 47%, 100% { transform: rotate(0deg) }
+        53% { transform: rotate(-5deg) }
+        68% { transform: rotate(46deg) }
+        82% { transform: rotate(-7deg) }
+        92% { transform: rotate(2deg) }
+      }
+      .si_satellite_receive, .si_satellite_receive > g { transform-origin: 12px 12px }
+      .si_satellite_pulse, .si_satellite_pulse > g,
+      .si_satellite_turn, .si_satellite_turn > g { transform-origin: 12.36px 9.95px }
+      .si_satellite_receive, svg.si_satellite:hover .si_satellite_receive > g { animation: si_satellite_receive .74s ease-in-out }
+      .si_satellite_signal, svg.si_satellite:hover .si_satellite_echo { animation: si_satellite_signal .8s linear }
+      .si_satellite_pulse, svg.si_satellite:hover .si_satellite_pulse > g { animation: si_satellite_pulse .8s ease-in-out }
+      .si_satellite_turn, svg.si_satellite:hover .si_satellite_turn > g { animation: si_satellite_turn .8s ease-in-out }
+      svg.si_satellite:hover .si_satellite_receive,
+      svg.si_satellite:hover .si_satellite_turn,
+      svg.si_satellite:hover .si_satellite_pulse { transform: none !important; fill: #008B71 !important }
+      svg.si_satellite:hover .si_satellite_signal { opacity: 0 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_satellite_receive">
+    <g>
+      <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+        <g stroke="#1AC993" stroke-width="1.9">
+          <path id="si_satellite_route" pathLength="100" d="M3.86 12.9A8.43 8.43 0 1 1 14.57 18.81C14.57 19.62 14.91 20.51 15.28 21.14C15.45 21.44 15.14 21.77 14.82 21.61L11.1 19.73C8.57 18.44 7.27 17.06 7.27 14.88C7.27 12.75 8.71 11.76 10.42 10.9L12.36 9.95"/>
+        </g>
+        <g stroke="#007E6D" stroke-width="2.14" stroke-dasharray="17 111">
+          <use class="si_satellite_signal" href="#si_satellite_route" opacity="0"/>
+          <use class="si_satellite_echo" href="#si_satellite_route" opacity="0"/>
+        </g>
+      </g>
+      <g class="si_satellite_pulse">
+        <g>
+          <circle cx="12.36" cy="9.95" r="1.81"/>
+        </g>
+      </g>
+      <g class="si_satellite_turn">
+        <g>
+          <g transform="rotate(-30 12.36 9.95)">
+            <rect x="11.56" y="4.6" width="1.6" height="2.25" rx=".45"/>
+            <rect x="11.56" y="13.05" width="1.6" height="2.25" rx=".45"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
