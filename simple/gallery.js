@@ -2720,5 +2720,6 @@ const simpleIcons = {
 "si_sensu":{"title":"Sensu","slug":"sensu","hex":"89C967","source":"https://github.com/sensu/web/blob/c823738c11e576d6b2e5d4ca2d216dbd472c0b11/src/assets/logo/graphic/green.svg","group":4,"jelly":"Volume"},
 "si_sentry":{"title":"Sentry","slug":"sentry","hex":"362D59","source":"https://sentry.io/branding/","group":5,"jelly":"Warning"},
 "si_sepa":{"title":"SEPA","slug":"sepa","hex":"2350A9","source":"https://www.europeanpaymentscouncil.eu/document-library/other/sepa-logo-vector-format","guidelines":"https://www.europeanpaymentscouncil.eu/document-library/other/sepa-logo-visual-identity-guidelines","group":5,"jelly":"Wallet"},
-"si_sequelize":{"title":"Sequelize","slug":"sequelize","hex":"52B0E7","source":"https://github.com/sequelize/website/blob/e6a482fa58a839b15ace80e3c8901ed2887be45e/static/img/logo-simple.svg","group":5,"jelly":"Database"}
+"si_sequelize":{"title":"Sequelize","slug":"sequelize","hex":"52B0E7","source":"https://github.com/sequelize/website/blob/e6a482fa58a839b15ace80e3c8901ed2887be45e/static/img/logo-simple.svg","group":5,"jelly":"Database"},
+"si_servbay":{"title":"ServBay","slug":"servbay","hex":"00103C","source":"https://www.servbay.com","group":5,"jelly":"Link"}
 }
