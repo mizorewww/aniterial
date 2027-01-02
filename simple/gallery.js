@@ -2580,5 +2580,6 @@ const simpleIcons = {
 "si_retropie":{"title":"RetroPie","slug":"retropie","hex":"CC0000","source":"https://github.com/RetroPie/RetroPie-Docs/blob/c4e882bd2c9d740c591ff346e07a4a4cb536ca93/images/logo.svg","group":1,"jelly":"Memory"},
 "si_revanced":{"title":"ReVanced","slug":"revanced","hex":"9ED5FF","source":"https://revanced.app","group":5,"jelly":"Chevron"},
 "si_revealdotjs":{"title":"reveal.js","slug":"revealdotjs","hex":"F2E142","source":"https://revealjs.com","group":3,"jelly":"Sidebar"},
-"si_revenuecat":{"title":"RevenueCat","slug":"revenuecat","hex":"F2545B","source":"https://www.revenuecat.com/integrations","group":1,"jelly":"Wallet"}
+"si_revenuecat":{"title":"RevenueCat","slug":"revenuecat","hex":"F2545B","source":"https://www.revenuecat.com/integrations","group":1,"jelly":"Wallet"},
+"si_reverbnation":{"title":"ReverbNation","slug":"reverbnation","hex":"E43526","source":"https://www.reverbnation.com","group":1,"jelly":"Star"}
 }
