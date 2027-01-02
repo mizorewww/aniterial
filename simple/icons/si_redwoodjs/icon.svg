@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_redwoodjs" width="128" height="128" viewBox="0 0 24 24" fill="#CD4D28">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_redwoodjs_base { --pivot:12px 20px; --open:0px,.39px; --wait:0ms }
+      .si_redwoodjs_skirt { --pivot:7px 15.9px; --wait:60ms }
+      .si_redwoodjs_core { --pivot:12px 12.2px; --open:0px,0px; --wait:115ms }
+      .si_redwoodjs_wing { --pivot:3.9px 11.8px; --tuck:.36px,0px; --tilt:-30deg; --open:-.8px,0px; --wait:160ms }
+      .si_redwoodjs_shoulder { --pivot:7.1px 8.1px; --open:-.47px,-.15px; --wait:215ms }
+      .si_redwoodjs_crown { --pivot:12px 4.3px; --tuck:0px,1.4px; --open:0px,-.47px; --wait:280ms }
+      .si_redwoodjs_pair { --tuck:.76px,.24px; --tilt:-23deg; --open:-.48px,.02px }
+      .si_redwoodjs_fold, .si_redwoodjs_fold > g { transform-origin:var(--pivot) }
+      .si_redwoodjs_fold, svg.si_redwoodjs:hover .si_redwoodjs_fold > g {
+        animation:si_redwoodjs_unfurl 520ms cubic-bezier(.36,0,.24,1) var(--wait);
+      }
+      svg.si_redwoodjs:hover .si_redwoodjs_fold { transform:none !important }
+      @keyframes si_redwoodjs_unfurl {
+        0%,100% { transform:none }
+        27% { transform:translate(var(--tuck,0px,.66px)) rotate(var(--tilt,0deg)) scale(.61,.28) }
+        55% { transform:translate(var(--open)) rotate(0deg) scale(1.035,1.07) }
+        73% { transform:translate(0,.07px) scale(.98,.925) }
+        88% { transform:scale(1.008,1.025) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_redwoodjs_fold si_redwoodjs_crown"><g>
+    <path d="M11.35 1.67Q12 1.33 12.65 1.67L16 3.37Q16.95 3.88 16.05 4.49L12.59 6.85Q12 7.25 11.41 6.85L7.95 4.49Q7.05 3.88 8 3.37Z"/>
+  </g></g>
+  <g class="si_redwoodjs_fold si_redwoodjs_core"><g>
+    <path d="M11.41 9.36Q12 8.96 12.59 9.36L15.43 11.32Q16.3 11.91 15.49 12.62L12.59 15.05Q12 15.55 11.41 15.05L8.51 12.62Q7.7 11.91 8.57 11.32Z"/>
+  </g></g>
+  <g class="si_redwoodjs_fold si_redwoodjs_base"><g>
+    <path d="M11.48 17.61Q12 17.4 12.52 17.61L15.89 18.99Q16.91 19.43 16.01 20.11L12.61 22.29Q12 22.72 11.39 22.29L7.99 20.11Q7.09 19.43 8.11 18.99Z"/>
+  </g></g>
+  <g class="si_redwoodjs_pair" fill="#FA772E">
+    <g class="si_redwoodjs_fold si_redwoodjs_shoulder"><g>
+      <path id="si_redwoodjs_upper" d="M6 5.71Q6.57 5.22 7.2 5.65L10.02 7.56Q10.89 8.12 10.02 8.7L7.4 10.46Q6.8 10.88 6.22 10.41L3.78 8.57Q3.04 7.96 3.8 7.36Z"/>
+    </g></g>
+    <g class="si_redwoodjs_fold si_redwoodjs_wing" fill="#CD4D28"><g>
+      <path id="si_redwoodjs_side" d="M3.01 10.59Q3.24 9.75 3.93 10.3L5.01 11.2Q5.73 11.82 4.92 12.23L3.23 13.16Q2.12 13.74 2.46 12.52Z"/>
+    </g></g>
+    <g class="si_redwoodjs_fold si_redwoodjs_skirt"><g>
+      <path id="si_redwoodjs_lower" d="M6.03 13Q6.65 12.63 7.24 13.13L10.1 15.69Q10.9 16.44 9.93 16.84L5.68 18.47Q4.94 18.75 4.6 18.01L3.35 15.44Q3.01 14.74 3.71 14.33Z"/>
+    </g></g>
+  </g>
+  <g class="si_redwoodjs_pair" fill="#FA772E" transform="translate(24 0) scale(-1 1)">
+    <g class="si_redwoodjs_fold si_redwoodjs_shoulder"><g>
+      <use href="#si_redwoodjs_upper"/>
+    </g></g>
+    <g class="si_redwoodjs_fold si_redwoodjs_wing" fill="#CD4D28"><g>
+      <use href="#si_redwoodjs_side"/>
+    </g></g>
+    <g class="si_redwoodjs_fold si_redwoodjs_skirt"><g>
+      <use href="#si_redwoodjs_lower"/>
+    </g></g>
+  </g>
+</svg>
