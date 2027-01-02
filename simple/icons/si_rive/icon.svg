@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rive" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_rive_flex {
+        0%   { transform: scale(.86,1.045) }
+        27%  { transform: scale(1.075,.91) }
+        49%  { transform: scale(.945,1.05) }
+        66%  { transform: scale(1.025,.958) }
+        81%  { transform: scale(.988,1.02) }
+        94%,100% { transform: scale(1) }
+      }
+      @keyframes si_rive_draw {
+        0%  { stroke-dashoffset: 33.9; animation-timing-function: cubic-bezier(.35,0,.68,.92) }
+        44% { stroke-dashoffset: 6 }
+        55%,100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_rive_swing {
+        0%,44% { opacity: 0; stroke-dashoffset: 11; transform: rotate(29deg) scale(.9) }
+        47% { opacity: 1; stroke-dashoffset: 9.5; transform: rotate(24deg) scale(.94) }
+        66% { opacity: 1; stroke-dashoffset: 0; transform: rotate(-6deg) scale(1.02) }
+        80% { transform: rotate(3.5deg) scale(.978) }
+        91% { transform: rotate(-1.4deg) scale(1.008) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      .si_rive_body, svg.si_rive:hover .si_rive_body > g {
+        transform-origin: 12px 12px;
+        animation: si_rive_flex .8s ease-in-out;
+      }
+      .si_rive_curve, svg.si_rive:hover .si_rive_curve > g {
+        animation: si_rive_draw .8s ease-out;
+      }
+      .si_rive_leg, svg.si_rive:hover .si_rive_leg > g {
+        transform-origin: 15.5px 13.3px;
+        animation: si_rive_swing .8s ease-in-out;
+      }
+      svg.si_rive:hover .si_rive_body, svg.si_rive:hover .si_rive_leg {
+        transform: none !important;
+      }
+      svg.si_rive:hover .si_rive_curve, svg.si_rive:hover .si_rive_leg {
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rive_body" fill="none" stroke-width="2.72" stroke-linecap="round">
+    <g>
+      <g class="si_rive_leg" stroke="#7043f4" stroke-dasharray="11 24">
+        <g><path d="M15.5 13.3 20.45 21"/></g>
+      </g>
+      <g class="si_rive_curve" stroke="#9578fa" stroke-dasharray="34 62">
+        <g><path d="M3.45 3H14.2C17.48 3 19.85 5.19 19.85 8.13S17.48 13.25 14.2 13.25H9.5"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

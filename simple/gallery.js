@@ -2596,5 +2596,6 @@ const simpleIcons = {
 "si_ripple":{"title":"Ripple","slug":"ripple","hex":"0085C0","source":"https://www.ripple.com/media-kit/","guidelines":"https://brand.ripple.com/document/44#/foundations/logo","group":5,"jelly":"Connect"},
 "si_riscv":{"title":"RISC-V","slug":"riscv","hex":"283272","source":"https://riscv.org/risc-v-logo/","guidelines":"https://riscv.org/about/risc-v-branding-guidelines/","group":5,"jelly":"Memory"},
 "si_riseup":{"title":"Riseup","slug":"riseup","hex":"FF0000","source":"https://riseup.net/en/about-us/images","group":1,"jelly":"Star"},
-"si_ritzcarlton":{"title":"Ritz Carlton","slug":"ritzcarlton","hex":"000000","source":"https://www.ritzcarlton.com/en/about-the-ritz-carlton","group":8,"jelly":"Trophy"}
+"si_ritzcarlton":{"title":"Ritz Carlton","slug":"ritzcarlton","hex":"000000","source":"https://www.ritzcarlton.com/en/about-the-ritz-carlton","group":8,"jelly":"Trophy"},
+"si_rive":{"title":"Rive","slug":"rive","hex":"1D1D1D","source":"https://rive.app","group":8,"jelly":"Workflow"}
 }
