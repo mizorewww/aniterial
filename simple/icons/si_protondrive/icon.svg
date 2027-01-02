@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_protondrive" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_protondrive_case { transform-origin: 12px 20.65px }
+      .si_protondrive_page { transform-origin: 10.35px 15px }
+      .si_protondrive_front { transform-origin: 10px 20.65px }
+      .si_protondrive_glint { transform-origin: 9.8px 10.65px }
+      .si_protondrive_case.si_protondrive_load,
+      svg.si_protondrive:hover .si_protondrive_case.si_protondrive_replay {
+        animation: si_protondrive_bounce 750ms ease-in-out
+      }
+      .si_protondrive_page.si_protondrive_load,
+      svg.si_protondrive:hover .si_protondrive_page.si_protondrive_replay {
+        animation: si_protondrive_file 760ms ease-in-out
+      }
+      .si_protondrive_front.si_protondrive_load,
+      svg.si_protondrive:hover .si_protondrive_front.si_protondrive_replay {
+        animation: si_protondrive_open 760ms ease-in-out
+      }
+      .si_protondrive_glint.si_protondrive_load,
+      svg.si_protondrive:hover .si_protondrive_glint.si_protondrive_replay {
+        animation: si_protondrive_shine 800ms ease-in-out
+      }
+      svg.si_protondrive:hover .si_protondrive_load { transform: none !important }
+      @keyframes si_protondrive_bounce {
+        0%, 54%, 100% { transform: scale(1) }
+        12% { transform: scale(1.035,.92) }
+        33% { transform: scale(.975,1.05) }
+        71% { transform: scale(1.03,.94) }
+        85% { transform: scale(.99,1.02) }
+      }
+      @keyframes si_protondrive_file {
+        0%, 12%, 100% { transform: translateY(0) rotate(0deg) }
+        39% { transform: translateY(-7.8px) rotate(-7deg) }
+        52% { transform: translateY(-7.45px) rotate(3deg) }
+        71% { transform: translateY(.45px) rotate(-1.5deg) }
+        84% { transform: translateY(-.55px) rotate(1deg) }
+      }
+      @keyframes si_protondrive_open {
+        0%, 6%, 100% { transform: skewX(0deg) scaleY(1) }
+        31% { transform: skewX(3deg) scaleY(.66) }
+        55% { transform: skewX(2deg) scaleY(.73) }
+        75% { transform: skewX(0deg) scaleY(1.015) }
+        87% { transform: skewX(.5deg) scaleY(.956) }
+      }
+      @keyframes si_protondrive_shine {
+        0%, 15%, 100% { transform: scaleX(1) }
+        42% { transform: scaleX(.56) }
+        76% { transform: scaleX(1.06) }
+        89% { transform: scaleX(.93) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_protondrive_pocket">
+      <rect width="24" height="19"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_protondrive_case si_protondrive_load">
+    <g class="si_protondrive_case si_protondrive_replay">
+      <path fill="#8051F3" d="M1.64 4.69C1.98 3.85 2.8 3.35 4 3.35H7.55C8.35 3.35 8.8 3.49 9.39 3.92L10.38 4.63C10.86 4.98 11.31 5.1 11.98 5.1H19.83C21.53 5.1 22.5 6.12 22.5 7.84V17.95C22.5 19.6 21.55 20.65 19.95 20.65H19.92Q19.5 20.65 19.5 20.23V9.83C19.5 8.07 18.37 6.9 16.57 6.9H8.35C7.94 6.9 7.72 6.84 7.4 6.62L5.96 5.61C5.36 5.19 4.8 5.04 4.05 5.04H1.92Q1.5 5.04 1.64 4.69Z"/>
+      <g clip-path="url(#si_protondrive_pocket)">
+        <g class="si_protondrive_page si_protondrive_load">
+          <g class="si_protondrive_page si_protondrive_replay">
+            <rect x="4.7" y="10.95" width="11.3" height="12.3" rx="1.65" fill="#FFCDD3"/>
+            <path d="M6.95 13.55H13.7M6.95 16.05H10.75" stroke="#E64678" stroke-width="1.25" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_protondrive_front si_protondrive_load">
+        <g class="si_protondrive_front si_protondrive_replay">
+          <path fill="#F44F86" d="M1.5 7.25Q1.5 6.6 2.15 6.6H4.04C4.55 6.6 4.81 6.7 5.19 6.97L6.61 7.96C7.16 8.35 7.63 8.5 8.35 8.5H15.49C17.12 8.5 18 9.42 18 11.03V19.93Q18 20.65 17.28 20.65H4.33C2.48 20.65 1.5 19.61 1.5 17.83Z"/>
+          <g class="si_protondrive_glint si_protondrive_load">
+            <g class="si_protondrive_glint si_protondrive_replay">
+              <rect x="3.1" y="9.95" width="13.3" height="1.4" rx=".7" fill="#FFD6CC"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
