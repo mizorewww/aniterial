@@ -2598,5 +2598,6 @@ const simpleIcons = {
 "si_riseup":{"title":"Riseup","slug":"riseup","hex":"FF0000","source":"https://riseup.net/en/about-us/images","group":1,"jelly":"Star"},
 "si_ritzcarlton":{"title":"Ritz Carlton","slug":"ritzcarlton","hex":"000000","source":"https://www.ritzcarlton.com/en/about-the-ritz-carlton","group":8,"jelly":"Trophy"},
 "si_rive":{"title":"Rive","slug":"rive","hex":"1D1D1D","source":"https://rive.app","group":8,"jelly":"Workflow"},
-"si_roadmapdotsh":{"title":"roadmap.sh","slug":"roadmapdotsh","hex":"000000","source":"https://roadmap.sh","group":8,"jelly":"RunLog"}
+"si_roadmapdotsh":{"title":"roadmap.sh","slug":"roadmapdotsh","hex":"000000","source":"https://roadmap.sh","group":8,"jelly":"RunLog"},
+"si_roamresearch":{"title":"Roam Research","slug":"roamresearch","hex":"343A40","source":"https://roamresearch.com/#/app/help/page/Vu1MmjinS","group":5,"jelly":"Globe"}
 }
