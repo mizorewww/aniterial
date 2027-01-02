@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_selenium" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_selenium_badge { transform-origin: 12px 12px }
+      .si_selenium_S { transform-origin: 7.6px 20.5px }
+      .si_selenium_e { transform-origin: 16.35px 20.5px }
+      .si_selenium_badge.si_selenium_play, svg.si_selenium:hover .si_selenium_badge.si_selenium_again {
+        animation: si_selenium_press 740ms ease-in-out;
+      }
+      .si_selenium_tick, svg.si_selenium:hover .si_selenium_tick > g {
+        animation: si_selenium_check 650ms linear;
+      }
+      .si_selenium_e.si_selenium_play, svg.si_selenium:hover .si_selenium_e.si_selenium_again {
+        animation: si_selenium_bounce 565ms 135ms ease-in-out;
+      }
+      .si_selenium_S.si_selenium_play, svg.si_selenium:hover .si_selenium_S.si_selenium_again {
+        animation: si_selenium_bounce 605ms 195ms ease-in-out;
+      }
+      svg.si_selenium:hover .si_selenium_play { transform: none !important }
+      svg.si_selenium:hover .si_selenium_tick { opacity: 1 !important }
+      @keyframes si_selenium_press {
+        0%, 100% { transform: scale(1) }
+        27% { transform: scale(1.045,.92) }
+        54% { transform: scale(.972,1.055) }
+        72% { transform: scale(1.018,.976) }
+        88% { transform: scale(.995,1.008) }
+      }
+      @keyframes si_selenium_check {
+        0%, 4% { opacity: 0; stroke-dashoffset: 22; stroke-width: 1.5 }
+        10% { opacity: 1; stroke-dashoffset: 21.6; stroke-width: 2.6 }
+        30% { stroke-dashoffset: 17.75; stroke-width: 3.2 }
+        37% { stroke-dashoffset: 16.8; stroke-width: 3.08 }
+        62% { stroke-dashoffset: 4; stroke-width: 2.7 }
+        70% { stroke-dashoffset: 0; stroke-width: 3.13 }
+        86% { stroke-width: 2.84 }
+        100% { opacity: 1; stroke-dashoffset: 0; stroke-width: 2.92 }
+      }
+      @keyframes si_selenium_bounce {
+        0%, 100% { transform: translateY(0) scale(1) }
+        19% { transform: translateY(.16px) scale(1.032,.87) }
+        44% { transform: translateY(-.4px) scale(.965,1.025) }
+        66% { transform: translateY(.08px) scale(1.012,.958) }
+        83% { transform: translateY(-.11px) scale(.994,1.007) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_selenium_face" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" style="mask-type:alpha">
+      <rect x="1.8" y="1.5" width="20.4" height="21" rx="2.85" fill="white"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_selenium_badge si_selenium_play">
+    <g class="si_selenium_badge si_selenium_again" fill="white">
+      <g mask="url(#si_selenium_face)">
+        <path fill="#079F47" d="M1 .8H23V23.2H1Z"/>
+        <path fill="#32DB9B" d="M1 .8H14.8C13.45 4.13 10.72 4.24 8.03 5.05C4.99 5.97 2.65 8.14 1 12.94Z"/>
+        <g class="si_selenium_tick" fill="none" stroke="white" stroke-width="2.92" stroke-dasharray="22 44" stroke-linecap="round" stroke-linejoin="round">
+          <g>
+            <path d="M11.92 6.5L14.85 9.58L22.55 .35"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_selenium_S si_selenium_play">
+        <g class="si_selenium_S si_selenium_again">
+          <path d="M10.06 13.1C9.37 12.56 8.51 12.29 7.6 12.29C6.08 12.29 5.04 13 5.04 14.06C5.04 15.21 6.22 15.56 7.69 15.9C9.19 16.24 10.32 16.63 10.32 17.8C10.32 18.91 9.24 19.56 7.62 19.56C6.5 19.56 5.57 19.15 4.93 18.57" fill="none" stroke="white" stroke-width="1.98" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="si_selenium_e si_selenium_play">
+        <g class="si_selenium_e si_selenium_again">
+          <path fill-rule="evenodd" d="M14.69 17.32C14.91 18.39 15.76 19 16.86 19C17.51 19 17.98 18.86 18.46 18.64C19.34 18.23 20.02 19.29 19.27 19.84C18.61 20.32 17.7 20.55 16.65 20.55C14.32 20.55 12.77 18.98 12.77 16.77C12.77 14.64 14.33 13 16.47 13C18.62 13 20 14.65 20 16.57C20 17.06 19.7 17.32 19.21 17.32ZM14.68 16H18.17C18.05 15.1 17.38 14.48 16.46 14.48C15.52 14.48 14.83 15.09 14.68 16Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
