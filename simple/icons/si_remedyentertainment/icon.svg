@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_remedyentertainment">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_remedyentertainment_press {transform-origin:12px 22.35px}
+      .si_remedyentertainment_bowl {transform-origin:16.45px 8.9px}
+      .si_remedyentertainment_arc {transform-origin:18.75px 8.9px}
+      .si_remedyentertainment_leg {transform-origin:18.2px 16.65px}
+      .si_remedyentertainment_start.si_remedyentertainment_press,svg.si_remedyentertainment:hover .si_remedyentertainment_replay.si_remedyentertainment_press {animation:si_remedyentertainment_stamp 720ms ease-in-out}
+      .si_remedyentertainment_start.si_remedyentertainment_bowl,svg.si_remedyentertainment:hover .si_remedyentertainment_replay.si_remedyentertainment_bowl {animation:si_remedyentertainment_swell 740ms ease-in-out}
+      .si_remedyentertainment_start.si_remedyentertainment_arc,svg.si_remedyentertainment:hover .si_remedyentertainment_replay.si_remedyentertainment_arc {animation:si_remedyentertainment_echo 770ms ease-in-out}
+      .si_remedyentertainment_start.si_remedyentertainment_leg,svg.si_remedyentertainment:hover .si_remedyentertainment_replay.si_remedyentertainment_leg {animation:si_remedyentertainment_kick 800ms ease-in-out}
+      svg.si_remedyentertainment:hover .si_remedyentertainment_start {transform:none!important}
+      @keyframes si_remedyentertainment_stamp {
+        0%,100% {transform:translateX(0) scale(1)}
+        18% {transform:translateX(-.4px) scale(1.045,.79)}
+        41% {transform:translateX(-.85px) scale(.92,1.04)}
+        63% {transform:translateX(-.33px) scale(1.015,.94)}
+        82% {transform:translateX(0) scale(.99,1.014)}
+      }
+      @keyframes si_remedyentertainment_swell {
+        0%,100% {transform:scale(1)}
+        23% {transform:scale(.76,.88)}
+        46% {transform:scale(1.13,1.018)}
+        66% {transform:scale(.94,.97)}
+        83% {transform:scale(1.025,1.01)}
+      }
+      @keyframes si_remedyentertainment_echo {
+        0%,100% {transform:translateX(0) scale(1)}
+        25% {transform:translateX(-.24px) scale(.91,.72)}
+        47% {transform:translateX(1.16px) scale(1.08,1.12)}
+        69% {transform:translateX(.06px) scale(.97,.93)}
+        84% {transform:translateX(.22px) scale(1.02,1.025)}
+      }
+      @keyframes si_remedyentertainment_kick {
+        0%,100% {transform:translate(0,0) scale(1)}
+        27% {transform:translate(-.08px,-.54px) scale(.78,.69)}
+        51% {transform:translate(.57px,.36px) scale(1.085,1.08)}
+        70% {transform:translate(.04px,-.28px) scale(.95,.92)}
+        86% {transform:translate(.16px,.08px) scale(1.035,1.03)}
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_remedyentertainment_start si_remedyentertainment_press">
+    <g class="si_remedyentertainment_replay si_remedyentertainment_press" fill="#C31C78">
+      <path d="M11.68 15.02 15.14 14.19 18.76 20.75C19.16 21.5 18.66 22.35 17.8 22.35H16.33C15.65 22.35 15.2 22.08 14.88 21.5L11.68 15.78Z"/>
+      <g class="si_remedyentertainment_start si_remedyentertainment_bowl">
+        <g class="si_remedyentertainment_replay si_remedyentertainment_bowl">
+          <path d="M12.77 2.31Q12.77 1.48 13.63 1.66C16.95 2.3 19.24 5.2 19.24 8.9 19.24 12.71 16.25 15.98 12.49 16.18L12.27 14.7C14.93 13.83 16.35 11.71 16.35 8.9 16.35 6.39 15.05 4.54 12.77 3.44Z"/>
+        </g>
+      </g>
+      <path fill="#F2103E" fill-rule="evenodd" d="M1.65 4.01C1.65 2.6 2.61 1.65 4.03 1.65H9.1C13.75 1.65 17.32 4.6 17.32 8.9 17.32 11.77 15.71 14.11 12.86 15.38V21.42C12.86 21.99 12.46 22.35 11.93 22.35 11.41 22.35 11 22.04 10.72 21.52L7.94 16.38Q7.79 16.12 7.47 16.12H6.39V19.98A2.37 2.37 0 0 1 1.65 19.98ZM6.39 6.7V11.1Q6.39 11.75 7.04 11.75H8.54A2.85 2.85 0 0 0 8.54 6.05H7.04Q6.39 6.05 6.39 6.7ZM12.86 6.68V11.12Q12.86 11.79 13.54 11.62C14.81 11.3 15.65 10.2 15.65 8.9 15.65 7.6 14.81 6.5 13.54 6.18Q12.86 6.01 12.86 6.68Z"/>
+      <g class="si_remedyentertainment_start si_remedyentertainment_arc">
+        <g class="si_remedyentertainment_replay si_remedyentertainment_arc">
+          <path d="M19.44 3.68C21.23 4.78 22.35 6.72 22.35 8.9 22.35 11.08 21.23 13.02 19.44 14.12 18.96 14.41 18.56 13.92 18.88 13.46 20.04 11.94 20.66 10.68 20.66 8.9 20.66 7.12 20.04 5.86 18.88 4.34 18.56 3.88 18.96 3.39 19.44 3.68Z"/>
+        </g>
+      </g>
+      <g class="si_remedyentertainment_start si_remedyentertainment_leg">
+        <g class="si_remedyentertainment_replay si_remedyentertainment_leg">
+          <path d="M18.14 17.79C17.45 16.52 19.25 15.52 19.96 16.76L22.2 20.79C22.92 22.07 21.08 23.06 20.38 21.8Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
