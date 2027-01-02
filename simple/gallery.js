@@ -2586,5 +2586,6 @@ const simpleIcons = {
 "si_revolut":{"title":"Revolut","slug":"revolut","hex":"191C1F","source":"https://developer.revolut.com/docs/resources/marketing-assets-guidelines/marketing-guidelines","group":8,"jelly":"Wallet"},
 "si_rewe":{"title":"REWE","slug":"rewe","hex":"CC071E","source":"https://www.rewe.de","group":1,"jelly":"Cart"},
 "si_rezgo":{"title":"Rezgo","slug":"rezgo","hex":"F76C00","source":"https://www.rezgo.com","group":2,"jelly":"User"},
-"si_rhinoceros":{"title":"Rhinoceros","slug":"rhinoceros","hex":"801010","source":"https://github.com/mcneel/compute.rhino3d/blob/2204d998ff0397a1c6a18dd2312a96508ad48bdb/README.md","group":1,"jelly":"Model"}
+"si_rhinoceros":{"title":"Rhinoceros","slug":"rhinoceros","hex":"801010","source":"https://github.com/mcneel/compute.rhino3d/blob/2204d998ff0397a1c6a18dd2312a96508ad48bdb/README.md","group":1,"jelly":"Model"},
+"si_rich":{"title":"Rich","slug":"rich","hex":"FAE742","source":"https://github.com/Textualize/rich/blob/fd981823644ccf50d685ac9c0cfe8e1e56c9dd35/imgs/logo.svg","group":3,"jelly":"Terminal"}
 }
