@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_scrumalliance" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Scrum Alliance">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_scrumalliance_part, .si_scrumalliance_part > g { transform-origin:var(--pivot) }
+      .si_scrumalliance_part, svg.si_scrumalliance:hover .si_scrumalliance_part > g {
+        animation:var(--action) ease-in-out backwards
+      }
+      .si_scrumalliance_beads > g, svg.si_scrumalliance:hover .si_scrumalliance_beads circle {
+        transform-box:fill-box;
+        transform-origin:center;
+        animation:si_scrumalliance_bead 300ms var(--at) ease-in-out backwards
+      }
+      svg.si_scrumalliance:hover .si_scrumalliance_part,
+      svg.si_scrumalliance:hover .si_scrumalliance_beads > g {
+        transform:none!important;
+        opacity:1!important
+      }
+      svg.si_scrumalliance:hover .si_scrumalliance_beads > g { fill:#12bc8e!important }
+      @keyframes si_scrumalliance_arc {
+        0% { transform:rotate(var(--start)) scale(.68,.8) }
+        54% { transform:rotate(var(--over)) scale(1.05,.97) }
+        78% { transform:rotate(var(--back)) scale(.98,1.01) }
+        100% { transform:rotate(0deg) scale(1) }
+      }
+      @keyframes si_scrumalliance_bead {
+        0% { transform:scale(.46); opacity:.42; fill:#12bc8e }
+        31% { transform:scale(1.1,1.17); opacity:1; fill:#029dd1 }
+        55% { transform:scale(1.05,.85); fill:#0cc7aa }
+        78% { transform:scale(.96,1.05); fill:#12bc8e }
+        100% { transform:scale(1); opacity:1; fill:#12bc8e }
+      }
+      @keyframes si_scrumalliance_reply {
+        0%,100% { transform:translate(0,0) scale(1) }
+        19% { transform:translate(-.08px,.07px) scale(.989,1.035) }
+        46% { transform:translate(.32px,-.14px) scale(1.008,.94) }
+        73% { transform:translate(-.05px,.04px) scale(.997,1.018) }
+      }
+      @keyframes si_scrumalliance_finish {
+        0%,100% { transform:translateY(0) scale(1) }
+        22% { transform:translateY(.07px) scale(1.09,.83) }
+        48% { transform:translateY(-.35px) scale(1.13,1.22) }
+        77% { transform:translateY(.04px) scale(1.04,.94) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#12bc8e">
+    <g class="si_scrumalliance_part" style="--pivot:3px 9.75px;--action:si_scrumalliance_arc 520ms;--start:68deg;--over:-11deg;--back:4deg">
+      <g class="si_scrumalliance_beads">
+        <g style="--at:0ms"><circle cx="4.67" cy="9.21" r=".37"/></g>
+        <g style="--at:25ms"><circle cx="4.26" cy="8.49" r=".34"/></g>
+        <g style="--at:50ms"><circle cx="3.54" cy="8.04" r=".315"/></g>
+        <g style="--at:75ms"><circle cx="2.72" cy="7.98" r=".295"/></g>
+        <g style="--at:100ms"><circle cx="1.97" cy="8.28" r=".275"/></g>
+        <g style="--at:125ms"><circle cx="1.44" cy="8.9" r=".255"/></g>
+        <g style="--at:150ms"><circle cx="1.27" cy="9.66" r=".235"/></g>
+        <g style="--at:175ms"><circle cx="1.41" cy="10.43" r=".21"/></g>
+        <g style="--at:200ms"><circle cx="1.89" cy="11.05" r=".19"/></g>
+        <g style="--at:225ms"><circle cx="2.53" cy="11.39" r=".165"/></g>
+      </g>
+    </g>
+    <g class="si_scrumalliance_part" style="--pivot:3.92px 13.87px;--action:si_scrumalliance_arc 550ms 190ms;--start:-62deg;--over:9deg;--back:-3deg">
+      <g class="si_scrumalliance_beads">
+        <g style="--at:275ms"><circle cx="1.93" cy="13.64" r=".455"/></g>
+        <g style="--at:300ms"><circle cx="2.24" cy="12.66" r=".415"/></g>
+        <g style="--at:325ms"><circle cx="3.02" cy="12.01" r=".39"/></g>
+        <g style="--at:350ms"><circle cx="4.03" cy="11.81" r=".37"/></g>
+        <g style="--at:375ms"><circle cx="5" cy="12.11" r=".34"/></g>
+        <g style="--at:400ms"><circle cx="5.73" cy="12.84" r=".31"/></g>
+        <g style="--at:425ms"><circle cx="6.01" cy="13.84" r=".28"/></g>
+        <g style="--at:450ms"><circle cx="5.81" cy="14.84" r=".25"/></g>
+        <g style="--at:475ms"><circle cx="5.17" cy="15.65" r=".22"/></g>
+        <g style="--at:500ms"><circle cx="4.23" cy="16.01" r=".19"/></g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#058bcc" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_scrumalliance_part" stroke-width=".61" style="--pivot:6.2px 9.84px;--action:si_scrumalliance_reply 450ms 50ms">
+      <g>
+        <path d="M8 8.79l.04-.24c-.21-.39-1.61-.37-1.68.48-.08.85 1.64.62 1.51 1.55-.12.92-1.78.83-1.77.34l.04-.23"/>
+        <path d="M10.25 9.59c.04-.45-.64-.51-1.04-.24-.36.23-.56.64-.56 1.09 0 .86.84 1.08 1.46.56"/>
+        <path d="M11.05 9.24h.35l-.34 1.97m.15-.88c.11-.65.58-1.13 1.12-1.13"/>
+        <path d="M13.14 9.24h.31l-.21 1.2c-.2 1.15 1.2 1.04 1.43-.28l.16-.92h-.32m.16.92-.13.73q-.06.32.24.32h.09"/>
+        <path d="M15.62 9.24h.33l-.34 1.97m.17-.99c.2-1.18 1.56-1.39 1.38-.28l-.22 1.27m.17-.99c.2-1.18 1.57-1.39 1.39-.28l-.16.93q-.06.34.32.34"/>
+      </g>
+    </g>
+    <g class="si_scrumalliance_part" stroke-width=".49" style="--pivot:7px 14.28px;--action:si_scrumalliance_reply 445ms 289ms">
+      <g>
+        <path d="M6.91 15.72h.54m-.28 0 1.48-2.88.35 2.88m-.27 0h.5M7.69 14.71h1.17"/>
+        <path d="M10 12.84h.32l-.43 2.48q-.07.4.27.4M11.11 12.84h.32L11 15.32q-.07.4.27.4"/>
+        <path d="M12.01 13.7h.38l-.28 1.62q-.07.4.27.4"/>
+        <path stroke-width=".57" d="M12.54 12.84l-.01.05"/>
+        <path d="M14.76 13.7l-.28 1.62q-.07.4.26.4m-.07-1.49c.1-.82-1.37-.85-1.59.56-.21 1.36 1.28 1.23 1.54-.29"/>
+        <path d="M15.48 13.7h.35l-.35 2.02m.17-1c.23-1.32 1.74-1.44 1.52-.26l-.15.86q-.07.4.24.4"/>
+        <path d="M19.31 14.03c.03-.47-.61-.47-1.01-.22-.38.25-.57.67-.57 1.09 0 .83.73 1.1 1.4.59"/>
+        <path d="M20.02 14.68h1.43c.22-1.38-1.38-1.38-1.53.18-.08.92.72 1.14 1.36.66"/>
+      </g>
+    </g>
+    <g class="si_scrumalliance_part" stroke-width=".13" style="--pivot:22.41px 13.08px;--action:si_scrumalliance_finish 300ms 500ms">
+      <g>
+        <circle cx="22.41" cy="13.08" r=".49"/>
+        <path d="M22.28 13.31v-.46h.14c.21 0 .21.25 0 .25h-.14m.14 0 .15.21"/>
+      </g>
+    </g>
+  </g>
+</svg>
