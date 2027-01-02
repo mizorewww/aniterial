@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pusher" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_pusher .si_pusher_play,
+      svg.si_pusher:hover .si_pusher_play > g {
+        transform-origin: var(--si_pusher_pivot);
+        animation: var(--si_pusher_motion) cubic-bezier(.32,0,.25,1);
+      }
+      svg.si_pusher:hover .si_pusher_play { transform: none !important }
+      @keyframes si_pusher_push {
+        0%,100% { transform: translateX(0) scale(1,1) }
+        20% { transform: translateX(-.85px) scale(.91,1.03) }
+        43% { transform: translateX(.85px) scale(1.12,.93) }
+        66% { transform: translateX(-.25px) scale(.97,1.014) }
+        85% { transform: translateX(.09px) scale(1.015,.994) }
+      }
+      @keyframes si_pusher_post {
+        0%,100% { transform: scaleY(1) }
+        25% { transform: scaleY(.61) }
+        49% { transform: scaleY(1.09) }
+        68% { transform: scaleY(.95) }
+        85% { transform: scaleY(1.02) }
+      }
+      @keyframes si_pusher_fold {
+        0%,100% { transform: scale(1) }
+        25% { transform: scale(.58) }
+        50% { transform: scale(1.065) }
+        72% { transform: scale(.96) }
+        87% { transform: scale(1.018) }
+      }
+      @keyframes si_pusher_send {
+        0%,100% { transform: scale(1) }
+        24% { transform: scale(.28) }
+        48% { transform: scale(1.15) }
+        67% { transform: scale(.91) }
+        84% { transform: scale(1.04) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pusher_play" style="--si_pusher_pivot:12px 12px;--si_pusher_motion:si_pusher_push 740ms">
+    <g fill="none" stroke="#9072F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#6D43DF">
+        <path d="M12 10.5 19 6.5"/>
+        <g class="si_pusher_play" style="--si_pusher_pivot:12px 14.5px;--si_pusher_motion:si_pusher_send 600ms 120ms">
+          <g><path d="M12 14.5 19 10.5"/></g>
+        </g>
+        <g class="si_pusher_play" style="--si_pusher_pivot:12px 18.5px;--si_pusher_motion:si_pusher_send 600ms 200ms">
+          <g><path d="M12 18.5 19 14.5"/></g>
+        </g>
+      </g>
+      <g class="si_pusher_play" style="--si_pusher_pivot:19px 6.5px;--si_pusher_motion:si_pusher_fold 600ms 35ms">
+        <g><path d="M19 6.5 12 2.5"/></g>
+      </g>
+      <g class="si_pusher_play" style="--si_pusher_pivot:15.5px 8.5px;--si_pusher_motion:si_pusher_fold 600ms 95ms">
+        <g><path d="M15.5 8.5 8.5 4.5"/></g>
+      </g>
+      <g class="si_pusher_play" style="--si_pusher_pivot:5px 6.5px;--si_pusher_motion:si_pusher_post 560ms">
+        <g><path d="M5 6.5V17.5"/></g>
+      </g>
+      <g class="si_pusher_play" style="--si_pusher_pivot:8.5px 8.5px;--si_pusher_motion:si_pusher_post 560ms 70ms">
+        <g><path d="M8.5 8.5V19.5"/></g>
+      </g>
+      <path d="M5 6.5 12 10.5V21.5"/>
+    </g>
+  </g>
+</svg>
