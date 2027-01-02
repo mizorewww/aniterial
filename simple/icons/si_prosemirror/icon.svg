@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_prosemirror" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="ProseMirror">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_prosemirror_frame, svg.si_prosemirror:hover .si_prosemirror_frame > g {
+        transform-origin: 11.9px 11.9px;
+        animation: si_prosemirror_draw 740ms ease-in-out;
+      }
+      .si_prosemirror_pen, svg.si_prosemirror:hover .si_prosemirror_pen > g {
+        transform-origin: 11.9px 11.9px;
+        animation: si_prosemirror_write 750ms ease-in-out;
+      }
+      .si_prosemirror_slit, svg.si_prosemirror:hover .si_prosemirror_slit > g {
+        transform-origin: 12.8px 12.8px;
+        animation: si_prosemirror_flow 800ms ease-in-out;
+      }
+      .si_prosemirror_band, svg.si_prosemirror:hover .si_prosemirror_band > g {
+        transform-origin: 9.25px 9.25px;
+        animation: si_prosemirror_press 800ms ease-in-out;
+      }
+      svg.si_prosemirror:hover .si_prosemirror_frame {
+        stroke-dashoffset: 0 !important;
+      }
+      svg.si_prosemirror:hover .si_prosemirror_frame,
+      svg.si_prosemirror:hover .si_prosemirror_pen,
+      svg.si_prosemirror:hover .si_prosemirror_slit,
+      svg.si_prosemirror:hover .si_prosemirror_band {
+        transform: none !important;
+      }
+      @keyframes si_prosemirror_draw {
+        0% { stroke-dashoffset: 48; transform: scale(.9); }
+        56% { stroke-dashoffset: 0; transform: scale(1.04); }
+        78% { transform: scale(.985); }
+        100% { stroke-dashoffset: 0; transform: scale(1); }
+      }
+      @keyframes si_prosemirror_write {
+        0% { transform: translate(0,0) rotate(-30deg) scale(.58); }
+        22% { transform: translate(-.5px,-.5px) rotate(-10deg) scale(.49,.56); }
+        57% { transform: translate(.72px,.72px) rotate(0deg) scale(1.045); }
+        76% { transform: translate(-.18px,-.18px) rotate(2deg) scale(.96,.97); }
+        90% { transform: translate(.06px,.06px) rotate(-.65deg) scale(1.01); }
+        100% { transform: translate(0,0) rotate(0deg) scale(1); }
+      }
+      @keyframes si_prosemirror_flow {
+        0%, 18% { transform: scale(.44); }
+        52% { transform: scale(1.035); }
+        68% { transform: scale(.85); }
+        85% { transform: scale(1.02); }
+        100% { transform: scale(1); }
+      }
+      @keyframes si_prosemirror_press {
+        0%, 20% { transform: translate(-.32px,-.32px) scale(.93); }
+        58% { transform: translate(.62px,.62px) scale(.97); }
+        77% { transform: translate(-.23px,-.23px) scale(1.025); }
+        100% { transform: translate(0,0) scale(1); }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_prosemirror_frame">
+    <g>
+      <path d="M14.5 20.83A9.3 9.3 0 1 1 20.83 14.5" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="52 60"/>
+    </g>
+  </g>
+  <g class="si_prosemirror_pen">
+    <g>
+      <path fill="#FFC343" d="M6.45 10.91C5.37 9.83 5.37 8.39 6.45 7.31L7.31 6.45C8.39 5.37 9.83 5.37 10.91 6.45L11.55 7.09C12.65 8.19 13.6 8.72 14.77 9.47C16.2 10.38 16.58 11.43 16.85 12.9C17.37 15.66 19.12 18.28 21.13 20.85Q21.4 21.4 20.85 21.13C18.28 19.12 15.66 17.37 12.9 16.85C11.43 16.58 10.38 16.2 9.47 14.77C8.72 13.6 8.19 12.65 7.09 11.55Z"/>
+      <g class="si_prosemirror_band">
+        <g>
+          <path d="M7.06 11.44 11.44 7.06" fill="none" stroke="white" stroke-width="1.55" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="si_prosemirror_slit">
+        <g fill="white">
+          <circle cx="12.8" cy="12.8" r="1.45"/>
+          <path d="M12.6 13.73 13.73 12.6 20.28 20.28Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
