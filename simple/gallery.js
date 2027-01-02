@@ -2440,5 +2440,6 @@ const simpleIcons = {
 "si_pushbullet":{"title":"Pushbullet","slug":"pushbullet","hex":"4AB367","source":"https://www.pushbullet.com/press","group":4,"jelly":"Send"},
 "si_pusher":{"title":"Pusher","slug":"pusher","hex":"300D4F","source":"https://pusher.com","group":6,"jelly":"Columns"},
 "si_pwa":{"title":"PWA","slug":"pwa","hex":"5A0FC8","source":"https://github.com/webmaxru/progressive-web-apps-logo/blob/77744cd5c0a4d484bb3d082c6ac458c44202da03/pwalogo-white.svg","guidelines":"https://github.com/webmaxru/progressive-web-apps-logo#readme","aliases":{"aka":["Progressive Web Application"]},"group":6,"jelly":"Workflow"},
-"si_pycharm":{"title":"PyCharm","slug":"pycharm","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Code"}
+"si_pycharm":{"title":"PyCharm","slug":"pycharm","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Code"},
+"si_pycqa":{"title":"PyCQA","slug":"pycqa","hex":"201B44","source":"https://github.com/PyCQA/meta/blob/ac828d8d7eb55501addefb0ceb6496ab15e85ca5/logo/pycqa1-02.svg","license":{"type":"CC-BY-NC-ND-4.0"},"group":5,"jelly":"Workspace"}
 }

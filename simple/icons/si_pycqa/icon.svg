@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pycqa" width="128" height="128" viewBox="0 0 24 24" fill="#8959F5">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pycqa_py, .si_pycqa:hover .si_pycqa_py > g {
+        transform-origin: 6.5px 6.5px;
+        animation: si_pycqa_type 490ms ease-in-out;
+      }
+      .si_pycqa_c, .si_pycqa:hover .si_pycqa_c > g {
+        transform-origin: 17.9px 6.4px;
+        animation: si_pycqa_turn 570ms cubic-bezier(.32,0,.22,1) 55ms backwards;
+      }
+      .si_pycqa_q, .si_pycqa:hover .si_pycqa_q > g {
+        transform-origin: 6.2px 17.7px;
+        animation: si_pycqa_align 500ms ease-in-out 110ms backwards;
+      }
+      .si_pycqa_key, .si_pycqa:hover .si_pycqa_key > g {
+        transform-origin: 7.9px 22.35px;
+        animation: si_pycqa_fit 410ms ease-out 270ms backwards;
+      }
+      .si_pycqa_a, .si_pycqa:hover .si_pycqa_a > g {
+        transform-origin: 16px 18px;
+        animation: si_pycqa_kick 370ms ease-in-out 390ms;
+      }
+      .si_pycqa_pin, .si_pycqa:hover .si_pycqa_pin > g {
+        transform-origin: 21.5px 18px;
+        animation: si_pycqa_insert 440ms cubic-bezier(.32,0,.21,1) 360ms;
+      }
+      svg.si_pycqa:hover > g { transform: none !important; opacity: 1 !important }
+      @keyframes si_pycqa_type {
+        0%,100% { transform: none }
+        23% { transform: translate(-.22px,.24px) scale(1.015,.87) }
+        54% { transform: translate(-.18px,-.4px) rotate(-5deg) scale(.98,1.055) }
+        78% { transform: translateY(.1px) rotate(1.6deg) scale(1,.97) }
+      }
+      @keyframes si_pycqa_turn {
+        0% { transform: rotate(-145deg) scale(.79) }
+        54% { transform: rotate(18deg) scale(1.04,.97) }
+        78% { transform: rotate(-6deg) scale(.98,1.02) }
+        100% { transform: rotate(0) scale(1) }
+      }
+      @keyframes si_pycqa_align {
+        0% { transform: rotate(72deg) scale(.85) }
+        49% { transform: rotate(-5deg) scale(1.025,.96) }
+        75% { transform: rotate(1.5deg) scale(.98,1.025) }
+        100% { transform: rotate(0) scale(1) }
+      }
+      @keyframes si_pycqa_fit {
+        0% { transform: translateY(.45px) scale(.36,.12); opacity: 0 }
+        15% { opacity: 1 }
+        44% { transform: translateY(-.12px) scale(.95,1.06) }
+        67% { transform: translateY(.13px) scale(1.06,.87) }
+        85% { transform: translateY(-.03px) scale(.99,1.025) }
+        100% { transform: translateY(0) scale(1) }
+      }
+      @keyframes si_pycqa_kick {
+        0%,100% { transform: none }
+        27% { transform: translateX(.1px) scale(.94,1.025) }
+        54% { transform: translateX(-.34px) scale(1.035,.98) }
+        78% { transform: translateX(.06px) scale(.99,1.01) }
+      }
+      @keyframes si_pycqa_insert {
+        0% { transform: translateX(0) scale(1) }
+        29% { transform: translateX(.56px) scale(.56,1.12) }
+        51% { transform: translateX(-.22px) scale(1.09,.87) }
+        72% { transform: translateX(.08px) scale(.95,1.045) }
+        86% { transform: translateX(-.04px) scale(1.02,.985) }
+        100% { transform: translateX(0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pycqa_py">
+    <g>
+      <path fill-rule="evenodd" d="M2.65 3.48C1.8 3.56 1.54 2.57 2.3 2.14C2.98 1.76 4.01 1.65 4.68 1.65C6.14 1.65 6.98 2.51 6.65 4.01C6.24 5.89 4.76 6.6 3.48 6.6H3.39L3.05 7.98C2.8 9.01 1.25 8.69 1.5 7.6ZM3.54 5.22C4.5 5.22 5.16 4.72 5.33 3.98C5.49 3.29 5.01 2.95 4.04 3.08Z"/>
+      <path d="M7.96 4.04C8.19 3.13 9.6 3.38 9.35 4.39L8.82 6.52C8.59 7.46 9.87 7.34 10.19 6.05L10.71 3.99C10.94 3.07 12.34 3.36 12.1 4.35L11.18 8.01C10.6 10.27 8.94 11.24 6.68 11.24C5.09 11.24 4.01 10.74 4.01 9.79A1.02 1.02 0 1 1 6.05 9.77C7.34 10.01 8.87 9.6 9.47 8.24C8.16 8.96 6.95 8.11 7.37 6.4Z"/>
+    </g>
+  </g>
+  <g class="si_pycqa_c">
+    <g>
+      <path fill-rule="evenodd" d="M17.9 1.7A4.7 4.7 0 1 1 17.9 11.1A4.7 4.7 0 1 1 17.9 1.7ZM17.63 3.22L19.34 9.01Q19.43 9.31 19.73 9.12C20.69 8.49 21.19 7.53 21.19 6.4C21.19 4.64 19.82 3.1 17.89 2.99Q17.55 2.97 17.63 3.22Z"/>
+    </g>
+  </g>
+  <g class="si_pycqa_q">
+    <g>
+      <path d="M4.32 21.68Q4.14 21.99 3.8 21.79A4.75 4.75 0 1 1 10.74 19.1Q10.56 19.63 10.24 19.17L8.32 16.14Q7.9 15.44 7.48 16.14Z"/>
+    </g>
+  </g>
+  <g class="si_pycqa_key" fill="#FFB928">
+    <g>
+      <path d="M7.46 19.32Q7.9 18.53 8.34 19.32L9.66 21.61Q10.09 22.35 9.23 22.35H6.57Q5.71 22.35 6.14 21.61Z"/>
+    </g>
+  </g>
+  <g class="si_pycqa_a">
+    <g>
+      <path d="M16.53 13.39Q17.08 12.36 17.65 13.39L18.9 15.63Q19.14 16.05 18.64 16.05H17.42C16.22 16.05 15.75 16.77 15.75 18S16.22 19.95 17.42 19.95H20.47Q20.83 19.95 21 20.27L21.6 21.34Q22.16 22.35 21.03 22.35H13.13Q12 22.35 12.56 21.34Z"/>
+    </g>
+  </g>
+  <g class="si_pycqa_pin" fill="#FFB928">
+    <g>
+      <path d="M20.52 17.44A1.13 1.13 0 1 1 20.52 18.56H18.04A.56.56 0 0 1 18.04 17.44Z"/>
+    </g>
+  </g>
+</svg>
