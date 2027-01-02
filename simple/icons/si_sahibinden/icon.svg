@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sahibinden" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_sahibinden_tile { transform-origin: 12px 22.25px }
+      .si_sahibinden_face, .si_sahibinden_letter { transform-origin: 12px 11.5px }
+      .si_sahibinden_tile.si_sahibinden_auto, svg.si_sahibinden:hover .si_sahibinden_tile.si_sahibinden_replay {
+        animation: si_sahibinden_press 740ms ease-in-out
+      }
+      .si_sahibinden_face.si_sahibinden_auto, svg.si_sahibinden:hover .si_sahibinden_face.si_sahibinden_replay {
+        animation: si_sahibinden_dip 740ms ease-in-out
+      }
+      .si_sahibinden_letter.si_sahibinden_auto, svg.si_sahibinden:hover .si_sahibinden_letter.si_sahibinden_replay {
+        animation: si_sahibinden_unwind 800ms ease-in-out
+      }
+      .si_sahibinden_glint, svg.si_sahibinden:hover .si_sahibinden_sweep {
+        animation: si_sahibinden_trace 800ms linear
+      }
+      svg.si_sahibinden:hover .si_sahibinden_auto { transform: none !important }
+      svg.si_sahibinden:hover .si_sahibinden_glint { stroke-opacity: 0 !important }
+      @keyframes si_sahibinden_press {
+        0%, 100% { transform: scale(1) }
+        20% { transform: scale(1.065,.89) }
+        43% { transform: scale(.958,1.03) }
+        65% { transform: scale(1.023,.976) }
+        83% { transform: scale(.994,1.007) }
+      }
+      @keyframes si_sahibinden_dip {
+        0%, 100% { transform: translateY(0) }
+        19% { transform: translateY(1.02px) }
+        41% { transform: translateY(-.28px) }
+        65% { transform: translateY(.3px) }
+        83% { transform: translateY(-.09px) }
+      }
+      @keyframes si_sahibinden_unwind {
+        0%, 100% { transform: rotate(0) scale(1) }
+        16% { transform: rotate(-10deg) scale(.94,.91) }
+        39% { transform: rotate(7deg) scale(1.06,1.105) }
+        62% { transform: rotate(-4deg) scale(1.04,.953) }
+        82% { transform: rotate(1.6deg) scale(.99,1.02) }
+      }
+      @keyframes si_sahibinden_trace {
+        0%, 15% { stroke-opacity: 0; stroke-dashoffset: 6 }
+        24% { stroke-opacity: 1; stroke-dashoffset: 2 }
+        78% { stroke-opacity: 1; stroke-dashoffset: -23 }
+        92%, 100% { stroke-opacity: 0; stroke-dashoffset: -30 }
+      }
+    }
+  </style>
+  <g class="si_sahibinden_tile si_sahibinden_auto">
+    <g class="si_sahibinden_tile si_sahibinden_replay">
+      <path fill="#FFBD24" d="M1.75 14h20.5v3.85c0 2.73-1.67 4.4-4.4 4.4H6.15c-2.73 0-4.4-1.67-4.4-4.4Z"/>
+      <g class="si_sahibinden_face si_sahibinden_auto">
+        <g class="si_sahibinden_face si_sahibinden_replay">
+          <path fill="#FFE800" d="M6.15 1.75h11.7c2.73 0 4.4 1.67 4.4 4.4V16.6c0 2.73-1.67 4.4-4.4 4.4H6.15c-2.73 0-4.4-1.67-4.4-4.4V6.15c0-2.73 1.67-4.4 4.4-4.4Z"/>
+          <g class="si_sahibinden_letter si_sahibinden_auto">
+            <g class="si_sahibinden_letter si_sahibinden_replay">
+              <path fill="#262434" d="M16.51 9.28h-1.87c-.3 0-.48-.13-.6-.43-.25-.67-1.01-1.03-2.14-1.03-1.35 0-2.1.47-2.1 1.18 0 .79.96 1.05 2.89 1.43 2.93.57 4.69 1.39 4.69 3.54 0 2.21-2 3.53-5.31 3.53-3.02 0-5.17-1.14-5.43-3.32-.05-.4.15-.62.54-.62h1.79c.36 0 .55.14.67.47.27.81 1.18 1.16 2.49 1.16 1.39 0 2.16-.41 2.16-1.14 0-.81-1.02-1.08-2.99-1.48C8.58 12.02 6.9 11.21 6.9 9.1c0-2.17 2.04-3.6 5.05-3.6 2.89 0 4.86 1.27 5.09 3.18.05.38-.14.6-.53.6Z"/>
+              <g class="si_sahibinden_glint" stroke-opacity="0">
+                <g class="si_sahibinden_sweep">
+                  <path fill="none" stroke="#FFF4AD" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="5.2 50" d="M15.42 8.54C15.05 7.32 13.84 6.68 11.95 6.68 9.88 6.68 8.36 7.59 8.36 9.05 8.36 12.08 15.89 10.67 15.89 14 15.89 15.44 14.38 16.33 12.12 16.33 9.9 16.33 8.49 15.61 8.22 14.28"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
