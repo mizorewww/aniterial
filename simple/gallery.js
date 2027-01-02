@@ -2737,5 +2737,6 @@ const simpleIcons = {
 "si_shazam":{"title":"Shazam","slug":"shazam","hex":"0088FF","source":"https://shazam.com","group":5,"jelly":"Voice"},
 "si_shell":{"title":"Shell","slug":"shell","hex":"FFD500","source":"https://en.wikipedia.org/wiki/File:Shell_logo.svg","group":3,"jelly":"Sun"},
 "si_shelly":{"title":"Shelly","slug":"shelly","hex":"4495D1","source":"https://shelly.com","group":5,"jelly":"Connect"},
-"si_shenzhenmetro":{"title":"Shenzhen Metro","slug":"shenzhenmetro","hex":"009943","source":"https://en.wikipedia.org/wiki/File:Shenzhen_Metro_Corporation_logo_full.svg","group":4,"jelly":"Workflow"}
+"si_shenzhenmetro":{"title":"Shenzhen Metro","slug":"shenzhenmetro","hex":"009943","source":"https://en.wikipedia.org/wiki/File:Shenzhen_Metro_Corporation_logo_full.svg","group":4,"jelly":"Workflow"},
+"si_shieldsdotio":{"title":"Shields.io","slug":"shieldsdotio","hex":"000000","source":"https://github.com/badges/shields/blob/2b4d17177e9f2a2a94038e268a903dba07f9c25d/frontend/static/img/icon.svg","group":8,"jelly":"Sidebar"}
 }

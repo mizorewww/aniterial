@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_shieldsdotio" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_shieldsdotio_badge { transform-origin: 12px 12px }
+      .si_shieldsdotio_status { transform-origin: 2px 12px }
+      .si_shieldsdotio_rim { transform-origin: 8.25px 12px }
+      .si_shieldsdotio_auto.si_shieldsdotio_badge,
+      svg.si_shieldsdotio:hover .si_shieldsdotio_auto > .si_shieldsdotio_badge {
+        animation: si_shieldsdotio_squash .8s ease-in-out;
+      }
+      .si_shieldsdotio_auto.si_shieldsdotio_status,
+      svg.si_shieldsdotio:hover .si_shieldsdotio_auto > .si_shieldsdotio_status {
+        animation: si_shieldsdotio_update .8s cubic-bezier(.38,0,.25,1);
+      }
+      .si_shieldsdotio_auto.si_shieldsdotio_rim,
+      svg.si_shieldsdotio:hover .si_shieldsdotio_auto > .si_shieldsdotio_rim {
+        animation: si_shieldsdotio_echo .8s ease-in-out;
+      }
+      svg.si_shieldsdotio:hover .si_shieldsdotio_auto {
+        transform: none !important;
+        fill: inherit !important;
+      }
+      @keyframes si_shieldsdotio_squash {
+        0%, 94%, 100% { transform: scaleY(1) }
+        16% { transform: scaleY(1.07) }
+        40% { transform: scaleY(.86) }
+        63% { transform: scaleY(1.054) }
+        80% { transform: scaleY(.984) }
+      }
+      @keyframes si_shieldsdotio_update {
+        0%, 94%, 100% { transform: scaleX(1) }
+        16% { transform: scaleX(.72) }
+        39% { transform: scaleX(1.43) }
+        62% { transform: scaleX(.86) }
+        79% { transform: scaleX(1.044) }
+      }
+      @keyframes si_shieldsdotio_echo {
+        0%, 100% { transform: scaleX(1); fill: #9b80fa }
+        25% { transform: scaleX(.94); fill: #9b80fa }
+        48% { transform: scaleX(1.078); fill: #734efa }
+        70% { transform: scaleX(.955); fill: #a38aff }
+        86% { transform: scaleX(1.017); fill: #9679fc }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_shieldsdotio_auto si_shieldsdotio_badge" fill="#9b80fa">
+    <g class="si_shieldsdotio_badge" fill="#9b80fa">
+      <g class="si_shieldsdotio_auto si_shieldsdotio_rim">
+        <g class="si_shieldsdotio_rim">
+          <path d="M8.25 2H17.75A4.25 4.25 0 0 1 22 6.25V17.75A4.25 4.25 0 0 1 17.75 22H8.25V19.5H17.75A1.75 1.75 0 0 0 19.5 17.75V6.25A1.75 1.75 0 0 0 17.75 4.5H8.25Z"/>
+        </g>
+      </g>
+      <g class="si_shieldsdotio_auto si_shieldsdotio_status">
+        <g class="si_shieldsdotio_status">
+          <path fill="#7452f6" d="M12 2V22H6.25A4.25 4.25 0 0 1 2 17.75V6.25A4.25 4.25 0 0 1 6.25 2Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
