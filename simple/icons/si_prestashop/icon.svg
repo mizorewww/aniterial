@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_prestashop" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_prestashop_bag, .si_prestashop_bag > g { transform-origin: 11px 22.5px }
+      .si_prestashop_handle, .si_prestashop_handle > g { transform-origin: 11px 7.35px }
+      .si_prestashop_tag, .si_prestashop_tag > g { transform-origin: 6.8px 14.7px }
+      .si_prestashop_bag, svg.si_prestashop:hover .si_prestashop_bag > g {
+        animation: si_prestashop_lift 740ms ease-in-out
+      }
+      .si_prestashop_handle, svg.si_prestashop:hover .si_prestashop_handle > g {
+        animation: si_prestashop_flex 760ms ease-in-out
+      }
+      .si_prestashop_tag, svg.si_prestashop:hover .si_prestashop_tag > g {
+        animation: si_prestashop_swing 800ms ease-in-out
+      }
+      svg.si_prestashop:hover .si_prestashop_bag,
+      svg.si_prestashop:hover .si_prestashop_handle,
+      svg.si_prestashop:hover .si_prestashop_tag { transform: none !important }
+      @keyframes si_prestashop_lift {
+        0%, 100% { transform: translateY(0) scale(1) }
+        15% { transform: translateY(0) scale(1.055,.897) }
+        34% { transform: translateY(-1.95px) scale(.954,.928) }
+        53% { transform: translateY(0) scale(1.055,.914) }
+        71% { transform: translateY(-.24px) scale(.989,1.004) }
+        85% { transform: translateY(0) scale(1.01,.985) }
+      }
+      @keyframes si_prestashop_flex {
+        0%, 100% { transform: scale(1) }
+        12% { transform: scale(1.045,.8) }
+        25% { transform: scale(.96,1.038) }
+        34% { transform: scale(.975,1) }
+        46% { transform: scale(.98,1.07) }
+        57% { transform: scale(1.065,.83) }
+        73% { transform: scale(.99,1.035) }
+        86% { transform: scale(1.008,.975) }
+      }
+      @keyframes si_prestashop_swing {
+        0%, 6%, 100% { transform: rotate(0deg) scale(1) }
+        18% { transform: rotate(-4deg) scale(.87,1) }
+        38% { transform: rotate(12deg) scale(.99,.94) }
+        49% { transform: rotate(8deg) scale(.94,.96) }
+        64% { transform: rotate(-6deg) scale(1.034,.96) }
+        78% { transform: rotate(3.5deg) scale(.986,1) }
+        90% { transform: rotate(-1.4deg) scale(1.006,1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_prestashop_bag">
+    <g>
+      <path fill="#20C997" d="M5.6 6.75h10.8a2.6 2.6 0 0 1 2.58 2.29l1.27 10.51a2.64 2.64 0 0 1-2.62 2.95H4.37a2.64 2.64 0 0 1-2.62-2.95L3.02 9.04A2.6 2.6 0 0 1 5.6 6.75Z"/>
+      <g class="si_prestashop_handle">
+        <g>
+          <path d="M6.95 7.25V6.6a4.05 4.05 0 0 1 8.1 0v.65" fill="none" stroke="#2447AC" stroke-width="2.1" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="si_prestashop_tag">
+        <g>
+          <path fill="#FFF" d="M5.05 17.55c0 .59.25 1.14.67 1.54L8 19.4l9-1.15 5.35-3.6-4.35-2.4H7Z"/>
+          <path fill="#E10069" d="M5.05 17.55v-5.28c0-1.17.95-2.12 2.12-2.12h9.84c.59 0 1.15.22 1.58.62l3.2 2.74c.36.33.56.73.56 1.14-7.07 2.32-14.87.5-17.3 2.9Z"/>
+          <path fill="#FF685E" d="M5.72 19.09c2.92-2.2 11.25-1.13 16.63-4.44 0 .43-.18.84-.49 1.17l-3.13 3.26c-.44.45-1.04.7-1.67.7H7.22c-.57 0-1.11-.25-1.5-.69Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

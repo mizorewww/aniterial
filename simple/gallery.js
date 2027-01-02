@@ -2386,5 +2386,6 @@ const simpleIcons = {
 "si_prek":{"title":"prek","slug":"prek","hex":"F54327","source":"https://github.com/j178/prek/blob/414d0cc088431f0ec268b82c51458ca39b538cd7/docs/assets/badge-v0.json","group":1,"jelly":"Check"},
 "si_premid":{"title":"PreMiD","slug":"premid","hex":"7289DA","source":"https://cdn.rcd.gg/PreMiD-icon.svg","group":5,"jelly":"Play"},
 "si_premierleague":{"title":"Premier League","slug":"premierleague","hex":"360D3A","source":"https://www.premierleague.com","group":7,"jelly":"Trophy"},
-"si_prepbytes":{"title":"PrepBytes","slug":"prepbytes","hex":"5A87C6","source":"https://www.prepbytes.com","group":5,"jelly":"Code"}
+"si_prepbytes":{"title":"PrepBytes","slug":"prepbytes","hex":"5A87C6","source":"https://www.prepbytes.com","group":5,"jelly":"Code"},
+"si_prestashop":{"title":"PrestaShop","slug":"prestashop","hex":"DF0067","source":"https://prestashop.com/brand-book","group":7,"jelly":"Cart"}
 }
