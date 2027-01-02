@@ -2487,5 +2487,6 @@ const simpleIcons = {
 "si_quizlet":{"title":"Quizlet","slug":"quizlet","hex":"4255FF","source":"https://quizlet.com","group":5,"jelly":"Knowledge"},
 "si_quora":{"title":"Quora","slug":"quora","hex":"B92B27","source":"https://www.quora.com","group":1,"jelly":"Mention"},
 "si_qwant":{"title":"Qwant","slug":"qwant","hex":"282B2F","source":"https://about.qwant.com","group":5,"jelly":"Sparkles"},
-"si_qwen":{"title":"QWen","slug":"qwen","hex":"082DFF","source":"https://qwen.ai","group":5,"jelly":"Repost"}
+"si_qwen":{"title":"QWen","slug":"qwen","hex":"082DFF","source":"https://qwen.ai","group":5,"jelly":"Repost"},
+"si_qwik":{"title":"Qwik","slug":"qwik","hex":"AC7EF4","source":"https://github.com/BuilderIO/qwik/blob/c88e53d49dc65020899d770338f4e51f3134611e/packages/docs/public/logos/qwik-logo.svg","group":6,"jelly":"Bolt"}
 }
