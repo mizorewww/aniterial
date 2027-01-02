@@ -2574,5 +2574,6 @@ const simpleIcons = {
 "si_resend":{"title":"Resend","slug":"resend","hex":"000000","source":"https://resend.com/brand","guidelines":"https://resend.com/brand","group":8,"jelly":"Send"},
 "si_resharper":{"title":"ReSharper","slug":"resharper","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Terminal"},
 "si_resurrectionremixos":{"title":"Resurrection Remix OS","slug":"resurrectionremixos","hex":"000000","source":"https://avatars.githubusercontent.com/u/4931972","group":8,"jelly":"Repost"},
-"si_retool":{"title":"Retool","slug":"retool","hex":"3D3D3D","source":"https://retool.com","group":8,"jelly":"Board"}
+"si_retool":{"title":"Retool","slug":"retool","hex":"3D3D3D","source":"https://retool.com","group":8,"jelly":"Board"},
+"si_retroachievements":{"title":"Retro Achievements","slug":"retroachievements","hex":"1065DF","source":"https://github.com/RetroAchievements/RAWeb/blob/0eddbe33a61492f7dacc3d8a7d4db5f90c9a0919/public/assets/images/favicon.webp","group":5,"jelly":"Medal"}
 }

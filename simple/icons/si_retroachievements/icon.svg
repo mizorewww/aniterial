@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_retroachievements" width="128" height="128" viewBox="0 0 24 24" fill="#176DEB">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_retroachievements_sprint {
+        0%, 100% { transform: none }
+        15% { transform: translateX(-.32px) skewX(2deg) scale(.94,.85) }
+        48% { transform: translateX(.08px) skewX(-9deg) scale(.97,1.09) }
+        70% { transform: translateX(.12px) skewX(-2deg) scale(1.025,.92) }
+        86% { transform: skewX(1deg) scale(.99,1.035) }
+      }
+      @keyframes si_retroachievements_lane {
+        0% { stroke-dashoffset: 105; opacity: 0 }
+        4% { opacity: 1 }
+        100% { stroke-dashoffset: 0; opacity: 1 }
+      }
+      .si_retroachievements_r {
+        --start: 0ms;
+        --time: 680ms;
+        --finish: 455ms;
+        transform-origin: 6px 18px;
+      }
+      .si_retroachievements_a {
+        --start: 100ms;
+        --time: 700ms;
+        --finish: 495ms;
+        transform-origin: 17.36px 18px;
+      }
+      .si_retroachievements_runner, svg.si_retroachievements:hover .si_retroachievements_runner > g {
+        transform-origin: inherit;
+        animation: si_retroachievements_sprint var(--time) ease-in-out var(--start);
+      }
+      .si_retroachievements_band, svg.si_retroachievements:hover .si_retroachievements_band > path {
+        animation: si_retroachievements_lane var(--finish) cubic-bezier(.4,0,.36,1) var(--start) backwards;
+      }
+      svg.si_retroachievements:hover .si_retroachievements_runner { transform: none !important }
+      svg.si_retroachievements:hover .si_retroachievements_band { stroke-dashoffset: 0 !important; opacity: 1 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_retroachievements_r">
+    <g class="si_retroachievements_runner">
+      <g>
+        <path fill-rule="evenodd" d="M1.35 8.92Q1.35 8.25 2.02 8.25H6.2C7.53 8.25 8.35 9.04 8.35 10.23S7.5 12.21 6.2 12.21H5.7Q5 12.21 5.38 12.79L8.26 17.13Q8.84 18 7.8 18H7.45Q6.68 18 6.23 17.31L4.53 14.66Q4.26 14.24 4.26 14.74V16.57Q4.26 18 2.84 18H2.77Q1.35 18 1.35 16.57ZM4.26 9.46Q4 9.46 4 9.72V10.74Q4 11 4.26 11H6.03C7.18 11 7.18 9.46 6.03 9.46Z"/>
+        <g class="si_retroachievements_band" fill="none" stroke="#2B9BFA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path pathLength="100" stroke-dasharray="102 130" d="M2.1 6.75H6.24C8.45 6.75 9.85 8.13 9.85 10.23C9.85 11.82 9 12.98 7.53 13.47L10.05 17.25"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_retroachievements_a">
+    <g class="si_retroachievements_runner">
+      <g>
+        <path fill-rule="evenodd" d="M14.28 17.52L16.86 9.33C17.07 8.66 17.66 8.66 17.87 9.33L19.59 14.77Q19.77 15.35 19.18 15.35H16.89Q16.42 15.35 16.28 15.81L15.83 17.28Q15.61 18 14.85 18H14.65Q14.13 18 14.28 17.52ZM17.16 11.87L16.5 13.86Q16.41 14.13 16.7 14.13H18.03Q18.32 14.13 18.23 13.86L17.57 11.87Q17.36 11.28 17.16 11.87Z"/>
+        <g class="si_retroachievements_band" fill="none" stroke="#2B9BFA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path pathLength="100" stroke-dasharray="102 130" d="M12.8 17.25L15.72 8.02C16.26 6.32 18.47 6.32 19.01 8.02L21.79 16.85H17.34"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
