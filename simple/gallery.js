@@ -2702,5 +2702,6 @@ const simpleIcons = {
 "si_searxng":{"title":"SearXNG","slug":"searxng","hex":"3050FF","source":"https://docs.searxng.org","group":5,"jelly":"Search"},
 "si_seat":{"title":"SEAT","slug":"seat","hex":"33302E","source":"https://www.seat.es","group":8,"jelly":"Sort"},
 "si_seatgeek":{"title":"SeatGeek","slug":"seatgeek","hex":"FF5B49","source":"https://seatgeek.com/press","guidelines":"https://seatgeek.com/press","group":1,"jelly":"Bookmark"},
-"si_securityscorecard":{"title":"SecurityScorecard","slug":"securityscorecard","hex":"7033FD","source":"https://securityscorecard.com","group":6,"jelly":"Approval"}
+"si_securityscorecard":{"title":"SecurityScorecard","slug":"securityscorecard","hex":"7033FD","source":"https://securityscorecard.com","group":6,"jelly":"Approval"},
+"si_sefaria":{"title":"Sefaria","slug":"sefaria","hex":"212E50","source":"https://github.com/Sefaria/Sefaria-Project/blob/c141b2b3491660ed563df9f4b1a2e4c071e88688/static/img/logo/samekh.svg","group":5,"jelly":"Knowledge"}
 }

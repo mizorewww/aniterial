@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sefaria" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_sefaria_book, .si_sefaria_book > g { transform-origin: 12px 22.45px }
+    .si_sefaria_curl, .si_sefaria_curl > g { transform-origin: 20px 13px }
+    .si_sefaria_leaf, .si_sefaria_leaf > g { transform-origin: 10.6px 5.3px }
+    .si_sefaria_leaf { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_sefaria_book, svg.si_sefaria:hover .si_sefaria_book > g {
+        animation: si_sefaria_press 740ms ease-in-out;
+      }
+      .si_sefaria_curl, svg.si_sefaria:hover .si_sefaria_curl > g {
+        animation: si_sefaria_unroll 800ms ease-in-out;
+      }
+      .si_sefaria_leaf, svg.si_sefaria:hover .si_sefaria_leaf > g {
+        opacity: 0;
+        animation: si_sefaria_turn 800ms cubic-bezier(.38,0,.24,1);
+      }
+      svg.si_sefaria:hover .si_sefaria_book,
+      svg.si_sefaria:hover .si_sefaria_curl,
+      svg.si_sefaria:hover .si_sefaria_leaf {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_sefaria_press {
+        0%, 100% { transform: scale(1) }
+        16% { transform: scale(1.046,.931) }
+        43% { transform: scale(.962,1.019) }
+        65% { transform: scale(1.037,.953) }
+        84% { transform: scale(.991,1.008) }
+      }
+      @keyframes si_sefaria_unroll {
+        0%, 100% { transform: skewY(0deg) scaleX(1) }
+        20% { transform: skewY(-2.5deg) scaleX(.956) }
+        37% { transform: skewY(.9deg) scaleX(.89) }
+        57% { transform: skewY(-3.2deg) scaleX(1.043) }
+        74% { transform: skewY(1.6deg) scaleX(.977) }
+        88% { transform: skewY(-.65deg) scaleX(1.008) }
+      }
+      @keyframes si_sefaria_turn {
+        0%, 9% { opacity: 0; transform: translate(3px,.3px) scale(-.08,.82) }
+        23% { opacity: 1; transform: translate(1px,0) scale(-1,1) }
+        36% { opacity: 1; transform: translate(.25px,-.32px) scale(-.04,1.17) }
+        53% { opacity: 1; transform: translate(0,0) scale(1,1) }
+        69%, 100% { opacity: 0; transform: translate(-3px,.1px) scale(.48,.87) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_sefaria_book">
+    <g>
+      <path fill="#245ff1" d="M8.55 5.1C6.28 8.22 4 11.06 4 14.44 4 19.54 6.88 22.45 12.12 22.45 17.64 22.45 20 18.54 20 13 20 9.78 19.25 7.11 16.33 5.55 17.88 7.97 18.5 10.19 18.5 13.17 18.5 17.07 16.72 18.57 12.1 18.57 7.65 18.57 5.49 17.09 5.49 13.92 5.49 11.66 6.58 9.14 7.74 8.05 8.4 7.44 9.24 7.38 10.44 6.54L10.44 5.1Z"/>
+      <g class="si_sefaria_curl">
+        <g>
+          <path fill="#279ffa" d="M5.46 1.68Q5.71 1.38 5.85 1.73C6.24 2.67 7.08 3.11 8.36 3.11H13.92C18.32 3.11 20 6.28 20 13 19.56 9.58 18.32 7.47 14.24 7.47H7.42C5.44 7.47 4.25 6.39 4.25 4.66 4.25 3.63 4.7 2.57 5.46 1.68Z"/>
+          <g class="si_sefaria_leaf">
+            <g>
+              <path fill="#65cfff" d="M10.6 3.11C8.68 3.11 7.46 2.73 6.33 2.25Q5.95 2.09 5.95 2.55V6.09Q5.95 6.47 6.34 6.53C7.76 6.7 9.31 6.87 10.6 7.47Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
