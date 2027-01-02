@@ -2566,5 +2566,6 @@ const simpleIcons = {
 "si_renovate":{"title":"Renovate","slug":"renovate","hex":"308BE3","source":"https://github.com/user-attachments/assets/8533178e-b2c4-4e15-bb3d-8df9e19e3760","guidelines":"https://docs.renovatebot.com/logo-brand-guidelines","group":5,"jelly":"Tools"},
 "si_renren":{"title":"Renren","slug":"renren","hex":"217DC6","source":"https://seeklogo.com/vector-logo/184137/renren-inc","group":5,"jelly":"Users"},
 "si_replicate":{"title":"Replicate","slug":"replicate","hex":"000000","source":"https://replicate.com","group":8,"jelly":"Copy"},
-"si_replit":{"title":"Replit","slug":"replit","hex":"F26207","source":"https://repl.it","group":2,"jelly":"Board"}
+"si_replit":{"title":"Replit","slug":"replit","hex":"F26207","source":"https://repl.it","group":2,"jelly":"Board"},
+"si_republicofgamers":{"title":"Republic of Gamers","slug":"republicofgamers","hex":"FF0029","source":"https://rog.asus.com","aliases":{"aka":["ASUS ROG","ROG"]},"group":1,"jelly":"Eye"}
 }

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_republicofgamers" width="128" height="128" viewBox="0 0 24 24" fill="#ff103a">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_republicofgamers_sweep, .si_republicofgamers_sweep > g {
+        transform-origin: 7.45px 13.6px;
+        --si_republicofgamers_motion: si_republicofgamers_sweep 740ms;
+      }
+      .si_republicofgamers_rim, .si_republicofgamers_rim > g {
+        transform-origin: 9.35px 15.9px;
+        --si_republicofgamers_motion: si_republicofgamers_rim 760ms;
+      }
+      .si_republicofgamers_flick, .si_republicofgamers_flick > g {
+        transform-origin: 4.5px 14.75px;
+        --si_republicofgamers_motion: si_republicofgamers_flick 800ms;
+      }
+      svg.si_republicofgamers > g,
+      svg.si_republicofgamers:hover > g > g {
+        animation: var(--si_republicofgamers_motion) cubic-bezier(.33,0,.22,1);
+      }
+      svg.si_republicofgamers:hover > g { transform: none !important }
+      @keyframes si_republicofgamers_sweep {
+        0%, 100% { transform: translateY(0) rotate(-29deg) scale(1) rotate(29deg) }
+        18% { transform: translate(-.46px,-.7px) rotate(-29deg) scale(.54,1.09) rotate(29deg) }
+        44% { transform: translateY(-.67px) rotate(-29deg) scale(1.055,.89) rotate(29deg) }
+        66% { transform: translateY(-.03px) rotate(-29deg) scale(.952,1.03) rotate(29deg) }
+        83% { transform: translateY(-.12px) rotate(-29deg) scale(1.013,.99) rotate(29deg) }
+      }
+      @keyframes si_republicofgamers_rim {
+        0%, 9%, 100% { transform: translateY(0) rotate(-28deg) scale(1) rotate(28deg) }
+        29% { transform: translateY(.35px) rotate(-28deg) scale(.62,.81) rotate(28deg) }
+        55% { transform: translateY(.43px) rotate(-28deg) scale(1.04,1.08) rotate(28deg) }
+        74% { transform: translateY(.08px) rotate(-28deg) scale(.964,.96) rotate(28deg) }
+        87% { transform: translateY(.1px) rotate(-28deg) scale(1.01,1.012) rotate(28deg) }
+      }
+      @keyframes si_republicofgamers_flick {
+        0%, 21%, 100% { transform: translate(0,0) rotate(0deg) scale(1) }
+        39% { transform: translate(-.42px,.23px) rotate(9deg) scale(.42,.55) }
+        60% { transform: translate(0,.32px) rotate(-4deg) scale(1.12,1.15) }
+        76% { transform: translate(-.1px,0) rotate(3deg) scale(.91,.92) }
+        89% { transform: translate(0,.05px) rotate(-1deg) scale(1.035,1.03) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_republicofgamers_flick" fill="#ff5364">
+    <g>
+      <path d="M1.49 11.96C1.28 11.41 1.9 11 2.35 11.42L4.69 14.33C5.05 14.73 4.71 15.26 4.19 15.11C2.82 14.67 2.02 13.4 1.49 11.96Z"/>
+    </g>
+  </g>
+  <g class="si_republicofgamers_sweep">
+    <g>
+      <path d="M4.65 11.35C4.36 10.8 4.88 10.38 5.4 10.65L7.14 11.55Q7.74 11.86 8.25 11.36C12.95 6.91 14.74 5.62 20.84 5.57C21.64 5.56 21.73 6.37 21.04 6.6C16.68 8.03 12.29 10.78 7.99 14.02Q7.32 14.53 7.51 15.24L7.61 15.64C7.73 16.13 7.3 16.32 6.93 15.98C6.12 15.22 5.28 12.58 4.65 11.35Z"/>
+    </g>
+  </g>
+  <g class="si_republicofgamers_rim">
+    <g>
+      <path d="M9.18 15.42C13.14 12.53 18.11 9.17 21.83 8.42C22.4 8.3 22.75 8.65 22.48 9.14Q22.22 9.65 21.61 9.91C18.75 11.15 15.15 13.02 12.09 15.17Q11.91 15.3 12.13 15.38C13.41 15.85 14.87 16.22 15.68 16.12Q16.92 16.02 17.99 14.07L15.55 14.78C14.91 14.97 14.68 14.18 15.27 13.9L21.2 11.38C21.76 11.15 22.2 11.49 21.96 12.08C20.61 15.26 18.31 18.37 16.54 18.37C14.37 18.37 11.3 17.55 9.23 16.68C8.63 16.43 8.63 15.82 9.18 15.42Z"/>
+    </g>
+  </g>
+</svg>
