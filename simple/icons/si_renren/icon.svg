@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_renren" width="128" height="128" viewBox="0 0 24 24" fill="#32AEF9">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_renren_lean, .si_renren_lean > g { transform-origin: 12px 12px }
+      .si_renren_base, .si_renren_base > g { transform-origin: 7.45px 13.3px }
+      .si_renren_lean, svg.si_renren:hover .si_renren_lean > g {
+        animation: si_renren_meet 750ms ease-in-out;
+      }
+      .si_renren_base, svg.si_renren:hover .si_renren_base > g {
+        animation: si_renren_bounce 800ms ease-in-out;
+      }
+      svg.si_renren:hover .si_renren_lean, svg.si_renren:hover .si_renren_base {
+        transform: none !important;
+      }
+      @keyframes si_renren_meet {
+        0%, 100% { transform: translate(0,0) rotate(0deg) scale(1) }
+        19% { transform: translate(-1.18px,.48px) rotate(-7deg) scale(.94,1.05) }
+        42% { transform: translate(-.06px,-.54px) rotate(7deg) scale(.98,.91) }
+        65% { transform: translate(-.52px,.24px) rotate(-3deg) scale(.994,1.04) }
+        83% { transform: translate(0,-.1px) rotate(1.5deg) scale(1,.986) }
+      }
+      @keyframes si_renren_bounce {
+        0%, 14%, 100% { transform: scale(1) }
+        26% { transform: scale(1.05,.86) }
+        46% { transform: scale(.92,1.2) }
+        66% { transform: scale(1.055,.91) }
+        84% { transform: scale(.98,1.04) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_renren_lean">
+    <g>
+      <path d="M6.48 6.66Q6.48 6.1 5.94 6.24C3.37 6.91 1.5 9.24 1.5 12C1.5 13.27 1.9 14.43 2.58 15.39Q2.8 15.7 3.16 15.5C5.25 14.3 6.48 12.2 6.48 9.82Z"/>
+      <path d="M8.42 6.66Q8.42 6.1 8.96 6.24C10.24 6.57 11.35 7.26 12.12 8.2Q12.32 8.44 12.1 8.7C11.2 9.75 10.69 10.85 10.69 12C10.69 13.14 11.18 14.3 12.1 15.39C12.36 15.7 12.14 15.95 11.78 15.69C9.64 14.34 8.42 12.16 8.42 9.82Z"/>
+      <g class="si_renren_base" fill="#1E82CE">
+        <g>
+          <path d="M7.11 13.52Q7.45 12.88 7.79 13.52C8.32 14.64 9.11 15.6 10.17 16.37Q10.69 16.75 10.12 17.08C8.52 18.14 6.38 18.14 4.78 17.08Q4.21 16.75 4.73 16.37C5.79 15.6 6.58 14.64 7.11 13.52Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(24 0) scale(-1 1)">
+    <g class="si_renren_lean">
+      <g>
+        <path d="M6.48 6.66Q6.48 6.1 5.94 6.24C3.37 6.91 1.5 9.24 1.5 12C1.5 13.27 1.9 14.43 2.58 15.39Q2.8 15.7 3.16 15.5C5.25 14.3 6.48 12.2 6.48 9.82Z"/>
+        <path d="M8.42 6.66Q8.42 6.1 8.96 6.24C10.24 6.57 11.35 7.26 12.12 8.2Q12.32 8.44 12.1 8.7C11.2 9.75 10.69 10.85 10.69 12C10.69 13.14 11.18 14.3 12.1 15.39C12.36 15.7 12.14 15.95 11.78 15.69C9.64 14.34 8.42 12.16 8.42 9.82Z"/>
+        <g class="si_renren_base" fill="#1E82CE">
+          <g>
+            <path d="M7.11 13.52Q7.45 12.88 7.79 13.52C8.32 14.64 9.11 15.6 10.17 16.37Q10.69 16.75 10.12 17.08C8.52 18.14 6.38 18.14 4.78 17.08Q4.21 16.75 4.73 16.37C5.79 15.6 6.58 14.64 7.11 13.52Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
