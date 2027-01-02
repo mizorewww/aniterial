@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ritzcarlton" width="128" height="128" viewBox="0 0 24 24">
+  <title>Ritz Carlton</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ritzcarlton_lion, .si_ritzcarlton_lion > g { transform-origin: 12px 15px }
+      .si_ritzcarlton_lock, .si_ritzcarlton_lock > g { transform-origin: 12px 12px }
+      .si_ritzcarlton_crown, .si_ritzcarlton_crown > g { transform-origin: 12px 21px }
+      .si_ritzcarlton_band, .si_ritzcarlton_band > g { transform-origin: 12px 21.5px }
+      .si_ritzcarlton_lion, svg.si_ritzcarlton:hover .si_ritzcarlton_lion > g { animation: si_ritzcarlton_lift 740ms ease-in-out }
+      .si_ritzcarlton_lock, svg.si_ritzcarlton:hover .si_ritzcarlton_lock > g { animation: si_ritzcarlton_flow 800ms ease-in-out }
+      .si_ritzcarlton_crown, svg.si_ritzcarlton:hover .si_ritzcarlton_crown > g { animation: si_ritzcarlton_land 740ms ease-in-out }
+      .si_ritzcarlton_band, svg.si_ritzcarlton:hover .si_ritzcarlton_band > g { animation: si_ritzcarlton_roll 800ms ease-in-out }
+      svg.si_ritzcarlton:hover .si_ritzcarlton_auto { transform: none !important }
+      @keyframes si_ritzcarlton_lift {
+        0%, 100% { transform: none }
+        20% { transform: translateY(.15px) rotate(-4deg) scale(1.055,.83) }
+        47% { transform: translateY(-.4px) rotate(5deg) scale(.96,1.02) }
+        67% { transform: rotate(-1.8deg) scale(1.02,.957) }
+        85% { transform: translateY(-.1px) rotate(.8deg) scale(.99,1.01) }
+      }
+      @keyframes si_ritzcarlton_flow {
+        0%, 11%, 100% { transform: none }
+        28% { transform: rotate(-9deg) scaleX(.91) }
+        50% { transform: rotate(6deg) scaleX(1.09) }
+        70% { transform: rotate(-5deg) scaleX(.97) }
+        87% { transform: rotate(1.5deg) scaleX(1.02) }
+      }
+      @keyframes si_ritzcarlton_land {
+        0%, 100% { transform: none }
+        26% { transform: translateY(-.35px) scale(.83,.89) }
+        49% { transform: translateY(.68px) scale(1.13,.82) }
+        68% { transform: translateY(-.16px) scale(.96,1.055) }
+        84% { transform: translateY(.1px) scale(1.02,.97) }
+      }
+      @keyframes si_ritzcarlton_roll {
+        0%, 20%, 100% { transform: none }
+        37% { transform: scale(.93,1.08) }
+        53% { transform: scale(1.09,.88) }
+        72% { transform: scale(.98,1.04) }
+        89% { transform: scale(1.02,.98) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_ritzcarlton_auto si_ritzcarlton_lion">
+    <g>
+      <g class="si_ritzcarlton_auto si_ritzcarlton_lock">
+        <g>
+          <path fill="#398AFF" d="M8.73 13.82C9.23 10.87 13.21 9.91 17.9 10.02C17.39 10.6 16.98 11.21 16.98 11.84C16.98 12.85 18.34 12.89 18.68 11.93C18.96 11.16 20.28 11.49 20.28 12.64C20.28 14.2 18.56 15.28 16.17 15.28C14.14 15.28 13.12 14.5 11.75 14.5C10.63 14.5 10.02 14.98 9.34 15.05Z"/>
+        </g>
+      </g>
+      <path fill="#214BCD" d="M7.35 3.85C7.78 2.54 9.56 1.6 11.67 1.6C15.51 1.6 16.37 4.02 18.53 3.76C19.32 3.66 19.05 4.99 17.95 5.48C19.62 6.28 20.55 7.7 20.55 9.11C20.55 11.26 18.74 11.99 15.31 12.54C12.86 12.93 10.91 13.41 9.94 15.09Q9.69 15.58 9.15 15.36C6.89 14.6 4.98 14.02 4.98 12.31C4.98 10.6 6.71 9.84 7.73 9.2C8.26 8.87 8.11 8.29 7.45 8.29C6.37 8.29 5.92 9.23 4.98 9.23C4.18 9.23 3.88 8.42 4.14 7.72C3.68 7.5 3.41 6.98 3.41 6.41C3.41 5.41 5.61 5.26 5.96 4.61Q6.31 3.98 7.35 3.85Z"/>
+      <path fill="#398AFF" d="M10.52 4.21C11.01 3.33 11.86 2.9 12.91 2.9C14.35 2.9 15.09 3.95 14.67 5.22C16.61 5.46 17.89 6.57 17.89 7.87C17.89 10.02 14.83 10.81 12.46 11.54C10.04 12.28 8.8 13.22 8.59 14.89C7.65 14.41 7.02 13.55 7.02 12.61C7.02 10.86 9.33 9.97 11.23 9.06C13.09 8.17 13.66 7.14 12.68 5.75C13.76 5.06 13.44 4.16 12.65 4.16C11.97 4.16 11.65 4.69 11.29 4.86C10.87 5.07 10.25 4.72 10.52 4.21Z"/>
+      <path fill="#FFF" d="M7.06 6.65C6.97 5.64 7.91 5.13 9.04 5.32Q9.42 5.38 9.19 5.75C8.7 6.53 8.11 6.89 7.4 6.89Q7.08 6.89 7.06 6.65Z"/>
+    </g>
+  </g>
+  <g class="si_ritzcarlton_auto si_ritzcarlton_crown">
+    <g>
+      <path fill="#FFC647" d="M5.84 21.56L4.63 18.44C4.27 17.49 5.22 16.88 6.05 17.4L8.02 18.65C8.69 19.07 9.26 19 9.77 18.48L11.17 17.07Q12 16.21 12.83 17.07L14.23 18.48C14.74 19 15.31 19.07 15.98 18.65L17.95 17.4C18.78 16.88 19.73 17.49 19.37 18.44L18.16 21.56Z"/>
+      <g class="si_ritzcarlton_auto si_ritzcarlton_band">
+        <g>
+          <rect x="5.35" y="20.63" width="13.3" height="1.77" rx=".885" fill="#FF922D"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
