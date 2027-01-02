@@ -39,7 +39,7 @@
   <g class="si_contao_tile si_contao_auto">
     <g class="si_contao_tile si_contao_replay">
       <g mask="url(#si_contao_crop)">
-        <rect width="24" height="24" fill="#FA641E"/>
+        <rect x=".7" y="1.95" width="22.6" height="20.1" rx="3.1" fill="#FA641E"/>
         <g class="si_contao_c si_contao_auto">
           <g class="si_contao_c si_contao_replay">
             <g class="si_contao_scoop si_contao_auto">
