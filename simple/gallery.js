@@ -2544,5 +2544,6 @@ const simpleIcons = {
 "si_reddit":{"title":"Reddit","slug":"reddit","hex":"FF4500","source":"https://www.redditinc.com/brand","guidelines":"https://www.redditinc.com/brand","group":2,"jelly":"Reply"},
 "si_redmine":{"title":"Redmine","slug":"redmine","hex":"B32024","source":"https://www.redmine.org/projects/redmine/wiki/logo","license":{"type":"CC-BY-SA-2.5"},"group":1,"jelly":"Priority"},
 "si_redox":{"title":"Redox","slug":"redox","hex":"000000","source":"https://github.com/redox-os/assets/blob/4935a777cd7aa44323d3c263b1e0bb4ae864a027/logos/redox/vectorized_logo.svg","group":8,"jelly":"Context"},
-"si_redragon":{"title":"Redragon","slug":"redragon","hex":"E60012","source":"https://redragonshop.com","group":1,"jelly":"Flame"}
+"si_redragon":{"title":"Redragon","slug":"redragon","hex":"E60012","source":"https://redragonshop.com","group":1,"jelly":"Flame"},
+"si_redsys":{"title":"Redsys","slug":"redsys","hex":"DC7C26","source":"https://redsys.es","group":2,"jelly":"Moon"}
 }
