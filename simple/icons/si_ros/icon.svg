@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ros" viewBox="0 0 24 24" width="128" height="128" fill="#396CF2">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_ros_scan {
+        0%, 100% { transform: scale(1); fill: #396CF2 }
+        10% { transform: scale(.82,1.06); fill: #396CF2 }
+        14%, 35% { fill: #FF476B }
+        28% { transform: scale(1.29,1.24) }
+        39% { fill: #4388FF }
+        52% { transform: scale(.91,.84) }
+        72% { transform: scale(1.04,1.08); fill: #396CF2 }
+        88% { transform: scale(.98,.99) }
+      }
+      .si_ros .si_ros_dot,
+      svg.si_ros:hover .si_ros_dot > circle {
+        transform-origin: var(--si_ros_pivot);
+        animation: si_ros_scan 240ms ease-in-out var(--si_ros_delay);
+      }
+      svg.si_ros:hover .si_ros_dot {
+        transform: none !important;
+        fill: #396CF2 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_ros_dot" style="--si_ros_pivot:3px 4px;--si_ros_delay:0ms">
+    <circle cx="4" cy="4" r="2.4"/>
+  </g>
+  <g class="si_ros_dot" style="--si_ros_pivot:11px 4px;--si_ros_delay:70ms">
+    <circle cx="12" cy="4" r="2.4"/>
+  </g>
+  <g class="si_ros_dot" style="--si_ros_pivot:20px 3px;--si_ros_delay:140ms">
+    <circle cx="20" cy="4" r="2.4"/>
+  </g>
+  <g class="si_ros_dot" style="--si_ros_pivot:21px 12px;--si_ros_delay:210ms">
+    <circle cx="20" cy="12" r="2.4"/>
+  </g>
+  <g class="si_ros_dot" style="--si_ros_pivot:13px 12px;--si_ros_delay:280ms">
+    <circle cx="12" cy="12" r="2.4"/>
+  </g>
+  <g class="si_ros_dot" style="--si_ros_pivot:4px 11px;--si_ros_delay:350ms">
+    <circle cx="4" cy="12" r="2.4"/>
+  </g>
+  <g class="si_ros_dot" style="--si_ros_pivot:3px 20px;--si_ros_delay:420ms">
+    <circle cx="4" cy="20" r="2.4"/>
+  </g>
+  <g class="si_ros_dot" style="--si_ros_pivot:11px 20px;--si_ros_delay:490ms">
+    <circle cx="12" cy="20" r="2.4"/>
+  </g>
+  <g class="si_ros_dot" style="--si_ros_pivot:20px 20px;--si_ros_delay:560ms">
+    <circle cx="20" cy="20" r="2.4"/>
+  </g>
+</svg>
