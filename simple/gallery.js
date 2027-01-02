@@ -2664,5 +2664,6 @@ const simpleIcons = {
 "si_saltproject":{"title":"Salt Project","slug":"saltproject","hex":"57BCAD","source":"https://saltproject.io","guidelines":"https://gitlab.com/saltstack/open/salt-branding-guide/-/blob/37bbc3a8577be2f44895310c092439472491a8f4/README.md","license":{"type":"Apache-2.0"},"group":5,"jelly":"Link"},
 "si_samsclub":{"title":"Sam's Club","slug":"samsclub","hex":"0067A0","source":"https://www.samsclub.com","group":5,"jelly":"Gem"},
 "si_samsung":{"title":"Samsung","slug":"samsung","hex":"1428A0","source":"https://www.samsung.com/us/about-us/brand-identity/logo/","guidelines":"https://www.samsung.com/us/about-us/brand-identity/logo/","group":5,"jelly":"Columns"},
-"si_samsungpay":{"title":"Samsung Pay","slug":"samsungpay","hex":"1428A0","source":"https://pay.samsung.com/developers/resource/brand","guidelines":"https://pay.samsung.com/developers/resource/brand","group":5,"jelly":"Wallet"}
+"si_samsungpay":{"title":"Samsung Pay","slug":"samsungpay","hex":"1428A0","source":"https://pay.samsung.com/developers/resource/brand","guidelines":"https://pay.samsung.com/developers/resource/brand","group":5,"jelly":"Wallet"},
+"si_sanfranciscomunicipalrailway":{"title":"San Francisco Municipal Railway","slug":"sanfranciscomunicipalrailway","hex":"BA0C2F","source":"https://www.actransit.org/wp-content/uploads/HSP_CC-sched.pdf","group":1,"jelly":"Workflow"}
 }
