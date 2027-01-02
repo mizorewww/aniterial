@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sharex" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="ShareX">
+  <style>
+    .si_sharex_again { display:var(--si_sharex_show,none) }
+    .si_sharex_first { display:var(--si_sharex_hide,inline) }
+    .si_sharex_rim { fill:currentColor; stroke:currentColor; stroke-width:.28; stroke-linejoin:round }
+    .si_sharex_fold { fill:#131353; opacity:.22 }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_sharex_turn, .si_sharex_return { transform-origin:12px 12px }
+      .si_sharex_turn, svg.si_sharex:hover .si_sharex_return {
+        animation:si_sharex_capture 750ms cubic-bezier(.4,0,.2,1)
+      }
+      svg.si_sharex:hover .si_sharex_turn { transform:none!important }
+      svg.si_sharex:hover {
+        --si_sharex_show:inline;
+        --si_sharex_hide:none;
+        --si_sharex_shutter:si_sharex_iris;
+        --si_sharex_light:si_sharex_expose
+      }
+      .si_sharex_rim {
+        --si_sharex_wide:path("M2.05 11.15C1.78 10.32 1.65 9.45 1.65 8.64C1.65 4.85 5.3 1.65 9.45 1.65C10.72 1.65 11.95 1.76 12.85 2.05C16.14 3.13 18.35 5.67 18.35 8.82C18.35 10.66 17.75 12.32 16.62 13.57C16.31 11.13 15.35 8.99 13.57 7.38C12.32 6.25 10.66 5.65 8.82 5.65C5.67 5.65 3.13 7.86 2.05 11.15Z");
+        --si_sharex_closed:path("M2.05 11.15C1.78 10.32 1.65 9.45 1.65 8.64C1.65 4.85 5.3 1.65 9.45 1.65C10.72 1.65 11.95 1.76 12.85 2.05C15.72 3.01 17.33 5.32 17.33 7.95C17.33 10.23 15.46 12.09 13.43 12.36C12.82 12.04 12.47 11.46 12.36 10.57C12.09 8.54 10.23 6.67 7.95 6.67C5.32 6.67 3.01 8.28 2.05 11.15Z")
+      }
+      .si_sharex_fold {
+        --si_sharex_wide:path("M2.05 11.15C3.13 7.86 5.67 5.65 8.82 5.65C10.66 5.65 12.32 6.25 13.57 7.38C12.51 5.7 10.82 4.68 8.77 4.68C5.31 4.68 2.73 7.27 2.05 11.15Z");
+        --si_sharex_closed:path("M2.05 11.15C3.01 8.28 5.32 6.67 7.95 6.67C10.23 6.67 12.09 8.54 12.36 10.57C12.68 7.57 10.52 5.24 7.9 5.24C4.93 5.24 2.49 7.74 2.05 11.15Z")
+      }
+      .si_sharex_first .si_sharex_rim { animation:si_sharex_iris 740ms cubic-bezier(.46,0,.23,1) }
+      .si_sharex_again .si_sharex_rim { animation:var(--si_sharex_shutter,none) 740ms cubic-bezier(.46,0,.23,1) }
+      .si_sharex_first .si_sharex_fold { animation:si_sharex_iris 740ms cubic-bezier(.46,0,.23,1), si_sharex_expose 800ms ease-in-out }
+      .si_sharex_again .si_sharex_fold { animation:var(--si_sharex_shutter,none) 740ms cubic-bezier(.46,0,.23,1), var(--si_sharex_light,none) 800ms ease-in-out }
+      @keyframes si_sharex_capture {
+        0%,100% { transform:rotate(0deg) scale(1) }
+        18% { transform:rotate(-8deg) scale(1.012,.972) }
+        42% { transform:rotate(32deg) scale(.902,.875) }
+        65% { transform:rotate(-6deg) scale(.986,1.018) }
+        83% { transform:rotate(2deg) scale(1.004,.993) }
+      }
+      @keyframes si_sharex_iris {
+        18%,66% { d:var(--si_sharex_wide) }
+        39%,45% { d:var(--si_sharex_closed) }
+      }
+      @keyframes si_sharex_expose {
+        20% { opacity:.15 }
+        43% { opacity:.38 }
+        55% { opacity:.055 }
+        76% { opacity:.27 }
+      }
+      @supports not (d:path("M0 0L1 1")) {
+        .si_sharex_first, .si_sharex_again { transform-origin:12px 12px }
+        .si_sharex_first { animation:si_sharex_blade 740ms cubic-bezier(.46,0,.23,1) }
+        .si_sharex_again { animation:var(--si_sharex_pivot,none) 740ms cubic-bezier(.46,0,.23,1) }
+        svg.si_sharex:hover { --si_sharex_pivot:si_sharex_blade }
+        @keyframes si_sharex_blade {
+          18%,66% { transform:translate(0,0) scale(1.006) }
+          39%,45% { transform:translate(-.26px,2.72px) scale(.82,1.15) }
+        }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_sharex_turn">
+    <g class="si_sharex_return">
+      <g color="#299dff">
+        <g class="si_sharex_first">
+          <path class="si_sharex_rim" d="M2.05 11.15C1.78 10.32 1.65 9.45 1.65 8.64C1.65 4.85 5.3 1.65 9.45 1.65C10.72 1.65 11.95 1.76 12.85 2.05C15.96 3.07 17.98 5.65 17.98 8.65C17.98 10.41 17.25 12.02 16.02 13.28C15.78 11.26 14.82 9.49 13.28 7.98C12.02 6.75 10.41 6.02 8.65 6.02C5.65 6.02 3.07 8.04 2.05 11.15Z"/>
+          <path class="si_sharex_fold" d="M2.05 11.15C3.07 8.04 5.65 6.02 8.65 6.02C10.41 6.02 12.02 6.75 13.28 7.98C12.32 6.05 10.75 4.94 8.6 4.94C5.18 4.94 2.64 7.55 2.05 11.15Z"/>
+        </g>
+        <g class="si_sharex_again">
+          <path class="si_sharex_rim" d="M2.05 11.15C1.78 10.32 1.65 9.45 1.65 8.64C1.65 4.85 5.3 1.65 9.45 1.65C10.72 1.65 11.95 1.76 12.85 2.05C15.96 3.07 17.98 5.65 17.98 8.65C17.98 10.41 17.25 12.02 16.02 13.28C15.78 11.26 14.82 9.49 13.28 7.98C12.02 6.75 10.41 6.02 8.65 6.02C5.65 6.02 3.07 8.04 2.05 11.15Z"/>
+          <path class="si_sharex_fold" d="M2.05 11.15C3.07 8.04 5.65 6.02 8.65 6.02C10.41 6.02 12.02 6.75 13.28 7.98C12.32 6.05 10.75 4.94 8.6 4.94C5.18 4.94 2.64 7.55 2.05 11.15Z"/>
+        </g>
+      </g>
+      <g transform="rotate(90 12 12)" color="#29c462">
+        <g class="si_sharex_first">
+          <path class="si_sharex_rim" d="M2.05 11.15C1.78 10.32 1.65 9.45 1.65 8.64C1.65 4.85 5.3 1.65 9.45 1.65C10.72 1.65 11.95 1.76 12.85 2.05C15.96 3.07 17.98 5.65 17.98 8.65C17.98 10.41 17.25 12.02 16.02 13.28C15.78 11.26 14.82 9.49 13.28 7.98C12.02 6.75 10.41 6.02 8.65 6.02C5.65 6.02 3.07 8.04 2.05 11.15Z"/>
+          <path class="si_sharex_fold" d="M2.05 11.15C3.07 8.04 5.65 6.02 8.65 6.02C10.41 6.02 12.02 6.75 13.28 7.98C12.32 6.05 10.75 4.94 8.6 4.94C5.18 4.94 2.64 7.55 2.05 11.15Z"/>
+        </g>
+        <g class="si_sharex_again">
+          <path class="si_sharex_rim" d="M2.05 11.15C1.78 10.32 1.65 9.45 1.65 8.64C1.65 4.85 5.3 1.65 9.45 1.65C10.72 1.65 11.95 1.76 12.85 2.05C15.96 3.07 17.98 5.65 17.98 8.65C17.98 10.41 17.25 12.02 16.02 13.28C15.78 11.26 14.82 9.49 13.28 7.98C12.02 6.75 10.41 6.02 8.65 6.02C5.65 6.02 3.07 8.04 2.05 11.15Z"/>
+          <path class="si_sharex_fold" d="M2.05 11.15C3.07 8.04 5.65 6.02 8.65 6.02C10.41 6.02 12.02 6.75 13.28 7.98C12.32 6.05 10.75 4.94 8.6 4.94C5.18 4.94 2.64 7.55 2.05 11.15Z"/>
+        </g>
+      </g>
+      <g transform="rotate(180 12 12)" color="#ffb415">
+        <g class="si_sharex_first">
+          <path class="si_sharex_rim" d="M2.05 11.15C1.78 10.32 1.65 9.45 1.65 8.64C1.65 4.85 5.3 1.65 9.45 1.65C10.72 1.65 11.95 1.76 12.85 2.05C15.96 3.07 17.98 5.65 17.98 8.65C17.98 10.41 17.25 12.02 16.02 13.28C15.78 11.26 14.82 9.49 13.28 7.98C12.02 6.75 10.41 6.02 8.65 6.02C5.65 6.02 3.07 8.04 2.05 11.15Z"/>
+          <path class="si_sharex_fold" d="M2.05 11.15C3.07 8.04 5.65 6.02 8.65 6.02C10.41 6.02 12.02 6.75 13.28 7.98C12.32 6.05 10.75 4.94 8.6 4.94C5.18 4.94 2.64 7.55 2.05 11.15Z"/>
+        </g>
+        <g class="si_sharex_again">
+          <path class="si_sharex_rim" d="M2.05 11.15C1.78 10.32 1.65 9.45 1.65 8.64C1.65 4.85 5.3 1.65 9.45 1.65C10.72 1.65 11.95 1.76 12.85 2.05C15.96 3.07 17.98 5.65 17.98 8.65C17.98 10.41 17.25 12.02 16.02 13.28C15.78 11.26 14.82 9.49 13.28 7.98C12.02 6.75 10.41 6.02 8.65 6.02C5.65 6.02 3.07 8.04 2.05 11.15Z"/>
+          <path class="si_sharex_fold" d="M2.05 11.15C3.07 8.04 5.65 6.02 8.65 6.02C10.41 6.02 12.02 6.75 13.28 7.98C12.32 6.05 10.75 4.94 8.6 4.94C5.18 4.94 2.64 7.55 2.05 11.15Z"/>
+        </g>
+      </g>
+      <g transform="rotate(270 12 12)" color="#ff4455">
+        <g class="si_sharex_first">
+          <path class="si_sharex_rim" d="M2.05 11.15C1.78 10.32 1.65 9.45 1.65 8.64C1.65 4.85 5.3 1.65 9.45 1.65C10.72 1.65 11.95 1.76 12.85 2.05C15.96 3.07 17.98 5.65 17.98 8.65C17.98 10.41 17.25 12.02 16.02 13.28C15.78 11.26 14.82 9.49 13.28 7.98C12.02 6.75 10.41 6.02 8.65 6.02C5.65 6.02 3.07 8.04 2.05 11.15Z"/>
+          <path class="si_sharex_fold" d="M2.05 11.15C3.07 8.04 5.65 6.02 8.65 6.02C10.41 6.02 12.02 6.75 13.28 7.98C12.32 6.05 10.75 4.94 8.6 4.94C5.18 4.94 2.64 7.55 2.05 11.15Z"/>
+        </g>
+        <g class="si_sharex_again">
+          <path class="si_sharex_rim" d="M2.05 11.15C1.78 10.32 1.65 9.45 1.65 8.64C1.65 4.85 5.3 1.65 9.45 1.65C10.72 1.65 11.95 1.76 12.85 2.05C15.96 3.07 17.98 5.65 17.98 8.65C17.98 10.41 17.25 12.02 16.02 13.28C15.78 11.26 14.82 9.49 13.28 7.98C12.02 6.75 10.41 6.02 8.65 6.02C5.65 6.02 3.07 8.04 2.05 11.15Z"/>
+          <path class="si_sharex_fold" d="M2.05 11.15C3.07 8.04 5.65 6.02 8.65 6.02C10.41 6.02 12.02 6.75 13.28 7.98C12.32 6.05 10.75 4.94 8.6 4.94C5.18 4.94 2.64 7.55 2.05 11.15Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -2731,5 +2731,6 @@ const simpleIcons = {
 "si_sfml":{"title":"SFML","slug":"sfml","hex":"8CC445","source":"https://www.sfml-dev.org/download/goodies/","group":4,"jelly":"Gem"},
 "si_shadcnui":{"title":"shadcn/ui","slug":"shadcnui","hex":"000000","source":"https://ui.shadcn.com","group":8,"jelly":"Code"},
 "si_shadow":{"title":"Shadow","slug":"shadow","hex":"0A0C0D","source":"https://shadow.tech","group":8,"jelly":"Moon"},
-"si_shanghaimetro":{"title":"Shanghai Metro","slug":"shanghaimetro","hex":"EC1C24","source":"https://en.wikipedia.org/wiki/File:Shanghai_Metro_Full_Logo.svg","group":1,"jelly":"Repost"}
+"si_shanghaimetro":{"title":"Shanghai Metro","slug":"shanghaimetro","hex":"EC1C24","source":"https://en.wikipedia.org/wiki/File:Shanghai_Metro_Full_Logo.svg","group":1,"jelly":"Repost"},
+"si_sharex":{"title":"ShareX","slug":"sharex","hex":"2885F1","source":"https://getsharex.com/brand-assets","group":5,"jelly":"Share"}
 }
