@@ -2585,5 +2585,6 @@ const simpleIcons = {
 "si_revoltdotchat":{"title":"Revolt.chat","slug":"revoltdotchat","hex":"FF4655","source":"https://app.revolt.chat/assets/badges/revolt_r.svg","aliases":{"aka":["revolt"]},"group":1,"jelly":"Reply"},
 "si_revolut":{"title":"Revolut","slug":"revolut","hex":"191C1F","source":"https://developer.revolut.com/docs/resources/marketing-assets-guidelines/marketing-guidelines","group":8,"jelly":"Wallet"},
 "si_rewe":{"title":"REWE","slug":"rewe","hex":"CC071E","source":"https://www.rewe.de","group":1,"jelly":"Cart"},
-"si_rezgo":{"title":"Rezgo","slug":"rezgo","hex":"F76C00","source":"https://www.rezgo.com","group":2,"jelly":"User"}
+"si_rezgo":{"title":"Rezgo","slug":"rezgo","hex":"F76C00","source":"https://www.rezgo.com","group":2,"jelly":"User"},
+"si_rhinoceros":{"title":"Rhinoceros","slug":"rhinoceros","hex":"801010","source":"https://github.com/mcneel/compute.rhino3d/blob/2204d998ff0397a1c6a18dd2312a96508ad48bdb/README.md","group":1,"jelly":"Model"}
 }

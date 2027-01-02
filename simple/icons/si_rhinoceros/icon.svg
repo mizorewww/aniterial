@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_rhinoceros">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rhinoceros_head { transform-origin: 10px 12px; --si_rhinoceros_move: si_rhinoceros_lunge 740ms; }
+      .si_rhinoceros_fan { transform-origin: 8.1px 12.8px; --si_rhinoceros_move: si_rhinoceros_sway 800ms; }
+      .si_rhinoceros_brow { transform-origin: 10.7px 12.8px; --si_rhinoceros_move: si_rhinoceros_thrust 780ms; }
+      .si_rhinoceros_spur { transform-origin: 14.8px 13.5px; --si_rhinoceros_move: si_rhinoceros_flick 800ms; }
+      .si_rhinoceros_auto, svg.si_rhinoceros:hover .si_rhinoceros_replay {
+        animation: var(--si_rhinoceros_move) cubic-bezier(.35,0,.23,1);
+      }
+      svg.si_rhinoceros:hover .si_rhinoceros_auto { transform: none !important; }
+      @keyframes si_rhinoceros_lunge {
+        0%, 100% { transform: none; }
+        28% { transform: translate(-.4px,.6px) rotate(14deg) scale(.91,.93); }
+        52% { transform: translate(.6px,-.35px) rotate(-16deg) scale(1.02,1.04); }
+        72% { transform: translate(-.15px,.2px) rotate(4deg) scale(.98,.97); }
+        87% { transform: rotate(-1.5deg); }
+      }
+      @keyframes si_rhinoceros_thrust {
+        0%, 100% { transform: none; }
+        28% { transform: rotate(3deg) scale(.97); }
+        51% { transform: rotate(-5deg) scale(1.04); }
+        71% { transform: rotate(2deg); }
+        87% { transform: rotate(-.8deg); }
+      }
+      @keyframes si_rhinoceros_sway {
+        0%, 100% { transform: none; }
+        20% { transform: rotate(-5deg); }
+        41% { transform: rotate(8deg) scale(1,.93); }
+        61% { transform: rotate(-6deg) scale(1,1.04); }
+        78% { transform: rotate(3deg); }
+        91% { transform: rotate(-1deg); }
+      }
+      @keyframes si_rhinoceros_flick {
+        0%, 100% { transform: none; }
+        31% { transform: rotate(9deg) scale(.9); }
+        55% { transform: rotate(-11deg) scale(1.12); }
+        73% { transform: rotate(5deg) scale(.95); }
+        89% { transform: rotate(-2deg); }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rhinoceros_head si_rhinoceros_auto">
+    <g class="si_rhinoceros_head si_rhinoceros_replay">
+      <g class="si_rhinoceros_fan si_rhinoceros_auto">
+        <g class="si_rhinoceros_fan si_rhinoceros_replay">
+          <path fill="#FF5248" d="M9.45 15.98C7.76 13.35 5.26 11.92 2.45 12.44C1.78 12.56 1.41 12.17 1.5 11.51L1.64 10.55C1.75 9.83 2.23 9.53 2.97 9.65L4.52 9.91C5.02 8.34 4.89 7.11 4.14 5.79C3.87 5.31 4.02 4.91 4.54 4.69C5.43 4.31 6.43 4.05 7.37 4.01C7.96 3.98 8.24 4.26 8.27 4.84C8.42 7.12 7.68 8.92 6.56 10.44Q6.3 10.79 6.7 11.07L10.42 13.61Z"/>
+        </g>
+      </g>
+      <path fill="#C41640" d="M6.91 11.89C8.39 10.14 9.32 8.21 9.68 5.68C9.79 4.88 10.29 4.78 10.81 5.35C12.17 6.8 12.98 8.27 13.26 10.02L14.12 14.15L16.47 18.31L16.02 19.62C15.79 20.25 15.13 20.34 14.61 19.9C13.06 18.6 11.51 17.65 9.88 16.91C9.21 16.61 8.99 16.3 8.67 15.56C8.16 14.33 7.56 13.56 6.95 13.03Q6.39 12.55 6.91 11.89Z"/>
+      <path fill="#A48AFF" d="M9.39 13.09C9.8 14.72 10.09 15.26 11.28 15.57C12.24 15.82 13.05 16.1 13.95 16.78L13.48 14.43Z"/>
+      <g class="si_rhinoceros_brow si_rhinoceros_auto" fill="#FF5248">
+        <g class="si_rhinoceros_brow si_rhinoceros_replay">
+          <g class="si_rhinoceros_spur si_rhinoceros_auto">
+            <g class="si_rhinoceros_spur si_rhinoceros_replay">
+              <path d="M13.1 11.57C14.38 12.76 15.59 12.04 16.65 11.44C17.09 11.2 17.48 11.51 17.33 12.01C16.91 13.44 15.92 14.24 14.38 14.91Z"/>
+            </g>
+          </g>
+          <path d="M9.08 12.06C10.58 11.3 11.68 10.76 12.81 9.74C13.15 9.44 13.53 9.6 13.71 10.04C14.19 11.32 14.57 12.37 15.03 13.15C16.01 14.82 17.24 14.22 21.75 10.61C22.21 10.24 22.72 10.68 22.44 11.23C21.06 13.96 19.08 15.27 17.88 16.6C17.18 17.37 17.8 18.31 16.55 19.51Q16.03 20.02 15.55 19.46C13.82 17.22 13.53 15.8 11.93 15.06L9.16 13.77C8.27 13.35 8.25 12.48 9.08 12.06Z"/>
+          <path d="M11.11 12.81L12.06 13.38M15.52 17.12L16.04 17.63" fill="none" stroke="#FFF" stroke-width="1.35" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
