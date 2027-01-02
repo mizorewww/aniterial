@@ -32,7 +32,7 @@
         100%    { transform: none }
       }
       @keyframes si_buildkite_pass {
-        0%, 29% { transform: scaleX(.01) }
+        0%, 29% { transform: scaleX(0) }
         67%     { transform: scaleX(1.098) }
         83%     { transform: scaleX(.955) }
         100%    { transform: none }
