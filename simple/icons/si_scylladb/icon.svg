@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_scylladb" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_scylladb_part, svg.si_scylladb:hover .si_scylladb_part > g {
+        transform-origin:var(--si_scylladb_at);
+        animation:var(--si_scylladb_motion) ease-in-out var(--si_scylladb_delay);
+      }
+      svg.si_scylladb:hover .si_scylladb_part {
+        transform:none !important;
+        fill:inherit !important;
+      }
+      .si_scylladb_send, svg.si_scylladb:hover .si_scylladb_resend {
+        animation:si_scylladb_packet 390ms 240ms cubic-bezier(.33,0,.57,1);
+      }
+      svg.si_scylladb:hover .si_scylladb_send { visibility:hidden }
+      @keyframes si_scylladb_ripple {
+        0%,100% { transform:translateY(0) scale(1) }
+        20% { transform:translateY(-.48px) scale(.91,1.075); fill:#56e2eb }
+        43% { transform:translateY(.36px) scale(1.08,.8); fill:#197fea }
+        68% { transform:translateY(-.2px) scale(.97,1.05) }
+        86% { transform:translateY(.08px) scale(1.015,.98) }
+      }
+      @keyframes si_scylladb_pin {
+        0%,100% { transform:scale(1) }
+        24% { transform:scale(1.08,.78) }
+        51% { transform:scale(.92,1.15) }
+        76% { transform:scale(1.04,.94) }
+      }
+      @keyframes si_scylladb_packet {
+        0% { stroke-dashoffset:4.6; opacity:0 }
+        15%,86% { opacity:1 }
+        100% { stroke-dashoffset:-23.4; opacity:0 }
+      }
+      @keyframes si_scylladb_shard {
+        0%,100% { transform:rotate(0deg) scale(1) }
+        24% { transform:rotate(-16deg) scale(.8) }
+        53% { transform:rotate(14deg) scale(1.19); fill:#329fff }
+        78% { transform:rotate(-6deg) scale(.95) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#1fc2d9" style="--si_scylladb_motion:si_scylladb_pin 410ms">
+    <g class="si_scylladb_part" style="--si_scylladb_at:9px 17px;--si_scylladb_delay:310ms">
+      <g>
+        <path d="M9 15.6v2.18c0 1.9-2.28.58-2.28 2.99" fill="none" stroke="#1fc2d9" stroke-width="1.32"/>
+        <circle cx="6.72" cy="20.8" r="1.31"/>
+      </g>
+    </g>
+    <g class="si_scylladb_part" style="--si_scylladb_at:11.65px 17px;--si_scylladb_delay:350ms">
+      <g>
+        <path d="M11.65 16v5" stroke="#1fc2d9" stroke-width="1.32"/>
+        <circle cx="11.65" cy="21" r="1.31"/>
+      </g>
+    </g>
+    <g class="si_scylladb_part" style="--si_scylladb_at:14.3px 17px;--si_scylladb_delay:390ms">
+      <g>
+        <path d="M14.3 15.6v2.18c0 1.9 2.28.58 2.28 2.99" fill="none" stroke="#1fc2d9" stroke-width="1.32"/>
+        <circle cx="16.58" cy="20.8" r="1.31"/>
+      </g>
+    </g>
+  </g>
+  <path d="M6.92 9.75C4.17 11.05 2.18 12.64 2.18 14.05" fill="none" stroke="#17bad3" stroke-width="1.54" stroke-linecap="round"/>
+  <g style="--si_scylladb_motion:si_scylladb_ripple 460ms">
+    <g fill="#32aff9">
+      <g class="si_scylladb_part" style="--si_scylladb_at:11.65px 4.45px;--si_scylladb_delay:0ms">
+        <g><ellipse cx="11.65" cy="4.45" rx="6.65" ry="2.7"/></g>
+      </g>
+    </g>
+    <g fill="#218ff4">
+      <g class="si_scylladb_part" style="--si_scylladb_at:11.65px 9.9px;--si_scylladb_delay:100ms">
+        <g><path d="M5 7.97Q5 7.22 5.62 7.59C8.31 9.45 14.99 9.45 17.68 7.59Q18.3 7.22 18.3 7.97V9.6C18.3 11.12 15.32 12.32 11.65 12.32S5 11.12 5 9.6Z"/></g>
+      </g>
+    </g>
+    <g fill="#1579e7">
+      <g class="si_scylladb_part" style="--si_scylladb_at:11.65px 15.08px;--si_scylladb_delay:200ms">
+        <g><path d="M5 13.15Q5 12.4 5.62 12.77C8.31 14.63 14.99 14.63 17.68 12.77Q18.3 12.4 18.3 13.15V14.78C18.3 16.3 15.32 17.5 11.65 17.5S5 16.3 5 14.78Z"/></g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke-width="1.54" stroke-linecap="round">
+    <path id="si_scylladb_arc" d="M2.18 14.05C2.18 16.61 8.08 15.8 13.47 13.17C18.52 10.71 21.95 7.04 21.04 4.25"/>
+    <use href="#si_scylladb_arc" stroke="#5ae3ed"/>
+    <g stroke="#125ee2" stroke-dasharray="3.65 32">
+      <use href="#si_scylladb_arc" class="si_scylladb_send" opacity="0"/>
+      <use href="#si_scylladb_arc" class="si_scylladb_resend" opacity="0"/>
+    </g>
+  </g>
+  <g fill="#34d4e4">
+    <g class="si_scylladb_part" style="--si_scylladb_at:21.04px 4.25px;--si_scylladb_motion:si_scylladb_shard 315ms;--si_scylladb_delay:485ms">
+      <g><path d="M20.48 2.85Q21.04 2.29 21.6 2.85L22.44 3.69Q23 4.25 22.44 4.81L21.6 5.65Q21.04 6.21 20.48 5.65L19.64 4.81Q19.08 4.25 19.64 3.69Z"/></g>
+    </g>
+  </g>
+</svg>
