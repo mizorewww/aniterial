@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rsocket" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_rsocket_arch { transform-origin: 6px 12px }
+    .si_rsocket_fold { transform-origin: 14.75px 14.6px }
+    .si_rsocket_request { transform-origin: 10.55px 11.7px }
+    .si_rsocket_reply { transform-origin: 18.95px 17.4px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rsocket_arch { --si_rsocket_motion: si_rsocket_catch 740ms }
+      .si_rsocket_fold { --si_rsocket_motion: si_rsocket_flex 750ms }
+      .si_rsocket_request { --si_rsocket_motion: si_rsocket_send 800ms }
+      .si_rsocket_reply { --si_rsocket_motion: si_rsocket_return 800ms }
+      svg.si_rsocket .si_rsocket_play,
+      svg.si_rsocket:hover .si_rsocket_replay {
+        animation: var(--si_rsocket_motion) cubic-bezier(.38,0,.26,1)
+      }
+      svg.si_rsocket:hover .si_rsocket_play { transform: none !important }
+      @keyframes si_rsocket_send {
+        0%,62%,100% { transform: translateX(0) scaleX(1) }
+        13% { transform: translateX(2.9px) scaleX(.85) }
+        30% { transform: translateX(-.98px) scaleX(1.12) }
+        41% { transform: translateX(.46px) scaleX(.93) }
+        52% { transform: translateX(-.18px) scaleX(1.03) }
+      }
+      @keyframes si_rsocket_return {
+        0%,35%,100% { transform: translateX(0) scaleX(1) }
+        48% { transform: translateX(-2.9px) scaleX(.85) }
+        65% { transform: translateX(.98px) scaleX(1.12) }
+        76% { transform: translateX(-.48px) scaleX(.93) }
+        87% { transform: translateX(.2px) scaleX(1.03) }
+      }
+      @keyframes si_rsocket_flex {
+        0%,100% { transform: translateX(0) scale(1) }
+        14% { transform: translateX(.22px) scale(1.026,.985) }
+        34% { transform: translateX(-.51px) scale(.947,1.035) }
+        47% { transform: translateX(.12px) scale(1.016,.98) }
+        54% { transform: translateX(-.15px) scale(.985,1.01) }
+        71% { transform: translateX(.57px) scale(1.053,.956) }
+        85% { transform: translateX(-.12px) scale(.983,1.015) }
+      }
+      @keyframes si_rsocket_catch {
+        0%,27%,100% { transform: translateX(0) scale(1) }
+        39% { transform: translateX(-.7px) scale(.965,1.05) }
+        55% { transform: translateX(0) scale(1.032,.983) }
+        66% { transform: translateX(-.1px) scale(.986,1.012) }
+        78% { transform: translateX(.18px) scale(1.066,.968) }
+        90% { transform: translateX(-.08px) scale(.98,1.012) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_rsocket_channels" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <path fill="white" d="M12.8 6.9H19.6a1.95 1.95 0 0 1 0 3.9L16.65 11.4V12.6C19.4 12.6 21.55 14.83 21.55 17.55S19.4 22.5 16.6 22.5H10.05a2.1 2.1 0 0 1 0-4.2L12.8 17.7V16.5C10.1 16.5 7.95 14.35 7.95 11.7S10.1 6.9 12.8 6.9Z"/>
+      <g class="si_rsocket_request si_rsocket_play" fill="black">
+        <g class="si_rsocket_request si_rsocket_replay">
+          <path d="M27 10.8H13.7Q13.45 10.8 13.45 10.55V9.9Q13.45 9.13 12.8 9.61L10.7 11.29Q10.2 11.7 10.7 12.11L12.8 13.79Q13.45 14.27 13.45 13.5V12.85Q13.45 12.6 13.7 12.6H27Z"/>
+        </g>
+      </g>
+      <g class="si_rsocket_reply si_rsocket_play" fill="black">
+        <g class="si_rsocket_reply si_rsocket_replay">
+          <path d="M2 16.5H15.8Q16.05 16.5 16.05 16.25V15.6Q16.05 14.83 16.7 15.31L18.8 16.99Q19.3 17.4 18.8 17.81L16.7 19.49Q16.05 19.97 16.05 19.2V18.55Q16.05 18.3 15.8 18.3H2Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rsocket_arch si_rsocket_play">
+    <g class="si_rsocket_arch si_rsocket_replay">
+      <path d="M4.4 20.55V11.8C4.4 7.16 8.16 3.4 12.8 3.4H19.65" fill="none" stroke="#E90989" stroke-width="3.8" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="si_rsocket_fold si_rsocket_play">
+    <g class="si_rsocket_fold si_rsocket_replay">
+      <g mask="url(#si_rsocket_channels)">
+        <path fill="#FA168D" d="M7 6H22.5V23H7Z"/>
+        <path fill="#9045F5" d="M8.8 16C8.8 13.44 10.62 11.7 13.7 11.7H20.2V13.1C20.2 15.66 18.38 17.4 15.3 17.4H8.8Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
