@@ -2535,5 +2535,6 @@ const simpleIcons = {
 "si_reasonstudios":{"title":"Reason Studios","slug":"reasonstudios","hex":"FFFFFF","source":"https://www.reasonstudios.com/press","guidelines":"https://www.reasonstudios.com/press","group":8,"jelly":"Model"},
 "si_recoil":{"title":"Recoil","slug":"recoil","hex":"3578E5","source":"https://recoiljs.org","group":5,"jelly":"Activity"},
 "si_red":{"title":"Red","slug":"red","hex":"B32629","source":"https://www.red-lang.org","group":1,"jelly":"Priority"},
-"si_redbull":{"title":"Red Bull","slug":"redbull","hex":"DB0A40","source":"https://www.redbull.com","group":1,"jelly":"Sun"}
+"si_redbull":{"title":"Red Bull","slug":"redbull","hex":"DB0A40","source":"https://www.redbull.com","group":1,"jelly":"Sun"},
+"si_redcandlegames":{"title":"Red Candle Games","slug":"redcandlegames","hex":"D23735","source":"https://shop.redcandlegames.com","group":1,"jelly":"Flame"}
 }
