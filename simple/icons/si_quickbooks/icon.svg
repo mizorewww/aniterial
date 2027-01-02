@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_quickbooks" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_quickbooks_bounce {
+        0% { transform: scale(.84,.77) }
+        19% { transform: scale(1.065,.96) }
+        35% { transform: scale(.984,1.03) }
+        51% { transform: scale(1.038,.946) }
+        67% { transform: scale(.967,1.065) }
+        81% { transform: scale(1.022,.978) }
+        92% { transform: scale(.993,1.008) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_quickbooks_write {
+        0% { stroke-dashoffset: 105; opacity: 0; transform: scaleY(.82) }
+        4% { opacity: 1 }
+        41% { stroke-dashoffset: 39; transform: scaleY(.93) }
+        61% { stroke-dashoffset: 0; transform: scaleY(1.145) }
+        76% { transform: scaleY(.941) }
+        89% { transform: scaleY(1.022) }
+        100% { stroke-dashoffset: 0; transform: scaleY(1) }
+      }
+      .si_quickbooks_disc, .si_quickbooks_disc > g { transform-origin: 12px 12px }
+      .si_quickbooks_q, .si_quickbooks_q > g { transform-origin: 10.4px 9px }
+      .si_quickbooks_b, .si_quickbooks_b > g { transform-origin: 13.6px 15px }
+      .si_quickbooks_disc, svg.si_quickbooks:hover .si_quickbooks_disc > g {
+        animation: si_quickbooks_bounce 740ms ease-in-out;
+      }
+      .si_quickbooks_q, svg.si_quickbooks:hover .si_quickbooks_q > g {
+        animation: si_quickbooks_write 636ms cubic-bezier(.38,.1,.58,1) 56ms backwards;
+      }
+      .si_quickbooks_b, svg.si_quickbooks:hover .si_quickbooks_b > g {
+        animation: si_quickbooks_write 636ms cubic-bezier(.38,.1,.58,1) 164ms backwards;
+      }
+      svg.si_quickbooks:hover .si_quickbooks_disc,
+      svg.si_quickbooks:hover .si_quickbooks_q,
+      svg.si_quickbooks:hover .si_quickbooks_b {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <g class="si_quickbooks_disc">
+    <g><circle cx="12" cy="12" r="10.4" fill="#0ABE79"/></g>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="1.72" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="101 130">
+    <g class="si_quickbooks_q">
+      <g>
+        <path pathLength="100" d="M7.25 15.2C5.5 15.2 4.2 13.75 4.2 12S5.57 8.8 7.38 8.8H8.85Q10.4 8.8 10.4 10.35V18"/>
+      </g>
+    </g>
+    <g class="si_quickbooks_b">
+      <g>
+        <path pathLength="100" d="M16.75 8.8C18.5 8.8 19.8 10.25 19.8 12S18.43 15.2 16.62 15.2H15.15Q13.6 15.2 13.6 13.65V6"/>
+      </g>
+    </g>
+  </g>
+</svg>
