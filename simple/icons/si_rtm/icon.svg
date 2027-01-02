@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rtm" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="RTM">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_rtm .si_rtm_wave,
+      svg.si_rtm:hover .si_rtm_wave > g {
+        transform-origin: var(--si_rtm_x) 12px;
+        animation: si_rtm_ripple 500ms cubic-bezier(.38,0,.22,1) var(--si_rtm_delay);
+      }
+      svg.si_rtm:hover .si_rtm_wave { transform: none !important }
+      @keyframes si_rtm_ripple {
+        0%, 100% { transform: translate(0,0) scale(1,1) }
+        16% { transform: translate(-.19px,.56px) scale(1.035,.88) }
+        43% { transform: translate(.5px,-1.5px) scale(.97,1.1) }
+        68% { transform: translate(-.14px,.42px) scale(1.025,.93) }
+        85% { transform: translate(.055px,-.16px) scale(.99,1.025) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#167DFA">
+    <g class="si_rtm_wave" style="--si_rtm_x:4.1px;--si_rtm_delay:0ms">
+      <g>
+        <path d="M3.55 9H5.3C6.69 9 7.35 9.81 6.94 11.13C6.65 12.05 6.05 12.63 5.17 12.83L6.1 14.35C6.31 14.7 6.15 15 5.74 15H4.96Q4.52 15 4.32 14.6L3.57 13.1Q3.5 12.96 3.34 12.96H3.2L2.69 14.48Q2.51 15 1.99 15H1.53C1.17 15 1.03 14.73 1.15 14.36L1.97 11.93Q2.07 11.63 2.4 11.63H4.53C5.05 11.63 5.31 11.34 5.37 10.99Q5.46 10.45 4.84 10.45H2.76Q2.43 10.45 2.54 10.12L2.73 9.57Q2.92 9 3.55 9Z"/>
+      </g>
+    </g>
+    <g class="si_rtm_wave" style="--si_rtm_x:10.1px;--si_rtm_delay:75ms">
+      <g>
+        <path d="M8.93 9H12.43C12.8 9 12.95 9.26 12.83 9.62L12.7 10Q12.52 10.53 11.94 10.53H11.05L9.71 14.46Q9.53 15 8.97 15H8.35C7.96 15 7.83 14.73 7.96 14.35L9.26 10.53H8.4C8.03 10.53 7.9 10.27 8.02 9.92L8.15 9.54Q8.33 9 8.93 9Z"/>
+      </g>
+    </g>
+  </g>
+  <g fill="#00B9DE">
+    <g class="si_rtm_wave" style="--si_rtm_x:14.65px;--si_rtm_delay:150ms">
+      <g>
+        <path d="M14.87 9H15.18C16.09 9 16.42 9.62 16.13 10.48L14.78 14.46Q14.6 15 14.05 15H13.49C13.13 15 12.99 14.74 13.11 14.38L14.32 10.82Q14.42 10.53 14.17 10.53C13.89 10.53 13.8 10.32 13.91 10L14.06 9.56Q14.25 9 14.87 9Z"/>
+      </g>
+    </g>
+    <g class="si_rtm_wave" style="--si_rtm_x:17.97px;--si_rtm_delay:225ms">
+      <g>
+        <path d="M18.19 9H18.5C19.41 9 19.74 9.62 19.45 10.48L18.1 14.46Q17.92 15 17.37 15H16.81C16.45 15 16.31 14.74 16.43 14.38L17.64 10.82Q17.74 10.53 17.49 10.53C17.21 10.53 17.12 10.32 17.23 10L17.38 9.56Q17.57 9 18.19 9Z"/>
+      </g>
+    </g>
+    <g class="si_rtm_wave" style="--si_rtm_x:21.29px;--si_rtm_delay:300ms">
+      <g>
+        <path d="M21.51 9H21.82C22.73 9 23.06 9.62 22.77 10.48L21.42 14.46Q21.24 15 20.69 15H20.13C19.77 15 19.63 14.74 19.75 14.38L20.96 10.82Q21.06 10.53 20.81 10.53C20.53 10.53 20.44 10.32 20.55 10L20.7 9.56Q20.89 9 21.51 9Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

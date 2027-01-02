@@ -2634,5 +2634,6 @@ const simpleIcons = {
 "si_rstudioide":{"title":"RStudio IDE","slug":"rstudioide","hex":"75AADB","source":"https://www.rstudio.com/about/logos","guidelines":"https://www.rstudio.com/about/logos","group":5,"jelly":"Terminal"},
 "si_rte":{"title":"RTÉ","slug":"rte","hex":"00A7B3","source":"https://www.rte.ie/archives/","group":5,"jelly":"Voice"},
 "si_rtl":{"title":"RTL","slug":"rtl","hex":"FA002E","source":"https://www.rtl.de","group":1,"jelly":"Board"},
-"si_rtlzwei":{"title":"RTLZWEI","slug":"rtlzwei","hex":"00BCF6","source":"https://www.rtl2.de","group":5,"jelly":"Sidebar"}
+"si_rtlzwei":{"title":"RTLZWEI","slug":"rtlzwei","hex":"00BCF6","source":"https://www.rtl2.de","group":5,"jelly":"Sidebar"},
+"si_rtm":{"title":"RTM","slug":"rtm","hex":"36474F","source":"https://www.rtm.fr","aliases":{"aka":["Régie des Transports Métropolitains"],"old":["Régie des Transports de Marseille"]},"group":5,"jelly":"Monitor"}
 }
