@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_scpfoundation" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_scpfoundation_dial, .si_scpfoundation_dial > g,
+      .si_scpfoundation_guard, .si_scpfoundation_guard > g { transform-origin: 12px 12px }
+      .si_scpfoundation_bolt, .si_scpfoundation_bolt > g { transform-origin: 12px 2.5px }
+      .si_scpfoundation_dial, svg.si_scpfoundation:hover .si_scpfoundation_dial > g {
+        animation: si_scpfoundation_turn 720ms cubic-bezier(.3,0,.24,1);
+      }
+      .si_scpfoundation_guard, svg.si_scpfoundation:hover .si_scpfoundation_guard > g {
+        animation: si_scpfoundation_close 750ms ease-in-out;
+      }
+      .si_scpfoundation_bolt, svg.si_scpfoundation:hover .si_scpfoundation_bolt > g {
+        animation: si_scpfoundation_catch 600ms cubic-bezier(.42,0,.27,1) var(--si_scpfoundation_delay,0ms) backwards;
+      }
+      svg.si_scpfoundation:hover .si_scpfoundation_dial,
+      svg.si_scpfoundation:hover .si_scpfoundation_guard,
+      svg.si_scpfoundation:hover .si_scpfoundation_bolt { transform: none !important }
+      @keyframes si_scpfoundation_turn {
+        0% { transform: rotate(-21deg) }
+        47% { transform: rotate(3deg) }
+        73% { transform: rotate(-1deg) }
+        100% { transform: rotate(0deg) }
+      }
+      @keyframes si_scpfoundation_close {
+        0%, 30% { transform: scale(1.068) }
+        62% { transform: scale(1) }
+        78% { transform: scale(1.024) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_scpfoundation_catch {
+        0% { transform: scale(.68,.47) }
+        14% { transform: scale(.61,.37) }
+        43% { transform: scale(.9,1.17) }
+        61% { transform: scale(1.045,.977) }
+        79% { transform: scale(.982,1.035) }
+        100% { transform: scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_scpfoundation_dial"><g>
+    <g class="si_scpfoundation_guard" fill="#ff4567"><g>
+      <path id="si_scpfoundation_arc" d="M6.2 20.75a10.5 10.5 0 0 0 11.6 0c.65-.43.86-1.22.44-1.88-.45-.7-1.26-.73-2.13-.54-1.29.28-2.27.71-4.11.71s-2.82-.43-4.11-.71c-.87-.19-1.68-.16-2.13.54-.42.66-.21 1.45.44 1.88Z"/>
+      <use href="#si_scpfoundation_arc" transform="rotate(120 12 12)"/>
+      <use href="#si_scpfoundation_arc" transform="rotate(240 12 12)"/>
+    </g></g>
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <g class="si_scpfoundation_bolt"><g>
+        <g id="si_scpfoundation_latch">
+          <path stroke="#5941bb" stroke-width="2" d="M12 2.5v5.45"/>
+          <path stroke="#9877ff" stroke-width="2.1" d="M10.4 6.95 12 8.16l1.6-1.21"/>
+        </g>
+      </g></g>
+      <g transform="rotate(120 12 12)" style="--si_scpfoundation_delay:100ms">
+        <g class="si_scpfoundation_bolt"><g><use href="#si_scpfoundation_latch"/></g></g>
+      </g>
+      <g transform="rotate(240 12 12)" style="--si_scpfoundation_delay:200ms">
+        <g class="si_scpfoundation_bolt"><g><use href="#si_scpfoundation_latch"/></g></g>
+      </g>
+    </g>
+  </g></g>
+</svg>
