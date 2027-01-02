@@ -2610,5 +2610,6 @@ const simpleIcons = {
 "si_rocksdb":{"title":"RocksDB","slug":"rocksdb","hex":"2A2A2A","source":"https://github.com/facebook/rocksdb/blob/9ed96703d11a1cf4af0e1c1db0e4a6057a8e5d42/docs/static/logo.svg","license":{"type":"CC-BY-4.0"},"group":8,"jelly":"Database"},
 "si_rockstargames":{"title":"Rockstar Games","slug":"rockstargames","hex":"FCAF17","source":"https://www.rockstargames.com","group":2,"jelly":"Star"},
 "si_rockwellautomation":{"title":"Rockwell Automation","slug":"rockwellautomation","hex":"CD163F","source":"https://www.rockwellautomation.com/en-ie/company/news.html","group":1,"jelly":"Tools"},
-"si_rockylinux":{"title":"Rocky Linux","slug":"rockylinux","hex":"10B981","source":"https://github.com/rocky-linux/branding/blob/94e97dd30b87d909cc4f6a6838a2926f77f9ac47/logo/src/icon-black.svg","license":{"type":"CC-BY-SA-4.0"},"group":4,"jelly":"Status"}
+"si_rockylinux":{"title":"Rocky Linux","slug":"rockylinux","hex":"10B981","source":"https://github.com/rocky-linux/branding/blob/94e97dd30b87d909cc4f6a6838a2926f77f9ac47/logo/src/icon-black.svg","license":{"type":"CC-BY-SA-4.0"},"group":4,"jelly":"Status"},
+"si_roku":{"title":"Roku","slug":"roku","hex":"662D91","source":"https://www.roku.com","guidelines":"https://docs.roku.com/published/trademarkguidelines/en/ca","group":6,"jelly":"Monitor"}
 }

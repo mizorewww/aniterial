@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_roku" width="128" height="128" viewBox="0 0 24 24" fill="#8941d1">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_roku_r { --pivot: 3.55px 15.55px; --pulse: si_roku_wave 580ms 105ms }
+      .si_roku_o { --pivot: 9.38px 12.85px; --pulse: si_roku_on 720ms }
+      .si_roku_k { --pivot: 14.95px 15.55px; --pulse: si_roku_wave 580ms 130ms }
+      .si_roku_u { --pivot: 20.6px 15.55px; --pulse: si_roku_wave 570ms 230ms }
+      .si_roku_part, svg.si_roku:hover .si_roku_part > g {
+        transform-origin: var(--pivot);
+        animation: var(--pulse) ease-in-out;
+      }
+      svg.si_roku:hover .si_roku_part { transform: none !important; fill: #8941d1 !important }
+      @keyframes si_roku_on {
+        0%, 100% { transform: translateY(0) scale(1); fill: #8941d1 }
+        12% { transform: translateY(0) scale(.94,.23); fill: #ba98ff }
+        30% { transform: translateY(-1.12px) scale(.94,1.38); fill: #a063fa }
+        48% { transform: translateY(.34px) scale(1.02,.87); fill: #7932c1 }
+        66% { transform: translateY(-.25px) scale(.99,1.08); fill: #964ee5 }
+        84% { transform: translateY(.05px) scale(1,.98) }
+      }
+      @keyframes si_roku_wave {
+        0%, 100% { transform: translateY(0) scale(1); fill: #8941d1 }
+        15% { transform: translateY(0) scale(1,.83); fill: #7231b8 }
+        36% { transform: translateY(-.83px) scale(.94,1.16); fill: #ae72ff }
+        56% { transform: translateY(0) scale(1.01,.93); fill: #8036c6 }
+        76% { transform: translateY(-.12px) scale(.99,1.045); fill: #8f4add }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_roku_part si_roku_r">
+    <g>
+      <path fill-rule="evenodd" d="M1.15 9.03Q1.15 8.38 1.81 8.38H3.49C4.94 8.38 5.91 9.27 5.91 10.64C5.91 11.55 5.43 12.27 4.61 12.62L6.02 14.51C6.39 15 6.08 15.55 5.49 15.55H5.19Q4.74 15.55 4.45 15.13L2.95 12.94H2.76V14.89Q2.76 15.55 2.1 15.55H1.81Q1.15 15.55 1.15 14.89ZM2.76 9.71V11.66H3.33C3.98 11.66 4.36 11.26 4.36 10.67S3.97 9.71 3.33 9.71Z"/>
+    </g>
+  </g>
+  <g class="si_roku_part si_roku_o">
+    <g>
+      <path fill-rule="evenodd" d="M9.38 10.04C10.8 10.04 11.65 11.23 11.65 12.85S10.8 15.66 9.38 15.66S7.11 14.47 7.11 12.85S7.96 10.04 9.38 10.04ZM9.38 11.36C8.82 11.36 8.57 11.99 8.57 12.85S8.82 14.34 9.38 14.34S10.19 13.71 10.19 12.85S9.94 11.36 9.38 11.36Z"/>
+      <g fill="none" stroke-width=".6" stroke-linecap="round">
+        <path stroke="#9583ff" d="M8.16 11.23C8.71 10.41 10.05 10.41 10.6 11.23"/>
+        <path stroke="#d4afff" d="M8.16 11.23Q8.55 10.65 9.22 10.62"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_roku_part si_roku_k">
+    <g>
+      <path d="M12.96 9.68C12.96 8.67 14.46 8.67 14.46 9.68V11.97L15.79 10.42C16.47 9.64 17.49 10.54 16.85 11.3L15.6 12.72L16.94 14.37C17.56 15.17 16.43 16.01 15.84 15.3L14.46 13.59V14.84C14.46 15.81 12.96 15.81 12.96 14.84Z"/>
+    </g>
+  </g>
+  <g class="si_roku_part si_roku_u">
+    <g>
+      <path d="M18.4 10.86C18.4 9.88 19.88 9.88 19.88 10.86V13.46Q19.88 14.28 20.5 14.28C21.03 14.28 21.34 13.9 21.34 13.31V10.86C21.34 9.88 22.84 9.88 22.84 10.86V15.02Q22.84 15.57 22.31 15.57Q22.04 15.57 21.81 15.37L21.55 15.12Q20.98 15.66 20.11 15.66C19.03 15.66 18.4 14.92 18.4 13.64Z"/>
+    </g>
+  </g>
+</svg>
