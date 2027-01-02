@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_preact" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_preact_trails { stroke-dasharray: 105 130 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_preact_plate { --si_preact_motion: si_preact_bounce 740ms ease-in-out }
+      .si_preact_facet { --si_preact_motion: si_preact_sweep 760ms ease-in-out }
+      .si_preact_atom { --si_preact_motion: si_preact_turn 750ms ease-in-out }
+      .si_preact_trails { --si_preact_motion: si_preact_orbit 710ms ease-in-out }
+      .si_preact_core { --si_preact_motion: si_preact_pulse 800ms ease-in-out }
+      .si_preact_auto, svg.si_preact:hover .si_preact_replay {
+        transform-origin: 12px 12px;
+        animation: var(--si_preact_motion);
+      }
+      svg.si_preact:hover .si_preact_auto {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_preact_bounce {
+        0%, 100% { transform: scale(1) }
+        16% { transform: scale(1.045,.9) }
+        42% { transform: scale(.955,1.05) }
+        70% { transform: scale(1.025,.978) }
+        87% { transform: scale(.994,1.01) }
+      }
+      @keyframes si_preact_sweep {
+        0%, 100% { transform: translateY(0) }
+        20% { transform: translateY(1.35px) }
+        55% { transform: translateY(-2.65px) }
+        81% { transform: translateY(.55px) }
+      }
+      @keyframes si_preact_turn {
+        0% { transform: rotate(0deg) scale(1) }
+        15% { transform: rotate(-13deg) scale(.97) }
+        71% { transform: rotate(190deg) scale(1.025) }
+        87% { transform: rotate(176deg) scale(.987) }
+        100% { transform: rotate(180deg) scale(1) }
+      }
+      @keyframes si_preact_orbit {
+        0%, 12%, 100% { stroke-dashoffset: 0 }
+        40% { stroke-dashoffset: -31 }
+        76% { stroke-dashoffset: 0 }
+        87% { stroke-dashoffset: -4 }
+      }
+      @keyframes si_preact_pulse {
+        0%, 9%, 100% { transform: scale(1) }
+        24% { transform: scale(1.13,.78) }
+        47% { transform: scale(.77,1.07) }
+        67% { transform: scale(1.31) }
+        82% { transform: scale(.91) }
+        92% { transform: scale(1.045) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_preact_hex">
+      <path d="M10.94 1.83Q12 1.22 13.06 1.83L20.22 5.95Q21.3 6.57 21.3 7.83V16.17Q21.3 17.43 20.22 18.05L13.06 22.17Q12 22.78 10.94 22.17L3.78 18.05Q2.7 17.43 2.7 16.17V7.83Q2.7 6.57 3.78 5.95Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_preact_plate si_preact_auto">
+    <g class="si_preact_replay">
+      <g clip-path="url(#si_preact_hex)">
+        <rect width="24" height="24" fill="#712be0"/>
+        <g class="si_preact_facet si_preact_auto">
+          <g class="si_preact_replay">
+            <path fill="#535aff" d="M5 30C9 20 15.2 14.65 25 11.95V30Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_preact_atom si_preact_auto">
+        <g class="si_preact_replay">
+          <g class="si_preact_trails si_preact_auto" fill="none" stroke="#fff" stroke-width="1.06" stroke-linecap="round">
+            <g class="si_preact_replay">
+              <path pathLength="100" d="M9.96 14.45C6.7 11.99 4.78 8.47 5.83 7.14C6.69 6.05 9.19 6.58 12 8.18"/>
+              <path pathLength="100" d="M9.96 9.55C13.22 7.09 17.12 5.81 18.17 7.14C18.99 8.18 17.93 10.63 15.78 12.78"/>
+              <g transform="rotate(180 12 12)">
+                <path pathLength="100" d="M9.96 14.45C6.7 11.99 4.78 8.47 5.83 7.14C6.69 6.05 9.19 6.58 12 8.18"/>
+                <path pathLength="100" d="M9.96 9.55C13.22 7.09 17.12 5.81 18.17 7.14C18.99 8.18 17.93 10.63 15.78 12.78"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="si_preact_core si_preact_auto">
+        <g class="si_preact_replay">
+          <circle cx="12" cy="12" r="1.46" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
