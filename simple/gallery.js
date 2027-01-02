@@ -2677,5 +2677,6 @@ const simpleIcons = {
 "si_saturn":{"title":"Saturn","slug":"saturn","hex":"EB680B","source":"https://www.saturn.de","group":2,"jelly":"Repost"},
 "si_saucelabs":{"title":"Sauce Labs","slug":"saucelabs","hex":"3DDC91","source":"https://saucelabs.com","group":4,"jelly":"Connect"},
 "si_saudia":{"title":"Saudia","slug":"saudia","hex":"026938","source":"https://www.saudiatechnic.com/media-center/press-kit","group":4,"jelly":"Sprout"},
-"si_scala":{"title":"Scala","slug":"scala","hex":"DC322F","source":"https://www.scala-lang.org","group":1,"jelly":"Priority"}
+"si_scala":{"title":"Scala","slug":"scala","hex":"DC322F","source":"https://www.scala-lang.org","group":1,"jelly":"Priority"},
+"si_scalar":{"title":"Scalar","slug":"scalar","hex":"1A1A1A","source":"https://scalar.com","group":8,"jelly":"Expand"}
 }

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_scalar" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Scalar">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_scalar_arrow, .si_scalar_arrow > g { transform-origin: 14px 12px }
+      .si_scalar_fan, .si_scalar_fan > g { transform-origin: 16px 12px }
+      .si_scalar_arrow, svg.si_scalar:hover .si_scalar_arrow > g {
+        animation: si_scalar_send 740ms ease-in-out;
+      }
+      .si_scalar_fan, svg.si_scalar:hover .si_scalar_fan > g {
+        animation: si_scalar_receive 800ms ease-in-out;
+      }
+      svg.si_scalar:hover .si_scalar_arrow, svg.si_scalar:hover .si_scalar_fan {
+        transform: none !important;
+      }
+      @keyframes si_scalar_send {
+        0%, 100% { transform: translateX(0) scale(1) }
+        16% { transform: translateX(-2.95px) scale(.8,1.05) }
+        35% { transform: translateX(.48px) scale(1.075,.89) }
+        57% { transform: translateX(-1.58px) scale(.92,1.05) }
+        77% { transform: translateX(.14px) scale(1.023,.97) }
+      }
+      @keyframes si_scalar_receive {
+        0%, 22%, 100% { transform: translateX(0) scale(1) }
+        33% { transform: translateX(.5px) scale(.78,1.06) }
+        42% { transform: translateX(1.12px) scale(.86,1.01) }
+        54% { transform: translateX(.2px) scale(1.07,.88) }
+        71% { transform: translateX(.34px) scale(.93,1.045) }
+        86% { transform: translateX(0) scale(1.025,.98) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_scalar_arrow" fill="#997CFF">
+    <g>
+      <path d="M3.5 10H7.18L3.86 6.68A2 2 0 0 1 6.68 3.86L13.41 10.59A2 2 0 0 1 13.41 13.41L6.68 20.14A2 2 0 0 1 3.86 17.32L7.18 14H3.5A2 2 0 0 1 3.5 10Z"/>
+    </g>
+  </g>
+  <g class="si_scalar_fan" fill="#753BED">
+    <g>
+      <path d="M10 3.5A2 2 0 0 1 14 3.5V7.18L17.32 3.86A2 2 0 0 1 20.14 6.68L16.82 10H20.5A2 2 0 0 1 20.5 14H16.82L20.14 17.32A2 2 0 0 1 17.32 20.14L14 16.82V20.5A2 2 0 0 1 10 20.5V19.95Q10 19.1 10.6 18.5L15.44 13.66C16.36 12.74 16.36 11.26 15.44 10.34L10.6 5.5Q10 4.9 10 4.05Z"/>
+    </g>
+  </g>
+</svg>
