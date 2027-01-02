@@ -2417,5 +2417,6 @@ const simpleIcons = {
 "si_proteus":{"title":"Proteus","slug":"proteus","hex":"1C79B3","source":"https://www.labcenter.com","group":5,"jelly":"Connect"},
 "si_protodotio":{"title":"Proto.io","slug":"protodotio","hex":"34A7C1","source":"https://proto.io/en/presskit","group":5,"jelly":"Rocket"},
 "si_protocolsdotio":{"title":"protocols.io","slug":"protocolsdotio","hex":"4D9FE7","source":"https://www.protocols.io/brand","guidelines":"https://www.protocols.io/brand","group":5,"jelly":"Knowledge"},
-"si_proton":{"title":"Proton","slug":"proton","hex":"6D4AFF","source":"https://proton.me/media/kit","group":5,"jelly":"Workflow"}
+"si_proton":{"title":"Proton","slug":"proton","hex":"6D4AFF","source":"https://proton.me/media/kit","group":5,"jelly":"Workflow"},
+"si_protoncalendar":{"title":"Proton Calendar","slug":"protoncalendar","hex":"50B0E9","source":"https://proton.me/media/kit","group":5,"jelly":"Calendar"}
 }

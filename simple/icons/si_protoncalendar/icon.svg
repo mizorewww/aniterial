@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_protoncalendar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_protoncalendar_spine { transform-origin: 12px 5.2px }
+      .si_protoncalendar_page { transform-origin: 10px 6.55px }
+      .si_protoncalendar_curl { transform-origin: 18.95px 21.05px }
+      .si_protoncalendar_three { transform-origin: 16.6px 18.2px }
+      .si_protoncalendar_one { transform-origin: 21.55px 18.2px }
+      .si_protoncalendar_auto.si_protoncalendar_spine,
+      svg.si_protoncalendar:hover .si_protoncalendar_replay.si_protoncalendar_spine {
+        animation: si_protoncalendar_lift 680ms ease-in-out
+      }
+      .si_protoncalendar_auto.si_protoncalendar_page,
+      svg.si_protoncalendar:hover .si_protoncalendar_replay.si_protoncalendar_page {
+        animation: si_protoncalendar_flex 740ms ease-in-out
+      }
+      .si_protoncalendar_auto.si_protoncalendar_curl,
+      svg.si_protoncalendar:hover .si_protoncalendar_replay.si_protoncalendar_curl {
+        animation: si_protoncalendar_peel 740ms ease-in-out
+      }
+      .si_protoncalendar_auto.si_protoncalendar_three,
+      svg.si_protoncalendar:hover .si_protoncalendar_replay.si_protoncalendar_three {
+        animation: si_protoncalendar_date 400ms 340ms ease-in-out backwards
+      }
+      .si_protoncalendar_auto.si_protoncalendar_one,
+      svg.si_protoncalendar:hover .si_protoncalendar_replay.si_protoncalendar_one {
+        animation: si_protoncalendar_date 400ms 400ms ease-in-out backwards
+      }
+      svg.si_protoncalendar:hover .si_protoncalendar_auto {
+        transform: none !important;
+        opacity: 1 !important
+      }
+      @keyframes si_protoncalendar_lift {
+        0%, 100% { transform: translateY(0) }
+        22% { transform: translateY(-.68px) }
+        50% { transform: translateY(-.06px) }
+        72% { transform: translateY(-.24px) }
+      }
+      @keyframes si_protoncalendar_flex {
+        0%, 100% { transform: scale(1,1) }
+        14% { transform: scale(1.015,.923) }
+        36% { transform: scale(.963,1.085) }
+        57% { transform: scale(1.012,.961) }
+        78% { transform: scale(.996,1.014) }
+      }
+      @keyframes si_protoncalendar_peel {
+        0% { transform: scale(.24,.27) }
+        11% { transform: scale(.18,.2) }
+        47% { transform: scale(1.102,1.052) }
+        66% { transform: scale(.983,.98) }
+        82% { transform: scale(1.015,1.01) }
+        100% { transform: scale(1,1) }
+      }
+      @keyframes si_protoncalendar_date {
+        0% { opacity: 0; transform: translateY(1.45px) scale(.8,.35) }
+        23% { opacity: 1 }
+        46% { transform: translateY(-.15px) scale(.964,1.075) }
+        72% { transform: translateY(.12px) scale(1.025,.948) }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_protoncalendar_sheet">
+      <path d="M1.5 8.45Q1.5 6.55 3.4 6.55H16.15C17.75 6.55 18.95 7.75 18.95 9.35V18.4Q18.95 21.05 16.3 21.05H5.1C3.05 21.05 1.5 19.5 1.5 17.45Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_protoncalendar_spine si_protoncalendar_auto">
+    <g class="si_protoncalendar_spine si_protoncalendar_replay">
+      <path fill="#7150F4" d="M1.54 5.3C1.85 3.86 3.2 2.9 4.97 2.9H18.97C21.03 2.9 22.55 4.43 22.55 6.47V10.23C22.55 11.68 21.84 12.69 20.71 13.03Q20.25 13.16 20.25 12.68V9.35C20.25 7.02 18.48 5.25 16.15 5.25H3.4Q2.59 5.25 1.93 5.62Q1.43 5.9 1.54 5.3Z"/>
+    </g>
+  </g>
+  <g class="si_protoncalendar_page si_protoncalendar_auto">
+    <g class="si_protoncalendar_page si_protoncalendar_replay">
+      <g clip-path="url(#si_protoncalendar_sheet)">
+        <g class="si_protoncalendar_curl si_protoncalendar_auto">
+          <g class="si_protoncalendar_curl si_protoncalendar_replay">
+            <path fill="#6541EB" d="M18 10.98 8.75 20.23C8.2 20.78 7.5 21.05 6.6 21.05V12.7Q6.6 9.8 10 9.8H16.2Z"/>
+            <path fill="#49AFEB" d="M-90-90H24V8.7H18.95C18.95 9.63 18.66 10.32 18 10.98H13.35C11.06 10.98 9.52 12.16 9.04 14.45L7.99 19.36C7.76 20.47 7.22 21.05 6.6 21.05V25H-90Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#7150F4" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_protoncalendar_three si_protoncalendar_auto">
+      <g class="si_protoncalendar_three si_protoncalendar_replay">
+        <path stroke-width="1.3" d="M15.36 16.5C15.66 16.08 16.07 15.87 16.68 15.87C17.46 15.87 18 16.29 18 16.96C18 17.67 17.44 18.08 16.61 18.08H16.32C17.47 18.08 18.1 18.52 18.1 19.28C18.1 20.03 17.5 20.53 16.61 20.53C15.92 20.53 15.41 20.26 15.12 19.77"/>
+      </g>
+    </g>
+    <g class="si_protoncalendar_one si_protoncalendar_auto">
+      <g class="si_protoncalendar_one si_protoncalendar_replay">
+        <path stroke-width="1.4" d="M20.52 16.83 21.88 15.89V20.47"/>
+      </g>
+    </g>
+  </g>
+</svg>
