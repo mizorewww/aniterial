@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_reasonstudios" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Reason Studios">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_reasonstudios_shell, .si_reasonstudios_shell > g { transform-origin: 12px 12px }
+      .si_reasonstudios_face, .si_reasonstudios_face > g { transform-origin: 18px 8.54px }
+      .si_reasonstudios_shell, svg.si_reasonstudios:hover .si_reasonstudios_shell > g {
+        animation: si_reasonstudios_beat .8s cubic-bezier(.35,0,.23,1);
+      }
+      .si_reasonstudios_face, svg.si_reasonstudios:hover .si_reasonstudios_face > g {
+        animation: si_reasonstudios_lock .8s cubic-bezier(.33,0,.27,1);
+      }
+      svg.si_reasonstudios:hover .si_reasonstudios_shell,
+      svg.si_reasonstudios:hover .si_reasonstudios_face { transform: none !important }
+      @keyframes si_reasonstudios_beat {
+        0%, 94%, 100% { transform: none }
+        12% { transform: translateY(.46px) scale(1.065,.91) }
+        34% { transform: translate(.48px,-.32px) rotate(5deg) scale(.95,1.035) }
+        46% { transform: translate(-.12px,0) rotate(-1deg) scale(1,1) }
+        52% { transform: translate(-.53px,.78px) rotate(-4deg) scale(1.115,.865) }
+        67% { transform: translate(.18px,-.16px) rotate(1.8deg) scale(.962,1.045) }
+        81% { transform: translateY(.16px) scale(1.021,.975) }
+      }
+      @keyframes si_reasonstudios_lock {
+        0%, 100% { transform: skewY(-30deg) scaleX(1) skewY(30deg) }
+        10% { transform: skewY(-30deg) scaleX(1.08) skewY(30deg) }
+        31% { transform: skewY(-30deg) scaleX(.27) skewY(30deg); animation-timing-function: cubic-bezier(.62,0,.76,.45) }
+        47% { transform: skewY(-30deg) scaleX(1.185) skewY(30deg) }
+        62% { transform: skewY(-30deg) scaleX(.87) skewY(30deg) }
+        76% { transform: skewY(-30deg) scaleX(1.068) skewY(30deg) }
+        88% { transform: skewY(-30deg) scaleX(.977) skewY(30deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_reasonstudios_shell">
+    <g>
+      <g class="si_reasonstudios_face">
+        <g>
+          <path fill="#663BFA" d="M12 12.51Q12 12 12.44 11.75L18.65 8.16Q19.2 7.84 19.2 8.5V15.44Q19.2 16.05 18.68 16.35L12.66 19.83Q12 20.21 12 19.44Z"/>
+        </g>
+      </g>
+      <path fill="#967AFF" fill-rule="evenodd" d="M10.84 1.82Q12 1.15 13.16 1.82L20.2 5.88Q21.4 6.57 21.4 7.96V16.04Q21.4 17.43 20.2 18.12L13.16 22.18Q12 22.85 10.84 22.18L3.8 18.12Q2.6 17.43 2.6 16.04V7.96Q2.6 6.57 3.8 5.88ZM11.56 5.19Q12 4.93 12.44 5.19L17.68 8.21Q18.12 8.47 18.12 8.99V15.01Q18.12 15.53 17.68 15.79L12.44 18.81Q12 19.07 11.56 18.81L6.32 15.79Q5.88 15.53 5.88 15.01V8.99Q5.88 8.47 6.32 8.21Z"/>
+    </g>
+  </g>
+</svg>
