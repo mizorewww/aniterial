@@ -2489,5 +2489,6 @@ const simpleIcons = {
 "si_qwant":{"title":"Qwant","slug":"qwant","hex":"282B2F","source":"https://about.qwant.com","group":5,"jelly":"Sparkles"},
 "si_qwen":{"title":"QWen","slug":"qwen","hex":"082DFF","source":"https://qwen.ai","group":5,"jelly":"Repost"},
 "si_qwik":{"title":"Qwik","slug":"qwik","hex":"AC7EF4","source":"https://github.com/BuilderIO/qwik/blob/c88e53d49dc65020899d770338f4e51f3134611e/packages/docs/public/logos/qwik-logo.svg","group":6,"jelly":"Bolt"},
-"si_qwiklabs":{"title":"Qwiklabs","slug":"qwiklabs","hex":"F5CD0E","source":"https://www.cloudskillsboost.google","group":3,"jelly":"Lightbulb"}
+"si_qwiklabs":{"title":"Qwiklabs","slug":"qwiklabs","hex":"F5CD0E","source":"https://www.cloudskillsboost.google","group":3,"jelly":"Lightbulb"},
+"si_qzone":{"title":"Qzone","slug":"qzone","hex":"FECE00","source":"https://qzone.qq.com","group":3,"jelly":"Star"}
 }
