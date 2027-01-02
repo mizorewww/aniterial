@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ring" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Ring">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_ring_chime {
+        0%,100% { transform: translateY(0) scale(1,1) }
+        14% { transform: translateY(.32px) scale(1.02,.86) }
+        35% { transform: translateY(-.94px) scale(.97,1.09) }
+        57% { transform: translateY(.22px) scale(1.01,.95) }
+        78% { transform: translateY(-.19px) scale(.995,1.025) }
+      }
+      @keyframes si_ring_button {
+        0%,100% { transform: translateY(0) scale(1,1) }
+        10% { transform: translateY(.93px) scale(1.18,.76) }
+        25% { transform: translateY(-2.13px) scale(.93,1.12) }
+        41% { transform: translateY(.49px) scale(1.09,.91) }
+        56% { transform: translateY(-.66px) scale(.97,1.06) }
+        71% { transform: translateY(.16px) scale(1.04,.97) }
+        86% { transform: translateY(-.14px) scale(.99,1.015) }
+      }
+      @keyframes si_ring_echo {
+        0% { transform: scale(1); opacity: 0; stroke-width: .5 }
+        14% { opacity: .88 }
+        100% { transform: scale(2.4); opacity: 0; stroke-width: .1 }
+      }
+      .si_ring_r { --si_ring_origin: 3.3px 15.2px; --si_ring_lag: 80ms }
+      .si_ring_i { --si_ring_origin: 7.58px 15.2px }
+      .si_ring_n { --si_ring_origin: 12.54px 15.2px; --si_ring_lag: 125ms }
+      .si_ring_g { --si_ring_origin: 19.74px 15.2px; --si_ring_lag: 205ms }
+      .si_ring_dot { --si_ring_origin: 7.58px 5.57px; --si_ring_motion: si_ring_button 800ms }
+      .si_ring_pulse { --si_ring_motion: si_ring_echo 240ms; --si_ring_lag: 85ms }
+      .si_ring_auto, svg.si_ring:hover .si_ring_replay {
+        transform-origin: var(--si_ring_origin);
+        animation: var(--si_ring_motion, si_ring_chime 550ms) var(--si_ring_lag, 0ms) cubic-bezier(.36,0,.32,1);
+      }
+      svg.si_ring:hover .si_ring_auto { transform: none !important }
+      svg.si_ring:hover .si_ring_pulse.si_ring_auto { opacity: 0 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#078FDA" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_ring_r si_ring_auto">
+      <g class="si_ring_replay">
+        <path d="M1.83 15.2v-4.04c0-1.5.74-2.31 1.81-2.31.46 0 .83.14 1.09.37"/>
+      </g>
+    </g>
+    <g class="si_ring_i si_ring_auto">
+      <g class="si_ring_replay">
+        <path d="M7.58 8.98V15.2"/>
+      </g>
+    </g>
+    <g class="si_ring_n si_ring_auto">
+      <g class="si_ring_replay">
+        <path d="M10.54 15.2v-4.31a2 2 0 0 1 4 0v4.31"/>
+      </g>
+    </g>
+    <g class="si_ring_g si_ring_auto">
+      <g class="si_ring_replay">
+        <path d="M21.97 12.76v-1.68a2.23 2.23 0 0 0-4.46 0v1.68a2.23 2.23 0 0 0 4.46 0V16c0 1.46-.92 2.37-2.31 2.37-.73 0-1.34-.23-1.75-.65"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_ring_dot si_ring_auto">
+    <g class="si_ring_replay">
+      <g stroke="#11AEEC" fill="none">
+        <circle class="si_ring_pulse si_ring_auto" cx="7.58" cy="5.57" r="1.18" opacity="0"/>
+        <circle class="si_ring_pulse si_ring_replay" cx="7.58" cy="5.57" r="1.18" opacity="0"/>
+      </g>
+      <circle cx="7.58" cy="5.57" r="1.08" fill="#079FE5"/>
+      <path d="M6.99 5.54a.58.58 0 0 1 .55-.56" fill="none" stroke="#95F3FF" stroke-width=".33" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
