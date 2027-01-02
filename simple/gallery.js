@@ -2482,5 +2482,6 @@ const simpleIcons = {
 "si_quest":{"title":"Quest","slug":"quest","hex":"FB4F14","source":"https://brand.quest.com/quest/questlogos","guidelines":"https://brand.quest.com/quest/questlogos","group":2,"jelly":"Search"},
 "si_quickbooks":{"title":"QuickBooks","slug":"quickbooks","hex":"2CA01C","source":"https://design.intuit.com/quickbooks/brand","guidelines":"https://design.intuit.com/quickbooks/brand","group":4,"jelly":"Billing"},
 "si_quicklook":{"title":"QuickLook","slug":"quicklook","hex":"0078D3","source":"https://github.com/QL-Win/QuickLook/blob/f726841d99bbceafd5399e5777b4dba302bf1e51/QuickLook/Resources/app.svg","license":{"type":"GPL-3.0-or-later"},"group":5,"jelly":"Search"},
-"si_quicktime":{"title":"QuickTime","slug":"quicktime","hex":"1C69F0","source":"https://support.apple.com/quicktime","group":5,"jelly":"Play"}
+"si_quicktime":{"title":"QuickTime","slug":"quicktime","hex":"1C69F0","source":"https://support.apple.com/quicktime","group":5,"jelly":"Play"},
+"si_quicktype":{"title":"quicktype","slug":"quicktype","hex":"159588","source":"https://github.com/glideapps/quicktype-xcode/blob/2f9a8d2ef2466358341142c3881d54e065b30a8c/media/logo.svg","group":5,"jelly":"Terminal"}
 }
