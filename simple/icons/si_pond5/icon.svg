@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pond5" width="128" height="128" viewBox="0 0 24 24" fill="#1874ed">
+  <style>
+    .si_pond5_ping { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pond5_bob, .si_pond5_replay { transform-origin: var(--si_pond5_x) 12.2px }
+      .si_pond5_bob, svg.si_pond5:hover .si_pond5_replay {
+        animation: si_pond5_swell 540ms ease-in-out var(--si_pond5_delay);
+      }
+      .si_pond5_ping, svg.si_pond5:hover .si_pond5_echo {
+        transform-origin: 12px 16.8px;
+        animation: si_pond5_ripple 800ms ease-out;
+      }
+      svg.si_pond5:hover .si_pond5_bob, svg.si_pond5:hover .si_pond5_ping { transform: none !important }
+      svg.si_pond5:hover .si_pond5_ping { opacity: 1 !important }
+      svg.si_pond5:hover .si_pond5_echo { opacity: 0 }
+      @keyframes si_pond5_swell {
+        0%,100% { transform: translateY(0) scale(1) }
+        15% { transform: translateY(.72px) scale(1.04,.86) }
+        39% { transform: translateY(-2.05px) scale(.96,1.09) }
+        63% { transform: translateY(.57px) scale(1.025,.94) }
+        82% { transform: translateY(-.23px) scale(.99,1.025) }
+      }
+      @keyframes si_pond5_ripple {
+        0%,9% { transform: scale(.12,.25); opacity: 0 }
+        21% { transform: scale(.33,.65); opacity: .95 }
+        49% { transform: scale(.73,.92); opacity: .74 }
+        100% { transform: scale(1.06,1.28); opacity: 0 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pond5_bob" style="--si_pond5_x:2.65px;--si_pond5_delay:200ms">
+    <g class="si_pond5_replay">
+      <path d="M1.03 10.31Q1.03 9.94 1.4 9.94H2.75C3.77 9.94 4.32 10.59 4.32 11.5S3.75 13.06 2.71 13.06H2.65Q2.47 13.06 2.47 12.88V12.32Q2.47 12.14 2.65 12.14H2.73C3.15 12.14 3.36 11.88 3.36 11.5S3.15 10.86 2.73 10.86H2.01V14.16Q2.01 14.46 1.71 14.46H1.33Q1.03 14.46 1.03 14.16Z"/>
+      <path fill="#3caff9" d="M1.03 10.31Q1.03 9.94 1.4 9.94H2.75Q3.1 9.94 3.38 10.05C2.93 10.77 1.91 10.3 1.03 10.86Z"/>
+    </g>
+  </g>
+  <g class="si_pond5_bob" style="--si_pond5_x:7.1px;--si_pond5_delay:105ms">
+    <g class="si_pond5_replay">
+      <path fill-rule="evenodd" d="M7.1 9.86C8.44 9.86 9.2 10.81 9.2 12.2S8.44 14.54 7.1 14.54 5 13.59 5 12.2 5.76 9.86 7.1 9.86ZM7.1 10.8C6.38 10.8 6 11.36 6 12.2S6.38 13.6 7.1 13.6 8.2 13.04 8.2 12.2 7.82 10.8 7.1 10.8Z"/>
+      <path fill="#3caff9" d="M6.04 14.3C7.74 14.09 7.82 12.99 9.14 12.87 8.95 13.89 8.24 14.54 7.1 14.54Q6.49 14.54 6.04 14.3Z"/>
+    </g>
+  </g>
+  <g class="si_pond5_bob" style="--si_pond5_x:12px;--si_pond5_delay:0ms">
+    <g class="si_pond5_replay">
+      <path d="M10.04 14.16V10.12Q10.04 9.67 10.4 9.98L13 12.36V10.24Q13 9.94 13.3 9.94H13.66Q13.96 9.94 13.96 10.24V14.28Q13.96 14.73 13.6 14.42L11 12.04V14.16Q11 14.46 10.7 14.46H10.34Q10.04 14.46 10.04 14.16Z"/>
+      <path fill="#3caff9" d="M10.04 12.85Q10.65 13.08 11 13.67V14.16Q11 14.46 10.7 14.46H10.34Q10.04 14.46 10.04 14.16Z"/>
+    </g>
+  </g>
+  <g class="si_pond5_bob" style="--si_pond5_x:16.7px;--si_pond5_delay:105ms">
+    <g class="si_pond5_replay">
+      <path fill-rule="evenodd" d="M15 10.24Q15 9.94 15.3 9.94H16.43C17.73 9.94 18.48 10.79 18.48 12.2S17.73 14.46 16.43 14.46H15.3Q15 14.46 15 14.16ZM15.97 10.86V13.54H16.42C17.14 13.54 17.5 13.04 17.5 12.2S17.14 10.86 16.42 10.86Z"/>
+      <path fill="#3caff9" d="M15.69 9.94H16.43C17.33 9.94 17.96 10.34 18.27 11.06Q16.66 11.02 15.69 9.94Z"/>
+    </g>
+  </g>
+  <g class="si_pond5_bob" style="--si_pond5_x:21.07px;--si_pond5_delay:200ms">
+    <g class="si_pond5_replay">
+      <path d="M19.52 10.24Q19.52 9.94 19.82 9.94H22.47Q22.76 9.94 22.76 10.23V10.54Q22.76 10.83 22.47 10.83H20.46V11.61H21.19C22.36 11.61 22.97 12.11 22.97 13.05 22.97 14 22.22 14.53 21.09 14.53 20.09 14.53 19.42 14.15 19.29 13.42Q19.25 13.14 19.52 13.14H19.93Q20.13 13.14 20.23 13.32 20.4 13.67 21.09 13.67C21.65 13.67 21.98 13.47 21.98 13.06S21.67 12.47 21.14 12.47H19.82Q19.52 12.47 19.52 12.17Z"/>
+      <path fill="#3caff9" d="M19.94 14.29C21.21 14.19 21.67 13.06 22.95 13.27 22.85 14.08 22.13 14.53 21.09 14.53Q20.4 14.53 19.94 14.29Z"/>
+    </g>
+  </g>
+  <g class="si_pond5_ping">
+    <g class="si_pond5_echo">
+      <ellipse cx="12" cy="16.8" rx="9.25" ry="1.15" fill="none" stroke="#3caff9" stroke-width=".62"/>
+    </g>
+  </g>
+</svg>
