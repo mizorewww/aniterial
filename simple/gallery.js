@@ -2616,5 +2616,6 @@ const simpleIcons = {
 "si_rollbar":{"title":"Rollbar","slug":"rollbar","hex":"3569F3","source":"https://rollbar.com/about","group":5,"jelly":"Model"},
 "si_rolldown":{"title":"Rolldown","slug":"rolldown","hex":"FF4100","source":"https://github.com/voidzero-dev/community-design-resources/blob/55902097229cf01cf2a4ceb376f992f5cf306756/brand-assets/rolldown/rolldown-icon-color-bracketless.svg","group":2,"jelly":"Download"},
 "si_rollsroyce":{"title":"Rolls-Royce","slug":"rollsroyce","hex":"281432","source":"https://www.rolls-roycemotorcars.com","group":6,"jelly":"Columns"},
-"si_rollupdotjs":{"title":"rollup.js","slug":"rollupdotjs","hex":"EC4A3F","source":"https://rollupjs.org","group":1,"jelly":"Tag"}
+"si_rollupdotjs":{"title":"rollup.js","slug":"rollupdotjs","hex":"EC4A3F","source":"https://rollupjs.org","group":1,"jelly":"Tag"},
+"si_rook":{"title":"Rook","slug":"rook","hex":"2AC6EA","source":"https://github.com/rook/artwork/blob/d252db9f43753e6abf64db0ce12d38916a5de464/logo/Rook_Icon.svg","guidelines":"https://www.linuxfoundation.org/legal/trademark-usage","license":{"type":"Apache-2.0"},"group":5,"jelly":"Home"}
 }

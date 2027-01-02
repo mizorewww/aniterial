@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rook" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#08BCDC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rook_crown { transform-origin: 12px 8.2px }
+      .si_rook_base { transform-origin: 12px 22.5px }
+      .si_rook_arch { transform-origin: 12px 16.15px }
+      .si_rook_crown.si_rook_auto, svg.si_rook:hover .si_rook_crown.si_rook_replay {
+        animation: si_rook_land 750ms cubic-bezier(.34,0,.26,1);
+      }
+      .si_rook_base.si_rook_auto, svg.si_rook:hover .si_rook_base.si_rook_replay {
+        animation: si_rook_move 750ms cubic-bezier(.34,0,.26,1);
+      }
+      .si_rook_arch.si_rook_auto, svg.si_rook:hover .si_rook_arch.si_rook_replay {
+        animation: si_rook_echo 800ms cubic-bezier(.32,0,.24,1);
+      }
+      svg.si_rook:hover .si_rook_auto { transform: none !important }
+      @keyframes si_rook_land {
+        0%,100% { transform: translate(0,0) scale(1) }
+        16% { transform: translate(-1.4px,.5px) scale(.99,.9) }
+        36% { transform: translate(-.15px,-.62px) scale(.95,.995) }
+        51% { transform: translate(1.35px,1.34px) scale(1.02,.83) }
+        68% { transform: translate(.16px,-.56px) scale(.96,1.02) }
+        83% { transform: translate(-.23px,.24px) scale(1.01,.975) }
+      }
+      @keyframes si_rook_move {
+        0%,100% { transform: translate(0,0) scale(1) }
+        16% { transform: translate(-1.3px,0) scale(.985,.94) }
+        36% { transform: translate(.95px,-.22px) scale(.97,1.02) }
+        51% { transform: translate(1.18px,0) scale(1.04,.88) }
+        68% { transform: translate(-.36px,0) scale(.96,1.03) }
+        83% { transform: translate(.13px,0) scale(1.012,.98) }
+      }
+      @keyframes si_rook_echo {
+        0%,100% { transform: translate(0,0) scale(1) }
+        15% { transform: translate(.5px,0) scale(1.04,.94) }
+        33% { transform: translate(-1.16px,0) scale(.91,1.04) }
+        43% { transform: translate(-.42px,0) scale(.97,1) }
+        54% { transform: translate(.88px,.38px) scale(1.19,.71) }
+        69% { transform: translate(.52px,0) scale(.9,1.06) }
+        82% { transform: translate(-.3px,.12px) scale(1.06,.93) }
+        92% { transform: translate(.08px,0) scale(.98,1.02) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" stroke="none"/>
+  <g class="si_rook_crown si_rook_auto">
+    <g class="si_rook_crown si_rook_replay">
+      <path d="M6.55 7.4H3V2.2H6.6V4.15H10.2V2.2H13.8V4.15H17.4V2.2H21V7.4H17.45"/>
+    </g>
+  </g>
+  <g class="si_rook_base si_rook_auto">
+    <g class="si_rook_base si_rook_replay">
+      <path stroke="#1399F2" stroke-width="1.7" d="M3.05 10.65H20.95V17.8C20.95 20.03 19.33 21.65 17.1 21.65H6.9C4.67 21.65 3.05 20.03 3.05 17.8Z"/>
+      <g class="si_rook_arch si_rook_auto">
+        <g class="si_rook_arch si_rook_replay">
+          <path d="M9.8 18.4V16.1a2.2 2.2 0 0 1 4.4 0v2.3Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
