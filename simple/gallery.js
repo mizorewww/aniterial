@@ -2476,5 +2476,6 @@ const simpleIcons = {
 "si_quantcast":{"title":"Quantcast","slug":"quantcast","hex":"000000","source":"https://www.quantcast.com","group":8,"jelly":"Views"},
 "si_quantconnect":{"title":"QuantConnect","slug":"quantconnect","hex":"F98309","source":"https://www.quantconnect.com","guidelines":"https://www.quantconnect.com/terms","group":2,"jelly":"Target"},
 "si_quarkus":{"title":"Quarkus","slug":"quarkus","hex":"4695EB","source":"https://design.jboss.org/quarkus","group":5,"jelly":"Gem"},
-"si_quarto":{"title":"Quarto","slug":"quarto","hex":"39729E","source":"https://github.com/quarto-dev/quarto-web/blob/fd2a993e3274b3433a0088d5daf85080bdf68d71/quarto-icon.svg","guidelines":"https://quarto.org/trademark.html","group":5,"jelly":"Board"}
+"si_quarto":{"title":"Quarto","slug":"quarto","hex":"39729E","source":"https://github.com/quarto-dev/quarto-web/blob/fd2a993e3274b3433a0088d5daf85080bdf68d71/quarto-icon.svg","guidelines":"https://quarto.org/trademark.html","group":5,"jelly":"Board"},
+"si_quasar":{"title":"Quasar","slug":"quasar","hex":"050A14","source":"https://github.com/quasarframework/quasar-art/blob/6300e95687a923cd027dc4b8c356dd4e0cea618f/Brand/Logo/RGB/Icon/Monochrome/Cold%20Black/QUASAR_icon_mono_cold_black_RGB.svg","license":{"type":"custom","url":"https://github.com/quasarframework/quasar-art/blob/6300e95687a923cd027dc4b8c356dd4e0cea618f/LICENSE"},"group":8,"jelly":"Settings"}
 }

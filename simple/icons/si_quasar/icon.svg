@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_quasar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_quasar_beam { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_quasar_load, .si_quasar_play { transform-origin: 12px 12px }
+      .si_quasar_load, svg.si_quasar:hover .si_quasar_play {
+        animation: var(--si_quasar_fx) 800ms cubic-bezier(.36,0,.35,1)
+      }
+      svg.si_quasar:hover .si_quasar_load { transform: none !important }
+      svg.si_quasar:hover .si_quasar_beam { opacity: 1 !important }
+      svg.si_quasar:hover .si_quasar_beam > .si_quasar_play { opacity: 0 }
+      @keyframes si_quasar_spring {
+        0%, 92%, 100% { transform: scale(1) }
+        13% { transform: scale(1.044,.938) }
+        30% { transform: scale(.974,1.055) }
+        53% { transform: scale(1.032,.985) }
+        73% { transform: scale(.988,1.018) }
+      }
+      @keyframes si_quasar_spin {
+        0% { transform: rotate(0deg) }
+        14% { transform: rotate(-15deg); animation-timing-function: cubic-bezier(.36,0,.26,1) }
+        73% { transform: rotate(252deg) }
+        85% { transform: rotate(237deg) }
+        94%, 100% { transform: rotate(240deg) }
+      }
+      @keyframes si_quasar_orbit {
+        0%, 13% { transform: rotate(-65deg); opacity: 0; animation-timing-function: cubic-bezier(.4,0,.25,1) }
+        30%, 58% { opacity: 1 }
+        80%, 100% { transform: rotate(294deg); opacity: 0 }
+      }
+      @keyframes si_quasar_pulse {
+        0%, 100% { transform: scale(1) }
+        13% { transform: scale(.65,.56) }
+        27% { transform: scale(1.2,1.13) }
+        52% { transform: scale(.75,.8) }
+        75% { transform: scale(1.13,1.19) }
+        89% { transform: scale(.93,.91) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_quasar_blade" d="M10.24 5.31Q10.24 4.57 11 4.45Q12 4.28 13 4.45Q13.76 4.57 13.76 5.31V5.63Q13.76 6 13.38 6.16C11.88 6.84 10.71 7.93 9.93 9.42Q9.61 10 9.32 9.4Q9.04 8.84 8.92 8.12Q8.86 7.76 9.14 7.51Q9.63 7.06 10.24 6.76Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_quasar_load" style="--si_quasar_fx:si_quasar_spring">
+    <g class="si_quasar_play">
+      <circle cx="12" cy="12" r="9.8" fill="none" stroke="#128AF4" stroke-width="1.4"/>
+      <g class="si_quasar_load si_quasar_beam" style="--si_quasar_fx:si_quasar_orbit">
+        <g class="si_quasar_play">
+          <path d="M3.51 7.1A9.8 9.8 0 0 1 20.49 7.1" fill="none" stroke="#1BC9A2" stroke-linecap="round" stroke-width="1.44"/>
+        </g>
+      </g>
+      <g class="si_quasar_load" style="--si_quasar_fx:si_quasar_spin">
+        <g class="si_quasar_play">
+          <g fill="#079BF5">
+            <use href="#si_quasar_blade"/>
+            <use href="#si_quasar_blade" transform="rotate(120 12 12)"/>
+            <use href="#si_quasar_blade" transform="rotate(240 12 12)"/>
+          </g>
+          <g fill="#195BBD">
+            <use href="#si_quasar_blade" transform="rotate(60 12 12)"/>
+            <use href="#si_quasar_blade" transform="rotate(180 12 12)"/>
+            <use href="#si_quasar_blade" transform="rotate(300 12 12)"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_quasar_load" style="--si_quasar_fx:si_quasar_pulse">
+        <g class="si_quasar_play">
+          <circle cx="12" cy="12" r="1.63" fill="#1BC79D"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
