@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_semanticscholar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_semanticscholar_back { --si_semanticscholar_motion:si_semanticscholar_riffle; transform-origin:6.55px 13.4px }
+      .si_semanticscholar_middle { --si_semanticscholar_motion:si_semanticscholar_fan; transform-origin:7.95px 14.2px }
+      .si_semanticscholar_front { --si_semanticscholar_motion:si_semanticscholar_unfold; transform-origin:9.6px 15.3px }
+      .si_semanticscholar_tick { --si_semanticscholar_motion:si_semanticscholar_spring; transform-origin:9.4px 18.55px }
+      .si_semanticscholar_ink { --si_semanticscholar_motion:si_semanticscholar_write }
+      .si_semanticscholar_load > g { transform-origin:inherit }
+      .si_semanticscholar_load, svg.si_semanticscholar:hover .si_semanticscholar_load > g {
+        animation:var(--si_semanticscholar_motion) .8s cubic-bezier(.32,.08,.21,1)
+      }
+      svg.si_semanticscholar:hover .si_semanticscholar_load { transform:none!important; stroke-dashoffset:0!important }
+      @keyframes si_semanticscholar_riffle {
+        0% { transform:rotate(43deg) scale(.68,.83) }
+        26% { transform:rotate(-4deg) scale(1.02,1.06) }
+        42% { transform:rotate(2deg) scale(.98,.965) }
+        62%,100% { transform:rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_semanticscholar_fan {
+        0%,8% { transform:rotate(42deg) scale(.59,.82) }
+        37% { transform:rotate(-2deg) scale(1,1.065) }
+        53% { transform:rotate(2deg) scale(.98,.96) }
+        73%,100% { transform:rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_semanticscholar_unfold {
+        0%,16% { transform:rotate(35deg) scale(.17,.8) }
+        48% { transform:rotate(-1.5deg) scale(1.08,1.055) }
+        66% { transform:rotate(1.7deg) scale(.97,.96) }
+        82% { transform:rotate(-.45deg) scale(1.01,1.012) }
+        93%,100% { transform:rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_semanticscholar_write {
+        0%,43% { stroke-dashoffset:25; animation-timing-function:ease-in }
+        55% { stroke-dashoffset:19; animation-timing-function:cubic-bezier(.27,.44,.44,1) }
+        85%,100% { stroke-dashoffset:0 }
+      }
+      @keyframes si_semanticscholar_spring {
+        0%,55% { transform:scale(.94,.84) }
+        82% { transform:scale(1.035,1.055) }
+        92% { transform:scale(.99,.985) }
+        100% { transform:scale(1,1) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_semanticscholar_sweep">
+      <path d="M5.52 14.67Q7.38 16.2 9.06 17.26Q9.38 17.48 9.73 17.21C13.58 14.18 18.23 11.07 22.27 9.26Q22.6 9.12 22.43 9.46C18.41 12.17 13.65 15.69 10.12 19.94Q9.37 20.84 8.67 19.89L4.86 15.25C4.47 14.72 4.97 14.23 5.52 14.67Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#319BFF">
+    <g class="si_semanticscholar_load si_semanticscholar_back">
+      <g>
+        <path d="M1.83 7.78H2.98Q3.34 7.78 3.61 8.08C4.91 9.55 6 11.42 6.57 13.31Q6.65 13.63 6.41 13.39C5.11 11.65 3.39 9.98 1.63 8.45Q1.13 7.78 1.83 7.78Z"/>
+      </g>
+    </g>
+    <g class="si_semanticscholar_load si_semanticscholar_middle">
+      <g>
+        <path d="M3.55 5.75H4.77Q5.17 5.75 5.4 6.11C6.96 8.5 7.89 11.52 7.99 14.14Q7.97 14.43 7.75 14.19C6.92 11.19 5.51 8.64 3.25 6.42Q2.73 5.75 3.55 5.75Z"/>
+      </g>
+    </g>
+    <g class="si_semanticscholar_load si_semanticscholar_front">
+      <g>
+        <path d="M6.06 3.72H16.63Q17.36 3.72 17.63 4.37C18.32 6 18.87 7.6 19.02 9.31Q19.06 9.64 18.75 9.8L17.94 10.2Q17.56 10.38 17.5 9.94C17.31 8.34 16.96 6.96 16.43 5.72Q16.31 5.39 15.92 5.39H8.52C10.07 8.36 10.8 11.88 10.2 15.19Q10.15 15.53 9.87 15.35L9.21 14.86Q8.96 14.68 8.98 14.36C9.05 10.69 7.86 7.27 5.62 4.46Q5.06 3.72 6.06 3.72Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_semanticscholar_load si_semanticscholar_tick">
+    <g>
+      <g clip-path="url(#si_semanticscholar_sweep)">
+        <g class="si_semanticscholar_load si_semanticscholar_ink">
+          <g>
+            <path d="M4.24 13.96L9.38 18.57C13.25 14.92 18.37 11.36 23.08 8.93" fill="none" stroke="#215CEE" stroke-width="4.4" stroke-linejoin="round" stroke-dasharray="25 36"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -2706,5 +2706,6 @@ const simpleIcons = {
 "si_sefaria":{"title":"Sefaria","slug":"sefaria","hex":"212E50","source":"https://github.com/Sefaria/Sefaria-Project/blob/c141b2b3491660ed563df9f4b1a2e4c071e88688/static/img/logo/samekh.svg","group":5,"jelly":"Knowledge"},
 "si_sega":{"title":"Sega","slug":"sega","hex":"0089CF","source":"https://commons.wikimedia.org/wiki/File:SEGA_logo.svg","group":5,"jelly":"Columns"},
 "si_selenium":{"title":"Selenium","slug":"selenium","hex":"43B02A","source":"https://github.com/SeleniumHQ/heroku-selenium/blob/2f66891ba030d3aa1f36ab1748c52ba4fb4e057d/selenium-green.svg","group":4,"jelly":"Check"},
-"si_sellfy":{"title":"Sellfy","slug":"sellfy","hex":"21B352","source":"https://sellfy.com/about/","group":4,"jelly":"Cart"}
+"si_sellfy":{"title":"Sellfy","slug":"sellfy","hex":"21B352","source":"https://sellfy.com/about/","group":4,"jelly":"Cart"},
+"si_semanticscholar":{"title":"Semantic Scholar","slug":"semanticscholar","hex":"1857B6","source":"https://www.semanticscholar.org/about","group":5,"jelly":"Knowledge"}
 }
