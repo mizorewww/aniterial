@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qiita" width="128" height="128" viewBox="0 0 24 24" fill="#55BF08">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_qiita_pop {
+        0% { transform: translateY(0) scale(1) }
+        16% { transform: translateY(.84px) scale(1.055,.885) }
+        36% { transform: translateY(-.32px) scale(.945,1.053) }
+        57% { transform: translateY(.18px) scale(1.023,.969) }
+        76% { transform: translateY(-.08px) scale(.99,1.013) }
+        100% { transform: translateY(0) scale(1) }
+      }
+      @keyframes si_qiita_mark {
+        0% { transform: scaleY(.2) }
+        52% { transform: scaleY(1.12) }
+        74% { transform: scaleY(.93) }
+        90% { transform: scaleY(1.025) }
+        100% { transform: scaleY(1) }
+      }
+      @keyframes si_qiita_write {
+        0% { stroke-dashoffset: 10; opacity: 0 }
+        8% { opacity: 1 }
+        100% { stroke-dashoffset: 0; opacity: 1 }
+      }
+      @keyframes si_qiita_reply {
+        0%,40% { transform: rotate(14deg) scale(.45) }
+        65% { transform: rotate(-7deg) scale(1.08) }
+        80% { transform: rotate(5deg) scale(.93) }
+        92% { transform: rotate(-2deg) scale(1.025) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      .si_qiita_bubble, svg.si_qiita:hover .si_qiita_bubble > g {
+        transform-origin: 11.8px 11.8px;
+        animation: si_qiita_pop 740ms ease-in-out
+      }
+      .si_qiita_back, svg.si_qiita:hover .si_qiita_back > g {
+        transform-origin: 8.5px 4.6px;
+        animation: si_qiita_mark 510ms ease-in-out 45ms backwards
+      }
+      .si_qiita_front, svg.si_qiita:hover .si_qiita_front > g {
+        transform-origin: 11.5px 3.8px;
+        animation: si_qiita_mark 530ms ease-in-out 125ms backwards
+      }
+      .si_qiita_top, svg.si_qiita:hover .si_qiita_top > g {
+        animation: si_qiita_write 245ms ease-out 70ms backwards
+      }
+      .si_qiita_bottom, svg.si_qiita:hover .si_qiita_bottom > g {
+        animation: si_qiita_write 195ms ease-out 295ms backwards
+      }
+      .si_qiita_tail, svg.si_qiita:hover .si_qiita_tail > g {
+        transform-origin: 17.5px 18.9px;
+        animation: si_qiita_reply 800ms ease-in-out
+      }
+      svg.si_qiita:hover .si_qiita_auto {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_qiita_auto si_qiita_bubble"><g>
+    <g class="si_qiita_auto si_qiita_tail"><g>
+      <path d="M14.2 19.2 19.6 16c.25 1.75.7 2.82 2.08 3.5 1.21.6.96 2.04-.39 2.46-2.32.72-5.61-.1-7.09-2.76Z"/>
+    </g></g>
+    <circle cx="11.8" cy="11.8" r="8.35" fill="#fff"/>
+    <g class="si_qiita_auto si_qiita_back"><g>
+      <path fill="#49B4FA" d="M6.8 5.65Q6.8 4.95 7.52 4.52L10.7 3.75V8.3C10.7 8.83 10.22 9.11 9.78 8.83L8.92 8.27Q8.74 8.15 8.54 8.27L7.72 8.83C7.32 9.11 6.8 8.84 6.8 8.3Z"/>
+    </g></g>
+    <g class="si_qiita_auto si_qiita_front"><g>
+      <path d="M9.55 6.08Q9.55 3.35 12.65 3.35H14.85Q13.6 3.8 13.6 5.32V8.25C13.6 8.74 13.13 9.01 12.73 8.75L11.78 8.12Q11.57 7.98 11.36 8.12L10.43 8.75C10.04 9.01 9.55 8.74 9.55 8.25Z"/>
+    </g></g>
+    <circle cx="11.8" cy="11.8" r="8.8" stroke="#55BF08" stroke-width="2.8" fill="none"/>
+    <g fill="none" stroke="#51B908" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="10 18">
+      <g class="si_qiita_auto si_qiita_top"><g><path d="M7.65 12H14.05"/></g></g>
+      <g class="si_qiita_auto si_qiita_bottom"><g><path d="M7.65 15H11.1"/></g></g>
+    </g>
+  </g></g>
+</svg>
