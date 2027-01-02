@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rollbar" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rollbar_near {
+        transform-origin: 16px 20px;
+        --si_rollbar_move: si_rollbar_rise;
+      }
+      .si_rollbar_far {
+        transform-origin: 21.5px 15.5px;
+        --si_rollbar_move: si_rollbar_follow;
+      }
+      .si_rollbar_bridge {
+        transform-origin: 16px 8.5px;
+        --si_rollbar_move: si_rollbar_join;
+      }
+      .si_rollbar_fold > g { transform-origin: inherit }
+      .si_rollbar_fold, svg.si_rollbar:hover .si_rollbar_fold > g {
+        animation: var(--si_rollbar_move) .8s cubic-bezier(.35,0,.35,1);
+      }
+      svg.si_rollbar:hover .si_rollbar_fold { transform: none !important }
+      @keyframes si_rollbar_rise {
+        0% { transform: scaleY(.65) }
+        15% { transform: scaleY(.5) }
+        43% { transform: scaleY(1.1) }
+        63% { transform: scaleY(.965) }
+        81%,100% { transform: scaleY(1) }
+      }
+      @keyframes si_rollbar_follow {
+        0% { transform: scaleY(.65) }
+        15% { transform: scaleY(.56) }
+        43% { transform: scaleY(.89) }
+        63% { transform: scaleY(1.1) }
+        81% { transform: scaleY(.97) }
+        100% { transform: scaleY(1) }
+      }
+      @keyframes si_rollbar_join {
+        0% { transform: translateY(4.025px) skewY(0deg) }
+        15% { transform: translateY(5.75px) skewY(-7.15deg) }
+        43% { transform: translateY(-1.15px) skewY(23.7deg) }
+        63% { transform: translateY(.4px) skewY(-15.75deg) }
+        81% { transform: translateY(0) skewY(3.6deg) }
+        100% { transform: translateY(0) skewY(0deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#3569F3" stroke-width="1.78" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#9274FA" stroke-width="1.56">
+      <path d="M2.5 20 8 15.5H16M16 20 21.5 15.5"/>
+      <g class="si_rollbar_fold si_rollbar_bridge">
+        <g><path d="M16 8.5 21.5 4"/></g>
+      </g>
+    </g>
+    <g class="si_rollbar_fold si_rollbar_far">
+      <g><path d="M8 15.5C8.08 8.93 13.25 4.95 21.5 4V15.5"/></g>
+    </g>
+    <g class="si_rollbar_fold si_rollbar_near">
+      <g><path d="M2.5 20C2.58 13.43 7.75 9.45 16 8.5V20"/></g>
+    </g>
+    <path d="M2.5 20H16"/>
+  </g>
+</svg>

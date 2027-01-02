@@ -2612,5 +2612,6 @@ const simpleIcons = {
 "si_rockwellautomation":{"title":"Rockwell Automation","slug":"rockwellautomation","hex":"CD163F","source":"https://www.rockwellautomation.com/en-ie/company/news.html","group":1,"jelly":"Tools"},
 "si_rockylinux":{"title":"Rocky Linux","slug":"rockylinux","hex":"10B981","source":"https://github.com/rocky-linux/branding/blob/94e97dd30b87d909cc4f6a6838a2926f77f9ac47/logo/src/icon-black.svg","license":{"type":"CC-BY-SA-4.0"},"group":4,"jelly":"Status"},
 "si_roku":{"title":"Roku","slug":"roku","hex":"662D91","source":"https://www.roku.com","guidelines":"https://docs.roku.com/published/trademarkguidelines/en/ca","group":6,"jelly":"Monitor"},
-"si_roll20":{"title":"Roll20","slug":"roll20","hex":"E10085","source":"https://roll20.net","group":7,"jelly":"Gem"}
+"si_roll20":{"title":"Roll20","slug":"roll20","hex":"E10085","source":"https://roll20.net","group":7,"jelly":"Gem"},
+"si_rollbar":{"title":"Rollbar","slug":"rollbar","hex":"3569F3","source":"https://rollbar.com/about","group":5,"jelly":"Model"}
 }
