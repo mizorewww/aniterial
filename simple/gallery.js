@@ -2561,5 +2561,6 @@ const simpleIcons = {
 "si_remix":{"title":"Remix","slug":"remix","hex":"000000","source":"https://drive.google.com/drive/u/0/folders/1pbHnJqg8Y1ATs0Oi8gARH7wccJGv4I2c","group":8,"jelly":"Repost"},
 "si_removedotbg":{"title":"remove.bg","slug":"removedotbg","hex":"54616C","source":"https://www.remove.bg","group":5,"jelly":"Copy"},
 "si_renpy":{"title":"Ren'Py","slug":"renpy","hex":"FF7F7F","source":"https://renpy.org","group":1,"jelly":"Knowledge"},
-"si_renault":{"title":"Renault","slug":"renault","hex":"FFCC33","source":"https://media.renaultgroup.com","group":3,"jelly":"Gem"}
+"si_renault":{"title":"Renault","slug":"renault","hex":"FFCC33","source":"https://media.renaultgroup.com","group":3,"jelly":"Gem"},
+"si_render":{"title":"Render","slug":"render","hex":"000000","source":"https://render.com","group":8,"jelly":"Model"}
 }

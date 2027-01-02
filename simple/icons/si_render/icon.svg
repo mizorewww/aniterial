@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_render" width="128" height="128" viewBox="0 0 24 24" fill="#7346F4">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_render_spring {
+        0%   { transform: scale(.93,.91) }
+        14%  { transform: scale(1.07,.81) }
+        42%  { transform: scale(.946,1.06) }
+        65%  { transform: scale(1.032,.956) }
+        84%  { transform: scale(.99,1.014) }
+        100% { transform: scale(1,1) }
+      }
+      @keyframes si_render_bud {
+        0%   { transform: scale(.29,.26) }
+        15%  { transform: scale(.23,.19) }
+        51%  { transform: scale(1.055,1.075) }
+        72%  { transform: scale(.942,.91) }
+        89%  { transform: scale(1.024,1.016) }
+        100% { transform: scale(1,1) }
+      }
+      .si_render_base, svg.si_render:hover .si_render_base_replay {
+        transform-origin: 12px 12px;
+        animation: si_render_spring .8s ease-in-out;
+      }
+      .si_render_head, svg.si_render:hover .si_render_head_replay {
+        transform-origin: 12px 12px;
+        animation: si_render_bud .75s cubic-bezier(.36,0,.25,1);
+      }
+      svg.si_render:hover .si_render_base,
+      svg.si_render:hover .si_render_head { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_render_base">
+    <g class="si_render_base_replay">
+      <path d="M1.6 11.66C1.6 11.3 1.9 11.12 2.22 11.28C3.17 11.76 4.17 12 5.16 12H11.6Q12 12 12 12.4V21.08C12 21.88 11.48 22.4 10.68 22.4H2.92C2.12 22.4 1.6 21.88 1.6 21.08Z"/>
+    </g>
+  </g>
+  <g class="si_render_head">
+    <g class="si_render_head_replay">
+      <path d="M6 12C9.14 12 11.54 9.55 12.06 6.04L14.32 5.9L18.35 9.34L17.2 12H14.65C13.19 12 12 13.19 12 14.65L10.38 16L7.2 14.08Z"/>
+      <circle cx="17.2" cy="6.8" r="5.2" fill="#997BFF"/>
+    </g>
+  </g>
+</svg>
