@@ -2526,5 +2526,6 @@ const simpleIcons = {
 "si_reactrouter":{"title":"React Router","slug":"reactrouter","hex":"CA4245","source":"https://github.com/ReactTraining/react-router/blob/c94bcd8cef0c811f80b02777ec26fee3618f8e86/website/static/safari-pinned-tab.svg","group":1,"jelly":"Workflow"},
 "si_reacttable":{"title":"React Table","slug":"reacttable","hex":"FF4154","source":"https://github.com/tannerlinsley/react-table/blob/8c77b4ad97353a0b1f0746be5b919868862a9dcc/docs/src/images/emblem-light.svg","group":1,"jelly":"Table"},
 "si_reactiveresume":{"title":"Reactive Resume","slug":"reactiveresume","hex":"000000","source":"https://github.com/AmruthPillai/Reactive-Resume/blob/0f765af4687acd05d63cccf3676583735c86a8c2/apps/artboard/public/icon/dark.svg","group":8,"jelly":"File"},
-"si_reactivex":{"title":"ReactiveX","slug":"reactivex","hex":"B7178C","source":"https://github.com/ReactiveX/rxjs/blob/ee6ababb9fa75f068ac2122e956ff4e449604c59/resources/CI-CD/logo/svg/RxJs_Logo_Black.svg","aliases":{"dup":[{"title":"RxJS","hex":"D81B60"}]},"group":7,"jelly":"Retry"}
+"si_reactivex":{"title":"ReactiveX","slug":"reactivex","hex":"B7178C","source":"https://github.com/ReactiveX/rxjs/blob/ee6ababb9fa75f068ac2122e956ff4e449604c59/resources/CI-CD/logo/svg/RxJs_Logo_Black.svg","aliases":{"dup":[{"title":"RxJS","hex":"D81B60"}]},"group":7,"jelly":"Retry"},
+"si_reactos":{"title":"ReactOS","slug":"reactos","hex":"0088CC","source":"https://github.com/reactos/press-media/tree/48089e09e0c7e828f1eb81e5ea0d8da85ec41dc3","group":5,"jelly":"Globe"}
 }

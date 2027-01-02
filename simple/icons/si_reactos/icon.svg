@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_reactos" width="128" height="128" viewBox="0 0 24 24">
+  <title>ReactOS</title>
+  <style>
+    @keyframes si_reactos_precess {
+      0%,100% { transform:rotate(0) scale(1) }
+      19% { transform:rotate(-14deg) scale(.91) }
+      48% { transform:rotate(7deg) scale(.966) }
+      72% { transform:rotate(-3.5deg) scale(.99) }
+      89% { transform:rotate(1.2deg) scale(1) }
+    }
+    @keyframes si_reactos_pulse {
+      0%,100% { transform:scale(1) }
+      22% { transform:scale(1.062,.89) }
+      46% { transform:scale(.938,1.087) }
+      70% { transform:scale(1.034,.965) }
+      86% { transform:scale(.988,1.012) }
+    }
+    @keyframes si_reactos_glide {
+      from { stroke-dashoffset:4 }
+      to { stroke-dashoffset:-33 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_reactos_west, .si_reactos_east,
+      svg.si_reactos:hover .si_reactos_west > g, svg.si_reactos:hover .si_reactos_east > g {
+        transform-origin:12px 12px;
+        animation:si_reactos_precess .72s ease-in-out;
+      }
+      .si_reactos_east, svg.si_reactos:hover .si_reactos_east > g { animation-delay:.08s }
+      .si_reactos_planet, svg.si_reactos:hover .si_reactos_planet > g {
+        transform-origin:12px 11.5px;
+        animation:si_reactos_pulse .75s ease-in-out;
+      }
+      .si_reactos_light, svg.si_reactos:hover .si_reactos_light > use {
+        animation:si_reactos_glide .52s .085s cubic-bezier(.36,.08,.56,.96);
+      }
+      .si_reactos_east .si_reactos_light, svg.si_reactos:hover .si_reactos_east .si_reactos_light > use {
+        animation-delay:.205s;
+      }
+      svg.si_reactos:hover :is(.si_reactos_planet,.si_reactos_west,.si_reactos_east) { transform:none!important }
+      svg.si_reactos:hover .si_reactos_light { stroke-dashoffset:4!important }
+    }
+  </style>
+  <defs>
+    <path id="si_reactos_back" d="M2.85 2.85C4.88 .82 10.33 3.45 15.44 8.56S23.18 19.12 21.15 21.15"/>
+    <path id="si_reactos_front" d="M2.85 2.85C.82 4.88 3.45 10.33 8.56 15.44S19.12 23.18 21.15 21.15"/>
+    <path id="si_reactos_field" d="M2.85 2.85C.82 4.88 3.45 10.33 8.56 15.44S19.12 23.18 21.15 21.15L33 9V-9H-9Z"/>
+    <mask id="si_reactos_behind" maskUnits="userSpaceOnUse" x="-8" y="-8" width="40" height="40">
+      <rect x="-3" y="-3" width="30" height="30" fill="white"/>
+      <g class="si_reactos_planet"><g><circle cx="12" cy="11.5" r="9" fill="black"/></g></g>
+    </mask>
+    <mask id="si_reactos_channels" maskUnits="userSpaceOnUse" x="-24" y="-24" width="72" height="72">
+      <g fill="white">
+        <g class="si_reactos_west"><g><use href="#si_reactos_field"/></g></g>
+        <g transform="translate(24 0) scale(-1 1)">
+          <g class="si_reactos_east"><g><use href="#si_reactos_field"/></g></g>
+        </g>
+      </g>
+      <g fill="none" stroke="black" stroke-width="3.62">
+        <g class="si_reactos_west"><g><use href="#si_reactos_front"/></g></g>
+        <g transform="translate(24 0) scale(-1 1)">
+          <g class="si_reactos_east"><g><use href="#si_reactos_front"/></g></g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#si_reactos_behind)" fill="none" stroke="#0789CC" stroke-width="1.02" stroke-linecap="round">
+    <g class="si_reactos_west"><g><use href="#si_reactos_back"/></g></g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="si_reactos_east"><g><use href="#si_reactos_back"/></g></g>
+    </g>
+  </g>
+  <g mask="url(#si_reactos_channels)" fill="#41B5FD">
+    <g class="si_reactos_planet"><g><circle cx="12" cy="11.5" r="8.5"/></g></g>
+  </g>
+  <g fill="none" stroke="#0789CC" stroke-width="1.02" stroke-linecap="round">
+    <g class="si_reactos_west"><g>
+      <use href="#si_reactos_front"/>
+      <g class="si_reactos_light" stroke="#61DDFF" stroke-dasharray="3.4 44" stroke-dashoffset="4">
+        <use href="#si_reactos_front"/>
+      </g>
+    </g></g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="si_reactos_east"><g>
+        <use href="#si_reactos_front"/>
+        <g class="si_reactos_light" stroke="#61DDFF" stroke-dasharray="3.4 44" stroke-dashoffset="4">
+          <use href="#si_reactos_front"/>
+        </g>
+      </g></g>
+    </g>
+  </g>
+</svg>
