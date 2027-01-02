@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_reactquery" width="128" height="128" viewBox="0 0 24 24">
+  <title>React Query</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_reactquery_motion, .si_reactquery_motion > g { transform-origin: 12px 12px }
+      .si_reactquery_orbits, svg.si_reactquery:hover .si_reactquery_orbits > g { animation: si_reactquery_fetch 750ms ease-in-out }
+      .si_reactquery_shell, svg.si_reactquery:hover .si_reactquery_shell > g { animation: si_reactquery_response 740ms ease-in-out }
+      .si_reactquery_signal, svg.si_reactquery:hover .si_reactquery_signal > g { animation: si_reactquery_pulse 800ms ease-in-out }
+      svg.si_reactquery:hover .si_reactquery_motion { transform: none !important }
+      @keyframes si_reactquery_fetch {
+        0% { transform: rotate(-60deg) scale(1) }
+        16% { transform: rotate(-68deg) scale(1.02,.87) }
+        55% { transform: rotate(9deg) scale(.97,1.055) }
+        77% { transform: rotate(-3deg) scale(1.025,.98) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_reactquery_response {
+        0%, 12% { transform: rotate(0deg) scale(1) }
+        32% { transform: rotate(-12deg) scale(.66,.76) }
+        59% { transform: rotate(5deg) scale(1.09,1.12) }
+        79% { transform: rotate(-2deg) scale(.94,.97) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_reactquery_pulse {
+        0%, 20% { transform: scale(1) }
+        40% { transform: scale(.34) }
+        64% { transform: scale(1.36) }
+        82% { transform: scale(.86) }
+        94% { transform: scale(1.045) }
+        100% { transform: scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_reactquery_under" d="M19.92 15.46C17.87 16.56 14.82 17.13 12 17.13Q10.84 17.13 9.71 17.01L10.03 15.46Q11.03 15.56 12 15.56C14.68 15.56 17.39 15.04 19.21 14.08Z"/>
+    <path id="si_reactquery_over" d="M11.75 6.87C17.62 6.82 22.5 8.93 22.5 12C22.5 13.45 21.41 14.66 19.66 15.6Q19.56 14.75 18.99 14.19C20.22 13.54 20.93 12.8 20.93 12C20.93 10.29 17.6 8.81 13.74 8.52Q12.55 7.94 11.75 6.87Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_reactquery_motion si_reactquery_orbits">
+    <g>
+      <g fill="#C81E44">
+        <path fill="none" stroke="#C81E44" stroke-width="1.4" stroke-linejoin="round" d="M12 6.85 16.46 9.425V14.575L12 17.15 7.54 14.575V9.425Z"/>
+        <use xlink:href="#si_reactquery_under"/>
+        <use xlink:href="#si_reactquery_under" transform="rotate(60 12 12)"/>
+        <use xlink:href="#si_reactquery_under" transform="rotate(120 12 12)"/>
+        <use xlink:href="#si_reactquery_under" transform="rotate(180 12 12)"/>
+        <use xlink:href="#si_reactquery_under" transform="rotate(240 12 12)"/>
+        <use xlink:href="#si_reactquery_under" transform="rotate(300 12 12)"/>
+      </g>
+      <g fill="#FF3D52">
+        <use xlink:href="#si_reactquery_over"/>
+        <use xlink:href="#si_reactquery_over" transform="rotate(60 12 12)"/>
+        <use xlink:href="#si_reactquery_over" transform="rotate(120 12 12)"/>
+        <use xlink:href="#si_reactquery_over" transform="rotate(180 12 12)"/>
+        <use xlink:href="#si_reactquery_over" transform="rotate(240 12 12)"/>
+        <use xlink:href="#si_reactquery_over" transform="rotate(300 12 12)"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_reactquery_motion si_reactquery_shell">
+    <g>
+      <path fill="#FFB600" d="M11.02 9.72H12.98Q13.32 9.72 13.5 10.02L14.47 11.7Q14.64 12 14.47 12.3L13.5 13.98Q13.32 14.28 12.98 14.28H11.02Q10.68 14.28 10.5 13.98L9.53 12.3Q9.36 12 9.53 11.7L10.5 10.02Q10.68 9.72 11.02 9.72Z"/>
+      <g class="si_reactquery_motion si_reactquery_signal">
+        <g>
+          <path fill="#FFDF58" d="M11.46 10.66H12.54Q12.8 10.66 12.93 10.89L13.46 11.78Q13.59 12 13.46 12.22L12.93 13.11Q12.8 13.34 12.54 13.34H11.46Q11.2 13.34 11.07 13.11L10.54 12.22Q10.41 12 10.54 11.78L11.07 10.89Q11.2 10.66 11.46 10.66Z"/>
+          <circle cx="12" cy="12" r=".67" fill="#FFFBE4"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

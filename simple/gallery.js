@@ -2521,5 +2521,6 @@ const simpleIcons = {
 "si_razorpay":{"title":"Razorpay","slug":"razorpay","hex":"0C2451","source":"https://razorpay.com/newsroom/brand-assets/","guidelines":"https://razorpay.com/newsroom/brand-assets/","group":5,"jelly":"ArrowRight"},
 "si_rclone":{"title":"Rclone","slug":"rclone","hex":"3F79AD","source":"https://github.com/rclone/rclone/blob/8f1c309c8149a734ccc3a0d2ce185b936dbe783a/graphics/logo/svg/logo_symbol_color.svg","group":5,"jelly":"Link"},
 "si_reactbootstrap":{"title":"React Bootstrap","slug":"reactbootstrap","hex":"41E0FD","source":"https://github.com/react-bootstrap/react-bootstrap/blob/be23c304fa40ddb209919b0faac1e5dd8cef53ad/www/static/img/logo.svg","group":5,"jelly":"Connect"},
-"si_reacthookform":{"title":"React Hook Form","slug":"reacthookform","hex":"EC5990","source":"https://github.com/react-hook-form/documentation/blob/d049ffe923336ce7a5bf58990c54c07f39ab2429/src/images/Logo.svg","group":7,"jelly":"Plan"}
+"si_reacthookform":{"title":"React Hook Form","slug":"reacthookform","hex":"EC5990","source":"https://github.com/react-hook-form/documentation/blob/d049ffe923336ce7a5bf58990c54c07f39ab2429/src/images/Logo.svg","group":7,"jelly":"Plan"},
+"si_reactquery":{"title":"React Query","slug":"reactquery","hex":"FF4154","source":"https://github.com/tannerlinsley/react-query/blob/9b5d18cd47a4c1454d6c8dd0f38280641c1dd5dd/docs/src/images/emblem-light.svg","group":1,"jelly":"Settings"}
 }
