@@ -2559,5 +2559,6 @@ const simpleIcons = {
 "si_remark":{"title":"remark","slug":"remark","hex":"000000","source":"https://github.com/remarkjs/remark/blob/26dc58a675ac7267c105f0fdb76a82db77f8402a/logo.svg","group":8,"jelly":"Edit"},
 "si_remedyentertainment":{"title":"Remedy Entertainment","slug":"remedyentertainment","hex":"D6001C","source":"https://www.remedygames.com","group":1,"jelly":"Views"},
 "si_remix":{"title":"Remix","slug":"remix","hex":"000000","source":"https://drive.google.com/drive/u/0/folders/1pbHnJqg8Y1ATs0Oi8gARH7wccJGv4I2c","group":8,"jelly":"Repost"},
-"si_removedotbg":{"title":"remove.bg","slug":"removedotbg","hex":"54616C","source":"https://www.remove.bg","group":5,"jelly":"Copy"}
+"si_removedotbg":{"title":"remove.bg","slug":"removedotbg","hex":"54616C","source":"https://www.remove.bg","group":5,"jelly":"Copy"},
+"si_renpy":{"title":"Ren'Py","slug":"renpy","hex":"FF7F7F","source":"https://renpy.org","group":1,"jelly":"Knowledge"}
 }
