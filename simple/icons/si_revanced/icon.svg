@@ -1,0 +1,44 @@
+<svg class="si_revanced" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_revanced_v { transform-origin: 12px 22.2px }
+      .si_revanced_drop { transform-origin: 12px 1.85px }
+      .si_revanced_auto.si_revanced_v,
+      svg.si_revanced:hover .si_revanced_replay.si_revanced_v {
+        animation: si_revanced_catch .8s ease-in-out;
+      }
+      .si_revanced_auto.si_revanced_drop,
+      svg.si_revanced:hover .si_revanced_replay.si_revanced_drop {
+        animation: si_revanced_fall .8s ease-in-out;
+      }
+      svg.si_revanced:hover .si_revanced_auto { transform: none !important }
+      @keyframes si_revanced_catch {
+        0%, 17% { transform: translateY(0) scale(1,1) }
+        41% { transform: translateY(.5px) scale(1.065,.86) }
+        60% { transform: translateY(-.17px) scale(.975,1.033) }
+        77% { transform: translateY(.08px) scale(1.018,.974) }
+        94%, 100% { transform: translateY(0) scale(1,1) }
+      }
+      @keyframes si_revanced_fall {
+        0% { transform: translateY(-.9px) scale(.62,.48); animation-timing-function: ease-in }
+        30% { transform: translateY(1.66px) scale(.83,1.08); animation-timing-function: ease-out }
+        39% { transform: translateY(3.4px) scale(1.055,.85) }
+        64% { transform: translateY(-.95px) scale(.93,1.032) }
+        80% { transform: translateY(.59px) scale(1.016,.954) }
+        91% { transform: translateY(-.17px) scale(.99,1.01) }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_revanced_auto si_revanced_v">
+    <g class="si_revanced_replay si_revanced_v">
+      <path fill="#167AF3" d="M2.93 1.85C1.91 1.85 1.26 2.92 1.7 3.83L10.06 21C10.85 22.6 13.15 22.6 13.94 21L22.3 3.83C22.74 2.92 22.09 1.85 21.07 1.85C20.53 1.85 20.06 2.15 19.83 2.64L12.33 18.27Q12 18.95 11.67 18.27L4.17 2.64C3.94 2.15 3.47 1.85 2.93 1.85Z"/>
+    </g>
+  </g>
+  <g class="si_revanced_auto si_revanced_drop">
+    <g class="si_revanced_replay si_revanced_drop">
+      <path fill="#43AAF9" d="M7.06 1.85H16.94C17.72 1.85 18.19 2.69 17.81 3.36L12.87 12.02C12.48 12.7 11.52 12.7 11.13 12.02L6.19 3.36C5.81 2.69 6.28 1.85 7.06 1.85Z"/>
+    </g>
+  </g>
+</svg>

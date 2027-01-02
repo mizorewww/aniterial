@@ -2577,5 +2577,6 @@ const simpleIcons = {
 "si_retool":{"title":"Retool","slug":"retool","hex":"3D3D3D","source":"https://retool.com","group":8,"jelly":"Board"},
 "si_retroachievements":{"title":"Retro Achievements","slug":"retroachievements","hex":"1065DF","source":"https://github.com/RetroAchievements/RAWeb/blob/0eddbe33a61492f7dacc3d8a7d4db5f90c9a0919/public/assets/images/favicon.webp","group":5,"jelly":"Medal"},
 "si_retroarch":{"title":"RetroArch","slug":"retroarch","hex":"000000","source":"https://github.com/libretro/RetroArch/blob/b01aabf7d1f025999ad0f7812e6e6816d011e631/media/retroarch.svg","group":8,"jelly":"Monitor"},
-"si_retropie":{"title":"RetroPie","slug":"retropie","hex":"CC0000","source":"https://github.com/RetroPie/RetroPie-Docs/blob/c4e882bd2c9d740c591ff346e07a4a4cb536ca93/images/logo.svg","group":1,"jelly":"Memory"}
+"si_retropie":{"title":"RetroPie","slug":"retropie","hex":"CC0000","source":"https://github.com/RetroPie/RetroPie-Docs/blob/c4e882bd2c9d740c591ff346e07a4a4cb536ca93/images/logo.svg","group":1,"jelly":"Memory"},
+"si_revanced":{"title":"ReVanced","slug":"revanced","hex":"9ED5FF","source":"https://revanced.app","group":5,"jelly":"Chevron"}
 }
