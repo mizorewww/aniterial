@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_producthunt" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_producthunt_pulse, .si_producthunt_pulse > g,
+    .si_producthunt_launch, .si_producthunt_launch > g,
+    .si_producthunt_rim, .si_producthunt_rim > g { transform-origin: 12px 12px }
+    .si_producthunt_jet, .si_producthunt_jet > g { transform-origin: 9.1px 19px }
+    .si_producthunt_jet { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_producthunt_pulse, svg.si_producthunt:hover .si_producthunt_pulse > g {
+        animation: si_producthunt_press 750ms ease-in-out;
+      }
+      .si_producthunt_rim, svg.si_producthunt:hover .si_producthunt_rim > g {
+        animation: si_producthunt_recoil 800ms ease-in-out;
+      }
+      .si_producthunt_launch, svg.si_producthunt:hover .si_producthunt_launch > g {
+        animation: si_producthunt_liftoff 800ms ease-in-out;
+      }
+      .si_producthunt_jet, svg.si_producthunt:hover .si_producthunt_jet > g {
+        opacity: 0;
+        animation: si_producthunt_thrust 800ms ease-in-out;
+      }
+      svg.si_producthunt:hover .si_producthunt_auto { transform: none !important }
+      svg.si_producthunt:hover .si_producthunt_jet { opacity: 1 !important }
+      @keyframes si_producthunt_press {
+        0%, 100% { transform: translateY(0) scale(1, 1) }
+        21% { transform: translateY(1.55px) scale(1.065, .85) }
+        37% { transform: translateY(-.46px) scale(.935, 1.035) }
+        53% { transform: translateY(-1.1px) scale(.95, .965) }
+        68% { transform: translateY(.8px) scale(1.045, .93) }
+        84% { transform: translateY(-.2px) scale(.99, 1.017) }
+      }
+      @keyframes si_producthunt_recoil {
+        0%, 100% { transform: translateY(0) }
+        19% { transform: translateY(1.55px) }
+        42% { transform: translateY(-.78px) }
+        64% { transform: translateY(.78px) }
+        80% { transform: translateY(-.3px) }
+        91% { transform: translateY(.09px) }
+      }
+      @keyframes si_producthunt_liftoff {
+        0%, 100% { transform: translateY(0) rotate(0deg) scale(1, 1) }
+        23% { transform: translateY(.83px) rotate(-3deg) scale(1.06, .91) }
+        43% { transform: translateY(-2.45px) rotate(3deg) scale(.94, 1.085) }
+        51% { transform: translateY(-2.19px) rotate(4deg) scale(.98, 1.025) }
+        69% { transform: translateY(.72px) rotate(-3deg) scale(1.06, .92) }
+        83% { transform: translateY(-.35px) rotate(1.5deg) scale(.978, 1.032) }
+        93% { transform: translateY(.1px) rotate(-.5deg) scale(1.006, .994) }
+      }
+      @keyframes si_producthunt_thrust {
+        0%, 33% { opacity: 0; transform: translateY(-.55px) scale(.6, .12) }
+        43% { opacity: 1; transform: translateY(0) scale(1, 1) }
+        51% { opacity: 1; transform: translateY(.28px) scale(.94, .76) }
+        60%, 100% { opacity: 0; transform: translateY(.92px) scale(.5, .25) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_producthunt_edge">
+      <circle cx="12" cy="12" r="10.45"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_producthunt_pulse si_producthunt_auto">
+    <g>
+      <g clip-path="url(#si_producthunt_edge)">
+        <path fill="#ff6039" d="M0 0h24v24H0z"/>
+        <g class="si_producthunt_rim si_producthunt_auto">
+          <g>
+            <path fill="#f04226" d="M0 14.2C3.55 18.48 7.44 20.3 12 20.3S20.45 18.48 24 14.2V27H0Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_producthunt_jet si_producthunt_auto">
+        <g>
+          <rect x="8.38" y="16.6" width="1.44" height="2.4" rx=".72" fill="#ffdb9e"/>
+        </g>
+      </g>
+      <g class="si_producthunt_launch si_producthunt_auto">
+        <g>
+          <path fill="#fff" fill-rule="evenodd" d="M8.92 6.65H13.36C15.48 6.65 17.18 8.27 17.18 10.4C17.18 12.51 15.48 14.12 13.36 14.12H10.4V16.72Q10.4 17.4 9.72 17.4H8.68Q8 17.4 8 16.72V7.57Q8 6.65 8.92 6.65ZM10.4 9V11.8H13.28C14.12 11.8 14.77 11.2 14.77 10.4C14.77 9.6 14.12 9 13.28 9Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
