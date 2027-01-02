@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_resurrectionremixos" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_resurrectionremixos_swipe {
+        from { stroke-dashoffset: 20.5 }
+        to { stroke-dashoffset: 0 }
+      }
+      @keyframes si_resurrectionremixos_lead {
+        0%   { transform: translate(0,0) scale(.88,.88) }
+        12%  { transform: translate(-.4px,.46px) scale(.78,.82) }
+        30%  { transform: translate(0,0) scale(.98,1.04) }
+        45%  { transform: translate(.38px,-.65px) scale(1.017,1.07) }
+        63%  { transform: translate(-.25px,.2px) scale(.933,.983) }
+        81%  { transform: translate(.1px,-.15px) scale(1.016,1.023) }
+        100% { transform: translate(0,0) scale(1,1) }
+      }
+      @keyframes si_resurrectionremixos_chase {
+        0%,18% { transform: translate(0,0) scale(.86,.86) }
+        30%    { transform: translate(-.53px,.72px) scale(.76,.77) }
+        48%    { transform: translate(0,0) scale(.97,.93) }
+        60%    { transform: translate(.47px,-.46px) scale(1.018,1.008) }
+        75%    { transform: translate(-.3px,.49px) scale(.923,.949) }
+        88%    { transform: translate(.13px,-.09px) scale(1.022,1.009) }
+        100%   { transform: translate(0,0) scale(1,1) }
+      }
+      .si_resurrectionremixos_first {
+        --si_resurrectionremixos_motion: si_resurrectionremixos_lead 720ms ease-in-out;
+        transform-origin: 2.8px 15.4px;
+      }
+      .si_resurrectionremixos_second {
+        --si_resurrectionremixos_motion: si_resurrectionremixos_chase 800ms ease-in-out;
+        transform-origin: 6.8px 18.6px;
+      }
+      .si_resurrectionremixos_first > g, .si_resurrectionremixos_second > g { transform-origin: inherit }
+      .si_resurrectionremixos_ink1 { --si_resurrectionremixos_motion: si_resurrectionremixos_swipe 344ms cubic-bezier(.5,0,.43,1) backwards }
+      .si_resurrectionremixos_ink2 { --si_resurrectionremixos_motion: si_resurrectionremixos_swipe 327ms cubic-bezier(.5,0,.43,1) 170ms backwards }
+      .si_resurrectionremixos_play, svg.si_resurrectionremixos:hover .si_resurrectionremixos_play > g {
+        animation: var(--si_resurrectionremixos_motion);
+      }
+      svg.si_resurrectionremixos:hover .si_resurrectionremixos_play { transform: none !important; stroke-dashoffset: 0 !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_resurrectionremixos_upper" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_resurrectionremixos_play si_resurrectionremixos_ink1">
+        <g>
+          <path d="M2.8 15.4 9.2 7.8Q10.8 6 14.4 6H22" fill="none" stroke="white" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" pathLength="24" stroke-dasharray="26 44"/>
+        </g>
+      </g>
+    </mask>
+    <mask id="si_resurrectionremixos_lower" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_resurrectionremixos_play si_resurrectionremixos_ink2">
+        <g>
+          <path d="M6.8 18.6 11.4 13.1Q13 11.2 16.5 11.2H22" fill="none" stroke="white" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" pathLength="24" stroke-dasharray="26 44"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_resurrectionremixos_play si_resurrectionremixos_first">
+    <g>
+      <path fill="#16C994" mask="url(#si_resurrectionremixos_upper)" d="M1.85 15.04 7.8 7.85C9.81 5.42 11.46 4.5 14.5 4.5H21.63C22.34 4.5 22.68 5.02 22.4 5.65 21.85 6.94 21.1 7.55 19.99 7.55H15.09C12.95 7.55 11.85 7.98 10.56 9.53L5.51 15.63C4.69 16.61 3.29 16.66 2 16.26 1.43 16.08 1.37 15.62 1.85 15.04Z"/>
+    </g>
+  </g>
+  <g class="si_resurrectionremixos_play si_resurrectionremixos_second">
+    <g>
+      <path fill="#009578" mask="url(#si_resurrectionremixos_lower)" d="M5.84 18.1 10.1 12.95C11.96 10.7 13.68 9.7 16.4 9.7H21.63C22.34 9.7 22.68 10.22 22.4 10.85 21.85 12.14 21.1 12.75 19.99 12.75H16.8C14.72 12.75 13.85 13.41 12.71 14.79L9.46 18.71C8.69 19.64 7.3 19.74 6 19.32 5.43 19.14 5.36 18.68 5.84 18.1Z"/>
+    </g>
+  </g>
+</svg>
