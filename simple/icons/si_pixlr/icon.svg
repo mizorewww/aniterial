@@ -37,6 +37,9 @@
     }
   </style>
   <defs>
+    <clipPath id="si_pixlr_inkClip" clipPathUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="11.2"/>
+    </clipPath>
     <mask id="si_pixlr_rim" maskUnits="userSpaceOnUse" x="-16" y="-16" width="56" height="56" style="mask-type:alpha">
       <circle cx="12" cy="12" r="10.5" fill="#fff"/>
     </mask>
@@ -44,15 +47,17 @@
   <g class="si_pixlr_disc">
     <g class="si_pixlr_discReplay">
       <g mask="url(#si_pixlr_rim)">
-        <rect x="-3" y="-3" width="30" height="30" fill="#1BB8D9"/>
+        <circle cx="12" cy="12" r="11.15" fill="#1BB8D9"/>
         <g class="si_pixlr_glint">
           <g class="si_pixlr_glintReplay">
             <path fill="#FFC647" d="M10.15 10.14C10.3 7.76 11.93 6.03 13.5 6.03C15.41 6.03 16.18 8.18 15.21 9.82C14.68 7.39 12.12 7.91 10.15 10.14Z"/>
           </g>
         </g>
-        <g class="si_pixlr_ink">
-          <g class="si_pixlr_inkReplay">
-            <path fill="none" stroke="#fff" stroke-width="2.34" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="102 125" d="M-1.4 8.34C1.95 11.3 5.56 12.91 9.6 12.91C13.07 12.91 16.08 11.22 16.08 8.41C16.08 6.85 15.04 5.64 13.5 5.64C11.61 5.64 9.69 7.46 9.69 10.89C9.69 15.19 10.52 19.52 12.71 25.1"/>
+        <g clip-path="url(#si_pixlr_inkClip)">
+          <g class="si_pixlr_ink">
+            <g class="si_pixlr_inkReplay">
+              <path fill="none" stroke="#fff" stroke-width="2.34" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="102 125" d="M-1.4 8.34C1.95 11.3 5.56 12.91 9.6 12.91C13.07 12.91 16.08 11.22 16.08 8.41C16.08 6.85 15.04 5.64 13.5 5.64C11.61 5.64 9.69 7.46 9.69 10.89C9.69 15.19 10.52 19.52 12.71 25.1"/>
+            </g>
           </g>
         </g>
       </g>
