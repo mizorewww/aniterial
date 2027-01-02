@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sessionize" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Sessionize">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_sessionize_plate, .si_sessionize_plate > g {
+        transform-origin: 12px 12px;
+        --si_sessionize_motion: si_sessionize_bounce 740ms;
+      }
+      .si_sessionize_horn, .si_sessionize_horn > g {
+        transform-origin: 7px 17px;
+        --si_sessionize_motion: si_sessionize_flare 750ms;
+      }
+      .si_sessionize_bell, .si_sessionize_bell > g {
+        transform-origin: 22.5px 1.5px;
+        --si_sessionize_motion: si_sessionize_call 770ms;
+      }
+      .si_sessionize_core, .si_sessionize_core > g {
+        transform-origin: 17.65px 6.35px;
+        --si_sessionize_motion: si_sessionize_pulse 800ms;
+      }
+      .si_sessionize_load, svg.si_sessionize:hover .si_sessionize_load > g {
+        animation: var(--si_sessionize_motion) cubic-bezier(.4,0,.22,1);
+      }
+      svg.si_sessionize:hover .si_sessionize_load { transform: none !important }
+      @keyframes si_sessionize_bounce {
+        0%, 100% { transform: none }
+        22% { transform: translate(-.09px,.09px) rotate(1.1deg) scale(1.022,.961) }
+        40% { transform: translate(.18px,-.18px) rotate(-1.5deg) scale(.984,1.026) }
+        59% { transform: translate(-.2px,.2px) rotate(1.2deg) scale(1.024,.964) }
+        79% { transform: rotate(-.6deg) scale(.992,1.012) }
+      }
+      @keyframes si_sessionize_flare {
+        0%, 100% { transform: rotate(45deg) scale(1) rotate(-45deg) }
+        17% { transform: rotate(45deg) scale(.81,1.024) rotate(-45deg) }
+        34% { transform: rotate(45deg) scale(1.15,.98) rotate(-45deg) }
+        53% { transform: rotate(45deg) scale(.91,.934) rotate(-45deg) }
+        72% { transform: rotate(45deg) scale(1.055,1.012) rotate(-45deg) }
+        87% { transform: rotate(45deg) scale(.985,.994) rotate(-45deg) }
+      }
+      @keyframes si_sessionize_call {
+        0%, 100% { transform: scale(1) }
+        19% { transform: scale(.91) }
+        37% { transform: scale(1.14) }
+        53% { transform: scale(.885) }
+        69% { transform: scale(1.045) }
+        85% { transform: scale(.98) }
+      }
+      @keyframes si_sessionize_pulse {
+        0%, 100% { transform: none }
+        22% { transform: translate(-.18px,.18px) scale(.72) }
+        40% { transform: translate(.39px,-.39px) scale(1.32) }
+        56% { transform: translate(-.28px,.28px) scale(.8) }
+        71% { transform: translate(.16px,-.16px) scale(1.13) }
+        86% { transform: scale(.94) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_sessionize_bleed">
+      <path d="M.8 .8H12A11.2 11.2 0 0 1 23.2 12V23.2H.8Z"/>
+    </clipPath>
+    <mask id="si_sessionize_edge" maskUnits="userSpaceOnUse" x="-8" y="-8" width="40" height="40" mask-type="alpha">
+      <path fill="#fff" d="M4.05 1.5H12A10.5 10.5 0 0 1 22.5 12V19.95A2.55 2.55 0 0 1 19.95 22.5H4.05A2.55 2.55 0 0 1 1.5 19.95V4.05A2.55 2.55 0 0 1 4.05 1.5Z"/>
+    </mask>
+  </defs>
+  <g class="si_sessionize_load si_sessionize_plate">
+    <g>
+      <g mask="url(#si_sessionize_edge)" clip-path="url(#si_sessionize_bleed)">
+        <rect x=".8" y=".8" width="22.4" height="22.4" fill="#10b490"/>
+        <g class="si_sessionize_load si_sessionize_horn">
+          <g>
+            <path fill="#fff" d="M5.16 16.88 12.82-.28Q13.7-.28 13.98 .91C15.04 5.52 18.48 8.96 23.09 10.02Q24.28 10.3 24.28 11.2L11.54 16.89Q11.16 17.06 11.53 17.25C13.48 18.3 14.25 20.03 14.25 22.6V25.2H11.52V22.6C11.52 19.84 10.2 19 6.82 19C5.56 19 4.98 18.42 4.98 17.51Q4.98 17.28 5.16 16.88Z"/>
+            <g class="si_sessionize_load si_sessionize_bell">
+              <g>
+                <path fill="#00785f" d="M11.77-.1C12.52 6.5 17.5 11.48 24.1 12.23C24.1 5.43 18.57-.1 11.77-.1Z"/>
+                <g class="si_sessionize_load si_sessionize_core">
+                  <g>
+                    <ellipse fill="#ff803f" cx="17.65" cy="6.35" rx="1.95" ry="1" transform="rotate(45 17.65 6.35)"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
