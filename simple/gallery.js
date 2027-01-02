@@ -2458,5 +2458,6 @@ const simpleIcons = {
 "si_qbittorrent":{"title":"qbittorrent","slug":"qbittorrent","hex":"2F67BA","source":"https://github.com/qbittorrent/qBittorrent/blob/73028f9930d9ab9d89edb60ed4aedb66d75669d9/src/icons/qbittorrent-tray-light.svg","group":5,"jelly":"Download"},
 "si_qdrant":{"title":"Qdrant","slug":"qdrant","hex":"DC244C","source":"https://qdrant.tech/img/brand-resources-logos/qdrant-brandmark-white.svg","guidelines":"https://qdrant.tech/brand-resources/","group":1,"jelly":"Model"},
 "si_qemu":{"title":"QEMU","slug":"qemu","hex":"FF6600","source":"https://wiki.qemu.org/Logo","group":2,"jelly":"Flame"},
-"si_qgis":{"title":"QGIS","slug":"qgis","hex":"589632","source":"https://www.qgis.org/en/site/getinvolved/styleguide.html","guidelines":"https://www.qgis.org/en/site/getinvolved/styleguide.html","group":4,"jelly":"Location"}
+"si_qgis":{"title":"QGIS","slug":"qgis","hex":"589632","source":"https://www.qgis.org/en/site/getinvolved/styleguide.html","guidelines":"https://www.qgis.org/en/site/getinvolved/styleguide.html","group":4,"jelly":"Location"},
+"si_qi":{"title":"Qi","slug":"qi","hex":"000000","source":"https://www.wirelesspowerconsortium.com/knowledge-base/retail/qi-logo-guidelines-and-artwork.html","guidelines":"https://www.wirelesspowerconsortium.com/knowledge-base/retail/qi-logo-guidelines-and-artwork.html","group":8,"jelly":"Bolt"}
 }
