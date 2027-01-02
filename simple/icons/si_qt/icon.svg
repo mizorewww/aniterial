@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qt" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Qt">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_qt_open {
+        0%   { transform: scale(.76,.83) }
+        14%  { transform: scale(.92,.72) }
+        37%  { transform: scale(1.035,1.085) }
+        60%  { transform: scale(.982,.962) }
+        81%  { transform: scale(1.008,1.014) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_qt_write {
+        0%   { stroke-dashoffset: var(--si_qt_length); opacity: 0 }
+        5%   { opacity: 1 }
+        100% { stroke-dashoffset: 0; opacity: 1 }
+      }
+      @keyframes si_qt_cross {
+        0%   { transform: scaleX(.12) rotate(-25deg); opacity: 0 }
+        10%  { opacity: 1 }
+        49%  { transform: scaleX(1.12) rotate(8deg) }
+        75%  { transform: scaleX(.94) rotate(-4deg) }
+        100% { transform: scaleX(1) rotate(0deg) }
+      }
+      .si_qt_panel, .si_qt_panel > g { transform-origin: 12px 12px }
+      .si_qt_panel, svg.si_qt:hover .si_qt_panel > g { animation: si_qt_open 730ms ease-in-out }
+      .si_qt_bowl { --si_qt_length: 24px; --si_qt_time: 340ms 24ms }
+      .si_qt_tail { --si_qt_length: 2.8px; --si_qt_time: 125ms 336ms }
+      .si_qt_stem { --si_qt_length: 8.8px; --si_qt_time: 205ms 398ms }
+      .si_qt_pen, svg.si_qt:hover .si_qt_pen > path {
+        animation: si_qt_write var(--si_qt_time) cubic-bezier(.34,.05,.54,1) backwards;
+      }
+      .si_qt_bar, .si_qt_bar > path { transform-origin: 16.3px 9.9px }
+      .si_qt_bar, svg.si_qt:hover .si_qt_bar > path {
+        animation: si_qt_cross 240ms 560ms ease-in-out backwards;
+      }
+      svg.si_qt:hover .si_qt_panel, svg.si_qt:hover .si_qt_bar { transform: none !important }
+      svg.si_qt:hover .si_qt_pen, svg.si_qt:hover .si_qt_bar { opacity: 1 !important; stroke-dashoffset: 0 !important }
+    }
+  </style>
+  <g class="si_qt_panel">
+    <g>
+      <path fill="#38C74E" d="M1.5 18.44V7.72Q1.5 7.27 1.82 6.95L4.2 4.57Q4.52 4.25 4.97 4.25H20.87Q22.5 4.25 22.5 5.88V16.28Q22.5 16.73 22.18 17.05L20.79 18.44Z"/>
+      <path fill="#00BA92" d="M1.5 18.3H20.93L19.8 19.43Q19.48 19.75 19.03 19.75H3.1Q1.5 19.75 1.5 18.3Z"/>
+      <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9">
+        <g class="si_qt_pen si_qt_bowl">
+          <path stroke-dasharray="24 40" d="M10.62 14.67C10.18 15 9.59 15.15 8.9 15.15C6.75 15.15 5.98 13.88 5.98 11.35S6.75 7.55 8.9 7.55S11.82 8.82 11.82 11.35C11.82 13 11.48 14.04 10.62 14.67Z"/>
+        </g>
+        <g class="si_qt_pen si_qt_tail">
+          <path stroke-dasharray="2.8 12" d="M10.62 14.67L12.06 16.88"/>
+        </g>
+        <g class="si_qt_pen si_qt_stem">
+          <path stroke-dasharray="8.8 16" d="M16.3 7.96V13.29C16.3 14.83 16.91 15.41 18.32 15.02"/>
+        </g>
+        <g class="si_qt_bar">
+          <path stroke-width="1.75" d="M15.14 9.9H18.24"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
