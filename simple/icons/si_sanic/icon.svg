@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sanic" width="128" height="128" viewBox="0 0 24 24">
+  <title>Sanic</title>
+  <style>
+    .si_sanic_guide {opacity:0}
+    @media (prefers-reduced-motion: no-preference) {
+      .si_sanic_auto,.si_sanic_replay {transform-origin:var(--si_sanic_pivot,12px 12px)}
+      .si_sanic_auto,svg.si_sanic:hover .si_sanic_replay {animation:var(--si_sanic_motion) backwards}
+      svg.si_sanic:hover .si_sanic_auto {transform:none!important;opacity:1!important;stroke-dashoffset:0!important;stroke-width:inherit!important}
+      svg.si_sanic:hover .si_sanic_guide > g {opacity:0}
+      @keyframes si_sanic_bounce {
+        0%,100% {transform:scale(1)}
+        13% {transform:scale(1.064,.89)}
+        32% {transform:scale(.966,1.054)}
+        55% {transform:scale(1.035,.974)}
+        74% {transform:scale(.98,1.021)}
+        88% {transform:scale(1.009,.992)}
+      }
+      @keyframes si_sanic_preview {
+        0%,76% {opacity:.4}
+        100% {opacity:0}
+      }
+      @keyframes si_sanic_send {
+        0% {transform:translateX(0) scale(1)}
+        34% {transform:translateX(1.14px) scale(.8,1.26)}
+        65% {transform:translateX(-.06px) scale(1.13,.82)}
+        86% {transform:translateX(.09px) scale(.94,1.07)}
+        100% {transform:translateX(0) scale(1)}
+      }
+      @keyframes si_sanic_launch {
+        0% {transform:scale(.25,.8);opacity:0}
+        28% {opacity:1}
+        66% {transform:scale(1.025,.92)}
+        84% {transform:scale(.962,1.11)}
+        100% {transform:scale(1)}
+      }
+      @keyframes si_sanic_turn {
+        0% {stroke-dashoffset:13;opacity:0;stroke-width:1.55}
+        5% {opacity:1}
+        42% {stroke-width:2.02}
+        88% {stroke-width:1.49}
+        100% {stroke-dashoffset:0;stroke-width:1.55}
+      }
+      @keyframes si_sanic_receive {
+        0% {transform:translateX(.45px) scale(.4,.72);opacity:0}
+        11% {opacity:1}
+        29% {transform:translateX(-1.08px) scale(1.25,.79)}
+        54% {transform:translateX(.12px) scale(.84,1.2)}
+        75% {transform:translateX(-.14px) scale(1.065,.95)}
+        100% {transform:translateX(0) scale(1)}
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_sanic_auto" style="--si_sanic_motion:si_sanic_bounce 745ms ease-in-out">
+    <g class="si_sanic_replay">
+      <circle cx="12" cy="12" r="10.45" fill="#ff2066"/>
+      <g fill="none" stroke="#fff" stroke-width="1.55" stroke-linecap="round">
+        <g class="si_sanic_auto si_sanic_guide" style="--si_sanic_motion:si_sanic_preview 555ms linear">
+          <g class="si_sanic_replay">
+            <path d="M14.65 8h-3M8.55 8H8a2 2 0 0 0 0 4h4.45M15.55 12H16a2 2 0 0 1 0 4h-5.5" stroke-width="1.38"/>
+          </g>
+        </g>
+        <g class="si_sanic_auto" style="--si_sanic_pivot:17.95px 8px;--si_sanic_motion:si_sanic_send 186ms ease-in-out">
+          <g class="si_sanic_replay"><path d="M18.15 8h-.4"/></g>
+        </g>
+        <g class="si_sanic_auto" style="--si_sanic_pivot:14.65px 8px;--si_sanic_motion:si_sanic_launch 154ms 84ms ease-out">
+          <g class="si_sanic_replay"><path d="M14.65 8h-3"/></g>
+        </g>
+        <g class="si_sanic_auto" stroke-dasharray="13 32" style="--si_sanic_motion:si_sanic_turn 212ms 174ms cubic-bezier(.4,.21,.72,.61)">
+          <g class="si_sanic_replay"><path d="M8.55 8H8a2 2 0 0 0 0 4h4.45"/></g>
+        </g>
+        <g class="si_sanic_auto" stroke-dasharray="13 32" style="--si_sanic_motion:si_sanic_turn 166ms 383ms linear">
+          <g class="si_sanic_replay"><path d="M15.55 12H16a2 2 0 0 1 0 4h-5.5"/></g>
+        </g>
+        <g class="si_sanic_auto" style="--si_sanic_pivot:6.65px 16px;--si_sanic_motion:si_sanic_receive 266ms 534ms ease-in-out">
+          <g class="si_sanic_replay"><path d="M7.35 16H5.95"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
