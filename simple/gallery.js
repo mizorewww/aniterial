@@ -2363,5 +2363,6 @@ const simpleIcons = {
 "si_polkadot":{"title":"Polkadot","slug":"polkadot","hex":"E6007A","source":"https://polkadot.network/brand-assets/","guidelines":"https://polkadot.network/brand-assets/","group":7,"jelly":"Group"},
 "si_poly":{"title":"Poly","slug":"poly","hex":"EB3C00","source":"https://www.poly.com","group":2,"jelly":"Connect"},
 "si_polygon":{"title":"Polygon","slug":"polygon","hex":"7B3FE4","source":"https://www.polygon.technology","guidelines":"https://polygon.technology/brandguidelines","aliases":{"aka":["Matic"]},"group":6,"jelly":"Link"},
-"si_polymerproject":{"title":"Polymer Project","slug":"polymerproject","hex":"FF4470","source":"https://github.com/Polymer/polymer-project.org/blob/3d3e967446858b49a7796676714865ac9b2a5275/app/images/logos/p-logo.svg","group":1,"jelly":"Code"}
+"si_polymerproject":{"title":"Polymer Project","slug":"polymerproject","hex":"FF4470","source":"https://github.com/Polymer/polymer-project.org/blob/3d3e967446858b49a7796676714865ac9b2a5275/app/images/logos/p-logo.svg","group":1,"jelly":"Code"},
+"si_polywork":{"title":"Polywork","slug":"polywork","hex":"543DE0","source":"https://www.polywork.com","group":5,"jelly":"Workspace"}
 }
