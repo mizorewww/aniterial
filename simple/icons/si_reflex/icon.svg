@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_reflex" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Reflex">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_reflex_frame { --si_reflex_motion: si_reflex_press; --si_reflex_pivot: 12px 22.5px }
+      .si_reflex_bar { --si_reflex_motion: si_reflex_push; --si_reflex_pivot: 7.65px 12.45px }
+      .si_reflex_leg { --si_reflex_motion: si_reflex_step; --si_reflex_pivot: 16.35px 14.65px }
+      .si_reflex_auto, svg.si_reflex:hover .si_reflex_replay {
+        transform-origin: var(--si_reflex_pivot);
+        animation: var(--si_reflex_motion) .8s cubic-bezier(.35,0,.25,1);
+      }
+      svg.si_reflex:hover .si_reflex_auto { transform: none !important }
+      @keyframes si_reflex_press {
+        0%, 88%, 100% { transform: scale(1) }
+        16% { transform: scale(1.06,.91) }
+        37% { transform: scale(.96,1.028) }
+        62% { transform: scale(1.024,.963) }
+        76% { transform: scale(.991,1.01) }
+      }
+      @keyframes si_reflex_push {
+        0%, 77%, 100% { transform: scale(1) }
+        18% { transform: scale(.5,1.12) }
+        37% { transform: scale(1.115,.96) }
+        51% { transform: scale(.95,1.046) }
+        63% { transform: scale(1.023,.99) }
+      }
+      @keyframes si_reflex_step {
+        0%, 100% { transform: translate(0,0) scale(1) }
+        18% { transform: translate(-4.35px,-2.45px) scale(1,.85) }
+        37% { transform: translate(1px,-2.45px) scale(1.1,.81) }
+        45% { transform: translate(1.21px,-2.45px) scale(.97,.96); animation-timing-function: ease-in }
+        58% { transform: translate(0,0) scale(.95,1.045) }
+        66% { transform: translate(0,1.22px) scale(1.19,.845) }
+        81% { transform: translate(0,-.49px) scale(.94,1.062) }
+        92% { transform: translate(0,.13px) scale(1.025,.983) }
+      }
+    }
+  </style>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="si_reflex_frame si_reflex_auto" fill="#7055D5">
+    <g class="si_reflex_replay">
+      <g class="si_reflex_bar si_reflex_auto">
+        <g class="si_reflex_replay">
+          <path d="M6.6 10.25H16.35V14.65H6.6Z"/>
+        </g>
+      </g>
+      <path fill="#987BFF" d="M4.55 1.5H19.45Q20.75 1.5 20.75 2.8V9.58Q20.75 10.25 20.08 10.25H16.35V6.25Q16.35 5.9 16 5.9H8Q7.65 5.9 7.65 6.25V21.53Q7.65 22.5 6.68 22.5H4.4Q3.25 22.5 3.25 21.35V2.8Q3.25 1.5 4.55 1.5Z"/>
+      <g class="si_reflex_leg si_reflex_auto">
+        <g class="si_reflex_replay">
+          <path d="M16.35 14.65H20.08Q20.75 14.65 20.75 15.32V21.35Q20.75 22.5 19.6 22.5H17.32Q16.35 22.5 16.35 21.53Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
