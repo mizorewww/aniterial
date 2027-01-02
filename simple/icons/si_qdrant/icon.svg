@@ -14,22 +14,25 @@
         0%,100% { transform:translate(0,0) scale(1) }
         12% { transform:translate(.18px,-.24px) scale(1,.954) }
         34% { transform:translate(-1.68px,.7px) scale(.94,1) }
-        57% { transform:translate(0,-.43px) scale(1,1.014) }
-        74% { transform:translate(0,.18px) scale(1,.983) }
-        88% { transform:translate(0,-.06px) scale(1,1.005) }
+        55% { transform:translate(0,-.35px) scale(1,.95) }
+        65% { transform:translate(0,-.52px) scale(1,.9) }
+        82% { transform:translate(0,.218px) scale(1,1.028) }
+        94% { transform:translate(0,-.07px) scale(1,.99) }
       }
       @keyframes si_qdrant_stem {
         0%,100% { transform:translate(0,0) scale(1) }
         13% { transform:translate(-.18px,-.25px) scale(1,.96) }
         39% { transform:translate(1.68px,1.29px) scale(.96,.95) }
-        62% { transform:translate(0,-.38px) scale(1,1.02) }
-        77% { transform:translate(0,.19px) scale(1,.988) }
-        90% { transform:translate(0,-.05px) scale(1,1.003) }
+        55% { transform:translate(0,-.4px) scale(1,.95) }
+        65% { transform:translate(0,-.62px) scale(1,.9) }
+        82% { transform:translate(0,.246px) scale(1,1.028) }
+        94% { transform:translate(0,-.08px) scale(1,.99) }
       }
       @keyframes si_qdrant_roof {
         0%,100% { transform:translateY(0) scale(1) }
         12% { transform:translateY(.65px) scale(1,.89) }
         33% { transform:translateY(-1px) scale(.89,.93) }
+        55% { transform:translateY(.2px) scale(1,.95) }
         65% { transform:translateY(.58px) scale(1,.9) }
         82% { transform:translateY(-.09px) scale(1,1.028) }
         94% { transform:translateY(.04px) scale(1,.99) }
