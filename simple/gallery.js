@@ -2438,5 +2438,6 @@ const simpleIcons = {
 "si_purgecss":{"title":"PurgeCSS","slug":"purgecss","hex":"14161A","source":"https://github.com/FullHuman/purgecss/blob/4e2bf58e218119cc9faf9faa615d62a059bf9d9a/docs/.vuepress/public/safari-pinned-tab.svg","group":8,"jelly":"Terminal"},
 "si_purism":{"title":"Purism","slug":"purism","hex":"2D2D2D","source":"https://puri.sm/pr/images/","group":8,"jelly":"Monitor"},
 "si_pushbullet":{"title":"Pushbullet","slug":"pushbullet","hex":"4AB367","source":"https://www.pushbullet.com/press","group":4,"jelly":"Send"},
-"si_pusher":{"title":"Pusher","slug":"pusher","hex":"300D4F","source":"https://pusher.com","group":6,"jelly":"Columns"}
+"si_pusher":{"title":"Pusher","slug":"pusher","hex":"300D4F","source":"https://pusher.com","group":6,"jelly":"Columns"},
+"si_pwa":{"title":"PWA","slug":"pwa","hex":"5A0FC8","source":"https://github.com/webmaxru/progressive-web-apps-logo/blob/77744cd5c0a4d484bb3d082c6ac458c44202da03/pwalogo-white.svg","guidelines":"https://github.com/webmaxru/progressive-web-apps-logo#readme","aliases":{"aka":["Progressive Web Application"]},"group":6,"jelly":"Workflow"}
 }

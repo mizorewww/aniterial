@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pwa" width="128" height="128" viewBox="0 0 24 24" fill="#896BF4">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pwa_p { --si_pwa_pivot: 4px 12px; --si_pwa_x: -.48px; --si_pwa_y: -2.15px; --si_pwa_delay: 0ms }
+      .si_pwa_w { --si_pwa_pivot: 12px 12px; --si_pwa_x: .46px; --si_pwa_y: -2.8px; --si_pwa_delay: 110ms; --si_pwa_width: .93 }
+      .si_pwa_a { --si_pwa_pivot: 20px 12px; --si_pwa_x: .8px; --si_pwa_y: -2.05px; --si_pwa_delay: 240ms }
+      .si_pwa_load, svg.si_pwa:hover .si_pwa_replay {
+        transform-origin: var(--si_pwa_pivot);
+        animation: si_pwa_install 560ms ease-in-out var(--si_pwa_delay);
+      }
+      svg.si_pwa:hover .si_pwa_load { transform: none !important }
+      @keyframes si_pwa_install {
+        0%, 100% { transform: translate(0,0) scale(1) }
+        14% { transform: translate(0,.66px) scale(var(--si_pwa_width,1.025),.835) }
+        42% { transform: translate(var(--si_pwa_x),var(--si_pwa_y)) scale(.91,1.12) }
+        65% { transform: translate(0,.47px) scale(var(--si_pwa_width,1.035),.882) }
+        82% { transform: translate(0,-.42px) scale(.978,1.043) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pwa_p si_pwa_load">
+    <g class="si_pwa_replay">
+      <path fill-rule="evenodd" d="M1.4 9.1Q1.4 8 2.5 8H4.63C5.85 8 6.69 8.49 7.05 9.34Q7.19 9.65 7.05 10L5.98 12.81Q5.8 13.29 5.14 13.31H3.43V15A1.015 1.015 0 0 1 1.4 15ZM3.43 9.7V11.63H4.52C5.14 11.63 5.54 11.26 5.54 10.66S5.14 9.7 4.52 9.7Z"/>
+    </g>
+  </g>
+  <g class="si_pwa_w si_pwa_load" fill="#733DEB">
+    <g class="si_pwa_replay">
+      <path d="M7.18 13.69L8.22 11Q8.37 10.61 8.55 11L9.35 12.74Q9.47 12.98 9.57 12.71L10.87 8.95C11.19 8.04 12.56 8.04 12.89 8.95L14.15 12.67Q14.24 12.95 14.36 12.67L15.97 8.68Q16.25 8 16.99 8H17.55Q17.99 8 17.81 8.43L15.04 15.17C14.56 16.33 13.07 16.31 12.67 15.15L11.98 12.8Q11.86 12.45 11.74 12.8L10.91 15.15C10.52 16.28 8.65 16.31 8.08 15.37L7.24 14.22Q7.07 14.01 7.18 13.69Z"/>
+    </g>
+  </g>
+  <g class="si_pwa_a si_pwa_load">
+    <g class="si_pwa_replay">
+      <path d="M18.41 10.77Q18.29 10.5 18.41 10.22L19.19 8.29Q19.41 7.75 19.82 8.22Q20.04 8.47 20.2 8.87L22.52 14.58A1.03 1.03 0 0 1 20.62 15.38L20.25 14.48H17.92A.8.8 0 0 1 17.92 12.88H19.32Z"/>
+    </g>
+  </g>
+</svg>
