@@ -2435,5 +2435,6 @@ const simpleIcons = {
 "si_puppet":{"title":"Puppet","slug":"puppet","hex":"FFAE1A","source":"https://puppet.com/company/press-room/","group":2,"jelly":"Branch"},
 "si_puppeteer":{"title":"Puppeteer","slug":"puppeteer","hex":"40B5A4","source":"https://pptr.dev","group":5,"jelly":"Workflow"},
 "si_purescript":{"title":"PureScript","slug":"purescript","hex":"14161A","source":"https://github.com/purescript/logo/tree/1e7a57affdaeaf88ff594c08bd2b5a78fe2ed13c","license":{"type":"CC-BY-4.0"},"group":8,"jelly":"Code"},
-"si_purgecss":{"title":"PurgeCSS","slug":"purgecss","hex":"14161A","source":"https://github.com/FullHuman/purgecss/blob/4e2bf58e218119cc9faf9faa615d62a059bf9d9a/docs/.vuepress/public/safari-pinned-tab.svg","group":8,"jelly":"Terminal"}
+"si_purgecss":{"title":"PurgeCSS","slug":"purgecss","hex":"14161A","source":"https://github.com/FullHuman/purgecss/blob/4e2bf58e218119cc9faf9faa615d62a059bf9d9a/docs/.vuepress/public/safari-pinned-tab.svg","group":8,"jelly":"Terminal"},
+"si_purism":{"title":"Purism","slug":"purism","hex":"2D2D2D","source":"https://puri.sm/pr/images/","group":8,"jelly":"Monitor"}
 }

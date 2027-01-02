@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_purism" viewBox="0 0 24 24" width="128" height="128">
+  <title>Purism</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_purism_frame, .si_purism_replay {
+        transform-origin: 12px 12px;
+      }
+      .si_purism_frame, svg.si_purism:hover .si_purism_replay {
+        animation: si_purism_open 740ms cubic-bezier(.33,0,.28,1);
+      }
+      svg.si_purism:hover .si_purism_frame {
+        transform: none !important;
+      }
+      .si_purism_band, svg.si_purism:hover .si_purism_sweep {
+        animation: si_purism_flow 800ms cubic-bezier(.35,0,.25,1);
+      }
+      @keyframes si_purism_open {
+        0%   { transform: scale(.55,.38) }
+        20%  { transform: scale(1.045,.57) }
+        42%  { transform: scale(.965,1.14) }
+        62%  { transform: scale(1.035,.94) }
+        82%  { transform: scale(.99,1.025) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_purism_flow {
+        0%,8% { stroke-dasharray: 4 80; stroke-dashoffset: 0 }
+        54%   { stroke-dasharray: 26 80; stroke-dashoffset: -20.3 }
+        72%   { stroke-dasharray: 24 80; stroke-dashoffset: -16.4 }
+        87%   { stroke-dasharray: 24.9 80; stroke-dashoffset: -18.2 }
+        100%  { stroke-dasharray: 24.7 80; stroke-dashoffset: -17.7 }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_purism_rim" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <rect x="2.75" y="6.625" width="18.5" height="10.75" rx="1.9" fill="none" stroke="white" stroke-width="2.5"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_purism_frame">
+    <g class="si_purism_replay">
+      <g mask="url(#si_purism_rim)">
+        <rect width="24" height="24" fill="#185BFA"/>
+        <g class="si_purism_band" stroke-dasharray="24.7 80" stroke-dashoffset="-17.7">
+          <g class="si_purism_sweep">
+            <path d="M19.35 17.375H4.65a1.9 1.9 0 0 1-1.9-1.9v-6.95a1.9 1.9 0 0 1 1.9-1.9h14.7a1.9 1.9 0 0 1 1.9 1.9v6.95" fill="none" stroke="#32A7FF" stroke-width="3" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
