@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_saucelabs" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Sauce Labs">
+  <style>
+    .si_saucelabs_spark {opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+      .si_saucelabs_lead,.si_saucelabs_lead>g {transform-origin:8.5px 9.5px}
+      .si_saucelabs_latch,.si_saucelabs_latch>g {transform-origin:15.5px 14.5px}
+      .si_saucelabs_spark,.si_saucelabs_spark>g {transform-origin:19.7px 3.65px}
+      .si_saucelabs_lead,svg.si_saucelabs:hover .si_saucelabs_lead>g {
+        animation:si_saucelabs_engage .8s cubic-bezier(.33,0,.23,1)
+      }
+      .si_saucelabs_latch,svg.si_saucelabs:hover .si_saucelabs_latch>g {
+        animation:si_saucelabs_catch .8s cubic-bezier(.33,0,.23,1)
+      }
+      .si_saucelabs_spark,svg.si_saucelabs:hover .si_saucelabs_spark>g {
+        animation:si_saucelabs_pass .8s ease-out
+      }
+      svg.si_saucelabs:hover .si_saucelabs_spark>g {opacity:0}
+      svg.si_saucelabs:hover .si_saucelabs_spark,
+      svg.si_saucelabs:hover .si_saucelabs_lead,
+      svg.si_saucelabs:hover .si_saucelabs_latch {transform:none!important;opacity:1!important}
+      @keyframes si_saucelabs_engage {
+        0%,87%,100% {transform:translate(0,0) scale(1)}
+        19% {transform:translate(-1.74px,-1.95px) scale(.84,.81);animation-timing-function:cubic-bezier(.53,0,.86,.42)}
+        37% {transform:translate(.45px,.26px) scale(1.035,.96)}
+        46% {transform:translate(.1px,.16px) scale(.93,1.065)}
+        59% {transform:translate(.06px,.05px) scale(1.035,.98)}
+        74% {transform:translate(0,0) scale(.99,1.01)}
+      }
+      @keyframes si_saucelabs_catch {
+        0%,6%,95%,100% {transform:translate(0,0) scale(1)}
+        27% {transform:translate(1.83px,1.72px) scale(.82,.84);animation-timing-function:cubic-bezier(.5,0,.84,.44)}
+        45% {transform:translate(-.52px,-.32px) scale(1.035,.965)}
+        54% {transform:translate(-.12px,-.14px) scale(.94,1.065)}
+        68% {transform:translate(-.04px,-.06px) scale(1.025,.98)}
+        81% {transform:translate(0,0) scale(.99,1.01)}
+      }
+      @keyframes si_saucelabs_pass {
+        0%,45% {transform:translate(-1px,1px) rotate(-25deg) scale(0);opacity:0}
+        50% {opacity:1}
+        62% {transform:translate(0,0) rotate(0) scale(1.12);opacity:1}
+        78% {transform:translate(.45px,-.4px) rotate(10deg) scale(.8);opacity:1}
+        100% {transform:translate(.92px,-.92px) rotate(35deg) scale(0);opacity:0}
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_saucelabs_latch" fill="#00A7B5">
+    <g>
+      <path transform="rotate(180 12 12)" d="M7.7 1.75H14.65C15.37 1.75 15.78 2.32 15.55 3.02L14.33 6.66Q14.2 7.05 13.78 7.05H9.95Q9.57 7.05 9.45 7.42L8.12 11.38Q7.91 12 8.56 12H11.45Q12.2 12 11.96 12.72L10.49 17.06Q10.38 17.4 10.02 17.4H4.35C2.4 17.4 1.12 15.6 1.75 13.74L5.14 3.64Q5.78 1.75 7.7 1.75Z"/>
+    </g>
+  </g>
+  <g class="si_saucelabs_lead" fill="#2DDC90">
+    <g>
+      <path d="M7.7 1.75H14.65C15.37 1.75 15.78 2.32 15.55 3.02L14.33 6.66Q14.2 7.05 13.78 7.05H9.95Q9.57 7.05 9.45 7.42L8.12 11.38Q7.91 12 8.56 12H11.45Q12.2 12 11.96 12.72L10.49 17.06Q10.38 17.4 10.02 17.4H4.35C2.4 17.4 1.12 15.6 1.75 13.74L5.14 3.64Q5.78 1.75 7.7 1.75Z"/>
+    </g>
+  </g>
+  <g class="si_saucelabs_spark" fill="#FFC33D">
+    <g>
+      <path d="M19.43 1.74Q19.7 1.06 19.97 1.74C20.34 2.78 20.57 3.01 21.61 3.38Q22.29 3.65 21.61 3.92C20.57 4.29 20.34 4.52 19.97 5.56Q19.7 6.24 19.43 5.56C19.06 4.52 18.83 4.29 17.79 3.92Q17.11 3.65 17.79 3.38C18.83 3.01 19.06 2.78 19.43 1.74Z"/>
+    </g>
+  </g>
+</svg>
