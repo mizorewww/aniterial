@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qodo" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_qodo_part > g { transform-origin: inherit }
+      .si_qodo_part, svg.si_qodo:hover .si_qodo_part > g {
+        animation: var(--si_qodo_action) .8s cubic-bezier(.32,0,.22,1);
+      }
+      svg.si_qodo:hover .si_qodo_part { transform: none !important; opacity: 1 !important }
+      @keyframes si_qodo_press {
+        0% { transform: scale(.93,.98) }
+        13% { transform: scale(1.04,.91) }
+        30% { transform: scale(.98,1.05) }
+        45% { transform: scale(1.025,.98) }
+        65% { transform: scale(.99,1.01) }
+        87%,100% { transform: scale(1) }
+      }
+      @keyframes si_qodo_open {
+        0%,10% { transform: translateX(2.45px) scale(.74,.88) }
+        31% { transform: translateX(-.5px) scale(.97,1.08) }
+        47% { transform: translateX(.08px) scale(1,.96) }
+        62%,100% { transform: translateX(0) scale(1) }
+      }
+      @keyframes si_qodo_close {
+        0%,13% { transform: translateX(-2.45px) scale(.74,.88) }
+        34% { transform: translateX(.5px) scale(.97,1.08) }
+        50% { transform: translateX(-.08px) scale(1,.96) }
+        65%,100% { transform: translateX(0) scale(1) }
+      }
+      @keyframes si_qodo_insert {
+        0%,26% { transform: scale(0); opacity: 0 }
+        30% { opacity: 1 }
+        45% { transform: scale(1.06) }
+        55% { transform: scale(.96) }
+        68%,100% { transform: scale(1) }
+      }
+      @keyframes si_qodo_underline {
+        0%,43% { transform: rotate(9deg) scale(.01); opacity: 0 }
+        48% { opacity: 1 }
+        72% { transform: rotate(-1deg) scale(1.025) }
+        85% { transform: rotate(1.8deg) scale(.974) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_qodo_part" style="--si_qodo_action:si_qodo_press;transform-origin:11.6px 12px">
+    <g><circle cx="11.6" cy="12" r="10.1" fill="#735DFA"/></g>
+  </g>
+  <g fill="none" stroke="#FFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <g class="si_qodo_part" style="--si_qodo_action:si_qodo_open;transform-origin:6.1px 10.1px">
+      <g><path d="M7.35 7.45 4.8 10.1l2.55 2.65"/></g>
+    </g>
+    <g class="si_qodo_part" style="--si_qodo_action:si_qodo_close;transform-origin:17.1px 10.1px">
+      <g><path d="M15.85 7.45l2.55 2.65-2.55 2.65"/></g>
+    </g>
+    <g class="si_qodo_part" style="--si_qodo_action:si_qodo_insert;transform-origin:12.8px 5.7px">
+      <g><path d="M12.8 5.7 10.4 14.4"/></g>
+    </g>
+    <g class="si_qodo_part" style="--si_qodo_action:si_qodo_underline;transform-origin:5.45px 17.2px">
+      <g><path d="M5.45 17.2 21.7 19.1" stroke="#D6B4FF" stroke-width="1.85"/></g>
+    </g>
+  </g>
+</svg>
