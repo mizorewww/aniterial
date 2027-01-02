@@ -2431,5 +2431,6 @@ const simpleIcons = {
 "si_pubmed":{"title":"PubMed","slug":"pubmed","hex":"326599","source":"https://pubmed.ncbi.nlm.nih.gov","group":5,"jelly":"Knowledge"},
 "si_pug":{"title":"Pug","slug":"pug","hex":"A86454","source":"https://github.com/pugjs/pug-logo/blob/61429fc45b5a411b83bdb5c99a61084d3054d1e6/SVG/pug-final-logo_-mono-64.svg","group":1,"jelly":"Edit"},
 "si_pulumi":{"title":"Pulumi","slug":"pulumi","hex":"8A3391","source":"https://www.pulumi.com","guidelines":"https://www.pulumi.com/brand/","group":7,"jelly":"Model"},
-"si_puma":{"title":"Puma","slug":"puma","hex":"242B2F","source":"https://us.puma.com","group":5,"jelly":"Activity"}
+"si_puma":{"title":"Puma","slug":"puma","hex":"242B2F","source":"https://us.puma.com","group":5,"jelly":"Activity"},
+"si_puppet":{"title":"Puppet","slug":"puppet","hex":"FFAE1A","source":"https://puppet.com/company/press-room/","group":2,"jelly":"Branch"}
 }
