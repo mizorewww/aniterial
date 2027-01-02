@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sharp" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_sharp_crop, svg.si_sharp:hover .si_sharp_crop > g {
+        transform-origin: 8.5px 9px;
+        animation: si_sharp_crop 800ms cubic-bezier(.38,0,.2,1);
+      }
+      .si_sharp_focus, svg.si_sharp:hover .si_sharp_focus > g {
+        transform-origin: 15.5px 8.06px;
+        animation: si_sharp_focus 800ms cubic-bezier(.38,0,.2,1);
+      }
+      svg.si_sharp:hover .si_sharp_crop, svg.si_sharp:hover .si_sharp_focus {
+        transform: none !important;
+      }
+      @keyframes si_sharp_crop {
+        0%   { transform: translate(-2.85px,-2.7px) rotate(7deg) scale(.53,.6); }
+        16%  { transform: translate(-2.5px,-2.45px) rotate(2deg) scale(.72,.81); }
+        36%  { transform: translate(.19px,.15px) rotate(-2deg) scale(1.11,1.07); }
+        49%  { transform: translate(-.5px,-.48px) rotate(1deg) scale(.92,.94); }
+        62%  { transform: translate(.04px,.03px) rotate(0deg) scale(1.03,1.02); }
+        77%, 100% { transform: none; }
+      }
+      @keyframes si_sharp_focus {
+        0%, 12% { transform: translate(2.35px,-2.05px) rotate(7deg) scale(.58,.62); }
+        26%  { transform: translate(2px,-1.9px) rotate(4deg) scale(.78,.76); }
+        48%  { transform: translate(-.13px,.12px) rotate(-2deg) scale(1.08,1.07); }
+        64%  { transform: translate(.42px,-.31px) rotate(1deg) scale(.94,.92); }
+        81%  { transform: translate(-.03px,.02px) rotate(0deg) scale(1.015,1.02); }
+        100% { transform: none; }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_sharp_crop" fill="#99CC00">
+    <g>
+      <path d="M7 4a1.5 1.5 0 0 1 3 0v5c0 .75-.56 1.39-1.3 1.49l-5.4.72a1.5 1.5 0 0 1-.4-2.98l3.66-.49Q7 7.68 7 7.24Z"/>
+    </g>
+  </g>
+  <g class="si_sharp_focus" fill="#9576FF">
+    <g>
+      <path d="M14 3a1.5 1.5 0 0 1 3 0v2.97q0 .38.37.33l3.33-.45a1.5 1.5 0 0 1 .4 2.98l-3.75.5q-.35.05-.35.41v.76a1.5 1.5 0 0 1-3 0v-.37q0-.35-.36-.3l-.4.05a1.5 1.5 0 0 1-.4-2.97l.81-.11q.35-.04.35-.39Z"/>
+    </g>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="si_sharp_crop" fill="#99CC00">
+      <g>
+        <path d="M7 4a1.5 1.5 0 0 1 3 0v5c0 .75-.56 1.39-1.3 1.49l-5.4.72a1.5 1.5 0 0 1-.4-2.98l3.66-.49Q7 7.68 7 7.24Z"/>
+      </g>
+    </g>
+    <g class="si_sharp_focus" fill="#9576FF">
+      <g>
+        <path d="M14 3a1.5 1.5 0 0 1 3 0v2.97q0 .38.37.33l3.33-.45a1.5 1.5 0 0 1 .4 2.98l-3.75.5q-.35.05-.35.41v.76a1.5 1.5 0 0 1-3 0v-.37q0-.35-.36-.3l-.4.05a1.5 1.5 0 0 1-.4-2.97l.81-.11q.35-.04.35-.39Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
