@@ -2513,5 +2513,6 @@ const simpleIcons = {
 "si_rasa":{"title":"Rasa","slug":"rasa","hex":"5A17EE","source":"https://rasa.com","group":6,"jelly":"Reply"},
 "si_raspberrypi":{"title":"Raspberry Pi","slug":"raspberrypi","hex":"A22846","source":"https://www.raspberrypi.org/trademark-rules","guidelines":"https://www.raspberrypi.org/trademark-rules","group":1,"jelly":"Sprout"},
 "si_ratatui":{"title":"Ratatui","slug":"ratatui","hex":"000000","source":"https://github.com/ratatui/ratatui/blob/8e3bd11d60472734cfe0b5221cd3472acb435317/assets/logo-simple.svg","group":8,"jelly":"Terminal"},
-"si_ravelry":{"title":"Ravelry","slug":"ravelry","hex":"EE6E62","source":"https://www.ravelry.com/help/logos","guidelines":"https://www.ravelry.com/help/logos","group":1,"jelly":"Like"}
+"si_ravelry":{"title":"Ravelry","slug":"ravelry","hex":"EE6E62","source":"https://www.ravelry.com/help/logos","guidelines":"https://www.ravelry.com/help/logos","group":1,"jelly":"Like"},
+"si_ray":{"title":"Ray","slug":"ray","hex":"028CF0","source":"https://github.com/ray-project/ray/blob/6522935291caa120e83697c6c9b3a450617c9283/dashboard/client/src/logo.svg","group":5,"jelly":"Branch"}
 }

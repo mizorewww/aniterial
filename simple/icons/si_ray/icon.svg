@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ray" viewBox="0 0 24 24" width="128" height="128" fill="none">
+  <style>
+    .si_ray_node > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_ray_relay {
+        0%,100% { transform: translateX(0) scale(1,1); stroke: #028cf0 }
+        17% { transform: translateX(-.08px) scale(.85,1.12); stroke: #1469eb }
+        39% { transform: translateX(var(--si_ray_kick,.05px)) scale(1.17,.96); stroke: #11c7ff }
+        61% { transform: translateX(-.04px) scale(.94,1.075); stroke: #039cf8 }
+        81% { transform: translateX(.03px) scale(1.035,.985); stroke: #028cf0 }
+      }
+      @keyframes si_ray_transfer {
+        from { stroke-dashoffset: 2.6 }
+        to { stroke-dashoffset: -3.6 }
+      }
+      @keyframes si_ray_fork {
+        from { stroke-dashoffset: 2.6 }
+        to { stroke-dashoffset: -6.8 }
+      }
+      .si_ray_node, svg.si_ray:hover .si_ray_node > g {
+        animation: si_ray_relay 285ms ease-in-out var(--si_ray_at);
+      }
+      .si_ray_link, svg.si_ray:hover .si_ray_link > g {
+        animation: si_ray_transfer 136ms linear var(--si_ray_at);
+      }
+      .si_ray_branch, svg.si_ray:hover .si_ray_branch > g {
+        animation: si_ray_fork 204ms linear var(--si_ray_at);
+      }
+      svg.si_ray:hover .si_ray_node { transform: none !important; stroke: #028cf0 !important }
+      svg.si_ray:hover .si_ray_link, svg.si_ray:hover .si_ray_branch { stroke-dashoffset: 2.6 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke-width="1.65">
+    <path stroke="#065bda" d="M6.45 12h3.5 M14.05 12h3.5 M18.15 10.55l-4.7-4.7 M18.15 13.45l-4.7 4.7"/>
+    <g stroke="#23d2ff" stroke-dasharray="2.5 14" stroke-dashoffset="2.6">
+      <g class="si_ray_link" style="--si_ray_at:68ms"><g><path d="M6.45 12h3.5"/></g></g>
+      <g class="si_ray_link" style="--si_ray_at:208ms"><g><path d="M14.05 12h3.5"/></g></g>
+      <g class="si_ray_branch" style="--si_ray_at:348ms"><g><path d="M18.15 10.55l-4.7-4.7"/></g></g>
+      <g class="si_ray_branch" style="--si_ray_at:378ms"><g><path d="M18.15 13.45l-4.7 4.7"/></g></g>
+    </g>
+  </g>
+  <g stroke="#028cf0" stroke-width="1.5">
+    <g class="si_ray_node" style="transform-origin:4.4px 12px;--si_ray_at:0ms">
+      <g><circle cx="4.4" cy="12" r="2.1"/></g>
+    </g>
+    <g class="si_ray_node" style="transform-origin:12px 12px;--si_ray_at:140ms">
+      <g><circle cx="12" cy="12" r="2.1"/></g>
+    </g>
+    <g class="si_ray_node" style="transform-origin:19.6px 12px;--si_ray_at:280ms">
+      <g><circle cx="19.6" cy="12" r="2.1"/></g>
+    </g>
+    <g transform="rotate(-135 12 4.4)" style="--si_ray_kick:.29px">
+      <g class="si_ray_node" style="transform-origin:12px 4.4px;--si_ray_at:485ms">
+        <g><circle cx="12" cy="4.4" r="2.1"/></g>
+      </g>
+    </g>
+    <g transform="rotate(135 12 19.6)" style="--si_ray_kick:.29px">
+      <g class="si_ray_node" style="transform-origin:12px 19.6px;--si_ray_at:515ms">
+        <g><circle cx="12" cy="19.6" r="2.1"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
