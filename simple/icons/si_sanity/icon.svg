@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sanity" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Sanity">
+  <style>
+    .si_sanity_ink { stroke-dasharray: 1.05 3 }
+    .si_sanity_press, .si_sanity_press > g { transform-origin: 12px 12px }
+    .si_sanity_lift, .si_sanity_lift > g { transform-origin: 21.35px 14.35px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_sanity_ink, svg.si_sanity:hover .si_sanity_ink > path {
+        animation: si_sanity_draw var(--si_sanity_time) cubic-bezier(.24,.1,.66,1) var(--si_sanity_start) backwards;
+      }
+      .si_sanity_press, svg.si_sanity:hover .si_sanity_press > g {
+        animation: si_sanity_press 750ms ease-in-out;
+      }
+      .si_sanity_lift, svg.si_sanity:hover .si_sanity_lift > g {
+        animation: si_sanity_lift 800ms ease-in-out;
+      }
+      svg.si_sanity:hover .si_sanity_ink {
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+      svg.si_sanity:hover .si_sanity_press, svg.si_sanity:hover .si_sanity_lift {
+        transform: none !important;
+      }
+      @keyframes si_sanity_draw {
+        0% { stroke-dashoffset: 1.07; opacity: 0 }
+        6% { opacity: 1 }
+        100% { stroke-dashoffset: 0; opacity: 1 }
+      }
+      @keyframes si_sanity_press {
+        0% { transform: rotate(-4deg) scale(.9,.95) }
+        22% { transform: rotate(1deg) scale(1.02,.98) }
+        43% { transform: rotate(-1deg) scale(.98,1.025) }
+        64% { transform: rotate(.4deg) scale(1,1) }
+        77% { transform: rotate(.8deg) scale(1.035,.92) }
+        89% { transform: rotate(-.9deg) scale(.98,1.045) }
+        100% { transform: rotate(0) scale(1) }
+      }
+      @keyframes si_sanity_lift {
+        0%, 66% { transform: rotate(-6deg) scale(.86) }
+        75% { transform: rotate(5deg) scale(1.16) }
+        84% { transform: rotate(-4deg) scale(.9) }
+        93% { transform: rotate(1.5deg) scale(1.035) }
+        100% { transform: rotate(0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_sanity_press" fill="none" stroke-linecap="round">
+    <g>
+      <g stroke="#f47713" stroke-width="1.82">
+        <g class="si_sanity_ink" style="--si_sanity_start:0ms;--si_sanity_time:55ms">
+          <path pathLength="1" d="M6.2 5 2.55 10.6"/>
+        </g>
+        <g class="si_sanity_ink" style="--si_sanity_start:113ms;--si_sanity_time:63ms">
+          <path pathLength="1" d="M10.3 6.25 3.85 14.95"/>
+        </g>
+        <g class="si_sanity_ink" style="--si_sanity_start:264ms;--si_sanity_time:89ms">
+          <path pathLength="1" d="M17.45 4.1 4 19.75"/>
+        </g>
+        <g class="si_sanity_ink" style="--si_sanity_start:426ms;--si_sanity_time:65ms">
+          <path pathLength="1" d="M21.25 9.65 13.65 18.75"/>
+        </g>
+        <g class="si_sanity_lift">
+          <g>
+            <g class="si_sanity_ink" style="--si_sanity_start:535ms;--si_sanity_time:63ms">
+              <path pathLength="1" d="M21.35 14.35 18.2 19.9"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g stroke="#ffb51d" stroke-width="1.98">
+        <g class="si_sanity_ink" style="--si_sanity_start:49ms;--si_sanity_time:69ms">
+          <path pathLength="1" d="M2.55 10.6 12.1 5.23"/>
+        </g>
+        <g class="si_sanity_ink" style="--si_sanity_start:172ms;--si_sanity_time:86ms">
+          <path pathLength="1" d="M3.85 14.95 20.45 5.6"/>
+        </g>
+        <g class="si_sanity_ink" style="--si_sanity_start:346ms;--si_sanity_time:86ms">
+          <path pathLength="1" stroke-width="2.08" d="M4 19.75 21.25 9.65"/>
+        </g>
+        <g class="si_sanity_ink" style="--si_sanity_start:486ms;--si_sanity_time:55ms">
+          <path pathLength="1" d="M13.65 18.75 21.35 14.35"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
