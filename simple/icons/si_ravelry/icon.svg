@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ravelry" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_ravelry_yarn { stroke-dashoffset:108 }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_ravelry_roll, .si_ravelry_roll > g { transform-origin:12px 12px }
+      .si_ravelry_stem, .si_ravelry_stem > g { transform-origin:12px 10px }
+      .si_ravelry_curl, .si_ravelry_curl > g { transform-origin:11.6px 11px }
+      .si_ravelry_roll, svg.si_ravelry:hover .si_ravelry_roll > g { animation:si_ravelry_roll 750ms ease-in-out }
+      .si_ravelry_stem, svg.si_ravelry:hover .si_ravelry_stem > g { animation:si_ravelry_stem 740ms ease-in-out }
+      .si_ravelry_curl, svg.si_ravelry:hover .si_ravelry_curl > g { animation:si_ravelry_curl 800ms ease-in-out }
+      .si_ravelry_yarn, svg.si_ravelry:hover .si_ravelry_yarn > g { animation:si_ravelry_unwind 800ms ease-in-out }
+      svg.si_ravelry:hover .si_ravelry_auto { transform:none!important }
+      svg.si_ravelry:hover .si_ravelry_yarn { stroke-dashoffset:108!important }
+      @keyframes si_ravelry_roll {
+        0% { transform:rotate(-8deg) scale(.95,1.02) }
+        19% { transform:rotate(-23deg) scale(1.06,.9) }
+        48% { transform:rotate(12deg) scale(.95,1.05) }
+        72% { transform:rotate(-5deg) scale(1.025,.975) }
+        88% { transform:rotate(1.4deg) scale(.99,1.01) }
+        100% { transform:rotate(0) scale(1) }
+      }
+      @keyframes si_ravelry_stem {
+        0% { transform:scale(1) }
+        20% { transform:scale(1.1,.78) }
+        46% { transform:scale(.93,1.12) }
+        70% { transform:scale(1.04,.94) }
+        100% { transform:scale(1) }
+      }
+      @keyframes si_ravelry_curl {
+        0% { transform:rotate(0) scale(1) }
+        16% { transform:rotate(12deg) scale(.85,1.05) }
+        41% { transform:rotate(-7deg) scale(1.06,.95) }
+        60% { transform:rotate(14deg) scale(1.22,.83) }
+        75% { transform:rotate(-13deg) scale(.91,1.11) }
+        89% { transform:rotate(4deg) scale(1.04,.97) }
+        100% { transform:rotate(0) scale(1) }
+      }
+      @keyframes si_ravelry_unwind {
+        0%,8% { stroke-dashoffset:108 }
+        39% { stroke-dashoffset:4 }
+        71%,100% { stroke-dashoffset:108 }
+      }
+    }
+  </style>
+  <g class="si_ravelry_roll si_ravelry_auto">
+    <g>
+      <circle cx="12" cy="12" r="10.4" fill="#f56560"/>
+      <path fill="#dd3d68" d="M1.6 12C3.1 16.3 8.3 19.35 12.8 19.35C17.05 19.35 21.04 16.37 22.4 12A10.4 10.4 0 0 1 1.6 12Z"/>
+      <g class="si_ravelry_yarn">
+        <g>
+          <path fill="none" stroke="#fff" stroke-width="1.15" stroke-linecap="round" pathLength="100" stroke-dasharray="104 220" d="M13.75 9.35C16.65 8.45 19.65 9.85 19.65 12.65C19.65 16.1 14.1 17.05 14.1 14.1C14.1 12 17.05 12.4 17.05 15.3C17.05 17.8 14.4 19.05 11.55 18.8"/>
+        </g>
+      </g>
+      <g class="si_ravelry_stem si_ravelry_auto" fill="#fff">
+        <g>
+          <path d="M9.5 7.75H11.12Q12.1 7.75 12.1 8.73V15.7Q12.1 16.65 11.12 16.65H9.5Q8.5 16.65 8.5 15.7V8.73Q8.5 7.75 9.5 7.75Z"/>
+          <g class="si_ravelry_curl si_ravelry_auto">
+            <g>
+              <path d="M11.35 10.7C11.99 8.64 13.24 7.47 14.88 7.47C17.27 7.47 17.09 11.2 14.65 10.77C13.03 10.49 12.25 11.24 11.83 12.8H11.35Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
