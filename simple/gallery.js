@@ -2532,5 +2532,6 @@ const simpleIcons = {
 "si_readdotcv":{"title":"Read.cv","slug":"readdotcv","hex":"111111","source":"https://read.cv/support/faq","group":8,"jelly":"File"},
 "si_readme":{"title":"ReadMe","slug":"readme","hex":"018EF5","source":"https://readme.com","group":5,"jelly":"Knowledge"},
 "si_reason":{"title":"Reason","slug":"reason","hex":"DD4B39","source":"https://github.com/reasonml/reasonml.github.io/blob/18dc62ad841f0def6551a65e41083c9d5784da93/website/static/img/reason.svg","group":1,"jelly":"Code"},
-"si_reasonstudios":{"title":"Reason Studios","slug":"reasonstudios","hex":"FFFFFF","source":"https://www.reasonstudios.com/press","guidelines":"https://www.reasonstudios.com/press","group":8,"jelly":"Model"}
+"si_reasonstudios":{"title":"Reason Studios","slug":"reasonstudios","hex":"FFFFFF","source":"https://www.reasonstudios.com/press","guidelines":"https://www.reasonstudios.com/press","group":8,"jelly":"Model"},
+"si_recoil":{"title":"Recoil","slug":"recoil","hex":"3578E5","source":"https://recoiljs.org","group":5,"jelly":"Activity"}
 }
