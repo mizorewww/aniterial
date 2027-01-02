@@ -2662,5 +2662,6 @@ const simpleIcons = {
 "si_sailsdotjs":{"title":"Sails.js","slug":"sailsdotjs","hex":"14ACC2","source":"https://sailsjs.com/logos","guidelines":"https://sailsjs.com/logos","group":5,"jelly":"Send"},
 "si_salla":{"title":"Salla","slug":"salla","hex":"BAF3E6","source":"https://brand.salla.com","guidelines":"https://brand.salla.com","group":4,"jelly":"Cart"},
 "si_saltproject":{"title":"Salt Project","slug":"saltproject","hex":"57BCAD","source":"https://saltproject.io","guidelines":"https://gitlab.com/saltstack/open/salt-branding-guide/-/blob/37bbc3a8577be2f44895310c092439472491a8f4/README.md","license":{"type":"Apache-2.0"},"group":5,"jelly":"Link"},
-"si_samsclub":{"title":"Sam's Club","slug":"samsclub","hex":"0067A0","source":"https://www.samsclub.com","group":5,"jelly":"Gem"}
+"si_samsclub":{"title":"Sam's Club","slug":"samsclub","hex":"0067A0","source":"https://www.samsclub.com","group":5,"jelly":"Gem"},
+"si_samsung":{"title":"Samsung","slug":"samsung","hex":"1428A0","source":"https://www.samsung.com/us/about-us/brand-identity/logo/","guidelines":"https://www.samsung.com/us/about-us/brand-identity/logo/","group":5,"jelly":"Columns"}
 }
