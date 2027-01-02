@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qiwi" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="QIWI">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_qiwi_bounce, .si_qiwi_orbit { transform-origin: 10.9px 10.9px }
+      .si_qiwi_sweep { transform-origin: 10.9px 18.2px }
+      .si_qiwi_bounce.si_qiwi_auto, svg.si_qiwi:hover .si_qiwi_bounce.si_qiwi_replay {
+        animation: si_qiwi_bounce 740ms ease-in-out
+      }
+      .si_qiwi_orbit.si_qiwi_auto, svg.si_qiwi:hover .si_qiwi_orbit.si_qiwi_replay {
+        animation: si_qiwi_orbit 750ms ease-in-out
+      }
+      .si_qiwi_sweep.si_qiwi_auto, svg.si_qiwi:hover .si_qiwi_sweep.si_qiwi_replay {
+        animation: si_qiwi_sweep 800ms ease-in-out
+      }
+      svg.si_qiwi:hover .si_qiwi_auto { transform: none !important }
+      @keyframes si_qiwi_bounce {
+        0%, 100% { transform: translateY(0) scale(1,1) }
+        23% { transform: translateY(1.23px) scale(1.06,.85) }
+        48% { transform: translateY(-.45px) scale(.93,1.045) }
+        70% { transform: translateY(.53px) scale(1.036,.935) }
+        86% { transform: translateY(-.15px) scale(.99,1.016) }
+      }
+      @keyframes si_qiwi_orbit {
+        0% { transform: rotate(0deg) }
+        13% { transform: rotate(14deg) }
+        66% { transform: rotate(-381deg) }
+        84% { transform: rotate(-354deg) }
+        100% { transform: rotate(-360deg) }
+      }
+      @keyframes si_qiwi_sweep {
+        0%, 100% { transform: rotate(0deg) scale(1,1) }
+        24% { transform: rotate(12deg) scale(.42,.58) }
+        49% { transform: rotate(-13deg) scale(1.035,1.06) }
+        68% { transform: rotate(4deg) scale(.95,.98) }
+        85% { transform: rotate(-2deg) scale(1.01,1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_qiwi_bounce si_qiwi_auto">
+    <g class="si_qiwi_bounce si_qiwi_replay">
+      <g fill="none">
+        <circle cx="10.9" cy="10.9" r="8.15" stroke="#FFC548" stroke-width="2.3"/>
+        <circle cx="10.9" cy="10.9" r="6.8" stroke="#FF8C19" stroke-width="2.8"/>
+        <g class="si_qiwi_orbit si_qiwi_auto">
+          <g class="si_qiwi_orbit si_qiwi_replay" stroke="#FFF2A8" stroke-width="1.15" stroke-linecap="round">
+            <path d="M15.19 4.99A7.3 7.3 0 0 1 17.67 8.17"/>
+            <path d="M17.54 10.67A6.65 6.65 0 0 1 17.19 13.07"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_qiwi_sweep si_qiwi_auto">
+        <g class="si_qiwi_sweep si_qiwi_replay">
+          <path fill="#F9650D" d="M7.17 17.96C10.48 19.04 12.36 16.27 15.55 17.93C17.64 19.02 19.32 21.04 22.08 20.48C22.49 20.4 22.69 20.9 22.34 21.15C18.34 24.01 12.87 21.65 7 18.33C6.77 18.19 6.9 17.87 7.17 17.96Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
