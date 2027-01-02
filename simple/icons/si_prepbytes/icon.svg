@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_prepbytes" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_prepbytes_disc,.si_prepbytes_rim {transform-origin:12px 12px}
+    .si_prepbytes_p {transform-origin:8.1px 10.6px}
+    .si_prepbytes_b {transform-origin:15.9px 13.1px}
+    @media (prefers-reduced-motion:no-preference) {
+      .si_prepbytes_auto,svg.si_prepbytes:hover .si_prepbytes_replay {
+        animation:var(--si_prepbytes_motion) var(--si_prepbytes_time,800ms) ease-in-out;
+      }
+      svg.si_prepbytes:hover .si_prepbytes_auto {
+        transform:none!important;
+        stroke-dashoffset:2!important;
+      }
+      .si_prepbytes_disc {--si_prepbytes_motion:si_prepbytes_press;--si_prepbytes_time:740ms}
+      .si_prepbytes_rim {--si_prepbytes_motion:si_prepbytes_swing;--si_prepbytes_time:800ms}
+      .si_prepbytes_p {--si_prepbytes_motion:si_prepbytes_lift}
+      .si_prepbytes_b {--si_prepbytes_motion:si_prepbytes_drop}
+      .si_prepbytes_down {--si_prepbytes_motion:si_prepbytes_descend}
+      .si_prepbytes_up {--si_prepbytes_motion:si_prepbytes_ascend}
+      @keyframes si_prepbytes_press {
+        0%,100% {transform:scale(1)}
+        15% {transform:scale(1.05,.89)}
+        40% {transform:scale(.96,1.067)}
+        64% {transform:scale(1.024,.968)}
+        83% {transform:scale(.995,1.012)}
+      }
+      @keyframes si_prepbytes_swing {
+        0% {transform:rotate(0)}
+        25% {transform:rotate(-29deg)}
+        52% {transform:rotate(12deg)}
+        76% {transform:rotate(-4deg)}
+        100% {transform:rotate(0)}
+      }
+      @keyframes si_prepbytes_lift {
+        0% {transform:translateY(1.25px) scale(.95)}
+        12% {transform:translateY(1.62px) scale(1.02,.83)}
+        34% {transform:translateY(-1.52px) scale(.91,1.13)}
+        55% {transform:translateY(.42px) scale(1.04,.93)}
+        73% {transform:translateY(-.16px) scale(.985,1.025)}
+        93%,100% {transform:translateY(0) scale(1)}
+      }
+      @keyframes si_prepbytes_drop {
+        0%,8% {transform:translateY(-1.25px) scale(.95)}
+        20% {transform:translateY(-1.62px) scale(1.02,.83)}
+        42% {transform:translateY(1.52px) scale(.91,1.13)}
+        63% {transform:translateY(-.42px) scale(1.04,.93)}
+        81% {transform:translateY(.16px) scale(.985,1.025)}
+        100% {transform:translateY(0) scale(1)}
+      }
+      @keyframes si_prepbytes_descend {
+        0%,13% {stroke-dashoffset:7.5}
+        37% {stroke-dashoffset:1.05}
+        57% {stroke-dashoffset:2.45}
+        76% {stroke-dashoffset:1.84}
+        94%,100% {stroke-dashoffset:2}
+      }
+      @keyframes si_prepbytes_ascend {
+        0%,21% {stroke-dashoffset:7.5}
+        45% {stroke-dashoffset:1.05}
+        65% {stroke-dashoffset:2.45}
+        84% {stroke-dashoffset:1.84}
+        100% {stroke-dashoffset:2}
+      }
+    }
+  </style>
+  <g class="si_prepbytes_auto si_prepbytes_disc">
+    <g class="si_prepbytes_replay si_prepbytes_disc">
+      <circle cx="12" cy="12" r="10.5" fill="#3072D9"/>
+      <g class="si_prepbytes_auto si_prepbytes_rim">
+        <g class="si_prepbytes_replay si_prepbytes_rim">
+          <path fill="#A58AFF" d="M3.6 17.4C5.6 20.4 8.54 22 12 22S18.4 20.4 20.4 17.4C18 19.59 15.18 20.8 12 20.8S6 19.59 3.6 17.4Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="white" stroke-width="1.36" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="22.6 40" stroke-dashoffset="2">
+    <g class="si_prepbytes_auto si_prepbytes_p">
+      <g class="si_prepbytes_replay si_prepbytes_p">
+        <g class="si_prepbytes_auto si_prepbytes_down">
+          <g class="si_prepbytes_replay si_prepbytes_down">
+            <path d="M5.7 10.6a2.4 2.4 0 0 0 4.8 0a2.4 2.4 0 0 0-4.8 0v6.7"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_prepbytes_auto si_prepbytes_b">
+      <g class="si_prepbytes_replay si_prepbytes_b">
+        <g class="si_prepbytes_auto si_prepbytes_up">
+          <g class="si_prepbytes_replay si_prepbytes_up">
+            <path d="M13.5 13.1a2.4 2.4 0 0 1 4.8 0a2.4 2.4 0 0 1-4.8 0v-6.7"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
