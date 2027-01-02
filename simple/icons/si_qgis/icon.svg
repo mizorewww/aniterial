@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qgis" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_qgis_dial, .si_qgis_dial > g {
+        transform-origin: 11.9px 11.9px;
+      }
+      .si_qgis_tip, .si_qgis_tip > g {
+        transform-origin: 12px 12px;
+      }
+      .si_qgis_tail, .si_qgis_tail > g {
+        transform-origin: 14px 14px;
+      }
+      .si_qgis_dial, svg.si_qgis:hover .si_qgis_dial > g {
+        animation: si_qgis_bearing 740ms cubic-bezier(.34,0,.24,1);
+      }
+      .si_qgis_tip, svg.si_qgis:hover .si_qgis_tip > g {
+        animation: si_qgis_locate 760ms cubic-bezier(.35,0,.23,1);
+      }
+      .si_qgis_tail, svg.si_qgis:hover .si_qgis_tail > g {
+        animation: si_qgis_follow 800ms cubic-bezier(.35,0,.23,1);
+      }
+      svg.si_qgis:hover :is(.si_qgis_dial,.si_qgis_tip,.si_qgis_tail) {
+        transform: none !important;
+      }
+      @keyframes si_qgis_bearing {
+        0%   { transform: rotate(-25deg) scale(.81,.87); }
+        17%  { transform: rotate(-30deg) scale(.82,.76); }
+        43%  { transform: rotate(7deg) scale(.94,.98); }
+        61%  { transform: rotate(-2deg) scale(1.035,.985); }
+        81%  { transform: rotate(.7deg) scale(.99,1.01); }
+        100% { transform: rotate(0deg) scale(1,1); }
+      }
+      @keyframes si_qgis_locate {
+        0%,14% { transform: translate(0,0) scale(1); }
+        36%    { transform: translate(-1.65px,-1.65px) scale(1.12); }
+        55%    { transform: translate(-.53px,-.53px) scale(.94); }
+        72%    { transform: translate(.1px,.1px) scale(1.03); }
+        87%    { transform: translate(-.13px,-.13px) scale(.99); }
+        100%   { transform: translate(0,0) scale(1); }
+      }
+      @keyframes si_qgis_follow {
+        0%,18% { transform: translate(0,0) scale(1); }
+        40%    { transform: translate(-1.07px,-1.07px) scale(.94); }
+        54%    { transform: translate(-.35px,-.35px) scale(1.01); }
+        69%    { transform: translate(.29px,.29px) scale(1.025); }
+        84%    { transform: translate(-.19px,-.19px) scale(.985); }
+        100%   { transform: translate(0,0) scale(1); }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_qgis_dial">
+    <g>
+      <path fill="#54B532" d="M21.8 15.06A10.4 10.4 0 1 0 15.06 21.8Q16.16 21.45 15.37 20.66L13.1 18.39Q12.78 18.07 12.32 18.1A6.21 6.21 0 1 1 18.1 12.32Q18.07 12.78 18.39 13.1L20.66 15.37Q21.45 16.16 21.8 15.06Z"/>
+      <g class="si_qgis_tip">
+        <g>
+          <path fill="#FFB913" d="M10 10.83Q10 10 10.83 10H12.68Q13.14 10 13.48 10.34L14.82 11.68Q15.46 12.32 14.55 12.32H12.77Q12.32 12.32 12.32 12.77V14.55Q12.32 15.46 11.68 14.82L10.34 13.48Q10 13.14 10 12.68Z"/>
+        </g>
+      </g>
+      <g class="si_qgis_tail">
+        <g>
+          <path fill="#72C738" d="M14 14.85Q14 14 14.85 14H16.31Q16.74 14 17.05 14.31L21.87 19.13Q22.18 19.44 22.18 19.87V21.34Q22.18 22.18 21.34 22.18H19.87Q19.44 22.18 19.13 21.87L14.31 17.05Q14 16.74 14 16.31Z"/>
+          <path fill="#269C49" d="M14.21 14.21 21.97 21.97Q21.76 22.18 21.34 22.18H19.87Q19.44 22.18 19.13 21.87L14.31 17.05Q14 16.74 14 16.31V14.85Q14 14.42 14.21 14.21Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

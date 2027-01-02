@@ -2457,5 +2457,6 @@ const simpleIcons = {
 "si_qatarairways":{"title":"Qatar Airways","slug":"qatarairways","hex":"5C0D34","source":"https://www.qatarairways.com/press-releases/en-WW/media_kits","group":7,"jelly":"Share"},
 "si_qbittorrent":{"title":"qbittorrent","slug":"qbittorrent","hex":"2F67BA","source":"https://github.com/qbittorrent/qBittorrent/blob/73028f9930d9ab9d89edb60ed4aedb66d75669d9/src/icons/qbittorrent-tray-light.svg","group":5,"jelly":"Download"},
 "si_qdrant":{"title":"Qdrant","slug":"qdrant","hex":"DC244C","source":"https://qdrant.tech/img/brand-resources-logos/qdrant-brandmark-white.svg","guidelines":"https://qdrant.tech/brand-resources/","group":1,"jelly":"Model"},
-"si_qemu":{"title":"QEMU","slug":"qemu","hex":"FF6600","source":"https://wiki.qemu.org/Logo","group":2,"jelly":"Flame"}
+"si_qemu":{"title":"QEMU","slug":"qemu","hex":"FF6600","source":"https://wiki.qemu.org/Logo","group":2,"jelly":"Flame"},
+"si_qgis":{"title":"QGIS","slug":"qgis","hex":"589632","source":"https://www.qgis.org/en/site/getinvolved/styleguide.html","guidelines":"https://www.qgis.org/en/site/getinvolved/styleguide.html","group":4,"jelly":"Location"}
 }
