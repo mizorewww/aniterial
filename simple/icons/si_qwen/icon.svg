@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_qwen" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_qwen_orbit { transform-origin: 12.2px 11.95px }
+      .si_qwen_arm { transform-origin: 13.9px 8.76px }
+      .si_qwen_fold { transform-origin: 7.26px 5.68px }
+      .si_qwen_auto.si_qwen_orbit, svg.si_qwen:hover .si_qwen_play.si_qwen_orbit {
+        animation: si_qwen_chase 740ms ease-in-out
+      }
+      .si_qwen_auto.si_qwen_arm, svg.si_qwen:hover .si_qwen_play.si_qwen_arm {
+        animation: si_qwen_snap 650ms ease-in-out var(--si_qwen_lag)
+      }
+      .si_qwen_auto.si_qwen_fold, svg.si_qwen:hover .si_qwen_play.si_qwen_fold {
+        animation: si_qwen_flick 710ms ease-in-out var(--si_qwen_lag)
+      }
+      svg.si_qwen:hover .si_qwen_auto { transform: none !important }
+      @keyframes si_qwen_chase {
+        0% { transform: rotate(-120deg) }
+        15% { transform: rotate(-129deg); animation-timing-function: cubic-bezier(.44,0,.22,1) }
+        68% { transform: rotate(6deg) }
+        84% { transform: rotate(-1.6deg) }
+        100% { transform: rotate(0deg) }
+      }
+      @keyframes si_qwen_snap {
+        0%, 100% { transform: translate(0,0) scale(1) }
+        17% { transform: translate(-1.2px,0) scale(.735,1.03) }
+        40% { transform: translate(-.5px,-.6px) scale(.84,.78) }
+        61% { transform: translate(1px,-.16px) scale(.87,.91) }
+        73% { transform: translate(.35px,0) scale(.92,1.03) }
+        86% { transform: translate(.02px,0) scale(.99,.98) }
+      }
+      @keyframes si_qwen_flick {
+        0%, 100% { transform: scaleY(1) }
+        33% { transform: scaleY(.48) }
+        57% { transform: scaleY(.65) }
+        75% { transform: scaleY(1.1) }
+        88% { transform: scaleY(.93) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_qwen_tab" fill="#8885ff" d="M7.26 5.68 9.26 2.22Q9.66 1.52 10.46 1.52H11.73Q12.53 1.52 12.93 2.22L13.54 3.28Q13.78 3.7 13.7 4.32L12.4 6.4H8.23Q7.55 6.4 7.26 5.68Z"/>
+    <path id="si_qwen_face" fill="#344bff" d="M7.26 5.68Q7.44 5.37 7.78 5.2L9.67 4.24Q10.18 3.98 10.77 3.98H18.75Q19.55 3.98 19.95 4.67L20.53 5.68Q20.93 6.37 20.53 7.06L19.95 8.07Q19.55 8.76 18.75 8.76H9.04Q8.24 8.76 7.84 8.07L7.26 7.06Q6.86 6.37 7.26 5.68Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_qwen_auto si_qwen_orbit">
+    <g class="si_qwen_play si_qwen_orbit">
+      <g style="--si_qwen_lag:90ms">
+        <g class="si_qwen_auto si_qwen_arm">
+          <g class="si_qwen_play si_qwen_arm">
+            <g class="si_qwen_auto si_qwen_fold">
+              <g class="si_qwen_play si_qwen_fold"><use href="#si_qwen_tab"/></g>
+            </g>
+            <use href="#si_qwen_face"/>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(120 12.2 11.95)" style="--si_qwen_lag:0ms">
+        <g class="si_qwen_auto si_qwen_arm">
+          <g class="si_qwen_play si_qwen_arm">
+            <g class="si_qwen_auto si_qwen_fold">
+              <g class="si_qwen_play si_qwen_fold"><use href="#si_qwen_tab"/></g>
+            </g>
+            <use href="#si_qwen_face"/>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(240 12.2 11.95)" style="--si_qwen_lag:45ms">
+        <g class="si_qwen_auto si_qwen_arm">
+          <g class="si_qwen_play si_qwen_arm">
+            <g class="si_qwen_auto si_qwen_fold">
+              <g class="si_qwen_play si_qwen_fold"><use href="#si_qwen_tab"/></g>
+            </g>
+            <use href="#si_qwen_face"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
