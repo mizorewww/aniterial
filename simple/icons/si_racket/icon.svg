@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_racket" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Racket">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_racket > g > g { transform-origin: inherit }
+      svg.si_racket:hover > g { transform: none !important; opacity: 1 !important }
+      .si_racket .si_racket_crown { transform-origin: 9.4px 2.6px }
+      .si_racket .si_racket_left { transform-origin: 5.2px 4.6px }
+      .si_racket .si_racket_foot { transform-origin: 12.4px 10.8px }
+      .si_racket .si_racket_crown, svg.si_racket:hover .si_racket_crown > g {
+        animation: si_racket_sweep .8s cubic-bezier(.32,0,.28,1)
+      }
+      .si_racket .si_racket_left, svg.si_racket:hover .si_racket_left > g {
+        animation: si_racket_branch .8s cubic-bezier(.36,0,.28,1)
+      }
+      .si_racket .si_racket_foot, svg.si_racket:hover .si_racket_foot > g {
+        animation: si_racket_fork .8s cubic-bezier(.32,0,.3,1)
+      }
+      @keyframes si_racket_sweep {
+        0% { opacity: 0; transform: translate(-.7px,.8px) rotate(-24deg) scale(.15,.08) }
+        8% { opacity: 1 }
+        40% { transform: translate(-.1px,.06px) rotate(2deg) scale(1.045,.98) }
+        60% { transform: translate(0,0) rotate(-1.6deg) scale(.97,1.035) }
+        78% { transform: translate(0,0) rotate(.6deg) scale(1.01,.99) }
+        92%,100% { transform: none }
+      }
+      @keyframes si_racket_branch {
+        0%,9% { opacity: 0; transform: rotate(17deg) scale(.18,.09) }
+        16% { opacity: 1 }
+        47% { transform: rotate(-2.2deg) scale(1.055,1.035) }
+        65% { transform: rotate(1.7deg) scale(.96,.945) }
+        81% { transform: rotate(-.6deg) scale(1.015,1.01) }
+        94%,100% { transform: none }
+      }
+      @keyframes si_racket_fork {
+        0%,26% { opacity: 0; transform: translateY(.6px) rotate(14deg) scale(.25,.07) }
+        33% { opacity: 1 }
+        56% { transform: translateY(0) rotate(-2.4deg) scale(.94,1.05) }
+        70% { transform: translateY(.65px) rotate(1.4deg) scale(1.11,.91) }
+        85% { transform: translateY(0) rotate(-.5deg) scale(.975,1.025) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_racket_crown">
+    <g>
+      <path fill="#4658E9" d="M9.19 1.88A10.5 10.5 0 0 1 20.66 17.94Q20.33 18.42 20.15 17.85C18.46 12.27 13.46 5.01 9.12 2.44Q8.51 2.07 9.19 1.88Z"/>
+    </g>
+  </g>
+  <g class="si_racket_left">
+    <g>
+      <path fill="#F52F51" d="M4.82 4.34Q5.06 4.11 5.36 4.25C7.1 5.1 8.78 6.43 10.21 7.92Q10.48 8.2 10.2 8.49C7.43 11.41 5.29 15.62 4.3 18.32Q4.12 18.81 3.82 18.44A10.5 10.5 0 0 1 4.82 4.34Z"/>
+    </g>
+  </g>
+  <g class="si_racket_foot">
+    <g>
+      <path fill="#FF485A" d="M12.08 10.94Q12.42 10.54 12.72 10.98C14.66 13.84 16.21 17.53 16.98 20.86Q17.05 21.2 16.74 21.37A10.5 10.5 0 0 1 7.39 21.43Q7.03 21.26 7.12 20.9C7.87 17.66 9.67 13.76 12.08 10.94Z"/>
+    </g>
+  </g>
+</svg>
