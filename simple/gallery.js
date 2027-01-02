@@ -2372,5 +2372,6 @@ const simpleIcons = {
 "si_porsche":{"title":"Porsche","slug":"porsche","hex":"B12B28","source":"https://www.porsche.com","group":1,"jelly":"Medal"},
 "si_portableappsdotcom":{"title":"PortableApps.com","slug":"portableappsdotcom","hex":"818F95","source":"https://github.com/simple-icons/simple-icons/pull/12366#issuecomment-2551561301","group":8,"jelly":"Export"},
 "si_portainer":{"title":"Portainer","slug":"portainer","hex":"13BEF9","source":"https://www.portainer.io","group":5,"jelly":"Cloud"},
-"si_portswigger":{"title":"PortSwigger","slug":"portswigger","hex":"FF6633","source":"https://portswigger.net","group":2,"jelly":"Bolt"}
+"si_portswigger":{"title":"PortSwigger","slug":"portswigger","hex":"FF6633","source":"https://portswigger.net","group":2,"jelly":"Bolt"},
+"si_posit":{"title":"Posit","slug":"posit","hex":"447099","source":"https://docs.posit.co","guidelines":"https://posit.co/about/trademark-guidelines","aliases":{"old":["RStudio"]},"group":5,"jelly":"Model"}
 }
