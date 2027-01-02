@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_printables" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_printables_extrude {
+        0% { transform:scaleY(.36) }
+        13% { transform:scaleY(.29) }
+        53% { transform:scaleY(1.08) }
+        72% { transform:scaleY(.95) }
+        86% { transform:scaleY(1.018) }
+        100% { transform:scaleY(1) }
+      }
+      @keyframes si_printables_lift {
+        0% { transform:translateY(4.93px) }
+        13% { transform:translateY(5.47px) }
+        53% { transform:translateY(-.62px) }
+        72% { transform:translateY(.39px) }
+        86% { transform:translateY(-.14px) }
+        100% { transform:translateY(0) }
+      }
+      @keyframes si_printables_snap {
+        0%,16% { transform:translate(-1.3px,.4px) rotate(-9deg) scale(.76,.78) }
+        32% { transform:translate(-1.55px,.8px) rotate(-5deg) scale(.98,.72) }
+        57% { transform:translate(-.43px,-1.84px) rotate(9deg) scale(.94,1.12) }
+        75% { transform:translate(-.12px,.45px) rotate(-3deg) scale(1.04,.89) }
+        88% { transform:translate(-.05px,-.24px) rotate(1deg) scale(.98,1.035) }
+        100% { transform:translate(0,0) rotate(0deg) scale(1) }
+      }
+      .si_printables_side { --si_printables_motion:si_printables_extrude 740ms; transform-origin:0 0 }
+      .si_printables_top { --si_printables_motion:si_printables_lift 740ms; transform-origin:12px 6.37px }
+      .si_printables_tip { --si_printables_motion:si_printables_snap 800ms; transform-origin:6.4px 18.52px }
+      .si_printables_start, svg.si_printables:hover .si_printables_replay {
+        animation:var(--si_printables_motion) cubic-bezier(.38,0,.22,1)
+      }
+      svg.si_printables:hover .si_printables_start { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(12 18.6) skewY(-30)">
+    <g class="si_printables_side si_printables_start">
+      <g class="si_printables_side si_printables_replay">
+        <path fill="#FA6831" d="M0-7.7H7.84V-1.27Q7.84 0 6.57 0H1.08Q0 0 0-1.08Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_printables_top si_printables_start">
+    <g class="si_printables_top si_printables_replay">
+      <path fill="#FFA54A" d="M10.96 1.8Q12 1.2 13.04 1.8L19.24 5.38C20.04 5.84 20.04 6.9 19.24 7.36L12.55 11.22Q12 11.54 11.45 11.22L4.76 7.36C3.96 6.9 3.96 5.84 4.76 5.38Z"/>
+    </g>
+  </g>
+  <g class="si_printables_tip si_printables_start">
+    <g class="si_printables_tip si_printables_replay">
+      <path fill="#ED520A" d="M4.16 15.48Q4.16 14.26 5.22 14.87L10 17.63C10.78 18.08 10.78 18.96 10 19.41L5.22 22.17Q4.16 22.78 4.16 21.56Z"/>
+    </g>
+  </g>
+</svg>

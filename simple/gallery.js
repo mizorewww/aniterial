@@ -2396,5 +2396,6 @@ const simpleIcons = {
 "si_primefaces":{"title":"PrimeFaces","slug":"primefaces","hex":"263238","source":"https://www.primefaces.org/press-kit","guidelines":"https://www.primefaces.org/press-kit","group":5,"jelly":"Approval"},
 "si_primeng":{"title":"PrimeNG","slug":"primeng","hex":"DD0031","source":"https://www.primefaces.org/press-kit","guidelines":"https://www.primefaces.org/press-kit","group":1,"jelly":"Gem"},
 "si_primereact":{"title":"PrimeReact","slug":"primereact","hex":"03C4E8","source":"https://www.primefaces.org/press-kit","guidelines":"https://www.primefaces.org/press-kit","group":5,"jelly":"Connect"},
-"si_primevue":{"title":"PrimeVue","slug":"primevue","hex":"41B883","source":"https://www.primefaces.org/press-kit","guidelines":"https://www.primefaces.org/press-kit","group":4,"jelly":"Model"}
+"si_primevue":{"title":"PrimeVue","slug":"primevue","hex":"41B883","source":"https://www.primefaces.org/press-kit","guidelines":"https://www.primefaces.org/press-kit","group":4,"jelly":"Model"},
+"si_printables":{"title":"Printables","slug":"printables","hex":"FA6831","source":"https://printables.com","group":2,"jelly":"Model"}
 }
