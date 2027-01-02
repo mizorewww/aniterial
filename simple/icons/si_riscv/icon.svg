@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_riscv" width="128" height="128" viewBox="0 0 24 24" fill="#5159E2">
+  <title>RISC-V</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_riscv_left { --si_riscv_move: si_riscv_seat; transform-origin: 6px 13px }
+      .si_riscv_right { --si_riscv_move: si_riscv_slide; transform-origin: 19px 18px }
+      .si_riscv_top { --si_riscv_move: si_riscv_lock; transform-origin: 15px 9px }
+      .si_riscv_part > g { transform-origin: inherit }
+      .si_riscv_part, svg.si_riscv:hover .si_riscv_part > g {
+        animation: var(--si_riscv_move) .8s cubic-bezier(.32,0,.27,1)
+      }
+      svg.si_riscv:hover .si_riscv_part { transform: none !important }
+
+      @keyframes si_riscv_seat {
+        0% { transform: translate(-1.95px,3.5px) scale(.56,.58) }
+        29% { transform: translate(.45px,-.48px) scale(1.09,.94) }
+        42% { transform: translate(-.12px,.12px) scale(.975,1.025) }
+        51% { transform: none }
+        60% { transform: translate(-.37px,.42px) scale(1.04,.945) }
+        75% { transform: translate(.12px,-.14px) scale(.985,1.015) }
+        93%,100% { transform: none }
+      }
+      @keyframes si_riscv_slide {
+        0%,12% { transform: translate(2.62px,2.98px) scale(.36) }
+        41% { transform: translate(-.46px,-.64px) scale(1.1,1.03) }
+        52% { transform: none }
+        61% { transform: translate(.42px,.38px) scale(.935,1.025) }
+        76% { transform: translate(-.21px,-.24px) scale(1.035,.985) }
+        89% { transform: translate(.07px,.07px) scale(.99,1.01) }
+        100% { transform: none }
+      }
+      @keyframes si_riscv_lock {
+        0%,17% { transform: translate(3.68px,-3.55px) scale(.49,.46) }
+        40% { transform: translate(1.45px,-1.95px) scale(.81,.82) }
+        54% { transform: translate(-.52px,.58px) scale(.975,1.052) }
+        68% { transform: translate(.35px,-.46px) scale(1.03,.965) }
+        82% { transform: translate(-.1px,.14px) scale(.99,1.012) }
+        95%,100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_riscv_part si_riscv_left">
+    <g>
+      <path d="M1.6 5.25Q1.6 4.5 2.35 4.5H6.36C8.67 4.5 10.18 6.03 10.18 8.13S8.67 11.78 6.36 11.78H3.35Q2.93 11.78 2.93 12.2V12.83Q2.93 13.15 3.15 13.42L10.2 21.91Q10.6 22.4 9.95 22.4H4.05Q1.6 22.4 1.6 19.95Z"/>
+    </g>
+  </g>
+  <g class="si_riscv_part si_riscv_right">
+    <g>
+      <path d="M15.35 21.91 21.89 12.65Q22.4 11.94 22.4 12.83V19.95Q22.4 22.4 19.95 22.4H15.61Q15 22.4 15.35 21.91Z"/>
+    </g>
+  </g>
+  <g class="si_riscv_part si_riscv_top" fill="#FFB917">
+    <g>
+      <path d="M8 1.6H19.95Q22.4 1.6 22.4 4.05V6.65Q22.4 7.02 22.18 7.34L13.25 20.01Q12.88 20.55 12.45 20.04L8.13 14.91Q7.77 14.48 8.32 14.35C11.15 13.69 13.18 11.18 13.18 8.13 13.18 5.08 11.14 2.55 7.96 1.94Q7.31 1.81 8 1.6Z"/>
+    </g>
+  </g>
+</svg>
