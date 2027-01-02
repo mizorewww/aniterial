@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rimacautomobili" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_rimacautomobili_rim,.si_rimacautomobili_replay{transform-origin:12px 12px}
+    .si_rimacautomobili_glint{stroke-opacity:0}
+    @media (prefers-reduced-motion:no-preference){
+      .si_rimacautomobili_rim,svg.si_rimacautomobili:hover .si_rimacautomobili_replay{animation:si_rimacautomobili_launch 740ms ease-in-out}
+      .si_rimacautomobili_ink,svg.si_rimacautomobili:hover .si_rimacautomobili_ink path{animation:si_rimacautomobili_race 800ms linear}
+      .si_rimacautomobili_leg,svg.si_rimacautomobili:hover .si_rimacautomobili_leg path{animation:si_rimacautomobili_slash 800ms linear}
+      .si_rimacautomobili_glint,svg.si_rimacautomobili:hover .si_rimacautomobili_glint use{animation:si_rimacautomobili_lap 800ms ease-out}
+      svg.si_rimacautomobili:hover .si_rimacautomobili_rim{transform:none!important}
+      svg.si_rimacautomobili:hover .si_rimacautomobili_ink,svg.si_rimacautomobili:hover .si_rimacautomobili_leg{stroke-dashoffset:0!important}
+      svg.si_rimacautomobili:hover .si_rimacautomobili_glint{stroke-opacity:0!important;stroke-dashoffset:0!important}
+      @keyframes si_rimacautomobili_launch{
+        0%,100%{transform:translate(0,0) rotate(0deg) scale(1)}
+        15%{transform:translate(-.45px,.58px) rotate(-3deg) scale(1.06,.88)}
+        37%{transform:translate(.13px,-.15px) rotate(1deg) scale(.965,1.038)}
+        61%{transform:translate(.55px,.45px) rotate(3.6deg) scale(1.055,.94)}
+        80%{transform:translate(-.15px,-.12px) rotate(-1.2deg) scale(.986,1.022)}
+      }
+      @keyframes si_rimacautomobili_race{
+        0%,9%{stroke-dashoffset:36}
+        24%{stroke-dashoffset:26}
+        42%{stroke-dashoffset:18}
+        55%,100%{stroke-dashoffset:0}
+      }
+      @keyframes si_rimacautomobili_slash{
+        0%,40.5%{stroke-dashoffset:8}
+        42%{stroke-dashoffset:6.6}
+        51%,100%{stroke-dashoffset:0}
+      }
+      @keyframes si_rimacautomobili_lap{
+        0%,51%{stroke-dashoffset:-30;stroke-opacity:0}
+        58%{stroke-dashoffset:-36;stroke-opacity:1}
+        77%{stroke-dashoffset:-56;stroke-opacity:.88}
+        100%{stroke-dashoffset:-74;stroke-opacity:0}
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_rimacautomobili_shield" pathLength="100" d="M12 2.45C14.29 2.45 16.48 2.79 18.51 3.29Q19.8 3.61 19.73 4.95C19.43 11.23 16.98 17.75 12.65 21.3Q12 21.83 11.35 21.3C7.02 17.75 4.57 11.23 4.27 4.95Q4.2 3.61 5.49 3.29C7.52 2.79 9.71 2.45 12 2.45Z"/>
+    <clipPath id="si_rimacautomobili_bowl"><rect width="24" height="11.32"/></clipPath>
+    <mask id="si_rimacautomobili_track" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_rimacautomobili_ink" clip-path="url(#si_rimacautomobili_bowl)">
+        <path d="M4.35 6.97H12.22C16.01 6.97 16.03 10.5 12.22 10.5H8.6" fill="none" stroke="white" stroke-width="3.25" stroke-linecap="round" stroke-dasharray="36 70"/>
+      </g>
+      <g class="si_rimacautomobili_leg">
+        <path d="M13 10.6V18.6" stroke="white" stroke-width="12" stroke-dasharray="8 40"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rimacautomobili_rim">
+    <g class="si_rimacautomobili_replay">
+      <path fill="#00B2CB" mask="url(#si_rimacautomobili_track)" d="M4.52 6.03H12.48C14.88 6.03 16.29 6.96 16.29 8.71C16.29 10.22 15.12 11.2 13.11 11.32L17.28 15.42 15.87 17.34 8.86 10.68Q8.5 10.33 8.71 9.96Q8.86 9.68 9.26 9.68H11.9C13.16 9.68 13.79 9.38 13.79 8.75S13.16 7.87 11.9 7.87H4.72Z"/>
+      <g fill="none" stroke-width="2" stroke-linecap="round">
+        <use href="#si_rimacautomobili_shield" stroke="#335EF5"/>
+        <g class="si_rimacautomobili_glint">
+          <use href="#si_rimacautomobili_shield" stroke="#00B2CB" stroke-dasharray="8 92"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
