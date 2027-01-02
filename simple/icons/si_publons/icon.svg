@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_publons" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_publons_sheet { transform-origin: 12px 12px }
+      .si_publons_type { transform-origin: 11.8px 15px }
+      .si_publons_curl { transform-origin: 22.3px 1.7px }
+      .si_publons_auto.si_publons_sheet, svg.si_publons:hover .si_publons_replay.si_publons_sheet {
+        animation: si_publons_press 740ms ease-in-out;
+      }
+      .si_publons_auto.si_publons_type, svg.si_publons:hover .si_publons_replay.si_publons_type {
+        animation: si_publons_print 740ms ease-in-out;
+      }
+      .si_publons_auto.si_publons_curl, svg.si_publons:hover .si_publons_replay.si_publons_curl {
+        animation: si_publons_fold 800ms ease-in-out;
+      }
+      svg.si_publons:hover .si_publons_auto { transform: none !important }
+      @keyframes si_publons_press {
+        0%, 100% { transform: none }
+        22% { transform: translateY(-.34px) scale(.975,1.02) }
+        39% { transform: translateY(.72px) scale(1.05,.88) }
+        59% { transform: translateY(-.22px) scale(.966,1.04) }
+        80% { transform: translateY(.1px) scale(1.012,.985) }
+      }
+      @keyframes si_publons_print {
+        0%, 100% { transform: none }
+        22% { transform: translateY(-.65px) rotate(-8deg) scale(1.17,1.09) }
+        39% { transform: translateY(.85px) rotate(2deg) scale(1.1,.77) }
+        57% { transform: translateY(-.36px) rotate(-2deg) scale(.93,1.07) }
+        76% { transform: translateY(.15px) rotate(.8deg) scale(1.025,.97) }
+      }
+      @keyframes si_publons_fold {
+        0%, 100% { transform: none }
+        24% { transform: scale(.58,.5) }
+        39% { transform: scale(.73,.62) }
+        53% { transform: scale(1.09,1.1) }
+        69% { transform: scale(.9,.86) }
+        83% { transform: scale(1.05,1.04) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_publons_paper">
+      <rect x="1.7" y="1.7" width="20.6" height="20.6" rx="4.7"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_publons_auto si_publons_sheet">
+    <g class="si_publons_replay si_publons_sheet">
+      <g clip-path="url(#si_publons_paper)">
+        <rect width="24" height="24" fill="#176EE8"/>
+        <g class="si_publons_auto si_publons_curl">
+          <g class="si_publons_replay si_publons_curl">
+            <path fill="#92CDFF" d="M16.9 0H24V5.95H20C18.02 5.95 16.9 4.87 16.9 2.94Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_publons_auto si_publons_type">
+        <g class="si_publons_replay si_publons_type">
+          <path fill="#fff" fill-rule="evenodd" d="M6.97 6.44 10.02 5.25C10.42 5.1 10.7 5.26 10.75 5.66L10.84 6.53C11.7 5.62 12.72 5.2 13.91 5.2 16.36 5.2 17.67 7.21 17.67 9.69 17.67 12.79 15.69 14.97 12.83 14.97 12.09 14.97 11.45 14.84 10.89 14.59V17.33C10.89 18.01 11.12 18.26 11.75 18.29L12.08 18.31C12.42 18.33 12.59 18.56 12.59 18.9 12.59 19.27 12.37 19.48 12.02 19.48H7.18C6.8 19.48 6.59 19.27 6.59 18.9 6.59 18.56 6.78 18.33 7.11 18.31L7.5 18.29C8.08 18.26 8.31 18.01 8.31 17.33V8.48C8.31 7.89 8.09 7.68 7.62 7.49L6.94 7.21C6.55 7.04 6.57 6.6 6.97 6.44ZM10.89 7.86V12.04C10.89 13.05 11.79 13.67 12.86 13.67 14.43 13.67 15.07 12.21 15.07 10.22 15.07 8.08 14.27 6.63 12.87 6.63 12.04 6.63 11.37 7.11 10.89 7.86Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
