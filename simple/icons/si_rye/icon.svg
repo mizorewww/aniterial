@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rye" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_rye_grow, .si_rye_replay { transform-origin: var(--si_rye_origin) }
+      .si_rye_grow, svg.si_rye:hover .si_rye_replay {
+        animation: var(--si_rye_motion) cubic-bezier(.32,0,.25,1) backwards;
+      }
+      svg.si_rye:hover .si_rye_grow { transform: none !important; opacity: 1 !important }
+      @keyframes si_rye_stalk {
+        0%   { transform: rotate(-16deg) scale(.48,.55) }
+        15%  { transform: rotate(-12deg) scale(.64,.5) }
+        44%  { transform: rotate(5deg) scale(1.055,.98) }
+        66%  { transform: rotate(-3.2deg) scale(.98,1.017) }
+        84%  { transform: rotate(1.1deg) scale(1.007,.995) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_rye_unfold {
+        0%   { transform: rotate(var(--si_rye_fold)) scale(.1,.28); opacity: 0 }
+        12%  { opacity: 1 }
+        52%  { transform: rotate(var(--si_rye_open)) scale(1.045,1.015) }
+        73%  { transform: rotate(var(--si_rye_drift)) scale(.97,.99) }
+        89%  { transform: rotate(-1deg) scale(1.005,1) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_rye_disc" maskUnits="userSpaceOnUse" x="-12" y="-12" width="48" height="48">
+      <circle cx="12" cy="12" r="10.5" fill="white"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#si_rye_disc)">
+    <circle cx="12" cy="12" r="10.9" fill="#3437E7"/>
+    <g class="si_rye_grow" style="--si_rye_origin:9.25px 22.1px;--si_rye_motion:si_rye_stalk 750ms">
+      <g class="si_rye_replay" fill="#13E3B6">
+        <g class="si_rye_grow" style="--si_rye_origin:9.15px 20.3px;--si_rye_motion:si_rye_unfold 525ms 35ms;--si_rye_fold:27deg;--si_rye_open:-8deg;--si_rye_drift:4deg">
+          <g class="si_rye_replay">
+            <path fill="#77FFD5" d="M8.84 21.12C8.63 20.51 8.27 20.28 7.64 19.84C5.96 18.63 5.36 16.95 5.62 14.65C5.68 14.12 6.06 14 6.46 14.31C8.46 15.89 9.49 17.69 9.62 20.12L9.48 21.15Z"/>
+          </g>
+        </g>
+        <path d="M8.34 25C8.45 20.1 9.43 15.61 12.16 13.54C13.53 12.49 15.09 12.39 16.65 11.14C17.1 10.78 17.61 11.1 17.48 11.71C16.62 15.57 15.98 17.81 12.94 18.64C10.5 19.3 9.83 20.36 9.8 25Z"/>
+        <g class="si_rye_grow" style="--si_rye_origin:9.33px 15.65px;--si_rye_motion:si_rye_unfold 555ms 130ms;--si_rye_fold:23deg;--si_rye_open:-6deg;--si_rye_drift:3deg">
+          <g class="si_rye_replay">
+            <path fill="#77FFD5" d="M9.02 15.49C8.22 14.23 6.26 13.3 6.3 11.62C6.34 10.08 6.87 8.73 7.13 7.34C7.23 6.8 7.65 6.68 8.05 7.08C9.92 8.97 10.79 11.56 10.15 13.62L9.55 15.43Q9.36 15.99 9.02 15.49Z"/>
+          </g>
+        </g>
+        <g class="si_rye_grow" style="--si_rye_origin:11.94px 11.77px;--si_rye_motion:si_rye_unfold 555ms 245ms;--si_rye_fold:-25deg;--si_rye_open:3deg;--si_rye_drift:-3.5deg">
+          <g class="si_rye_replay">
+            <path d="M11.61 11.46C11.58 10.62 11.31 9.91 11.02 9.24Q10.83 8.8 11.13 8.24C12.41 5.82 14.2 5.24 16.99 4.35C17.51 4.18 17.87 4.47 17.82 5.01C17.56 8.15 16.57 9.43 14.36 10.35C13.43 10.74 12.73 11.04 12.05 11.63Q11.62 12.01 11.61 11.46Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
