@@ -2523,5 +2523,6 @@ const simpleIcons = {
 "si_reactbootstrap":{"title":"React Bootstrap","slug":"reactbootstrap","hex":"41E0FD","source":"https://github.com/react-bootstrap/react-bootstrap/blob/be23c304fa40ddb209919b0faac1e5dd8cef53ad/www/static/img/logo.svg","group":5,"jelly":"Connect"},
 "si_reacthookform":{"title":"React Hook Form","slug":"reacthookform","hex":"EC5990","source":"https://github.com/react-hook-form/documentation/blob/d049ffe923336ce7a5bf58990c54c07f39ab2429/src/images/Logo.svg","group":7,"jelly":"Plan"},
 "si_reactquery":{"title":"React Query","slug":"reactquery","hex":"FF4154","source":"https://github.com/tannerlinsley/react-query/blob/9b5d18cd47a4c1454d6c8dd0f38280641c1dd5dd/docs/src/images/emblem-light.svg","group":1,"jelly":"Settings"},
-"si_reactrouter":{"title":"React Router","slug":"reactrouter","hex":"CA4245","source":"https://github.com/ReactTraining/react-router/blob/c94bcd8cef0c811f80b02777ec26fee3618f8e86/website/static/safari-pinned-tab.svg","group":1,"jelly":"Workflow"}
+"si_reactrouter":{"title":"React Router","slug":"reactrouter","hex":"CA4245","source":"https://github.com/ReactTraining/react-router/blob/c94bcd8cef0c811f80b02777ec26fee3618f8e86/website/static/safari-pinned-tab.svg","group":1,"jelly":"Workflow"},
+"si_reacttable":{"title":"React Table","slug":"reacttable","hex":"FF4154","source":"https://github.com/tannerlinsley/react-table/blob/8c77b4ad97353a0b1f0746be5b919868862a9dcc/docs/src/images/emblem-light.svg","group":1,"jelly":"Table"}
 }

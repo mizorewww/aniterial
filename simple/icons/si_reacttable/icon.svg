@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_reacttable" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="React Table">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_reacttable_orbits {
+        --si_reacttable_motion: si_reacttable_turn 740ms cubic-bezier(.32,.04,.28,1);
+      }
+      .si_reacttable_row {
+        --si_reacttable_motion: si_reacttable_align 460ms cubic-bezier(.28,0,.28,1) var(--si_reacttable_delay) backwards;
+      }
+      .si_reacttable_auto, .si_reacttable_auto > g {
+        transform-origin: 12px 11.5px;
+      }
+      .si_reacttable_auto, svg.si_reacttable:hover .si_reacttable_auto > g {
+        animation: var(--si_reacttable_motion);
+      }
+      svg.si_reacttable:hover .si_reacttable_auto { transform: none !important }
+      @keyframes si_reacttable_turn {
+        0%   { transform: rotate(-60deg) scale(.9,.94) }
+        14%  { transform: rotate(-69deg) scale(.82,1) }
+        55%  { transform: rotate(8deg) scale(1.035,.94) }
+        75%  { transform: rotate(-3.5deg) scale(.98,1.026) }
+        90%  { transform: rotate(1deg) scale(1.01,.996) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_reacttable_align {
+        0%   { transform: translateX(var(--si_reacttable_dx)) scaleX(.55) }
+        50%  { transform: translateX(0) scaleX(1.075) }
+        74%  { transform: translateX(0) scaleX(.963) }
+        100% { transform: translateX(0) scaleX(1) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_reacttable_grid" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <rect x="-4" y="-4" width="32" height="32" fill="white"/>
+      <g fill="none" stroke="black" stroke-width="1.08" stroke-linecap="round">
+        <g class="si_reacttable_auto si_reacttable_row" style="--si_reacttable_delay:60ms;--si_reacttable_dx:-1px">
+          <g><path d="M9.77 7.5h1.07m2.32 0h1.07"/></g>
+        </g>
+        <g class="si_reacttable_auto si_reacttable_row" style="--si_reacttable_delay:130ms;--si_reacttable_dx:1.4px">
+          <g><path d="M8.8 9.5h2.04m2.32 0h2.04"/></g>
+        </g>
+        <g class="si_reacttable_auto si_reacttable_row" style="--si_reacttable_delay:200ms;--si_reacttable_dx:-1.7px">
+          <g><path d="M7.85 11.5h2.99m2.32 0h2.99"/></g>
+        </g>
+        <g class="si_reacttable_auto si_reacttable_row" style="--si_reacttable_delay:270ms;--si_reacttable_dx:1.4px">
+          <g><path d="M8.8 13.5h2.04m2.32 0h2.04"/></g>
+        </g>
+        <g class="si_reacttable_auto si_reacttable_row" style="--si_reacttable_delay:340ms;--si_reacttable_dx:-1px">
+          <g><path d="M9.77 15.5h1.07m2.32 0h1.07"/></g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#si_reacttable_grid)">
+    <g class="si_reacttable_auto si_reacttable_orbits">
+      <g>
+        <path fill="#ec2651" d="M12 4.2Q14.45 7.25 18.32 7.85Q16.9 11.5 18.32 15.15Q14.45 15.75 12 18.8Q9.55 15.75 5.68 15.15Q7.1 11.5 5.68 7.85Q9.55 7.25 12 4.2Z"/>
+        <g fill="none" stroke-width="1.46">
+          <ellipse cx="12" cy="11.5" rx="10" ry="4.75" stroke="#ec2651" transform="rotate(60 12 11.5)"/>
+          <ellipse cx="12" cy="11.5" rx="10" ry="4.75" stroke="#ff4154"/>
+          <ellipse cx="12" cy="11.5" rx="10" ry="4.75" stroke="#ff6a79" transform="rotate(-60 12 11.5)"/>
+        </g>
+      </g>
+    </g>
+    <path fill="#ff4154" d="M9.45 6.55H14.55Q14.86 6.55 15.05 6.88L17.55 11.17Q17.74 11.5 17.55 11.83L15.05 16.12Q14.86 16.45 14.55 16.45H9.45Q9.14 16.45 8.95 16.12L6.45 11.83Q6.26 11.5 6.45 11.17L8.95 6.88Q9.14 6.55 9.45 6.55Z"/>
+    <path stroke="#df204b" stroke-width=".58" stroke-linecap="round" d="M12 7.05v8.9"/>
+  </g>
+</svg>
