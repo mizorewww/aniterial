@@ -26,6 +26,10 @@
       svg.si_chinasouthernairlines:hover .si_chinasouthernairlines_move > g {
         animation:var(--si_chinasouthernairlines_run) cubic-bezier(.32,0,.21,1) backwards;
       }
+      svg.si_chinasouthernairlines:hover .si_chinasouthernairlines_move {
+        transform:none !important;
+        opacity:1 !important;
+      }
       @keyframes si_chinasouthernairlines_sweep {
         0% {transform:translate(2.05px,1.25px) scale(.72,.64) skewX(-5deg)}
         39% {transform:translate(-.45px,-.8px) scale(.98,1.07) skewX(4deg)}
@@ -34,19 +38,22 @@
         100% {transform:none}
       }
       @keyframes si_chinasouthernairlines_bloom {
-        0% {transform:scale(.23,.14)}
+        0% {transform:scale(.23,.14);opacity:0}
+        14% {opacity:1}
         48% {transform:scale(.96,1.055)}
         72% {transform:scale(1.015,.965)}
         100% {transform:none}
       }
       @keyframes si_chinasouthernairlines_unfurl {
-        0% {transform:rotate(28deg) scale(.58,.42)}
+        0% {transform:rotate(28deg) scale(.58,.42);opacity:0}
+        14% {opacity:1}
         54% {transform:rotate(-3deg) scale(1.025,1.04)}
         78% {transform:rotate(1.8deg) scale(.99,.985)}
         100% {transform:none}
       }
       @keyframes si_chinasouthernairlines_rise {
-        0% {transform:scale(.62,.08)}
+        0% {transform:scale(.62,.08);opacity:0}
+        14% {opacity:1}
         47% {transform:scale(1,1.12)}
         74% {transform:scale(1,.95)}
         100% {transform:none}
