@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_sass" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Sass">
+  <style>
+    .si_sass_ink { fill:none; stroke:white; stroke-linecap:round; stroke-dasharray:102 140 }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_sass_press, .si_sass_press_again { transform-origin:12px 12px }
+      .si_sass_tip, .si_sass_tip_again { transform-origin:10.4px 14.9px }
+      .si_sass_press, svg.si_sass:hover .si_sass_press_again {
+        animation:si_sass_bounce 748ms ease-in-out
+      }
+      .si_sass_tip, svg.si_sass:hover .si_sass_tip_again {
+        animation:si_sass_flick 216ms ease-in-out 584ms backwards
+      }
+      svg.si_sass:hover .si_sass_press, svg.si_sass:hover .si_sass_tip { transform:none !important }
+      .si_sass_ink { animation:si_sass_write 518ms cubic-bezier(.24,.14,.67,.74) 12ms backwards }
+      .si_sass_cross { animation-duration:92ms; animation-delay:517ms; animation-timing-function:linear }
+      .si_sass_curl { animation-duration:108ms; animation-delay:594ms; animation-timing-function:ease-out }
+      svg.si_sass:hover .si_sass_ink { animation-name:si_sass_write,si_sass_rewrite }
+      @keyframes si_sass_write {
+        0% { stroke-dashoffset:103; opacity:0 }
+        5% { opacity:1 }
+        100% { stroke-dashoffset:0 }
+      }
+      @keyframes si_sass_rewrite {
+        0% { stroke-dashoffset:103; opacity:0 }
+        5% { opacity:1 }
+        100% { stroke-dashoffset:0 }
+      }
+      @keyframes si_sass_bounce {
+        0% { transform:rotate(-7deg) scale(.88,.96) }
+        14% { transform:rotate(-4deg) scale(1.055,.89) }
+        35% { transform:rotate(3deg) scale(.961,1.052) }
+        57% { transform:rotate(-1.8deg) scale(1.031,.973) }
+        78% { transform:rotate(.8deg) scale(.99,1.015) }
+        100% { transform:rotate(0deg) scale(1) }
+      }
+      @keyframes si_sass_flick {
+        0% { transform:rotate(-11deg) }
+        43% { transform:rotate(7deg) }
+        73% { transform:rotate(-2.5deg) }
+        100% { transform:rotate(0deg) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_sass_sweep" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path class="si_sass_ink" pathLength="100" stroke-width="2.55"
+        d="M10.25 9.84C10.74 10.54 11.51 10.78 12.4 10.78
+           C15.11 10.78 17.88 8.73 17.88 6.68
+           C17.88 5.43 16.79 4.81 15 4.81
+           C11.64 4.81 6.09 7.67 6.09 10.53
+           C6.09 12.68 10.46 13.38 10.46 16.06
+           C10.46 17.72 9.14 19.24 7.68 19.24
+           C6.99 19.24 6.63 18.92 6.63 18.18"/>
+    </mask>
+    <mask id="si_sass_loop" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path class="si_sass_ink si_sass_cross" pathLength="100" stroke-width="1.95"
+        d="M6.63 18.53C6.63 16.8 8.93 15.38 10.54 14.81"/>
+    </mask>
+    <mask id="si_sass_swash" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path class="si_sass_ink si_sass_curl" pathLength="100" stroke-width="1.65"
+        d="M10.23 14.9C10.91 14.68 11.43 14.55 12.04 14.55
+           C13.71 14.55 14.63 15.43 14.63 16.48
+           C14.63 16.99 14.31 17.33 13.8 17.6"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_sass_press">
+    <g class="si_sass_press_again">
+      <circle cx="12" cy="12" r="10.5" fill="#df4c86"/>
+      <path fill="#bf346e" d="M1.5 12C2.17 16.85 7.4 20.2 12.46 20.2C17.26 20.2 21.8 16.89 22.5 12A10.5 10.5 0 0 1 1.5 12Z"/>
+      <g fill="#fff">
+        <path mask="url(#si_sass_sweep)"
+          d="M10.21 9.81C10.36 9.63 10.59 9.68 10.83 9.84
+             C11.24 10.11 11.71 10.21 12.35 10.19
+             C14.73 10.12 17.14 8.39 17.14 6.75
+             C17.14 5.88 16.28 5.52 14.98 5.52
+             C12.19 5.52 6.97 8.02 6.97 10.52
+             C6.97 12.07 11.09 12.78 11.09 16.01
+             C11.09 18.09 9.52 19.86 7.61 19.86
+             C6.58 19.86 5.91 19.28 5.91 18.32
+             L6.17 18.1H7.16L7.36 18.31
+             C7.36 18.54 7.49 18.61 7.75 18.61
+             C8.76 18.61 9.82 17.36 9.82 16.11
+             C9.82 14.04 5.21 13.28 5.21 10.54
+             C5.21 7.35 11.22 4.09 15.01 4.09
+             C17.27 4.09 18.62 4.99 18.62 6.61
+             C18.62 9.01 15.59 11.36 12.49 11.36
+             C11.42 11.36 10.57 10.97 10.19 10.28
+             C10.1 10.1 10.11 9.93 10.21 9.81Z"/>
+        <path mask="url(#si_sass_loop)"
+          d="M5.91 18.32C5.91 16.51 8.64 14.73 10.48 14.25
+             V15.42C9.12 15.87 7.36 17.16 7.36 18.31
+             L7.16 18.54H6.17Z"/>
+        <g class="si_sass_tip">
+          <g class="si_sass_tip_again">
+            <path mask="url(#si_sass_swash)"
+              d="M10.16 14.34C10.8 14.14 11.42 14.03 12.04 14.03
+                 C13.88 14.03 15.12 15.06 15.12 16.44
+                 C15.12 17.08 14.7 17.65 14.06 17.85
+                 C13.61 17.99 13.4 17.5 13.72 17.23
+                 C14.01 16.98 14.12 16.78 14.12 16.53
+                 C14.12 15.73 13.14 15.08 11.91 15.08
+                 C11.38 15.08 10.84 15.27 10.17 15.53Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
