@@ -59,7 +59,7 @@
   <g class="si_dlna_play si_dlna_case">
     <g class="si_dlna_again">
       <g mask="url(#si_dlna_network)">
-        <path fill="#069E69" d="M0 0H24V24H0Z"/>
+        <ellipse fill="#069E69" cx="12" cy="12" rx="11.4" ry="10.3"/>
         <g class="si_dlna_play si_dlna_face">
           <g class="si_dlna_again">
             <path fill="#19C67F" d="M0 0H24V11.5C22 16.84 17.95 19.83 12 19.83C7.38 19.83 2.81 17.62 0 14.18Z"/>
