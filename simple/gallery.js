@@ -2573,5 +2573,6 @@ const simpleIcons = {
 "si_researchgate":{"title":"ResearchGate","slug":"researchgate","hex":"00CCBB","source":"https://www.researchgate.net","group":5,"jelly":"GraduationCap"},
 "si_resend":{"title":"Resend","slug":"resend","hex":"000000","source":"https://resend.com/brand","guidelines":"https://resend.com/brand","group":8,"jelly":"Send"},
 "si_resharper":{"title":"ReSharper","slug":"resharper","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Terminal"},
-"si_resurrectionremixos":{"title":"Resurrection Remix OS","slug":"resurrectionremixos","hex":"000000","source":"https://avatars.githubusercontent.com/u/4931972","group":8,"jelly":"Repost"}
+"si_resurrectionremixos":{"title":"Resurrection Remix OS","slug":"resurrectionremixos","hex":"000000","source":"https://avatars.githubusercontent.com/u/4931972","group":8,"jelly":"Repost"},
+"si_retool":{"title":"Retool","slug":"retool","hex":"3D3D3D","source":"https://retool.com","group":8,"jelly":"Board"}
 }

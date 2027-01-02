@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_retool" width="128" height="128" viewBox="0 0 24 24" fill="#FFBC32">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_retool_top, svg.si_retool:hover .si_retool_top > g {
+        transform-origin: 1.5px 3.7px;
+        animation: si_retool_left 800ms cubic-bezier(.35,0,.25,1);
+      }
+      .si_retool_middle, svg.si_retool:hover .si_retool_middle > g {
+        transform-origin: 12px 12.45px;
+        animation: si_retool_expand 800ms cubic-bezier(.3,0,.25,1);
+      }
+      .si_retool_bottom, svg.si_retool:hover .si_retool_bottom > g {
+        transform-origin: 22.5px 20.75px;
+        animation: si_retool_right 800ms cubic-bezier(.35,0,.25,1);
+      }
+      .si_retool_insert, svg.si_retool:hover .si_retool_insert > g {
+        transform-origin: 22.5px 16.375px;
+        animation: si_retool_roll 800ms ease-in-out;
+      }
+      svg.si_retool:hover .si_retool_auto { transform: none !important }
+      @keyframes si_retool_left {
+        0% { transform: translateX(9.625px) scale(.96,1.06) }
+        27% { transform: translateX(1.5px) scale(1.13,.91) }
+        38% { transform: translateX(-.46px) scale(.86,1.14) }
+        53% { transform: translateX(.62px) scale(1.04,.96) }
+        67% { transform: translateX(-.12px) scale(.98,1.02) }
+        80%,100% { transform: none }
+      }
+      @keyframes si_retool_expand {
+        0% { transform: scale(.58,1.08) }
+        33% { transform: scale(1.054,.9) }
+        50% { transform: scale(.945,1.06) }
+        65% { transform: scale(1.022,.98) }
+        79% { transform: scale(.994,1.01) }
+        91%,100% { transform: none }
+      }
+      @keyframes si_retool_right {
+        0%,14% { transform: translateX(-9.625px) scale(.96,1.06) }
+        43% { transform: translateX(-1.65px) scale(1.14,.89) }
+        55% { transform: translateX(.5px) scale(.85,1.16) }
+        70% { transform: translateX(-.68px) scale(1.05,.95) }
+        83% { transform: translateX(.13px) scale(.985,1.02) }
+        96%,100% { transform: none }
+      }
+      @keyframes si_retool_roll {
+        0%,20% { transform: scale(.48,.42) }
+        44% { transform: scale(.84,.79) }
+        64% { transform: scale(1.16,1.14) }
+        81% { transform: scale(.955,.94) }
+        92% { transform: scale(1.014,1.02) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_retool_panel" maskUnits="userSpaceOnUse" x="-15" y="-10" width="60" height="50">
+      <path fill="white" d="M2.5 8.5H20.5a2 2 0 0 1 2 2v4.875a1 1 0 0 1-1 1h-18a2 2 0 0 1-2-2V9.5a1 1 0 0 1 1-1Z"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_retool_auto si_retool_top">
+    <g>
+      <path d="M3.5 1.5h7.375a2 2 0 0 1 2 2v1.375a1 1 0 0 1-1 1H2.5a1 1 0 0 1-1-1V3.5a2 2 0 0 1 2-2Z"/>
+    </g>
+  </g>
+  <g class="si_retool_auto si_retool_middle">
+    <g>
+      <g mask="url(#si_retool_panel)">
+        <rect y="7" width="24" height="11"/>
+        <g class="si_retool_auto si_retool_insert">
+          <g>
+            <path fill="#FA8311" d="M-1 24C5.5 15.25 14 10.5 22.5 10.5H26V24Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_retool_auto si_retool_bottom">
+    <g>
+      <path d="M12.125 19H21.5a1 1 0 0 1 1 1v.5a2 2 0 0 1-2 2h-7.375a2 2 0 0 1-2-2V20a1 1 0 0 1 1-1Z"/>
+    </g>
+  </g>
+</svg>
