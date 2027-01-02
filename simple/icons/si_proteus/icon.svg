@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_proteus" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_proteus_turn, .si_proteus_turn_h, .si_proteus_core, .si_proteus_core_h {
+        transform-origin: 12px 12px;
+      }
+      .si_proteus_turn, svg.si_proteus:hover .si_proteus_turn_h {
+        animation: si_proteus_orbit 750ms cubic-bezier(.42,0,.32,1);
+      }
+      .si_proteus_core, svg.si_proteus:hover .si_proteus_core_h {
+        animation: si_proteus_compress 720ms ease-in-out;
+      }
+      .si_proteus_dot, svg.si_proteus:hover .si_proteus_dot_h {
+        transform-origin: 0 0;
+        animation: si_proteus_charge 440ms ease-in-out var(--si_proteus_delay);
+      }
+      svg.si_proteus:hover .si_proteus_auto { transform: none !important }
+      @keyframes si_proteus_orbit {
+        0%   { transform: rotate(0deg) scale(1) }
+        16%  { transform: rotate(-15deg) scale(1.025,.9) }
+        78%  { transform: rotate(373deg) scale(.97,1.04) }
+        91%  { transform: rotate(357deg) scale(1.012,.985) }
+        100% { transform: rotate(360deg) scale(1) }
+      }
+      @keyframes si_proteus_compress {
+        0%, 100% { transform: scale(1) }
+        15% { transform: scale(1.08,.87) }
+        35% { transform: scale(.9,1.13) }
+        58% { transform: scale(.88) }
+        80% { transform: scale(1.09,1.04) }
+        93% { transform: scale(.98,1) }
+      }
+      @keyframes si_proteus_charge {
+        0%, 100% { transform: scale(1) }
+        18% { transform: scale(.9,.84) }
+        44% { transform: scale(1.32,1.38) }
+        71% { transform: scale(.94,.89) }
+        88% { transform: scale(1.045) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_proteus_cross" d="M5.6 5.8C4.25 7.45 15.35 19.8 17.75 18.5M18.4 5.8C19.75 7.45 8.65 19.8 6.25 18.5"/>
+    <path id="si_proteus_equator" d="M2 12a10 2.92 0 0 0 20 0"/>
+    <mask id="si_proteus_cross_gap" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <rect x="-4" y="-4" width="32" height="32" fill="white"/>
+      <use href="#si_proteus_cross" stroke="black" stroke-width="1.78"/>
+    </mask>
+    <mask id="si_proteus_equator_gap" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <rect x="-4" y="-4" width="32" height="32" fill="white"/>
+      <use href="#si_proteus_equator" stroke="black" stroke-width="1.9"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_proteus_auto si_proteus_turn">
+    <g class="si_proteus_turn_h">
+      <g mask="url(#si_proteus_equator_gap)">
+        <g mask="url(#si_proteus_cross_gap)">
+          <path d="M2 12a10 2.92 0 0 1 20 0M5.6 5.8C7 4.45 19.35 16.45 17.75 18.5M18.4 5.8C17 4.45 4.65 16.45 6.25 18.5" stroke="#209BFC" stroke-width="1.05" stroke-linecap="round"/>
+          <g class="si_proteus_auto si_proteus_core">
+            <g class="si_proteus_core_h">
+              <circle cx="12" cy="12" r="4.6" fill="#0960D9"/>
+            </g>
+          </g>
+        </g>
+        <use href="#si_proteus_cross" stroke="#209BFC" stroke-width="1.06"/>
+      </g>
+      <use href="#si_proteus_equator" stroke="#209BFC" stroke-width="1.14" stroke-linecap="round"/>
+      <g fill="#209BFC">
+        <g transform="translate(5.6 5.8)" style="--si_proteus_delay:90ms">
+          <g class="si_proteus_auto si_proteus_dot"><g class="si_proteus_dot_h"><circle r="1.25"/></g></g>
+        </g>
+        <g transform="translate(18.4 5.8)" style="--si_proteus_delay:180ms">
+          <g class="si_proteus_auto si_proteus_dot"><g class="si_proteus_dot_h"><circle r="1.25"/></g></g>
+        </g>
+        <g transform="translate(17.75 18.5)" style="--si_proteus_delay:270ms">
+          <g class="si_proteus_auto si_proteus_dot"><g class="si_proteus_dot_h"><circle r="1.25"/></g></g>
+        </g>
+        <g transform="translate(6.25 18.5)" style="--si_proteus_delay:360ms">
+          <g class="si_proteus_auto si_proteus_dot"><g class="si_proteus_dot_h"><circle r="1.25"/></g></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
