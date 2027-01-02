@@ -2366,5 +2366,6 @@ const simpleIcons = {
 "si_polymerproject":{"title":"Polymer Project","slug":"polymerproject","hex":"FF4470","source":"https://github.com/Polymer/polymer-project.org/blob/3d3e967446858b49a7796676714865ac9b2a5275/app/images/logos/p-logo.svg","group":1,"jelly":"Code"},
 "si_polywork":{"title":"Polywork","slug":"polywork","hex":"543DE0","source":"https://www.polywork.com","group":5,"jelly":"Workspace"},
 "si_pomerium":{"title":"Pomerium","slug":"pomerium","hex":"6F43E7","source":"https://www.pomerium.com/static-img/logo-light-icon.svg","group":6,"jelly":"Columns"},
-"si_pond5":{"title":"Pond5","slug":"pond5","hex":"000000","source":"https://pond5.com","group":8,"jelly":"More"}
+"si_pond5":{"title":"Pond5","slug":"pond5","hex":"000000","source":"https://pond5.com","group":8,"jelly":"More"},
+"si_popos":{"title":"Pop!_OS","slug":"popos","hex":"48B9C7","source":"https://github.com/system76/brand/blob/7a31740b54f929b62a165baa61dfb0b5164261e8/Pop_OS%20branding/Pop_icon.svg","group":5,"jelly":"Terminal"}
 }
