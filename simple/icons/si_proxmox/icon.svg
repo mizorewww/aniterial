@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_proxmox" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_proxmox_side, .si_proxmox_side > g { transform-origin: 1.6px 12px }
+      .si_proxmox_cap, .si_proxmox_cap > g { transform-origin: 12px 3px }
+      .si_proxmox_side, svg.si_proxmox:hover .si_proxmox_side > g {
+        animation: si_proxmox_interlock 740ms ease-in-out
+      }
+      .si_proxmox_cap, svg.si_proxmox:hover .si_proxmox_cap > g {
+        animation: si_proxmox_latch 800ms ease-in-out
+      }
+      svg.si_proxmox:hover .si_proxmox_side, svg.si_proxmox:hover .si_proxmox_cap {
+        transform: none !important
+      }
+      @keyframes si_proxmox_interlock {
+        0%, 100% { transform: translateX(0) scale(1) }
+        19% { transform: translateX(-.46px) scale(.69,.91) }
+        36% { transform: translateX(-.42px) scale(1.055,1.085) }
+        51% { transform: translateX(-.12px) scale(.91,.98) }
+        68% { transform: translateX(-.19px) scale(1.022,1.032) }
+        83% { transform: translateX(0) scale(.985,.994) }
+      }
+      @keyframes si_proxmox_latch {
+        0%, 10%, 100% { transform: translateY(0) scale(1) }
+        29% { transform: translateY(-1.35px) scale(.9,.71) }
+        47% { transform: translateY(-.42px) scale(1.065,1.061) }
+        62% { transform: translateY(-.3px) scale(.96,.934) }
+        77% { transform: translateY(-.15px) scale(1.016,1.02) }
+        90% { transform: translateY(0) scale(.994,.99) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#ff682f">
+    <g class="si_proxmox_side">
+      <g>
+        <path id="si_proxmox_orange" d="M10.62 11.62Q10.98 12 10.62 12.38L5.15 18.05C4.32 18.94 2.98 18.99 2.14 18.21C1.36 17.46 1.4 16.26 2.14 15.45L5.06 12.43Q5.47 12 5.06 11.57L2.14 8.55C1.4 7.74 1.36 6.54 2.14 5.79C2.98 5.01 4.32 5.06 5.15 5.95Z"/>
+      </g>
+    </g>
+    <g transform="rotate(180 12 12)">
+      <g class="si_proxmox_side">
+        <g><use href="#si_proxmox_orange"/></g>
+      </g>
+    </g>
+  </g>
+  <g fill="#526b89">
+    <g class="si_proxmox_cap">
+      <g>
+        <path id="si_proxmox_graphite" d="M11.58 10.5L6.6 5.33C5.99 4.7 5.98 3.88 6.62 3.3C7.36 2.64 8.63 2.78 9.37 3.55L11.6 5.89Q12 6.31 12.4 5.89L14.63 3.55C15.37 2.78 16.64 2.64 17.38 3.3C18.02 3.88 18.01 4.7 17.4 5.33L12.42 10.5Q12 10.94 11.58 10.5Z"/>
+      </g>
+    </g>
+    <g transform="rotate(180 12 12)">
+      <g class="si_proxmox_cap">
+        <g><use href="#si_proxmox_graphite"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
