@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_rewe" width="128" height="128" viewBox="0 0 24 24" fill="#e5122c">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_rewe_scan {
+        0%,100% { transform:translateY(0) scale(1); fill:#e5122c }
+        14% { transform:translateY(0) scale(1.025,.85) }
+        35% { transform:translateY(-1.78px) scale(.95,1.13); fill:#ff4748 }
+        45% { transform:translateY(-1.94px) scale(.99,1.04) }
+        64% { transform:translateY(0) scale(1.034,.88); fill:#e5122c }
+        79% { transform:translateY(-.28px) scale(.99,1.035) }
+        91% { transform:translateY(0) scale(1.006,.98) }
+      }
+      @keyframes si_rewe_wave {
+        0%,30%,100% { transform:translate(0,0) }
+        46% { transform:translate(-1.6px,1.1px) }
+        62% { transform:translate(1.55px,-1.38px) }
+        76% { transform:translate(-.57px,.45px) }
+        90% { transform:translate(.15px,-.14px) }
+      }
+      .si_rewe_load, svg.si_rewe:hover .si_rewe_replay {
+        transform-origin:var(--si_rewe_x) 15.18px;
+        animation:si_rewe_scan 470ms ease-in-out var(--si_rewe_delay);
+      }
+      .si_rewe_roll, svg.si_rewe:hover .si_rewe_ripple {
+        transform-origin:14.8px 12px;
+        animation:si_rewe_wave 800ms ease-in-out;
+      }
+      svg.si_rewe:hover .si_rewe_load, svg.si_rewe:hover .si_rewe_roll {
+        transform:none!important;
+        fill:#e5122c!important;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_rewe_w">
+      <path d="M11.6 9.52Q11.44 8.82 12.15 8.82H12.4Q12.91 8.82 12.98 9.34L13.42 12.25Q13.45 12.42 13.5 12.25L14.1 9.36Q14.2 8.82 14.74 8.82H14.86Q15.4 8.82 15.5 9.36L16.1 12.25Q16.15 12.42 16.18 12.25L16.62 9.34Q16.69 8.82 17.2 8.82H17.45Q18.16 8.82 18 9.52L16.91 14.59Q16.79 15.18 16.2 15.18H15.98Q15.47 15.18 15.34 14.64L14.86 12.38Q14.8 12.14 14.74 12.38L14.26 14.64Q14.13 15.18 13.62 15.18H13.4Q12.81 15.18 12.69 14.59Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_rewe_load" style="--si_rewe_x:3.32px;--si_rewe_delay:0ms">
+    <g class="si_rewe_replay">
+      <path fill-rule="evenodd" d="M1.08 9.47Q1.08 8.82 1.73 8.82H3.28C4.77 8.82 5.47 9.57 5.47 10.85Q5.47 12.14 4.28 12.63L5.48 14.35Q5.97 15.18 5.04 15.18H4.68Q4.23 15.18 3.98 14.77L2.56 12.63V14.56Q2.56 15.18 1.94 15.18H1.7Q1.08 15.18 1.08 14.56ZM2.56 10.09V11.62H3.23Q4.04 11.62 4.04 10.84Q4.04 10.09 3.23 10.09Z"/>
+    </g>
+  </g>
+  <g class="si_rewe_load" style="--si_rewe_x:8.75px;--si_rewe_delay:110ms">
+    <g class="si_rewe_replay">
+      <path d="M6.94 9.48Q6.94 8.82 7.6 8.82H9.71Q10.34 8.82 10.34 9.46Q10.34 10.1 9.71 10.1H8.32V11.4H9.43Q10.04 11.4 10.04 12Q10.04 12.6 9.43 12.6H8.32V13.9H9.91Q10.55 13.9 10.55 14.54Q10.55 15.18 9.91 15.18H7.6Q6.94 15.18 6.94 14.52Z"/>
+    </g>
+  </g>
+  <g class="si_rewe_load" style="--si_rewe_x:14.8px;--si_rewe_delay:220ms">
+    <g class="si_rewe_replay">
+      <g clip-path="url(#si_rewe_w)">
+        <path d="M11 8H19V16H11Z"/>
+        <g class="si_rewe_roll">
+          <g class="si_rewe_ripple">
+            <path fill="#ff4748" d="M9 13.48C11.2 13.31 12.44 15.1 13.85 13.61C15.19 12.2 15.27 13.83 16.49 12.56C17.48 11.53 18.46 11.33 20.5 12.36V18H9Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_rewe_load" style="--si_rewe_x:21.1px;--si_rewe_delay:330ms">
+    <g class="si_rewe_replay">
+      <path d="M19.3 9.48Q19.3 8.82 19.96 8.82H22.07Q22.7 8.82 22.7 9.46Q22.7 10.1 22.07 10.1H20.68V11.4H21.79Q22.4 11.4 22.4 12Q22.4 12.6 21.79 12.6H20.68V13.9H22.27Q22.91 13.9 22.91 14.54Q22.91 15.18 22.27 15.18H19.96Q19.3 15.18 19.3 14.52Z"/>
+    </g>
+  </g>
+</svg>
