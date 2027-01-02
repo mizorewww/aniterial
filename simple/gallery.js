@@ -2453,5 +2453,6 @@ const simpleIcons = {
 "si_pytorch":{"title":"PyTorch","slug":"pytorch","hex":"EE4C2C","source":"https://github.com/pytorch/pytorch.github.io/blob/8f083bd12192ca12d5e1c1f3d236f4831d823d8f/assets/images/logo.svg","guidelines":"https://github.com/pytorch/pytorch.github.io/blob/381117ec296f002b2de475402ef29cca6c55e209/assets/brand-guidelines/PyTorch-Brand-Guidelines.pdf","group":1,"jelly":"Flame"},
 "si_pyup":{"title":"PyUp","slug":"pyup","hex":"9F55FF","source":"https://pyup.io","group":6,"jelly":"Upload"},
 "si_qantas":{"title":"Qantas","slug":"qantas","hex":"E40000","source":"https://www.qantas.com","group":1,"jelly":"Checkpoint"},
-"si_qase":{"title":"Qase","slug":"qase","hex":"4F46DC","source":"https://qase.io","license":{"type":"custom","url":"https://github.com/simple-icons/simple-icons/pull/9907#issuecomment-1831377594"},"group":5,"jelly":"Reasoning"}
+"si_qase":{"title":"Qase","slug":"qase","hex":"4F46DC","source":"https://qase.io","license":{"type":"custom","url":"https://github.com/simple-icons/simple-icons/pull/9907#issuecomment-1831377594"},"group":5,"jelly":"Reasoning"},
+"si_qatarairways":{"title":"Qatar Airways","slug":"qatarairways","hex":"5C0D34","source":"https://www.qatarairways.com/press-releases/en-WW/media_kits","group":7,"jelly":"Share"}
 }
